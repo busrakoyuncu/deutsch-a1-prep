@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "form-fitness",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Anmeldung im Fitnessstudio",
+    "formTitle": "Fitnessstudio Aktiv · Anmeldung",
+    "situation": "Ihre Freundin Elif Kaya möchte im Fitnessstudio trainieren. Sie ist am 5. März 1994 in Ankara geboren. Sie wohnt in der Lindenstraße 24 in 10969 Berlin. Elif arbeitet jeden Tag bis 17 Uhr und kann nur abends trainieren. Sie möchte am 1. Februar beginnen.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Kaya"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Elif"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "tr": "Doğum tarihi",
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "5.3.1994"
+        ],
+        "evidence": "am 5. März 1994"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "tr": "Sokak ve kapı numarası",
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Lindenstraße 24",
+          "Lindenstr. 24"
+        ],
+        "evidence": "Lindenstraße 24"
+      },
+      {
+        "id": "plz",
+        "label": "Postleitzahl",
+        "meaning": {
+          "tr": "Posta kodu",
+          "en": "Postcode"
+        },
+        "kind": "number",
+        "accepted": [
+          "10969"
+        ],
+        "evidence": "10969"
+      },
+      {
+        "id": "zeit",
+        "label": "Trainingszeit",
+        "meaning": {
+          "tr": "Antrenman zamanı",
+          "en": "Training time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "abends"
+        ],
+        "options": [
+          "morgens",
+          "mittags",
+          "abends"
+        ],
+        "evidence": "nur abends"
+      },
+      {
+        "id": "beginn",
+        "label": "Beginn",
+        "meaning": {
+          "tr": "Başlangıç tarihi",
+          "en": "Start date"
+        },
+        "kind": "date",
+        "accepted": [
+          "1.2."
+        ],
+        "evidence": "am 1. Februar"
+      }
+    ],
+    "explanation": {
+      "tr": "Metinde iki tarih var: doğum tarihi ve başlangıç tarihi. Önce alanın adını oku, sonra tarihi yaz.",
+      "en": "There are two dates in the text: date of birth and start date. Read the field name first, then write the date."
+    }
+  },
+  {
+    "id": "form-bibliothek",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "lernen",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Ausweis für die Bibliothek",
+    "formTitle": "Stadtbibliothek · Antrag für einen Bibliotheksausweis",
+    "situation": "Ihr Nachbar Can Demir braucht einen Ausweis für die Bibliothek. Er kommt aus Bursa und wohnt jetzt in Hamburg, Marktstraße 8. Die Postleitzahl ist 20357. Can ist Koch von Beruf. Seine Handynummer ist 0151 2345678.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Nachname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Demir"
+        ],
+        "evidence": "Can Demir"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Can"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "tr": "Sokak ve kapı numarası",
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "given": "Marktstraße 8"
+      },
+      {
+        "id": "plz",
+        "label": "Postleitzahl",
+        "meaning": {
+          "tr": "Posta kodu",
+          "en": "Postcode"
+        },
+        "kind": "number",
+        "accepted": [
+          "20357"
+        ],
+        "evidence": "20357"
+      },
+      {
+        "id": "ort",
+        "label": "Wohnort",
+        "meaning": {
+          "tr": "Yaşadığı şehir",
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "accepted": [
+          "Hamburg"
+        ],
+        "evidence": "wohnt jetzt in Hamburg"
+      },
+      {
+        "id": "beruf",
+        "label": "Beruf",
+        "meaning": {
+          "tr": "Mesleği",
+          "en": "Job"
+        },
+        "kind": "text",
+        "accepted": [
+          "Koch"
+        ],
+        "evidence": "Koch von Beruf"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "tr": "Telefon numarası",
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0151 2345678"
+        ],
+        "evidence": "0151 2345678"
+      }
+    ],
+    "explanation": {
+      "tr": "Wohnort, şu anda yaşanan şehirdir. Geldiği şehir (Bursa) buraya yazılmaz.",
+      "en": "Wohnort is the city where someone lives now. The city he comes from (Bursa) does not belong here."
+    }
+  },
+  {
+    "id": "form-hotel",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "tags": [],
+    "title": "Anmeldung im Hotel",
+    "formTitle": "Hotel am Park · Meldeschein",
+    "situation": "Frau Olga Petrowa macht mit ihrem Mann und ihren zwei Kindern Urlaub in München. Sie kommt am 12. Juli im Hotel an und fährt am 16. Juli wieder nach Hause. Frau Petrowa kommt aus der Ukraine. Sie möchte mit Kreditkarte bezahlen.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Petrowa"
+        ],
+        "evidence": "Olga Petrowa"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Olga"
+      },
+      {
+        "id": "land",
+        "label": "Staatsangehörigkeit",
+        "meaning": {
+          "tr": "Vatandaşlık",
+          "en": "Nationality"
+        },
+        "kind": "text",
+        "given": "ukrainisch"
+      },
+      {
+        "id": "personen",
+        "label": "Personen",
+        "meaning": {
+          "tr": "Kişi sayısı",
+          "en": "Number of people"
+        },
+        "kind": "number",
+        "accepted": [
+          "4",
+          "vier"
+        ],
+        "evidence": "mit ihrem Mann und ihren zwei Kindern"
+      },
+      {
+        "id": "an",
+        "label": "Anreise",
+        "meaning": {
+          "tr": "Geliş tarihi",
+          "en": "Arrival date"
+        },
+        "kind": "date",
+        "accepted": [
+          "12.7."
+        ],
+        "evidence": "am 12. Juli"
+      },
+      {
+        "id": "ab",
+        "label": "Abreise",
+        "meaning": {
+          "tr": "Gidiş tarihi",
+          "en": "Departure date"
+        },
+        "kind": "date",
+        "accepted": [
+          "16.7."
+        ],
+        "evidence": "am 16. Juli"
+      },
+      {
+        "id": "zahlung",
+        "label": "Bezahlung",
+        "meaning": {
+          "tr": "Ödeme şekli",
+          "en": "Payment"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Kreditkarte"
+        ],
+        "options": [
+          "bar",
+          "Kreditkarte",
+          "Rechnung"
+        ],
+        "evidence": "mit Kreditkarte"
+      }
+    ],
+    "explanation": {
+      "tr": "Kişi sayısını hesaplamalısın: Frau Petrowa + eşi + iki çocuk = 4. Anreise geliş, Abreise gidiş demek.",
+      "en": "You have to work out the number of people: Frau Petrowa + husband + two children = 4. Anreise is arrival, Abreise is departure."
+    }
+  },
+  {
+    "id": "form-sprachkurs",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "lernen",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Anmeldung zum Deutschkurs",
+    "formTitle": "Sprachschule Brücke · Kursanmeldung",
+    "situation": "Ihre Kollegin Priya Sharma möchte einen Deutschkurs machen. Sie ist in Mumbai geboren und wohnt seit einem Jahr in Berlin. Zu Hause spricht sie Hindi, bei der Arbeit spricht sie Englisch. Priya arbeitet am Vormittag. Sie hat nur am Nachmittag Zeit. Der Kurs beginnt am 3. September.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Sharma"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Priya"
+        ],
+        "evidence": "Priya Sharma"
+      },
+      {
+        "id": "ort",
+        "label": "Geburtsort",
+        "meaning": {
+          "tr": "Doğum yeri (şehir)",
+          "en": "Place of birth (city)"
+        },
+        "kind": "text",
+        "accepted": [
+          "Mumbai"
+        ],
+        "evidence": "in Mumbai geboren"
+      },
+      {
+        "id": "wohnort",
+        "label": "Wohnort",
+        "meaning": {
+          "tr": "Yaşadığı şehir",
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "given": "Berlin"
+      },
+      {
+        "id": "sprache",
+        "label": "Muttersprache",
+        "meaning": {
+          "tr": "Ana dili",
+          "en": "Native language"
+        },
+        "kind": "text",
+        "accepted": [
+          "Hindi"
+        ],
+        "evidence": "Zu Hause spricht sie Hindi"
+      },
+      {
+        "id": "andere",
+        "label": "Andere Sprachen",
+        "meaning": {
+          "tr": "Diğer diller",
+          "en": "Other languages"
+        },
+        "kind": "text",
+        "accepted": [
+          "Englisch"
+        ],
+        "evidence": "bei der Arbeit spricht sie Englisch"
+      },
+      {
+        "id": "zeit",
+        "label": "Kurszeit",
+        "meaning": {
+          "tr": "Kurs saati",
+          "en": "Course time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Nachmittag"
+        ],
+        "options": [
+          "Vormittag",
+          "Nachmittag",
+          "Abend"
+        ],
+        "evidence": "nur am Nachmittag"
+      }
+    ],
+    "explanation": {
+      "tr": "Familienname ile Vorname farkına dikkat et. Muttersprache, evde konuşulan ilk dildir.",
+      "en": "Watch the difference between Familienname and Vorname. Muttersprache is the first language, spoken at home."
+    }
+  },
+  {
+    "id": "form-arzt",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Neue Patientin in der Arztpraxis",
+    "formTitle": "Praxis Dr. Vogel · Fragebogen für neue Patienten",
+    "situation": "Ihre Freundin Amira Haddad geht heute zum ersten Mal zu Doktor Vogel. Sie ist am 21. November 1989 in Tunis geboren. Sie ist verheiratet und hat einen Sohn. Amira arbeitet als Lehrerin. Seit drei Tagen hat sie Kopfschmerzen. Sie ist bei der AOK versichert.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Haddad"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Amira"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "tr": "Doğum tarihi",
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "21.11.1989"
+        ],
+        "evidence": "am 21. November 1989"
+      },
+      {
+        "id": "stand",
+        "label": "Familienstand",
+        "meaning": {
+          "tr": "Medeni hâli",
+          "en": "Marital status"
+        },
+        "kind": "text",
+        "accepted": [
+          "verheiratet"
+        ],
+        "evidence": "Sie ist verheiratet"
+      },
+      {
+        "id": "beruf",
+        "label": "Beruf",
+        "meaning": {
+          "tr": "Mesleği",
+          "en": "Job"
+        },
+        "kind": "text",
+        "accepted": [
+          "Lehrerin"
+        ],
+        "evidence": "arbeitet als Lehrerin"
+      },
+      {
+        "id": "kasse",
+        "label": "Krankenkasse",
+        "meaning": {
+          "tr": "Sağlık sigortası",
+          "en": "Health insurance"
+        },
+        "kind": "text",
+        "accepted": [
+          "AOK"
+        ],
+        "evidence": "bei der AOK versichert"
+      },
+      {
+        "id": "grund",
+        "label": "Warum kommen Sie?",
+        "meaning": {
+          "tr": "Neden geliyorsunuz?",
+          "en": "Why are you here?"
+        },
+        "kind": "text",
+        "accepted": [
+          "Kopfschmerzen",
+          "hat Kopfschmerzen",
+          "seit drei Tagen Kopfschmerzen",
+          "Ich habe Kopfschmerzen"
+        ],
+        "evidence": "hat sie Kopfschmerzen"
+      }
+    ],
+    "explanation": {
+      "tr": "Familienstand: ledig (bekâr), verheiratet (evli), geschieden (boşanmış). Çocuk sayısı buraya yazılmaz.",
+      "en": "Familienstand: ledig (single), verheiratet (married), geschieden (divorced). Children do not belong here."
+    }
+  },
+  {
+    "id": "form-kita",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "familie",
+    "difficulty": 2,
+    "tags": [
+      "two-people"
+    ],
+    "title": "Anmeldung in der Kita",
+    "formTitle": "Kita Sonnenblume · Anmeldung",
+    "situation": "Herr Emre Yıldız sucht einen Platz in der Kita für seine Tochter Defne. Defne ist am 9. August 2023 in Berlin geboren. Die Familie kommt aus der Türkei und spricht zu Hause Türkisch. Herr Yıldız arbeitet bis 15 Uhr. Seine Telefonnummer ist 030 4567812. Defne isst kein Fleisch.",
+    "fields": [
+      {
+        "id": "kind",
+        "label": "Name des Kindes",
+        "meaning": {
+          "tr": "Çocuğun adı",
+          "en": "Child's name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Defne Yıldız",
+          "Defne"
+        ],
+        "evidence": "seine Tochter Defne"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum des Kindes",
+        "meaning": {
+          "tr": "Çocuğun doğum tarihi",
+          "en": "Child's date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "9.8.2023"
+        ],
+        "evidence": "am 9. August 2023"
+      },
+      {
+        "id": "geburtsort",
+        "label": "Geburtsort des Kindes",
+        "meaning": {
+          "tr": "Çocuğun doğum yeri",
+          "en": "Child's place of birth"
+        },
+        "kind": "text",
+        "given": "Berlin"
+      },
+      {
+        "id": "vater",
+        "label": "Name der Mutter / des Vaters",
+        "meaning": {
+          "tr": "Annenin / babanın adı",
+          "en": "Mother's or father's name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Emre Yıldız",
+          "Yıldız"
+        ],
+        "evidence": "Herr Emre Yıldız"
+      },
+      {
+        "id": "sprache",
+        "label": "Sprache zu Hause",
+        "meaning": {
+          "tr": "Evde konuşulan dil",
+          "en": "Language at home"
+        },
+        "kind": "text",
+        "accepted": [
+          "Türkisch"
+        ],
+        "evidence": "spricht zu Hause Türkisch"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "tr": "Telefon numarası",
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "030 4567812"
+        ],
+        "evidence": "030 4567812"
+      },
+      {
+        "id": "essen",
+        "label": "Essen",
+        "meaning": {
+          "tr": "Yemek",
+          "en": "Food"
+        },
+        "kind": "text",
+        "given": "kein Fleisch"
+      }
+    ],
+    "explanation": {
+      "tr": "Bu formda iki kişi var: çocuk ve baba. Her alanda kimin sorulduğunu oku.",
+      "en": "There are two people in this form: the child and the father. Check who each field asks about."
+    }
+  },
+  {
+    "id": "form-moebel",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Bestellung im Möbelhaus",
+    "formTitle": "Möbel Krone · Bestellung",
+    "situation": "Ihr Freund Marco Rossi kauft für seine neue Wohnung einen Tisch und vier Stühle. Er wohnt in der Bergstraße 15 in 50667 Köln, im dritten Stock. Marco arbeitet von Montag bis Freitag. Die Möbel sollen am Samstag kommen. Er bezahlt bar.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "tr": "Ad soyad",
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Marco Rossi"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "tr": "Sokak ve kapı numarası",
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Bergstraße 15",
+          "Bergstr. 15"
+        ],
+        "evidence": "Bergstraße 15"
+      },
+      {
+        "id": "ort",
+        "label": "Postleitzahl, Ort",
+        "meaning": {
+          "tr": "Posta kodu, şehir",
+          "en": "Postcode, city"
+        },
+        "kind": "text",
+        "given": "50667 Köln"
+      },
+      {
+        "id": "stock",
+        "label": "Stock",
+        "meaning": {
+          "tr": "Kat",
+          "en": "Floor"
+        },
+        "kind": "number",
+        "accepted": [
+          "3",
+          "dritter",
+          "dritten",
+          "dritter Stock",
+          "im dritten Stock"
+        ],
+        "evidence": "im dritten Stock"
+      },
+      {
+        "id": "stuehle",
+        "label": "Wie viele Stühle?",
+        "meaning": {
+          "tr": "Kaç sandalye?",
+          "en": "How many chairs?"
+        },
+        "kind": "number",
+        "accepted": [
+          "4",
+          "vier"
+        ],
+        "evidence": "vier Stühle"
+      },
+      {
+        "id": "tag",
+        "label": "Liefertag",
+        "meaning": {
+          "tr": "Teslimat günü",
+          "en": "Delivery day"
+        },
+        "kind": "text",
+        "accepted": [
+          "Samstag",
+          "am Samstag"
+        ],
+        "evidence": "am Samstag"
+      },
+      {
+        "id": "zahlung",
+        "label": "Bezahlung",
+        "meaning": {
+          "tr": "Ödeme şekli",
+          "en": "Payment"
+        },
+        "kind": "choice",
+        "accepted": [
+          "bar"
+        ],
+        "options": [
+          "bar",
+          "Karte",
+          "Rechnung"
+        ],
+        "evidence": "bezahlt bar"
+      }
+    ],
+    "explanation": {
+      "tr": "Montag bis Freitag çalıştığı günler. Sorulan, mobilyaların geleceği gün: Liefertag.",
+      "en": "Monday to Friday are his working days. The form asks for the day the furniture arrives: Liefertag."
+    }
+  },
+  {
+    "id": "form-verein",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Anmeldung im Sportverein",
+    "formTitle": "SV Grünau · Anmeldung",
+    "situation": "Frau Maria Santos möchte ihren Sohn Lucas im Sportverein anmelden. Lucas ist zehn Jahre alt und geht in die vierte Klasse. Er möchte Fußball spielen. Das Training ist am Mittwoch um 16.30 Uhr. Die E-Mail-Adresse von Frau Santos ist maria.santos@mail.de.",
+    "fields": [
+      {
+        "id": "kind",
+        "label": "Vorname des Kindes",
+        "meaning": {
+          "tr": "Çocuğun adı",
+          "en": "Child's first name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Lucas"
+        ],
+        "evidence": "ihren Sohn Lucas"
+      },
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Santos"
+      },
+      {
+        "id": "alter",
+        "label": "Alter",
+        "meaning": {
+          "tr": "Yaş",
+          "en": "Age"
+        },
+        "kind": "number",
+        "accepted": [
+          "10",
+          "zehn",
+          "zehn Jahre"
+        ],
+        "evidence": "zehn Jahre alt"
+      },
+      {
+        "id": "sport",
+        "label": "Sportart",
+        "meaning": {
+          "tr": "Spor dalı",
+          "en": "Sport"
+        },
+        "kind": "text",
+        "accepted": [
+          "Fußball"
+        ],
+        "evidence": "Fußball spielen"
+      },
+      {
+        "id": "tag",
+        "label": "Trainingstag",
+        "meaning": {
+          "tr": "Antrenman günü",
+          "en": "Training day"
+        },
+        "kind": "text",
+        "accepted": [
+          "Mittwoch",
+          "am Mittwoch"
+        ],
+        "evidence": "am Mittwoch"
+      },
+      {
+        "id": "uhr",
+        "label": "Uhrzeit",
+        "meaning": {
+          "tr": "Saat",
+          "en": "Time"
+        },
+        "kind": "number",
+        "accepted": [
+          "16.30",
+          "16:30",
+          "16.30 Uhr"
+        ],
+        "evidence": "um 16.30 Uhr"
+      },
+      {
+        "id": "mail",
+        "label": "E-Mail",
+        "meaning": {
+          "tr": "E-posta adresi",
+          "en": "Email address"
+        },
+        "kind": "text",
+        "given": "maria.santos@mail.de"
+      }
+    ],
+    "explanation": {
+      "tr": "Sayılar karışabilir: zehn yaşını, vierte Klasse sınıfını gösterir. Alter sadece yaşı sorar.",
+      "en": "Numbers can get mixed up: zehn is the age, vierte Klasse is the school year. Alter asks only for the age."
+    }
+  },
+  {
+    "id": "form-auto",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "tags": [],
+    "title": "Auto mieten",
+    "formTitle": "AutoStar · Mietvertrag",
+    "situation": "Ihr Kollege Tomasz Nowak möchte am Wochenende ein Auto mieten. Er braucht es von Freitag, dem 8. Mai, bis Sonntag, dem 10. Mai. Er möchte ein kleines Auto für zwei Personen. Tomasz kommt aus Polen und hat seit 2015 einen Führerschein. Seine Adresse ist Hauptstraße 101, 04109 Leipzig.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Nowak"
+        ],
+        "evidence": "Tomasz Nowak"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Tomasz"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "tr": "Sokak ve kapı numarası",
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Hauptstraße 101",
+          "Hauptstr. 101"
+        ],
+        "evidence": "Hauptstraße 101"
+      },
+      {
+        "id": "ort",
+        "label": "Postleitzahl, Ort",
+        "meaning": {
+          "tr": "Posta kodu, şehir",
+          "en": "Postcode, city"
+        },
+        "kind": "text",
+        "given": "04109 Leipzig"
+      },
+      {
+        "id": "von",
+        "label": "Mietbeginn",
+        "meaning": {
+          "tr": "Kiralama başlangıcı",
+          "en": "Rental start"
+        },
+        "kind": "date",
+        "accepted": [
+          "8.5."
+        ],
+        "evidence": "dem 8. Mai"
+      },
+      {
+        "id": "bis",
+        "label": "Mietende",
+        "meaning": {
+          "tr": "Kiralama bitişi",
+          "en": "Rental end"
+        },
+        "kind": "date",
+        "accepted": [
+          "10.5."
+        ],
+        "evidence": "dem 10. Mai"
+      },
+      {
+        "id": "seit",
+        "label": "Führerschein seit",
+        "meaning": {
+          "tr": "Ehliyet tarihi (yıl)",
+          "en": "Driving licence since (year)"
+        },
+        "kind": "number",
+        "accepted": [
+          "2015"
+        ],
+        "evidence": "seit 2015"
+      }
+    ],
+    "explanation": {
+      "tr": "-beginn başlangıç, -ende bitiş demek. Bu iki ek birçok formda tekrar eder.",
+      "en": "-beginn means start, -ende means end. You will see both in many forms."
+    }
+  },
+  {
+    "id": "form-konto",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "tags": [],
+    "title": "Konto bei der Bank",
+    "formTitle": "Stadtbank · Konto eröffnen",
+    "situation": "Ihre Nachbarin Leila Rahimi möchte ein Konto bei der Stadtbank. Sie ist am 30. Januar 1997 geboren. Sie kommt aus dem Iran und wohnt seit zwei Jahren in Bremen. Leila ist nicht verheiratet. Sie ist Studentin und arbeitet am Wochenende in einem Café. Ihre Telefonnummer ist 0421 998877.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "tr": "Soyadı",
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Rahimi"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "tr": "Adı",
+          "en": "First name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Leila"
+        ],
+        "evidence": "Leila Rahimi"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "tr": "Doğum tarihi",
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "30.1.1997"
+        ],
+        "evidence": "am 30. Januar 1997"
+      },
+      {
+        "id": "ort",
+        "label": "Wohnort",
+        "meaning": {
+          "tr": "Yaşadığı şehir",
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "accepted": [
+          "Bremen"
+        ],
+        "evidence": "wohnt seit zwei Jahren in Bremen"
+      },
+      {
+        "id": "stand",
+        "label": "Familienstand",
+        "meaning": {
+          "tr": "Medeni hâli",
+          "en": "Marital status"
+        },
+        "kind": "choice",
+        "accepted": [
+          "ledig"
+        ],
+        "options": [
+          "ledig",
+          "verheiratet",
+          "geschieden"
+        ],
+        "evidence": "nicht verheiratet"
+      },
+      {
+        "id": "beruf",
+        "label": "Beruf",
+        "meaning": {
+          "tr": "Mesleği",
+          "en": "Job"
+        },
+        "kind": "text",
+        "given": "Studentin"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "tr": "Telefon numarası",
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0421 998877"
+        ],
+        "evidence": "0421 998877"
+      }
+    ],
+    "explanation": {
+      "tr": "„Nicht verheiratet“ formda ledig olarak geçer.",
+      "en": "\"Nicht verheiratet\" appears as ledig on forms."
+    }
+  },
+  {
+    "id": "form-kochkurs",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "essen",
+    "difficulty": 2,
+    "tags": [],
+    "title": "Anmeldung zum Kochkurs",
+    "formTitle": "Volkshochschule · Anmeldung Kochkurs",
+    "situation": "Sie möchten Ihrer Freundin Nina Berger helfen. Sie möchte den Kurs „Italienisch kochen“ besuchen. Der Kurs kostet 45 Euro und hat die Nummer K 210. Er ist am 14. Oktober von 18 bis 21 Uhr. Nina kommt mit einer Freundin. Nina isst keinen Fisch.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "tr": "Ad soyad",
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Nina Berger"
+      },
+      {
+        "id": "nummer",
+        "label": "Kursnummer",
+        "meaning": {
+          "tr": "Kurs numarası",
+          "en": "Course number"
+        },
+        "kind": "text",
+        "accepted": [
+          "K 210",
+          "K210",
+          "210"
+        ],
+        "evidence": "die Nummer K 210"
+      },
+      {
+        "id": "datum",
+        "label": "Kursdatum",
+        "meaning": {
+          "tr": "Kurs tarihi",
+          "en": "Course date"
+        },
+        "kind": "date",
+        "accepted": [
+          "14.10."
+        ],
+        "evidence": "am 14. Oktober"
+      },
+      {
+        "id": "personen",
+        "label": "Wie viele Personen?",
+        "meaning": {
+          "tr": "Kaç kişi?",
+          "en": "How many people?"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "kommt mit einer Freundin"
+      },
+      {
+        "id": "preis",
+        "label": "Preis pro Person",
+        "meaning": {
+          "tr": "Kişi başı fiyat",
+          "en": "Price per person"
+        },
+        "kind": "number",
+        "accepted": [
+          "45",
+          "45 Euro",
+          "45 €"
+        ],
+        "evidence": "kostet 45 Euro"
+      },
+      {
+        "id": "essen",
+        "label": "Das esse ich nicht",
+        "meaning": {
+          "tr": "Yemediğim şeyler",
+          "en": "Things I do not eat"
+        },
+        "kind": "text",
+        "accepted": [
+          "Fisch",
+          "keinen Fisch"
+        ],
+        "evidence": "isst keinen Fisch"
+      },
+      {
+        "id": "kurs",
+        "label": "Kurs",
+        "meaning": {
+          "tr": "Kurs",
+          "en": "Course"
+        },
+        "kind": "text",
+        "given": "Italienisch kochen"
+      }
+    ],
+    "explanation": {
+      "tr": "Metinde çok sayı var: fiyat, kurs numarası, saat. Önce alanı oku, sonra doğru sayıyı ara.",
+      "en": "There are many numbers in the text: price, course number, time. Read the field first, then look for the right number."
+    }
+  },
+  {
+    "id": "form-umzug",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "tags": [
+      "two-addresses"
+    ],
+    "title": "Neue Adresse bei der Post",
+    "formTitle": "Post · Neue Adresse nach dem Umzug",
+    "situation": "Ihr Freund Deniz Aydın hat eine neue Wohnung. Bis jetzt wohnt er in der Schulstraße 3 in 12247 Berlin. Ab dem 15. April wohnt er in der Seestraße 40 in 13353 Berlin. Er wohnt dort allein. Seine Handynummer bleibt gleich: 0176 5550123.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "tr": "Ad soyad",
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Deniz Aydın"
+      },
+      {
+        "id": "alt",
+        "label": "Alte Adresse: Straße, Hausnummer",
+        "meaning": {
+          "tr": "Eski adres: sokak, numara",
+          "en": "Old address: street, number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Schulstraße 3",
+          "Schulstr. 3"
+        ],
+        "evidence": "Schulstraße 3"
+      },
+      {
+        "id": "altplz",
+        "label": "Alte Adresse: Postleitzahl",
+        "meaning": {
+          "tr": "Eski adres: posta kodu",
+          "en": "Old address: postcode"
+        },
+        "kind": "text",
+        "given": "12247"
+      },
+      {
+        "id": "neu",
+        "label": "Neue Adresse: Straße, Hausnummer",
+        "meaning": {
+          "tr": "Yeni adres: sokak, numara",
+          "en": "New address: street, number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Seestraße 40",
+          "Seestr. 40"
+        ],
+        "evidence": "Seestraße 40"
+      },
+      {
+        "id": "neuplz",
+        "label": "Neue Adresse: Postleitzahl",
+        "meaning": {
+          "tr": "Yeni adres: posta kodu",
+          "en": "New address: postcode"
+        },
+        "kind": "number",
+        "accepted": [
+          "13353"
+        ],
+        "evidence": "13353"
+      },
+      {
+        "id": "ab",
+        "label": "Neue Adresse ab",
+        "meaning": {
+          "tr": "Yeni adresin başladığı tarih",
+          "en": "New address from"
+        },
+        "kind": "date",
+        "accepted": [
+          "15.4."
+        ],
+        "evidence": "Ab dem 15. April"
+      },
+      {
+        "id": "personen",
+        "label": "Wie viele Personen?",
+        "meaning": {
+          "tr": "Kaç kişi?",
+          "en": "How many people?"
+        },
+        "kind": "number",
+        "accepted": [
+          "1",
+          "eine",
+          "eins",
+          "allein"
+        ],
+        "evidence": "Er wohnt dort allein"
+      }
+    ],
+    "explanation": {
+      "tr": "Eski ve yeni adres aynı formda. alt = eski, neu = yeni, ab = …den itibaren.",
+      "en": "Old and new address are on the same form. alt = old, neu = new, ab = starting from."
+    }
+  }
+]

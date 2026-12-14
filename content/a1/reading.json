@@ -1,0 +1,603 @@
+[
+  {
+    "id": "l1-mail-umzug",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "wohnen",
+    "format": "email",
+    "text": "Hallo Murat,\nwir haben endlich eine neue Wohnung! Sie hat drei Zimmer, eine Küche und einen kleinen Balkon. Am Samstag ziehen wir um. Hast du Zeit? Wir brauchen Hilfe und ein großes Auto. Paul bringt sein Auto mit, aber es ist zu klein. Wir beginnen um 9 Uhr. Am Abend kochen wir für alle.\nLiebe Grüße\nJulia",
+    "statements": [
+      {
+        "text": "Julia sucht eine Wohnung.",
+        "correct": false,
+        "evidence": "wir haben endlich eine neue Wohnung",
+        "explanation": {
+          "tr": "Ev aramıyor: \"wir haben endlich eine neue Wohnung\" yani evi artık var.",
+          "en": "She is not looking for one: \"wir haben endlich eine neue Wohnung\" means she already has it."
+        }
+      },
+      {
+        "text": "Julia braucht am Samstag ein großes Auto.",
+        "correct": true,
+        "evidence": "Wir brauchen Hilfe und ein großes Auto",
+        "explanation": {
+          "tr": "Paul'ün arabası çok küçük, bu yüzden büyük bir araba gerekiyor.",
+          "en": "Paul's car is too small, so she needs a big one."
+        }
+      },
+      {
+        "text": "Am Abend gehen alle ins Restaurant.",
+        "correct": false,
+        "evidence": "Am Abend kochen wir für alle",
+        "explanation": {
+          "tr": "Restoran yok: akşam evde herkese yemek pişiriyorlar.",
+          "en": "No restaurant: they are cooking for everyone in the evening."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-notiz-buero",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "arbeit",
+    "format": "note",
+    "text": "Liebe Frau Yılmaz,\nich bin heute nur bis 12 Uhr im Büro. Am Nachmittag habe ich einen Termin beim Zahnarzt. Bitte rufen Sie Herrn Brandt an. Er möchte seinen Besuch von Mittwoch auf Donnerstag ändern. Seine Nummer liegt auf meinem Tisch.\nBis morgen\nK. Seidel",
+    "statements": [
+      {
+        "text": "Frau Seidel arbeitet heute Nachmittag nicht.",
+        "correct": true,
+        "evidence": "nur bis 12 Uhr im Büro",
+        "explanation": {
+          "tr": "Saat 12'ye kadar ofiste, öğleden sonra diş hekiminde.",
+          "en": "She is in the office until 12 and at the dentist in the afternoon."
+        }
+      },
+      {
+        "text": "Herr Brandt möchte am Mittwoch kommen.",
+        "correct": false,
+        "evidence": "von Mittwoch auf Donnerstag",
+        "explanation": {
+          "tr": "\"von Mittwoch auf Donnerstag ändern\": çarşambadan perşembeye alıyor.",
+          "en": "\"von Mittwoch auf Donnerstag ändern\": he is moving it from Wednesday to Thursday."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-mail-urlaub",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "freizeit",
+    "format": "email",
+    "text": "Liebe Aylin,\nviele Grüße von der Ostsee! Wir sind seit fünf Tagen hier und bleiben noch eine Woche. Das Wetter ist leider nicht so gut. Es regnet oft und wir können nicht schwimmen. Aber das Hotel ist schön und die Kinder spielen viel mit anderen Kindern. Morgen fahren wir mit dem Fahrrad nach Rostock.\nBis bald\nStefan und Maike",
+    "statements": [
+      {
+        "text": "Stefan und Maike fahren morgen nach Hause.",
+        "correct": false,
+        "evidence": "bleiben noch eine Woche",
+        "explanation": {
+          "tr": "Bir hafta daha kalıyorlar. Yarın bisikletle Rostock'a gidiyorlar.",
+          "en": "They are staying another week. Tomorrow they are cycling to Rostock."
+        }
+      },
+      {
+        "text": "Das Wetter ist schlecht.",
+        "correct": true,
+        "evidence": "Es regnet oft",
+        "explanation": {
+          "tr": "\"nicht so gut\" ve \"Es regnet oft\" kötü hava demek.",
+          "en": "\"nicht so gut\" and \"Es regnet oft\" mean bad weather."
+        }
+      },
+      {
+        "text": "Die Kinder finden das Hotel langweilig.",
+        "correct": false,
+        "evidence": "die Kinder spielen viel mit anderen Kindern",
+        "explanation": {
+          "tr": "Çocuklar diğer çocuklarla çok oynuyor, sıkılmıyorlar.",
+          "en": "The children play a lot with other children, so they are not bored."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-brief-haus",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "wohnen",
+    "format": "letter",
+    "text": "Liebe Nachbarn,\nam Freitag werde ich 40 und feiere in meiner Wohnung. Es kann am Abend etwas laut sein. Um 23 Uhr machen wir die Musik aus. Haben Sie Lust? Dann kommen Sie gern ab 19 Uhr in den vierten Stock. Es gibt Essen und Getränke. Sie müssen nichts mitbringen.\nIhr Thomas Arslan",
+    "statements": [
+      {
+        "text": "Die Nachbarn können zur Feier kommen.",
+        "correct": true,
+        "evidence": "Dann kommen Sie gern ab 19 Uhr",
+        "explanation": {
+          "tr": "\"Haben Sie Lust? Dann kommen Sie gern\": komşuları davet ediyor.",
+          "en": "\"Haben Sie Lust? Dann kommen Sie gern\": he is inviting the neighbours."
+        }
+      },
+      {
+        "text": "Die Gäste sollen Getränke mitbringen.",
+        "correct": false,
+        "evidence": "Sie müssen nichts mitbringen",
+        "explanation": {
+          "tr": "\"nichts mitbringen\": hiçbir şey getirmeleri gerekmiyor.",
+          "en": "\"nichts mitbringen\": they do not need to bring anything."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l2-fahrrad",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "einkaufen",
+    "situation": "Sie möchten ein gebrauchtes Fahrrad kaufen.",
+    "ads": [
+      {
+        "site": "www.rad-werkstatt-mitte.example",
+        "heading": "Ihr Fahrrad ist kaputt?",
+        "lines": [
+          "Wir reparieren alle Fahrräder.",
+          "Schnell und günstig, Mo–Sa 9–18 Uhr"
+        ]
+      },
+      {
+        "site": "www.zweirad-markt.example",
+        "heading": "Fahrräder: neu und gebraucht",
+        "lines": [
+          "Über 200 Räder ab 60 Euro",
+          "Kaufen und verkaufen, jeden Samstag"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "A sadece tamir ediyor (reparieren). B'de kullanılmış (gebraucht) bisiklet satılıyor.",
+      "en": "A only repairs bikes (reparieren). B sells used ones (gebraucht)."
+    }
+  },
+  {
+    "id": "l2-deutschkurs-abend",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "lernen",
+    "situation": "Sie arbeiten bis 17 Uhr und möchten Deutsch lernen.",
+    "ads": [
+      {
+        "site": "www.deutsch-am-fluss.example",
+        "heading": "Deutsch lernen in kleinen Gruppen",
+        "lines": [
+          "Kurse Montag bis Donnerstag",
+          "18.30–20.00 Uhr"
+        ]
+      },
+      {
+        "site": "www.sprachhaus-sonne.example",
+        "heading": "Intensivkurs Deutsch",
+        "lines": [
+          "Jeden Tag von 9 bis 13 Uhr",
+          "Für Anfänger"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "17'ye kadar çalışıyorsun: sadece akşam kursu (18.30) uyar.",
+      "en": "You work until 5 pm: only the evening course (6.30 pm) fits."
+    }
+  },
+  {
+    "id": "l2-wohnung-familie",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "wohnen",
+    "situation": "Sie suchen eine Wohnung für sich, Ihre Frau und zwei Kinder.",
+    "ads": [
+      {
+        "site": "www.zimmer-frei.example",
+        "heading": "Zimmer frei!",
+        "lines": [
+          "15 m², möbliert, für eine Person",
+          "320 Euro im Monat"
+        ]
+      },
+      {
+        "site": "www.wohnen-im-gruenen.example",
+        "heading": "4-Zimmer-Wohnung mit Garten",
+        "lines": [
+          "95 m², Schule und Kita in der Nähe",
+          "Frei ab 1. Juni"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "A tek kişilik bir oda. Dört kişilik aile için B uygun.",
+      "en": "A is a room for one person. B suits a family of four."
+    }
+  },
+  {
+    "id": "l2-arzt-samstag",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "gesundheit",
+    "situation": "Sie haben Zahnschmerzen. Es ist Samstag.",
+    "ads": [
+      {
+        "site": "www.zahnarzt-dr-lind.example",
+        "heading": "Zahnarztpraxis Dr. Lind",
+        "lines": [
+          "Sprechzeiten: Mo–Fr 8–16 Uhr",
+          "Termine nur am Telefon"
+        ]
+      },
+      {
+        "site": "www.zahn-notdienst-stadt.example",
+        "heading": "Zahnärztlicher Notdienst",
+        "lines": [
+          "Samstag und Sonntag 10–18 Uhr",
+          "Ohne Termin"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "A hafta sonu kapalı. Notdienst acil servis demek ve cumartesi açık.",
+      "en": "A is closed at weekends. Notdienst is the emergency service, open on Saturday."
+    }
+  },
+  {
+    "id": "l2-zug-guenstig",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "verkehr",
+    "situation": "Sie möchten am Wochenende billig nach Leipzig fahren.",
+    "ads": [
+      {
+        "site": "www.bus-blitz.example",
+        "heading": "Mit dem Bus durch Deutschland",
+        "lines": [
+          "Berlin–Leipzig ab 9 Euro",
+          "Auch samstags und sonntags"
+        ]
+      },
+      {
+        "site": "www.leipzig-erleben.example",
+        "heading": "Leipzig an einem Tag",
+        "lines": [
+          "Stadtführung zu Fuß, 2 Stunden",
+          "Treffpunkt: Leipzig Hauptbahnhof"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "B Leipzig'de bir şehir turu. Oraya gitmek için A (otobüs) gerekiyor.",
+      "en": "B is a tour inside Leipzig. To get there you need A, the bus."
+    }
+  },
+  {
+    "id": "l2-kochen",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "essen",
+    "situation": "Sie möchten am Sonntag mit Freunden in einem Restaurant essen.",
+    "ads": [
+      {
+        "site": "www.gasthaus-linde.example",
+        "heading": "Gasthaus Zur Linde",
+        "lines": [
+          "Deutsche Küche, großer Garten",
+          "Dienstag bis Sonntag ab 11.30 Uhr, Montag Ruhetag"
+        ]
+      },
+      {
+        "site": "www.pizza-express-nord.example",
+        "heading": "Pizza-Express Nord",
+        "lines": [
+          "Wir bringen Pizza zu Ihnen nach Hause!",
+          "Jeden Tag bis 23 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "B sadece eve servis yapıyor. Ruhetag kapalı gün demek: A pazartesi kapalı, pazar açık.",
+      "en": "B only delivers to your home. Ruhetag is the closing day: A is closed on Monday but open on Sunday."
+    }
+  },
+  {
+    "id": "l2-babysitter",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "familie",
+    "situation": "Sie suchen am Freitagabend eine Person für Ihre kleine Tochter.",
+    "ads": [
+      {
+        "site": "www.kinderkleidung-mia.example",
+        "heading": "Alles für Ihr Kind",
+        "lines": [
+          "Kleidung und Schuhe, Größe 50 bis 140",
+          "Freitags bis 20 Uhr geöffnet"
+        ]
+      },
+      {
+        "site": "www.studentin-hilft.example",
+        "heading": "Babysitterin hat Zeit",
+        "lines": [
+          "Studentin, 22, liebt Kinder",
+          "Abends und am Wochenende"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "A çocuk kıyafeti satıyor. B'de akşamları çocuk bakan bir öğrenci var.",
+      "en": "A sells children's clothes. B is a student who looks after children in the evening."
+    }
+  },
+  {
+    "id": "l2-job",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "arbeit",
+    "situation": "Sie suchen eine Arbeit für das Wochenende.",
+    "ads": [
+      {
+        "site": "www.cafe-morgenrot.example",
+        "heading": "Café Morgenrot sucht Hilfe",
+        "lines": [
+          "Samstag und Sonntag, 8–14 Uhr",
+          "Bitte anrufen: 030 7700112"
+        ]
+      },
+      {
+        "site": "www.buero-komplett.example",
+        "heading": "Büro Komplett",
+        "lines": [
+          "Wir suchen eine Sekretärin",
+          "Montag bis Freitag, 40 Stunden"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "B hafta içi tam zamanlı. Hafta sonu için A uygun.",
+      "en": "B is full time on weekdays. A is for the weekend."
+    }
+  },
+  {
+    "id": "l2-computer",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "einkaufen",
+    "situation": "Ihr Computer funktioniert nicht. Sie brauchen heute Hilfe.",
+    "ads": [
+      {
+        "site": "www.pc-hilfe-sofort.example",
+        "heading": "PC-Hilfe sofort",
+        "lines": [
+          "Wir kommen noch heute zu Ihnen nach Hause",
+          "Telefon 0800 112233"
+        ]
+      },
+      {
+        "site": "www.computer-schule.example",
+        "heading": "Computerkurse für alle",
+        "lines": [
+          "Internet, E-Mail, Fotos",
+          "Neue Kurse ab September"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "B bilgisayar kursu veriyor. Tamir için A geliyor, hem de bugün (noch heute).",
+      "en": "B teaches computer courses. A comes to fix it, and today (noch heute)."
+    }
+  },
+  {
+    "id": "l2-schwimmen",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "freizeit",
+    "situation": "Sie möchten mit Ihren Kindern schwimmen gehen. Es ist Winter.",
+    "ads": [
+      {
+        "site": "www.waldsee-freibad.example",
+        "heading": "Freibad am Waldsee",
+        "lines": [
+          "Geöffnet von Mai bis September",
+          "Kinder unter 6 Jahren frei"
+        ]
+      },
+      {
+        "site": "www.hallenbad-west.example",
+        "heading": "Hallenbad West",
+        "lines": [
+          "Das ganze Jahr offen",
+          "Familienkarte 14 Euro"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Freibad açık hava yüzme havuzu, kışın kapalı. Hallenbad kapalı havuz, bütün yıl açık.",
+      "en": "A Freibad is outdoors and closed in winter. A Hallenbad is indoors and open all year."
+    }
+  },
+  {
+    "id": "l3-baeckerei",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "einkaufen",
+    "place": "An der Tür der Bäckerei",
+    "sign": [
+      "Wir machen Urlaub!",
+      "Vom 1. bis 14. August ist die Bäckerei geschlossen.",
+      "Ab 15. August sind wir wieder für Sie da."
+    ],
+    "statement": "Sie können am 10. August hier Brot kaufen.",
+    "correct": false,
+    "explanation": {
+      "tr": "1–14 Ağustos arası kapalı (geschlossen).",
+      "en": "It is closed (geschlossen) from 1 to 14 August."
+    }
+  },
+  {
+    "id": "l3-praxis",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "gesundheit",
+    "place": "In der Arztpraxis",
+    "sign": [
+      "Bitte schalten Sie im Wartezimmer Ihr Handy aus.",
+      "Vielen Dank!"
+    ],
+    "statement": "Im Wartezimmer dürfen Sie telefonieren.",
+    "correct": false,
+    "explanation": {
+      "tr": "ausschalten kapatmak demek: telefon edilmez.",
+      "en": "ausschalten means switch off: no phone calls."
+    }
+  },
+  {
+    "id": "l3-bahnhof",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "verkehr",
+    "place": "Am Bahnhof",
+    "sign": [
+      "Der Zug nach Potsdam fährt heute von Gleis 7.",
+      "Nicht von Gleis 3!"
+    ],
+    "statement": "Sie möchten nach Potsdam. Sie gehen zu Gleis 7.",
+    "correct": true,
+    "explanation": {
+      "tr": "Tren bugün 7. perondan kalkıyor.",
+      "en": "Today the train leaves from platform 7."
+    }
+  },
+  {
+    "id": "l3-schule",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "lernen",
+    "place": "In der Sprachschule",
+    "sign": [
+      "Der Kurs A1 von Frau Roth ist heute in Raum 12.",
+      "Beginn: 18.15 Uhr"
+    ],
+    "statement": "Der Kurs von Frau Roth fällt heute aus.",
+    "correct": false,
+    "explanation": {
+      "tr": "Kurs iptal değil, sadece oda 12'de.",
+      "en": "The course is not cancelled, it is simply in room 12."
+    }
+  },
+  {
+    "id": "l3-supermarkt",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "einkaufen",
+    "place": "Im Supermarkt",
+    "sign": [
+      "Kasse 2 geschlossen.",
+      "Bitte gehen Sie zu Kasse 4."
+    ],
+    "statement": "Sie können an Kasse 4 bezahlen.",
+    "correct": true,
+    "explanation": {
+      "tr": "Kasa 2 kapalı, kasa 4 açık.",
+      "en": "Till 2 is closed, till 4 is open."
+    }
+  },
+  {
+    "id": "l3-spielplatz",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "familie",
+    "place": "Auf dem Spielplatz",
+    "sign": [
+      "Spielplatz für Kinder bis 12 Jahre",
+      "Hunde sind hier verboten."
+    ],
+    "statement": "Sie dürfen Ihren Hund mitbringen.",
+    "correct": false,
+    "explanation": {
+      "tr": "verboten yasak demek.",
+      "en": "verboten means forbidden."
+    }
+  },
+  {
+    "id": "l3-museum",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "freizeit",
+    "place": "Am Eingang vom Museum",
+    "sign": [
+      "Eintritt: Erwachsene 8 Euro, Kinder frei",
+      "Am ersten Sonntag im Monat ist der Eintritt für alle frei."
+    ],
+    "statement": "Kinder müssen nichts bezahlen.",
+    "correct": true,
+    "explanation": {
+      "tr": "\"Kinder frei\": çocuklar için ücretsiz.",
+      "en": "\"Kinder frei\": free for children."
+    }
+  },
+  {
+    "id": "l3-aufzug",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "wohnen",
+    "place": "Im Hochhaus",
+    "sign": [
+      "Der Aufzug ist kaputt.",
+      "Der Techniker kommt morgen. Bitte nehmen Sie die Treppe."
+    ],
+    "statement": "Heute können Sie mit dem Aufzug fahren.",
+    "correct": false,
+    "explanation": {
+      "tr": "Asansör bozuk, teknisyen yarın geliyor.",
+      "en": "The lift is broken and the technician comes tomorrow."
+    }
+  },
+  {
+    "id": "l3-restaurant",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "essen",
+    "place": "An der Tür vom Restaurant",
+    "sign": [
+      "Heute geschlossene Gesellschaft",
+      "Morgen sind wir ab 12 Uhr wieder für Sie da."
+    ],
+    "statement": "Sie können heute hier nicht essen.",
+    "correct": true,
+    "explanation": {
+      "tr": "geschlossene Gesellschaft özel davet demek: bugün misafir alınmıyor.",
+      "en": "geschlossene Gesellschaft is a private event: no other guests today."
+    }
+  },
+  {
+    "id": "l3-buecherei",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "lernen",
+    "place": "In der Bibliothek",
+    "sign": [
+      "Bitte geben Sie Ihre Bücher bis 18 Uhr zurück.",
+      "Ab 18 Uhr: Bücherbox links neben der Tür"
+    ],
+    "statement": "Nach 18 Uhr können Sie keine Bücher zurückgeben.",
+    "correct": false,
+    "explanation": {
+      "tr": "18'den sonra kapının yanındaki kutuya (Bücherbox) bırakabilirsin.",
+      "en": "After 6 pm you can use the box (Bücherbox) next to the door."
+    }
+  }
+]

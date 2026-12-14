@@ -1,0 +1,126 @@
+/** Validates every content file. Run by `npm test` and `npm run build`, so broken content never ships. */
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { z } from 'zod';
+import { blueprint, exercise, type Exercise } from '../src/content/schema';
+import { checkForm } from '../src/core/form';
+import { finiteForms, infinitives } from '../src/core/german/verbs';
+import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
+import { checkMessage } from '../src/core/message';
+
+const root = join(import.meta.dirname, '..', 'content');
+const errors: string[] = [];
+const fail = (id: string, message: string) => errors.push(`${id}: ${message}`);
+const readJson = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
+
+const all: Exercise[] = [];
+for (const file of readdirSync(join(root, 'a1')).filter((name) => name.endsWith('.json') && name !== 'lexicon.json')) {
+  const result = z.array(exercise).safeParse(readJson(join(root, 'a1', file)));
+  if (result.success) all.push(...result.data);
+  else fail(file, z.prettifyError(result.error));
+}
+for (const file of readdirSync(join(root, 'exams'))) {
+  const result = blueprint.safeParse(readJson(join(root, 'exams', file)));
+  if (!result.success) fail(file, z.prettifyError(result.error));
+  else {
+    const sum = result.data.blocks.flatMap((b) => b.modules).flatMap((m) => m.parts).reduce((total, part) => total + part.points, 0);
+    if (sum !== result.data.rawTotal) fail(file, `parts add up to ${sum}, expected ${result.data.rawTotal}`);
+  }
+}
+
+const ids = new Set<string>();
+for (const item of all) {
+  if (ids.has(item.id)) fail(item.id, 'duplicate id');
+  ids.add(item.id);
+
+  switch (item.type) {
+    case 'form': {
+      const open = item.fields.filter((f) => f.accepted);
+      if (open.length !== 5) fail(item.id, `has ${open.length} open fields, the exam has 5`);
+      for (const f of item.fields) {
+        if (Boolean(f.accepted) === Boolean(f.given)) fail(item.id, `field "${f.id}" needs either given or accepted`);
+        if (f.accepted && !f.evidence) fail(item.id, `field "${f.id}" has no evidence`);
+        if (f.evidence && !item.situation.includes(f.evidence)) fail(item.id, `evidence "${f.evidence}" is not in the situation`);
+        if (f.kind === 'choice' && f.accepted?.some((a) => !f.options?.includes(a))) fail(item.id, `field "${f.id}": answer is not an option`);
+      }
+      // The marking must accept every answer the file calls correct.
+      for (const f of open) {
+        for (const answer of f.accepted ?? []) {
+          const result = checkForm(item, { [f.id]: answer }).find((r) => r.fieldId === f.id);
+          if (!result?.correct) fail(item.id, `marking rejects "${answer}" in "${f.id}" (${result?.tag})`);
+        }
+      }
+      break;
+    }
+    case 'message': {
+      const best = item.samples.find((s) => s.points === 10);
+      if (!best) fail(item.id, 'needs a 10-point sample');
+      else {
+        const problems = checkMessage(item, best.text).findings.filter((f) => f.verdict !== 'good');
+        if (problems.length > 0) fail(item.id, `the checker complains about the 10-point sample: ${JSON.stringify(problems)}`);
+      }
+      break;
+    }
+    case 'text_truefalse':
+      for (const s of item.statements) if (!item.text.includes(s.evidence)) fail(item.id, `evidence "${s.evidence}" is not in the text`);
+      break;
+    case 'drill_choice':
+      if (item.correct >= item.options.length) fail(item.id, 'correct option does not exist');
+      if (new Set(item.options).size !== item.options.length) fail(item.id, 'duplicate options');
+      break;
+    case 'drill_order': {
+      const orders = [item.tiles.map((_, i) => i), ...item.alternatives];
+      for (const order of orders) {
+        if ([...order].sort((a, b) => a - b).join() !== item.tiles.map((_, i) => i).join()) fail(item.id, `alternative ${order.join()} does not use every tile once`);
+        const sentence = order.map((i) => item.tiles[i]).join(' ') + item.end;
+        if (checkWordOrder(sentence).status === 'error') fail(item.id, `word-order check rejects "${sentence}"`);
+      }
+      if (item.fixedStart && item.alternatives.some((a) => a[0] !== 0)) fail(item.id, 'an alternative moves the fixed first tile');
+      break;
+    }
+    default:
+  }
+}
+
+// ---- Vocabulary level: every German word must be taught, be a common form, or be approved in lexicon.json.
+const lexiconPath = join(root, 'a1', 'lexicon.json');
+const approved = new Set<string>(existsSync(lexiconPath) ? z.array(z.string()).parse(readJson(lexiconPath)) : []);
+const taught = new Set<string>();
+const words = (text: string) => text.replace(/\S+@\S+|www\.\S+/g, ' ').match(/\p{L}[\p{L}-]*/gu) ?? [];
+for (const item of all) if (item.type === 'vocab') for (const w of words(`${item.de} ${item.plural ?? ''}`)) taught.add(w.toLowerCase());
+for (const form of [...finiteForms, ...infinitives]) taught.add(form);
+
+const germanOf = (item: Exercise): string[] => {
+  switch (item.type) {
+    case 'form': return [item.situation, item.formTitle, ...item.fields.map((f) => f.label)];
+    case 'message': return [item.situation, ...item.points.map((p) => p.text), ...item.phrases.map((p) => p.de), ...item.samples.filter((s) => s.points === 10).map((s) => s.text)];
+    case 'text_truefalse': return [item.text, ...item.statements.map((s) => s.text)];
+    case 'ad_choice': return [item.situation, ...item.ads.flatMap((a) => [a.heading, ...a.lines])];
+    case 'sign_truefalse': return [item.place, ...item.sign, item.statement];
+    case 'drill_order': return [item.tiles.join(' ')];
+    case 'drill_choice': return [item.options[item.correct] ?? ''];
+    case 'vocab': return [item.example];
+  }
+};
+const unknown = new Map<string, string>();
+for (const item of all) {
+  for (const text of germanOf(item)) {
+    for (const clause of splitClauses(text)) if (checkWordOrder(clause).status === 'error') fail(item.id, `word-order check rejects "${clause}"`);
+    for (const w of words(text)) {
+      const key = w.toLowerCase();
+      if (!taught.has(key) && !approved.has(key) && !approved.has(w)) unknown.set(key, item.id);
+    }
+  }
+}
+if (unknown.size > 0) {
+  if (process.argv.includes('--list-unknown')) console.log([...unknown.keys()].sort((a, b) => a.localeCompare(b, 'de')).join(' '));
+  fail('lexicon', `${unknown.size} words are not on the A1 list. Simplify them or add them to content/a1/lexicon.json: ${[...unknown].slice(0, 15).map(([w, id]) => `${w} (${id})`).join(', ')}`);
+}
+
+const counts = new Map<string, number>();
+for (const item of all) counts.set(item.examPart, (counts.get(item.examPart) ?? 0) + 1);
+if (errors.length > 0) {
+  console.error(`Content check failed with ${errors.length} problem(s):\n${errors.map((e) => `  - ${e}`).join('\n')}`);
+  process.exit(1);
+}
+console.log(`Content OK: ${all.length} exercises (${[...counts].map(([part, n]) => `${part} ${n}`).join(', ')})`);

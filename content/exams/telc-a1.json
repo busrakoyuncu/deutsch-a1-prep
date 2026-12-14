@@ -1,0 +1,72 @@
+{
+  "id": "telc-a1",
+  "name": "telc Deutsch A1 (Start Deutsch 1)",
+  "provider": "telc",
+  "level": "A1",
+  "rawTotal": 60,
+  "conversion": null,
+  "reportedTotal": 60,
+  "pass": 36,
+  "grades": [
+    { "min": 54, "label": "sehr gut" },
+    { "min": 48, "label": "gut" },
+    { "min": 42, "label": "befriedigend" },
+    { "min": 36, "label": "ausreichend" },
+    { "min": 0, "label": "teilgenommen" }
+  ],
+  "blocks": [
+    {
+      "id": "hoeren",
+      "minutes": 20,
+      "modules": [
+        {
+          "id": "hoeren",
+          "name": "Hören",
+          "parts": [
+            { "id": "H1", "name": "Gespräche", "items": 6, "points": 6, "plays": 2 },
+            { "id": "H2", "name": "Durchsagen", "items": 4, "points": 4, "plays": 1 },
+            { "id": "H3", "name": "Telefonansagen", "items": 5, "points": 5, "plays": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesen-schreiben",
+      "minutes": 45,
+      "modules": [
+        {
+          "id": "lesen",
+          "name": "Lesen",
+          "parts": [
+            { "id": "L1", "name": "Kurze Texte", "items": 5, "points": 5 },
+            { "id": "L2", "name": "Anzeigen", "items": 5, "points": 5 },
+            { "id": "L3", "name": "Schilder", "items": 5, "points": 5 }
+          ]
+        },
+        {
+          "id": "schreiben",
+          "name": "Schreiben",
+          "parts": [
+            { "id": "S1", "name": "Formular", "items": 5, "points": 5 },
+            { "id": "S2", "name": "Mitteilung", "items": 1, "points": 10 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "minutes": 15,
+      "modules": [
+        {
+          "id": "sprechen",
+          "name": "Sprechen",
+          "parts": [
+            { "id": "P1", "name": "Sich vorstellen", "items": 3, "points": 3 },
+            { "id": "P2", "name": "Fragen und antworten", "items": 4, "points": 6 },
+            { "id": "P3", "name": "Bitten und reagieren", "items": 4, "points": 6 }
+          ]
+        }
+      ]
+    }
+  ]
+}

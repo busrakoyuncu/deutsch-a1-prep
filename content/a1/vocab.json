@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "v-name",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Name",
+    "article": "der",
+    "plural": "Namen",
+    "meaning": {
+      "tr": "ad, isim",
+      "en": "name"
+    },
+    "example": "Mein Name ist Elif."
+  },
+  {
+    "id": "v-familie",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Familie",
+    "article": "die",
+    "plural": "Familien",
+    "meaning": {
+      "tr": "aile",
+      "en": "family"
+    },
+    "example": "Meine Familie lebt in der Türkei."
+  },
+  {
+    "id": "v-wohnung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Wohnung",
+    "article": "die",
+    "plural": "Wohnungen",
+    "meaning": {
+      "tr": "ev, daire",
+      "en": "flat"
+    },
+    "example": "Die Wohnung ist klein, aber schön."
+  },
+  {
+    "id": "v-kaufen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "kaufen",
+    "meaning": {
+      "tr": "satın almak",
+      "en": "to buy"
+    },
+    "example": "Ich kaufe heute Brot."
+  },
+  {
+    "id": "v-brot",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Brot",
+    "article": "das",
+    "plural": "Brote",
+    "meaning": {
+      "tr": "ekmek",
+      "en": "bread"
+    },
+    "example": "Ich esse morgens Brot mit Käse."
+  },
+  {
+    "id": "v-arbeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Arbeit",
+    "article": "die",
+    "plural": "Arbeiten",
+    "meaning": {
+      "tr": "iş",
+      "en": "work"
+    },
+    "example": "Nach der Arbeit gehe ich einkaufen."
+  },
+  {
+    "id": "v-freizeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Freizeit",
+    "article": "die",
+    "meaning": {
+      "tr": "boş zaman",
+      "en": "free time"
+    },
+    "example": "In meiner Freizeit lese ich gern."
+  },
+  {
+    "id": "v-termin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "Termin",
+    "article": "der",
+    "plural": "Termine",
+    "meaning": {
+      "tr": "randevu",
+      "en": "appointment"
+    },
+    "example": "Ich habe um zehn Uhr einen Termin."
+  },
+  {
+    "id": "v-bahnhof",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Bahnhof",
+    "article": "der",
+    "plural": "Bahnhöfe",
+    "meaning": {
+      "tr": "tren istasyonu",
+      "en": "station"
+    },
+    "example": "Wo ist der Bahnhof?"
+  },
+  {
+    "id": "v-arzt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Arzt",
+    "article": "der",
+    "plural": "Ärzte",
+    "meaning": {
+      "tr": "doktor (erkek)",
+      "en": "doctor (male)"
+    },
+    "example": "Ich muss zum Arzt gehen."
+  },
+  {
+    "id": "v-kurs",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Kurs",
+    "article": "der",
+    "plural": "Kurse",
+    "meaning": {
+      "tr": "kurs",
+      "en": "course"
+    },
+    "example": "Der Kurs beginnt im Mai."
+  },
+  {
+    "id": "v-aufstehen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "aufstehen",
+    "meaning": {
+      "tr": "kalkmak",
+      "en": "to get up"
+    },
+    "example": "Ich stehe um sieben Uhr auf."
+  },
+  {
+    "id": "v-familienname",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Familienname",
+    "article": "der",
+    "plural": "Familiennamen",
+    "meaning": {
+      "tr": "soyadı",
+      "en": "last name"
+    },
+    "example": "Wie ist Ihr Familienname?"
+  },
+  {
+    "id": "v-mutter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Mutter",
+    "article": "die",
+    "plural": "Mütter",
+    "meaning": {
+      "tr": "anne",
+      "en": "mother"
+    },
+    "example": "Meine Mutter heißt Ayşe."
+  },
+  {
+    "id": "v-haus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Haus",
+    "article": "das",
+    "plural": "Häuser",
+    "meaning": {
+      "tr": "ev, bina",
+      "en": "house"
+    },
+    "example": "Wir wohnen in einem alten Haus."
+  },
+  {
+    "id": "v-kosten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "kosten",
+    "meaning": {
+      "tr": "fiyatı … olmak",
+      "en": "to cost"
+    },
+    "example": "Was kostet das?"
+  },
+  {
+    "id": "v-wasser",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Wasser",
+    "article": "das",
+    "meaning": {
+      "tr": "su",
+      "en": "water"
+    },
+    "example": "Ein Glas Wasser, bitte."
+  },
+  {
+    "id": "v-beruf",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Beruf",
+    "article": "der",
+    "plural": "Berufe",
+    "meaning": {
+      "tr": "meslek",
+      "en": "job, profession"
+    },
+    "example": "Was sind Sie von Beruf?"
+  },
+  {
+    "id": "v-hobby",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Hobby",
+    "article": "das",
+    "plural": "Hobbys",
+    "meaning": {
+      "tr": "hobi",
+      "en": "hobby"
+    },
+    "example": "Mein Hobby ist Kochen."
+  },
+  {
+    "id": "v-uhr",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "Uhr",
+    "article": "die",
+    "plural": "Uhren",
+    "meaning": {
+      "tr": "saat",
+      "en": "clock, o'clock"
+    },
+    "example": "Es ist drei Uhr."
+  },
+  {
+    "id": "v-zug",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Zug",
+    "article": "der",
+    "plural": "Züge",
+    "meaning": {
+      "tr": "tren",
+      "en": "train"
+    },
+    "example": "Der Zug fährt um acht Uhr ab."
+  },
+  {
+    "id": "v-aerztin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Ärztin",
+    "article": "die",
+    "plural": "Ärztinnen",
+    "meaning": {
+      "tr": "doktor (kadın)",
+      "en": "doctor (female)"
+    },
+    "example": "Die Ärztin ist sehr freundlich."
+  },
+  {
+    "id": "v-lehrerin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Lehrerin",
+    "article": "die",
+    "plural": "Lehrerinnen",
+    "meaning": {
+      "tr": "öğretmen (kadın)",
+      "en": "teacher (female)"
+    },
+    "example": "Unsere Lehrerin heißt Frau Klein."
+  },
+  {
+    "id": "v-schlafen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "schlafen",
+    "meaning": {
+      "tr": "uyumak",
+      "en": "to sleep"
+    },
+    "example": "Das Baby schläft schon."
+  },
+  {
+    "id": "v-vorname",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Vorname",
+    "article": "der",
+    "plural": "Vornamen",
+    "meaning": {
+      "tr": "ad (ilk ad)",
+      "en": "first name"
+    },
+    "example": "Mein Vorname ist Can."
+  },
+  {
+    "id": "v-vater",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Vater",
+    "article": "der",
+    "plural": "Väter",
+    "meaning": {
+      "tr": "baba",
+      "en": "father"
+    },
+    "example": "Mein Vater ist Lehrer."
+  },
+  {
+    "id": "v-zimmer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Zimmer",
+    "article": "das",
+    "plural": "Zimmer",
+    "meaning": {
+      "tr": "oda",
+      "en": "room"
+    },
+    "example": "Die Wohnung hat zwei Zimmer."
+  },
+  {
+    "id": "v-bezahlen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "bezahlen",
+    "meaning": {
+      "tr": "ödemek",
+      "en": "to pay"
+    },
+    "example": "Kann ich mit Karte bezahlen?"
+  },
+  {
+    "id": "v-kaffee",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Kaffee",
+    "article": "der",
+    "meaning": {
+      "tr": "kahve",
+      "en": "coffee"
+    },
+    "example": "Ich trinke meinen Kaffee ohne Milch."
+  },
+  {
+    "id": "v-firma",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Firma",
+    "article": "die",
+    "plural": "Firmen",
+    "meaning": {
+      "tr": "şirket",
+      "en": "company"
+    },
+    "example": "Meine Firma ist in Berlin."
+  },
+  {
+    "id": "v-spielen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "spielen",
+    "meaning": {
+      "tr": "oynamak",
+      "en": "to play"
+    },
+    "example": "Die Kinder spielen im Garten."
+  },
+  {
+    "id": "v-heute",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "heute",
+    "meaning": {
+      "tr": "bugün",
+      "en": "today"
+    },
+    "example": "Heute habe ich keine Zeit."
+  },
+  {
+    "id": "v-bus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Bus",
+    "article": "der",
+    "plural": "Busse",
+    "meaning": {
+      "tr": "otobüs",
+      "en": "bus"
+    },
+    "example": "Der Bus kommt in fünf Minuten."
+  },
+  {
+    "id": "v-krank",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "krank",
+    "meaning": {
+      "tr": "hasta",
+      "en": "ill"
+    },
+    "example": "Mein Kind ist krank."
+  },
+  {
+    "id": "v-lernen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "lernen",
+    "meaning": {
+      "tr": "öğrenmek",
+      "en": "to learn"
+    },
+    "example": "Ich lerne seit einem Jahr Deutsch."
+  },
+  {
+    "id": "v-handy",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Handy",
+    "article": "das",
+    "plural": "Handys",
+    "meaning": {
+      "tr": "cep telefonu",
+      "en": "mobile phone"
+    },
+    "example": "Mein Handy ist neu."
+  },
+  {
+    "id": "v-adresse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Adresse",
+    "article": "die",
+    "plural": "Adressen",
+    "meaning": {
+      "tr": "adres",
+      "en": "address"
+    },
+    "example": "Wie ist Ihre Adresse?"
+  },
+  {
+    "id": "v-eltern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Eltern",
+    "article": "die",
+    "meaning": {
+      "tr": "anne baba",
+      "en": "parents"
+    },
+    "example": "Am Sonntag rufe ich meine Eltern an."
+  },
+  {
+    "id": "v-kueche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Küche",
+    "article": "die",
+    "plural": "Küchen",
+    "meaning": {
+      "tr": "mutfak",
+      "en": "kitchen"
+    },
+    "example": "In der Küche steht ein Tisch."
+  },
+  {
+    "id": "v-preis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Preis",
+    "article": "der",
+    "plural": "Preise",
+    "meaning": {
+      "tr": "fiyat",
+      "en": "price"
+    },
+    "example": "Der Preis ist zu hoch."
+  },
+  {
+    "id": "v-milch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Milch",
+    "article": "die",
+    "meaning": {
+      "tr": "süt",
+      "en": "milk"
+    },
+    "example": "Haben wir noch Milch?"
+  },
+  {
+    "id": "v-buero",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Büro",
+    "article": "das",
+    "plural": "Büros",
+    "meaning": {
+      "tr": "ofis",
+      "en": "office"
+    },
+    "example": "Ich bin heute nicht im Büro."
+  },
+  {
+    "id": "v-lesen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "lesen",
+    "meaning": {
+      "tr": "okumak",
+      "en": "to read"
+    },
+    "example": "Ich lese gern Bücher."
+  },
+  {
+    "id": "v-morgen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "morgen",
+    "meaning": {
+      "tr": "yarın",
+      "en": "tomorrow"
+    },
+    "example": "Morgen komme ich später."
+  },
+  {
+    "id": "v-u-bahn",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "U-Bahn",
+    "article": "die",
+    "plural": "U-Bahnen",
+    "meaning": {
+      "tr": "metro",
+      "en": "underground"
+    },
+    "example": "Ich nehme die U-Bahn."
+  },
+  {
+    "id": "v-gesund",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "gesund",
+    "meaning": {
+      "tr": "sağlıklı",
+      "en": "healthy"
+    },
+    "example": "Ich bin wieder gesund."
+  },
+  {
+    "id": "v-verstehen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "verstehen",
+    "meaning": {
+      "tr": "anlamak",
+      "en": "to understand"
+    },
+    "example": "Ich verstehe das nicht."
+  },
+  {
+    "id": "v-oeffnen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "öffnen",
+    "meaning": {
+      "tr": "açmak",
+      "en": "to open"
+    },
+    "example": "Können Sie bitte das Fenster öffnen?"
+  },
+  {
+    "id": "v-geburtsdatum",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Geburtsdatum",
+    "article": "das",
+    "plural": "Geburtsdaten",
+    "meaning": {
+      "tr": "doğum tarihi",
+      "en": "date of birth"
+    },
+    "example": "Schreiben Sie bitte Ihr Geburtsdatum."
+  },
+  {
+    "id": "v-kind",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Kind",
+    "article": "das",
+    "plural": "Kinder",
+    "meaning": {
+      "tr": "çocuk",
+      "en": "child"
+    },
+    "example": "Haben Sie Kinder?"
+  },
+  {
+    "id": "v-bad",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Bad",
+    "article": "das",
+    "plural": "Bäder",
+    "meaning": {
+      "tr": "banyo",
+      "en": "bathroom"
+    },
+    "example": "Das Bad ist links."
+  },
+  {
+    "id": "v-billig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "billig",
+    "meaning": {
+      "tr": "ucuz",
+      "en": "cheap"
+    },
+    "example": "Das Hemd ist sehr billig."
+  },
+  {
+    "id": "v-ei",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Ei",
+    "article": "das",
+    "plural": "Eier",
+    "meaning": {
+      "tr": "yumurta",
+      "en": "egg"
+    },
+    "example": "Zum Frühstück esse ich ein Ei."
+  },
+  {
+    "id": "v-kollege",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Kollege",
+    "article": "der",
+    "plural": "Kollegen",
+    "meaning": {
+      "tr": "iş arkadaşı (erkek)",
+      "en": "colleague (male)"
+    },
+    "example": "Mein Kollege spricht Englisch."
+  },
+  {
+    "id": "v-schwimmen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "schwimmen",
+    "meaning": {
+      "tr": "yüzmek",
+      "en": "to swim"
+    },
+    "example": "Im Sommer schwimme ich im See."
+  },
+  {
+    "id": "v-gestern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "gestern",
+    "meaning": {
+      "tr": "dün",
+      "en": "yesterday"
+    },
+    "example": "Gestern war ich zu Hause."
+  },
+  {
+    "id": "v-fahrkarte",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Fahrkarte",
+    "article": "die",
+    "plural": "Fahrkarten",
+    "meaning": {
+      "tr": "bilet",
+      "en": "ticket"
+    },
+    "example": "Eine Fahrkarte nach Köln, bitte."
+  },
+  {
+    "id": "v-kopf",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Kopf",
+    "article": "der",
+    "plural": "Köpfe",
+    "meaning": {
+      "tr": "baş",
+      "en": "head"
+    },
+    "example": "Mein Kopf tut weh."
+  },
+  {
+    "id": "v-wort",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Wort",
+    "article": "das",
+    "plural": "Wörter",
+    "meaning": {
+      "tr": "kelime",
+      "en": "word"
+    },
+    "example": "Was bedeutet das Wort?"
+  },
+  {
+    "id": "v-schliessen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "schließen",
+    "meaning": {
+      "tr": "kapatmak",
+      "en": "to close"
+    },
+    "example": "Bitte schließen Sie die Tür."
+  },
+  {
+    "id": "v-geburtsort",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Geburtsort",
+    "article": "der",
+    "plural": "Geburtsorte",
+    "meaning": {
+      "tr": "doğum yeri",
+      "en": "place of birth"
+    },
+    "example": "Mein Geburtsort ist Ankara."
+  },
+  {
+    "id": "v-sohn",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Sohn",
+    "article": "der",
+    "plural": "Söhne",
+    "meaning": {
+      "tr": "oğul",
+      "en": "son"
+    },
+    "example": "Mein Sohn ist drei Jahre alt."
+  },
+  {
+    "id": "v-schlafzimmer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Schlafzimmer",
+    "article": "das",
+    "plural": "Schlafzimmer",
+    "meaning": {
+      "tr": "yatak odası",
+      "en": "bedroom"
+    },
+    "example": "Das Schlafzimmer ist sehr hell."
+  },
+  {
+    "id": "v-teuer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "teuer",
+    "meaning": {
+      "tr": "pahalı",
+      "en": "expensive"
+    },
+    "example": "Die Schuhe sind zu teuer."
+  },
+  {
+    "id": "v-kaese",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Käse",
+    "article": "der",
+    "meaning": {
+      "tr": "peynir",
+      "en": "cheese"
+    },
+    "example": "Der Käse schmeckt gut."
+  },
+  {
+    "id": "v-kollegin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Kollegin",
+    "article": "die",
+    "plural": "Kolleginnen",
+    "meaning": {
+      "tr": "iş arkadaşı (kadın)",
+      "en": "colleague (female)"
+    },
+    "example": "Meine Kollegin ist sehr nett."
+  },
+  {
+    "id": "v-musik",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Musik",
+    "article": "die",
+    "meaning": {
+      "tr": "müzik",
+      "en": "music"
+    },
+    "example": "Ich höre gern Musik."
+  },
+  {
+    "id": "v-woche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "Woche",
+    "article": "die",
+    "plural": "Wochen",
+    "meaning": {
+      "tr": "hafta",
+      "en": "week"
+    },
+    "example": "Der Kurs dauert zwei Wochen."
+  },
+  {
+    "id": "v-gleis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Gleis",
+    "article": "das",
+    "plural": "Gleise",
+    "meaning": {
+      "tr": "peron, ray",
+      "en": "platform"
+    },
+    "example": "Der Zug fährt von Gleis 4."
+  },
+  {
+    "id": "v-schmerzen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Schmerzen",
+    "article": "die",
+    "meaning": {
+      "tr": "ağrı",
+      "en": "pain"
+    },
+    "example": "Ich habe Schmerzen im Bein."
+  },
+  {
+    "id": "v-buch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Buch",
+    "article": "das",
+    "plural": "Bücher",
+    "meaning": {
+      "tr": "kitap",
+      "en": "book"
+    },
+    "example": "Das Buch kostet 15 Euro."
+  },
+  {
+    "id": "v-verboten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "verboten",
+    "meaning": {
+      "tr": "yasak",
+      "en": "forbidden"
+    },
+    "example": "Rauchen ist hier verboten."
+  },
+  {
+    "id": "v-muttersprache",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Muttersprache",
+    "article": "die",
+    "plural": "Muttersprachen",
+    "meaning": {
+      "tr": "ana dil",
+      "en": "native language"
+    },
+    "example": "Meine Muttersprache ist Türkisch."
+  },
+  {
+    "id": "v-tochter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Tochter",
+    "article": "die",
+    "plural": "Töchter",
+    "meaning": {
+      "tr": "kız (evlat)",
+      "en": "daughter"
+    },
+    "example": "Meine Tochter geht in die Schule."
+  },
+  {
+    "id": "v-miete",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Miete",
+    "article": "die",
+    "plural": "Mieten",
+    "meaning": {
+      "tr": "kira",
+      "en": "rent"
+    },
+    "example": "Die Miete ist 800 Euro im Monat."
+  },
+  {
+    "id": "v-geld",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Geld",
+    "article": "das",
+    "meaning": {
+      "tr": "para",
+      "en": "money"
+    },
+    "example": "Ich habe kein Geld dabei."
+  },
+  {
+    "id": "v-fleisch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Fleisch",
+    "article": "das",
+    "meaning": {
+      "tr": "et",
+      "en": "meat"
+    },
+    "example": "Ich esse kein Fleisch."
+  },
+  {
+    "id": "v-chef",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Chef",
+    "article": "der",
+    "plural": "Chefs",
+    "meaning": {
+      "tr": "patron, şef",
+      "en": "boss"
+    },
+    "example": "Mein Chef ist heute krank."
+  },
+  {
+    "id": "v-film",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Film",
+    "article": "der",
+    "plural": "Filme",
+    "meaning": {
+      "tr": "film",
+      "en": "film"
+    },
+    "example": "Der Film beginnt um acht."
+  },
+  {
+    "id": "v-monat",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "Monat",
+    "article": "der",
+    "plural": "Monate",
+    "meaning": {
+      "tr": "ay",
+      "en": "month"
+    },
+    "example": "Ich bleibe einen Monat."
+  },
+  {
+    "id": "v-abfahren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "abfahren",
+    "meaning": {
+      "tr": "kalkmak",
+      "en": "to depart"
+    },
+    "example": "Wann fährt der Bus ab?"
+  },
+  {
+    "id": "v-fieber",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Fieber",
+    "article": "das",
+    "meaning": {
+      "tr": "ateş",
+      "en": "fever"
+    },
+    "example": "Hast du Fieber?"
+  },
+  {
+    "id": "v-pruefung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Prüfung",
+    "article": "die",
+    "plural": "Prüfungen",
+    "meaning": {
+      "tr": "sınav",
+      "en": "exam"
+    },
+    "example": "Die Prüfung hat vier Teile."
+  },
+  {
+    "id": "v-kaputt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "kaputt",
+    "meaning": {
+      "tr": "bozuk",
+      "en": "broken"
+    },
+    "example": "Meine Waschmaschine ist kaputt."
+  },
+  {
+    "id": "v-alter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Alter",
+    "article": "das",
+    "meaning": {
+      "tr": "yaş",
+      "en": "age"
+    },
+    "example": "Alter: 32 Jahre"
+  },
+  {
+    "id": "v-bruder",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Bruder",
+    "article": "der",
+    "plural": "Brüder",
+    "meaning": {
+      "tr": "erkek kardeş",
+      "en": "brother"
+    },
+    "example": "Mein Bruder wohnt in Izmir."
+  },
+  {
+    "id": "v-vermieter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Vermieter",
+    "article": "der",
+    "plural": "Vermieter",
+    "meaning": {
+      "tr": "ev sahibi",
+      "en": "landlord"
+    },
+    "example": "Unser Vermieter ist sehr nett."
+  },
+  {
+    "id": "v-supermarkt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Supermarkt",
+    "article": "der",
+    "plural": "Supermärkte",
+    "meaning": {
+      "tr": "süpermarket",
+      "en": "supermarket"
+    },
+    "example": "Der Supermarkt ist bis 22 Uhr offen."
+  },
+  {
+    "id": "v-gemuese",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Gemüse",
+    "article": "das",
+    "meaning": {
+      "tr": "sebze",
+      "en": "vegetables"
+    },
+    "example": "Gemüse ist gesund."
+  },
+  {
+    "id": "v-arbeiten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "arbeiten",
+    "meaning": {
+      "tr": "çalışmak",
+      "en": "to work"
+    },
+    "example": "Ich arbeite von neun bis fünf."
+  },
+  {
+    "id": "v-kino",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Kino",
+    "article": "das",
+    "plural": "Kinos",
+    "meaning": {
+      "tr": "sinema",
+      "en": "cinema"
+    },
+    "example": "Wir gehen heute ins Kino."
+  },
+  {
+    "id": "v-jahr",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "Jahr",
+    "article": "das",
+    "plural": "Jahre",
+    "meaning": {
+      "tr": "yıl",
+      "en": "year"
+    },
+    "example": "Ich wohne seit einem Jahr hier."
+  },
+  {
+    "id": "v-ankommen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "ankommen",
+    "meaning": {
+      "tr": "varmak",
+      "en": "to arrive"
+    },
+    "example": "Wir kommen um zehn Uhr an."
+  },
+  {
+    "id": "v-apotheke",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Apotheke",
+    "article": "die",
+    "plural": "Apotheken",
+    "meaning": {
+      "tr": "eczane",
+      "en": "pharmacy"
+    },
+    "example": "Die Apotheke ist am Markt."
+  },
+  {
+    "id": "v-anmeldung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Anmeldung",
+    "article": "die",
+    "plural": "Anmeldungen",
+    "meaning": {
+      "tr": "kayıt",
+      "en": "registration"
+    },
+    "example": "Die Anmeldung ist im ersten Stock."
+  },
+  {
+    "id": "v-problem",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Problem",
+    "article": "das",
+    "plural": "Probleme",
+    "meaning": {
+      "tr": "sorun",
+      "en": "problem"
+    },
+    "example": "Das ist kein Problem."
+  },
+  {
+    "id": "v-ledig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "ledig",
+    "meaning": {
+      "tr": "bekâr",
+      "en": "single"
+    },
+    "example": "Ich bin ledig."
+  },
+  {
+    "id": "v-schwester",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Schwester",
+    "article": "die",
+    "plural": "Schwestern",
+    "meaning": {
+      "tr": "kız kardeş",
+      "en": "sister"
+    },
+    "example": "Ich habe eine Schwester."
+  },
+  {
+    "id": "v-schluessel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Schlüssel",
+    "article": "der",
+    "plural": "Schlüssel",
+    "meaning": {
+      "tr": "anahtar",
+      "en": "key"
+    },
+    "example": "Wo ist mein Schlüssel?"
+  },
+  {
+    "id": "v-kasse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kasse",
+    "article": "die",
+    "plural": "Kassen",
+    "meaning": {
+      "tr": "kasa",
+      "en": "till, checkout"
+    },
+    "example": "Bitte bezahlen Sie an der Kasse."
+  },
+  {
+    "id": "v-obst",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Obst",
+    "article": "das",
+    "meaning": {
+      "tr": "meyve",
+      "en": "fruit"
+    },
+    "example": "Meine Kinder essen gern Obst."
+  },
+  {
+    "id": "v-computer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Computer",
+    "article": "der",
+    "plural": "Computer",
+    "meaning": {
+      "tr": "bilgisayar",
+      "en": "computer"
+    },
+    "example": "Mein Computer ist kaputt."
+  },
+  {
+    "id": "v-sport",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Sport",
+    "article": "der",
+    "meaning": {
+      "tr": "spor",
+      "en": "sport"
+    },
+    "example": "Machen Sie gern Sport?"
+  },
+  {
+    "id": "v-frueh",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "früh",
+    "meaning": {
+      "tr": "erken",
+      "en": "early"
+    },
+    "example": "Ich stehe früh auf."
+  },
+  {
+    "id": "v-verspaetung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Verspätung",
+    "article": "die",
+    "plural": "Verspätungen",
+    "meaning": {
+      "tr": "gecikme",
+      "en": "delay"
+    },
+    "example": "Der Zug hat 20 Minuten Verspätung."
+  },
+  {
+    "id": "v-medikament",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Medikament",
+    "article": "das",
+    "plural": "Medikamente",
+    "meaning": {
+      "tr": "ilaç",
+      "en": "medicine"
+    },
+    "example": "Das Medikament hilft gut."
+  },
+  {
+    "id": "v-ausfuellen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "ausfüllen",
+    "meaning": {
+      "tr": "(form) doldurmak",
+      "en": "to fill in"
+    },
+    "example": "Bitte füllen Sie das Formular aus."
+  },
+  {
+    "id": "v-brief",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Brief",
+    "article": "der",
+    "plural": "Briefe",
+    "meaning": {
+      "tr": "mektup",
+      "en": "letter"
+    },
+    "example": "Ich schreibe einen Brief."
+  },
+  {
+    "id": "v-verheiratet",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "verheiratet",
+    "meaning": {
+      "tr": "evli",
+      "en": "married"
+    },
+    "example": "Meine Schwester ist verheiratet."
+  },
+  {
+    "id": "v-geschwister",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Geschwister",
+    "article": "die",
+    "meaning": {
+      "tr": "kardeşler",
+      "en": "brothers and sisters"
+    },
+    "example": "Hast du Geschwister?"
+  },
+  {
+    "id": "v-moebel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Möbel",
+    "article": "die",
+    "meaning": {
+      "tr": "mobilya",
+      "en": "furniture"
+    },
+    "example": "Die Möbel sind neu."
+  },
+  {
+    "id": "v-geoeffnet",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "geöffnet",
+    "meaning": {
+      "tr": "açık",
+      "en": "open"
+    },
+    "example": "Das Geschäft ist heute geöffnet."
+  },
+  {
+    "id": "v-kartoffel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Kartoffel",
+    "article": "die",
+    "plural": "Kartoffeln",
+    "meaning": {
+      "tr": "patates",
+      "en": "potato"
+    },
+    "example": "Ein Kilo Kartoffeln, bitte."
+  },
+  {
+    "id": "v-stelle",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Stelle",
+    "article": "die",
+    "plural": "Stellen",
+    "meaning": {
+      "tr": "iş (pozisyon)",
+      "en": "position, job"
+    },
+    "example": "Ich suche eine neue Stelle."
+  },
+  {
+    "id": "v-fahrrad",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Fahrrad",
+    "article": "das",
+    "plural": "Fahrräder",
+    "meaning": {
+      "tr": "bisiklet",
+      "en": "bicycle"
+    },
+    "example": "Ich fahre mit dem Fahrrad zur Arbeit."
+  },
+  {
+    "id": "v-spaet",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "spät",
+    "meaning": {
+      "tr": "geç",
+      "en": "late"
+    },
+    "example": "Es ist schon spät."
+  },
+  {
+    "id": "v-umsteigen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "umsteigen",
+    "meaning": {
+      "tr": "aktarma yapmak",
+      "en": "to change trains"
+    },
+    "example": "Sie müssen in Hannover umsteigen."
+  },
+  {
+    "id": "v-tablette",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Tablette",
+    "article": "die",
+    "plural": "Tabletten",
+    "meaning": {
+      "tr": "hap",
+      "en": "pill"
+    },
+    "example": "Nehmen Sie eine Tablette am Tag."
+  },
+  {
+    "id": "v-formular",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Formular",
+    "article": "das",
+    "plural": "Formulare",
+    "meaning": {
+      "tr": "form",
+      "en": "form"
+    },
+    "example": "Wo bekomme ich das Formular?"
+  },
+  {
+    "id": "v-post",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Post",
+    "article": "die",
+    "meaning": {
+      "tr": "posta, postane",
+      "en": "post office, mail"
+    },
+    "example": "Ich gehe zur Post."
+  },
+  {
+    "id": "v-geboren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "geboren",
+    "meaning": {
+      "tr": "doğmuş",
+      "en": "born"
+    },
+    "example": "Ich bin in Izmir geboren."
+  },
+  {
+    "id": "v-mann",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Mann",
+    "article": "der",
+    "plural": "Männer",
+    "meaning": {
+      "tr": "erkek, koca",
+      "en": "man, husband"
+    },
+    "example": "Mein Mann arbeitet heute."
+  },
+  {
+    "id": "v-tisch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Tisch",
+    "article": "der",
+    "plural": "Tische",
+    "meaning": {
+      "tr": "masa",
+      "en": "table"
+    },
+    "example": "Der Tisch ist aus Holz."
+  },
+  {
+    "id": "v-geschlossen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "geschlossen",
+    "meaning": {
+      "tr": "kapalı",
+      "en": "closed"
+    },
+    "example": "Am Sonntag ist alles geschlossen."
+  },
+  {
+    "id": "v-reis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Reis",
+    "article": "der",
+    "meaning": {
+      "tr": "pirinç, pilav",
+      "en": "rice"
+    },
+    "example": "Heute gibt es Reis mit Gemüse."
+  },
+  {
+    "id": "v-frei-haben",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "frei haben",
+    "meaning": {
+      "tr": "izinli olmak",
+      "en": "to have time off"
+    },
+    "example": "Morgen habe ich frei."
+  },
+  {
+    "id": "v-ausflug",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Ausflug",
+    "article": "der",
+    "plural": "Ausflüge",
+    "meaning": {
+      "tr": "gezi",
+      "en": "trip, outing"
+    },
+    "example": "Am Sonntag machen wir einen Ausflug."
+  },
+  {
+    "id": "v-puenktlich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "pünktlich",
+    "meaning": {
+      "tr": "dakik, tam zamanında",
+      "en": "on time"
+    },
+    "example": "Der Zug ist heute pünktlich."
+  },
+  {
+    "id": "v-auto",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Auto",
+    "article": "das",
+    "plural": "Autos",
+    "meaning": {
+      "tr": "araba",
+      "en": "car"
+    },
+    "example": "Ich habe kein Auto."
+  },
+  {
+    "id": "v-krankenhaus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Krankenhaus",
+    "article": "das",
+    "plural": "Krankenhäuser",
+    "meaning": {
+      "tr": "hastane",
+      "en": "hospital"
+    },
+    "example": "Mein Vater ist im Krankenhaus."
+  },
+  {
+    "id": "v-ankreuzen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "ankreuzen",
+    "meaning": {
+      "tr": "işaretlemek",
+      "en": "to tick"
+    },
+    "example": "Kreuzen Sie die richtige Antwort an."
+  },
+  {
+    "id": "v-wetter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Wetter",
+    "article": "das",
+    "meaning": {
+      "tr": "hava",
+      "en": "weather"
+    },
+    "example": "Das Wetter ist heute schön."
+  },
+  {
+    "id": "v-heissen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "heißen",
+    "meaning": {
+      "tr": "adı … olmak",
+      "en": "to be called"
+    },
+    "example": "Wie heißen Sie?"
+  },
+  {
+    "id": "v-frau",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Frau",
+    "article": "die",
+    "plural": "Frauen",
+    "meaning": {
+      "tr": "kadın, eş",
+      "en": "woman, wife"
+    },
+    "example": "Das ist meine Frau."
+  },
+  {
+    "id": "v-stuhl",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Stuhl",
+    "article": "der",
+    "plural": "Stühle",
+    "meaning": {
+      "tr": "sandalye",
+      "en": "chair"
+    },
+    "example": "Ich brauche noch einen Stuhl."
+  },
+  {
+    "id": "v-kleidung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kleidung",
+    "article": "die",
+    "meaning": {
+      "tr": "giysi",
+      "en": "clothes"
+    },
+    "example": "Die Kleidung ist im zweiten Stock."
+  },
+  {
+    "id": "v-kuchen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Kuchen",
+    "article": "der",
+    "plural": "Kuchen",
+    "meaning": {
+      "tr": "kek, pasta",
+      "en": "cake"
+    },
+    "example": "Der Kuchen ist sehr lecker."
+  },
+  {
+    "id": "v-urlaub",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Urlaub",
+    "article": "der",
+    "plural": "Urlaube",
+    "meaning": {
+      "tr": "izin, tatil",
+      "en": "holiday, leave"
+    },
+    "example": "Im August habe ich Urlaub."
+  },
+  {
+    "id": "v-wandern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "wandern",
+    "meaning": {
+      "tr": "doğa yürüyüşü yapmak",
+      "en": "to hike"
+    },
+    "example": "Wir wandern gern im Wald."
+  },
+  {
+    "id": "v-beginnen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "beginnen",
+    "meaning": {
+      "tr": "başlamak",
+      "en": "to start"
+    },
+    "example": "Der Kurs beginnt um neun Uhr."
+  },
+  {
+    "id": "v-haltestelle",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Haltestelle",
+    "article": "die",
+    "plural": "Haltestellen",
+    "meaning": {
+      "tr": "durak",
+      "en": "stop"
+    },
+    "example": "Die Haltestelle ist dort."
+  },
+  {
+    "id": "v-praxis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Praxis",
+    "article": "die",
+    "plural": "Praxen",
+    "meaning": {
+      "tr": "muayenehane",
+      "en": "doctor's practice"
+    },
+    "example": "Die Praxis ist bis 18 Uhr offen."
+  },
+  {
+    "id": "v-hausaufgabe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Hausaufgabe",
+    "article": "die",
+    "plural": "Hausaufgaben",
+    "meaning": {
+      "tr": "ev ödevi",
+      "en": "homework"
+    },
+    "example": "Ich mache jetzt meine Hausaufgaben."
+  },
+  {
+    "id": "v-entschuldigung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Entschuldigung",
+    "article": "die",
+    "plural": "Entschuldigungen",
+    "meaning": {
+      "tr": "özür, pardon",
+      "en": "sorry, excuse me"
+    },
+    "example": "Entschuldigung, wo ist die Toilette?"
+  },
+  {
+    "id": "v-kommen-aus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "kommen aus",
+    "meaning": {
+      "tr": "-den gelmek",
+      "en": "to come from"
+    },
+    "example": "Ich komme aus der Türkei."
+  },
+  {
+    "id": "v-grosseltern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Großeltern",
+    "article": "die",
+    "meaning": {
+      "tr": "büyükanne ve büyükbaba",
+      "en": "grandparents"
+    },
+    "example": "Meine Großeltern wohnen auf dem Land."
+  },
+  {
+    "id": "v-bett",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Bett",
+    "article": "das",
+    "plural": "Betten",
+    "meaning": {
+      "tr": "yatak",
+      "en": "bed"
+    },
+    "example": "Das Bett ist sehr groß."
+  },
+  {
+    "id": "v-groesse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Größe",
+    "article": "die",
+    "plural": "Größen",
+    "meaning": {
+      "tr": "beden, büyüklük",
+      "en": "size"
+    },
+    "example": "Welche Größe brauchen Sie?"
+  },
+  {
+    "id": "v-fruehstueck",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Frühstück",
+    "article": "das",
+    "meaning": {
+      "tr": "kahvaltı",
+      "en": "breakfast"
+    },
+    "example": "Das Frühstück ist von 7 bis 10 Uhr."
+  },
+  {
+    "id": "v-pause",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Pause",
+    "article": "die",
+    "plural": "Pausen",
+    "meaning": {
+      "tr": "mola",
+      "en": "break"
+    },
+    "example": "Die Pause ist um zwölf Uhr."
+  },
+  {
+    "id": "v-tanzen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "tanzen",
+    "meaning": {
+      "tr": "dans etmek",
+      "en": "to dance"
+    },
+    "example": "Meine Frau tanzt sehr gern."
+  },
+  {
+    "id": "v-dauern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "dauern",
+    "meaning": {
+      "tr": "sürmek",
+      "en": "to last"
+    },
+    "example": "Wie lange dauert der Film?"
+  },
+  {
+    "id": "v-strasse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Straße",
+    "article": "die",
+    "plural": "Straßen",
+    "meaning": {
+      "tr": "sokak, cadde",
+      "en": "street"
+    },
+    "example": "In welcher Straße wohnen Sie?"
+  },
+  {
+    "id": "v-wehtun",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "wehtun",
+    "meaning": {
+      "tr": "ağrımak",
+      "en": "to hurt"
+    },
+    "example": "Mein Bein tut weh."
+  },
+  {
+    "id": "v-stift",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Stift",
+    "article": "der",
+    "plural": "Stifte",
+    "meaning": {
+      "tr": "kalem",
+      "en": "pen"
+    },
+    "example": "Haben Sie einen Stift für mich?"
+  },
+  {
+    "id": "v-es-tut-mir-leid",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Es tut mir leid.",
+    "meaning": {
+      "tr": "Üzgünüm.",
+      "en": "I am sorry."
+    },
+    "example": "Es tut mir leid, ich komme später."
+  },
+  {
+    "id": "v-buchstabieren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "buchstabieren",
+    "meaning": {
+      "tr": "harf harf söylemek",
+      "en": "to spell"
+    },
+    "example": "Können Sie das bitte buchstabieren?"
+  },
+  {
+    "id": "v-freund",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Freund",
+    "article": "der",
+    "plural": "Freunde",
+    "meaning": {
+      "tr": "arkadaş (erkek)",
+      "en": "friend (male)"
+    },
+    "example": "Mein Freund Paul hat ein Auto."
+  },
+  {
+    "id": "v-schrank",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Schrank",
+    "article": "der",
+    "plural": "Schränke",
+    "meaning": {
+      "tr": "dolap",
+      "en": "cupboard, wardrobe"
+    },
+    "example": "Der Schrank steht im Flur."
+  },
+  {
+    "id": "v-angebot",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Angebot",
+    "article": "das",
+    "plural": "Angebote",
+    "meaning": {
+      "tr": "indirim, teklif",
+      "en": "offer"
+    },
+    "example": "Äpfel sind heute im Angebot."
+  },
+  {
+    "id": "v-getraenk",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Getränk",
+    "article": "das",
+    "plural": "Getränke",
+    "meaning": {
+      "tr": "içecek",
+      "en": "drink"
+    },
+    "example": "Was für Getränke haben Sie?"
+  },
+  {
+    "id": "v-helfen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "helfen",
+    "meaning": {
+      "tr": "yardım etmek",
+      "en": "to help"
+    },
+    "example": "Können Sie mir bitte helfen?"
+  },
+  {
+    "id": "v-treffen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "treffen",
+    "meaning": {
+      "tr": "buluşmak, görüşmek",
+      "en": "to meet"
+    },
+    "example": "Ich treffe heute meine Freunde."
+  },
+  {
+    "id": "v-absagen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "absagen",
+    "meaning": {
+      "tr": "iptal etmek",
+      "en": "to cancel"
+    },
+    "example": "Ich muss den Termin absagen."
+  },
+  {
+    "id": "v-links",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "links",
+    "meaning": {
+      "tr": "solda, sola",
+      "en": "left"
+    },
+    "example": "Gehen Sie hier links."
+  },
+  {
+    "id": "v-muede",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "müde",
+    "meaning": {
+      "tr": "yorgun",
+      "en": "tired"
+    },
+    "example": "Ich bin heute sehr müde."
+  },
+  {
+    "id": "v-wiederholen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "wiederholen",
+    "meaning": {
+      "tr": "tekrar etmek",
+      "en": "to repeat"
+    },
+    "example": "Können Sie das bitte wiederholen?"
+  },
+  {
+    "id": "v-natuerlich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "Natürlich!",
+    "meaning": {
+      "tr": "Tabii ki!",
+      "en": "Of course!"
+    },
+    "example": "Natürlich! Kein Problem."
+  },
+  {
+    "id": "v-unterschrift",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Unterschrift",
+    "article": "die",
+    "plural": "Unterschriften",
+    "meaning": {
+      "tr": "imza",
+      "en": "signature"
+    },
+    "example": "Hier fehlt Ihre Unterschrift."
+  },
+  {
+    "id": "v-freundin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Freundin",
+    "article": "die",
+    "plural": "Freundinnen",
+    "meaning": {
+      "tr": "arkadaş (kadın)",
+      "en": "friend (female)"
+    },
+    "example": "Meine Freundin kommt heute Abend."
+  },
+  {
+    "id": "v-heizung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Heizung",
+    "article": "die",
+    "plural": "Heizungen",
+    "meaning": {
+      "tr": "kalorifer",
+      "en": "heating"
+    },
+    "example": "Die Heizung ist kaputt."
+  },
+  {
+    "id": "v-tasche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Tasche",
+    "article": "die",
+    "plural": "Taschen",
+    "meaning": {
+      "tr": "çanta",
+      "en": "bag"
+    },
+    "example": "Die Tasche kostet 30 Euro."
+  },
+  {
+    "id": "v-rechnung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Rechnung",
+    "article": "die",
+    "plural": "Rechnungen",
+    "meaning": {
+      "tr": "hesap, fatura",
+      "en": "bill"
+    },
+    "example": "Die Rechnung, bitte!"
+  },
+  {
+    "id": "v-anrufen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "anrufen",
+    "meaning": {
+      "tr": "telefonla aramak",
+      "en": "to call"
+    },
+    "example": "Ich rufe Sie morgen an."
+  },
+  {
+    "id": "v-wochenende",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "Wochenende",
+    "article": "das",
+    "plural": "Wochenenden",
+    "meaning": {
+      "tr": "hafta sonu",
+      "en": "weekend"
+    },
+    "example": "Was machst du am Wochenende?"
+  },
+  {
+    "id": "v-leider",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "leider",
+    "meaning": {
+      "tr": "maalesef",
+      "en": "unfortunately"
+    },
+    "example": "Leider kann ich nicht kommen."
+  },
+  {
+    "id": "v-rechts",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "rechts",
+    "meaning": {
+      "tr": "sağda, sağa",
+      "en": "right"
+    },
+    "example": "Die Post ist rechts."
+  },
+  {
+    "id": "v-zahnarzt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Zahnarzt",
+    "article": "der",
+    "plural": "Zahnärzte",
+    "meaning": {
+      "tr": "diş hekimi",
+      "en": "dentist"
+    },
+    "example": "Ich habe einen Termin beim Zahnarzt."
+  },
+  {
+    "id": "v-langsam",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "langsam",
+    "meaning": {
+      "tr": "yavaş",
+      "en": "slow"
+    },
+    "example": "Sprechen Sie bitte langsam."
+  },
+  {
+    "id": "v-vielleicht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "vielleicht",
+    "meaning": {
+      "tr": "belki",
+      "en": "maybe"
+    },
+    "example": "Vielleicht komme ich morgen."
+  },
+  {
+    "id": "v-ausweis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Ausweis",
+    "article": "der",
+    "plural": "Ausweise",
+    "meaning": {
+      "tr": "kimlik",
+      "en": "ID card"
+    },
+    "example": "Haben Sie Ihren Ausweis?"
+  },
+  {
+    "id": "v-geburtstag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Geburtstag",
+    "article": "der",
+    "plural": "Geburtstage",
+    "meaning": {
+      "tr": "doğum günü",
+      "en": "birthday"
+    },
+    "example": "Wann hast du Geburtstag?"
+  },
+  {
+    "id": "v-stock",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Stock",
+    "article": "der",
+    "meaning": {
+      "tr": "kat",
+      "en": "floor"
+    },
+    "example": "Ich wohne im dritten Stock."
+  },
+  {
+    "id": "v-geschaeft",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Geschäft",
+    "article": "das",
+    "plural": "Geschäfte",
+    "meaning": {
+      "tr": "dükkân",
+      "en": "shop"
+    },
+    "example": "Das Geschäft schließt um 20 Uhr."
+  },
+  {
+    "id": "v-lecker",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "lecker",
+    "meaning": {
+      "tr": "lezzetli",
+      "en": "tasty"
+    },
+    "example": "Das Essen ist sehr lecker."
+  },
+  {
+    "id": "v-gern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "de": "gern",
+    "meaning": {
+      "tr": "severek",
+      "en": "gladly, like doing"
+    },
+    "example": "Ich koche gern."
+  },
+  {
+    "id": "v-zwischen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "zwischen",
+    "meaning": {
+      "tr": "arasında",
+      "en": "between"
+    },
+    "example": "Ich komme zwischen zwei und drei Uhr."
+  },
+  {
+    "id": "v-geradeaus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "geradeaus",
+    "meaning": {
+      "tr": "düz",
+      "en": "straight on"
+    },
+    "example": "Gehen Sie immer geradeaus."
+  },
+  {
+    "id": "v-gute-besserung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "de": "Gute Besserung!",
+    "meaning": {
+      "tr": "Geçmiş olsun!",
+      "en": "Get well soon!"
+    },
+    "example": "Du bist krank? Gute Besserung!"
+  },
+  {
+    "id": "v-antwort",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "de": "Antwort",
+    "article": "die",
+    "plural": "Antworten",
+    "meaning": {
+      "tr": "cevap",
+      "en": "answer"
+    },
+    "example": "Die Antwort ist richtig."
+  },
+  {
+    "id": "v-zusammen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "de": "zusammen",
+    "meaning": {
+      "tr": "birlikte",
+      "en": "together"
+    },
+    "example": "Wir kochen heute zusammen."
+  },
+  {
+    "id": "v-einladen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "einladen",
+    "meaning": {
+      "tr": "davet etmek",
+      "en": "to invite"
+    },
+    "example": "Ich lade dich zum Essen ein."
+  },
+  {
+    "id": "v-aufzug",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Aufzug",
+    "article": "der",
+    "plural": "Aufzüge",
+    "meaning": {
+      "tr": "asansör",
+      "en": "lift"
+    },
+    "example": "Der Aufzug ist heute kaputt."
+  },
+  {
+    "id": "v-suchen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "suchen",
+    "meaning": {
+      "tr": "aramak",
+      "en": "to look for"
+    },
+    "example": "Ich suche eine Jacke."
+  },
+  {
+    "id": "v-trinken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "trinken",
+    "meaning": {
+      "tr": "içmek",
+      "en": "to drink"
+    },
+    "example": "Was möchten Sie trinken?"
+  },
+  {
+    "id": "v-naechste-woche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "de": "nächste Woche",
+    "meaning": {
+      "tr": "gelecek hafta",
+      "en": "next week"
+    },
+    "example": "Nächste Woche habe ich Zeit."
+  },
+  {
+    "id": "v-flughafen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Flughafen",
+    "article": "der",
+    "plural": "Flughäfen",
+    "meaning": {
+      "tr": "havaalanı",
+      "en": "airport"
+    },
+    "example": "Wie komme ich zum Flughafen?"
+  },
+  {
+    "id": "v-nachbar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Nachbar",
+    "article": "der",
+    "plural": "Nachbarn",
+    "meaning": {
+      "tr": "komşu",
+      "en": "neighbour"
+    },
+    "example": "Mein Nachbar kommt aus Polen."
+  },
+  {
+    "id": "v-bestellen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "bestellen",
+    "meaning": {
+      "tr": "sipariş etmek",
+      "en": "to order"
+    },
+    "example": "Wir möchten bitte bestellen."
+  },
+  {
+    "id": "v-ausgang",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "de": "Ausgang",
+    "article": "der",
+    "plural": "Ausgänge",
+    "meaning": {
+      "tr": "çıkış",
+      "en": "exit"
+    },
+    "example": "Der Ausgang ist hier links."
+  }
+]

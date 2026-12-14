@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "order-freizeit-schach",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Boş zamanımda satranç oynuyorum.",
+      "en": "I play chess in my free time."
+    },
+    "tiles": [
+      "In meiner Freizeit",
+      "spiele",
+      "ich",
+      "Schach"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-samstag-geburtstag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Cumartesi doğum günüm.",
+      "en": "It is my birthday on Saturday."
+    },
+    "tiles": [
+      "Am Samstag",
+      "habe",
+      "ich",
+      "Geburtstag"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-heute-kommen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bugün maalesef gelemiyorum.",
+      "en": "Unfortunately I cannot come today."
+    },
+    "tiles": [
+      "Heute",
+      "kann",
+      "ich",
+      "leider",
+      "nicht",
+      "kommen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-leider-krank",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Maalesef hastayım.",
+      "en": "Unfortunately I am ill."
+    },
+    "tiles": [
+      "Leider",
+      "bin",
+      "ich",
+      "krank"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-abend-kochen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Akşam ailem için yemek pişiriyorum.",
+      "en": "In the evening I cook for my family."
+    },
+    "tiles": [
+      "Am Abend",
+      "koche",
+      "ich",
+      "für meine Familie"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-arbeit-hause",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "İşten sonra eve gidiyorum.",
+      "en": "After work I go home."
+    },
+    "tiles": [
+      "Nach der Arbeit",
+      "gehe",
+      "ich",
+      "nach Hause"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-sommer-tuerkei",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Yazın Türkiye'ye gidiyoruz.",
+      "en": "In summer we go to Turkey."
+    },
+    "tiles": [
+      "Im Sommer",
+      "fahren",
+      "wir",
+      "in die Türkei"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-montag-kurs",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Pazartesi kurs saat altıda başlıyor.",
+      "en": "On Monday the course starts at six."
+    },
+    "tiles": [
+      "Am Montag",
+      "beginnt",
+      "der Kurs",
+      "um sechs Uhr"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-wochenende-arbeit",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Hafta sonu çalışmak zorunda değilim.",
+      "en": "I do not have to work at the weekend."
+    },
+    "tiles": [
+      "Am Wochenende",
+      "muss",
+      "ich",
+      "nicht",
+      "arbeiten"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-morgen-zeit",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Yarın vaktim var.",
+      "en": "I have time tomorrow."
+    },
+    "tiles": [
+      "Morgen",
+      "habe",
+      "ich",
+      "Zeit"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-jahr-berlin",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bir yıldır Berlin'de oturuyorum.",
+      "en": "I have lived in Berlin for a year."
+    },
+    "tiles": [
+      "Seit einem Jahr",
+      "wohne",
+      "ich",
+      "in Berlin"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-hier-bus",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Buradan hastaneye otobüs gidiyor.",
+      "en": "A bus goes from here to the hospital."
+    },
+    "tiles": [
+      "Von hier",
+      "fährt",
+      "ein Bus",
+      "zum Krankenhaus"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-acht-aufstehen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Saat yedide kalkıyorum.",
+      "en": "I get up at seven."
+    },
+    "tiles": [
+      "Um sieben Uhr",
+      "stehe",
+      "ich",
+      "auf"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-sonntag-eltern",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "inversion",
+    "difficulty": 2,
+    "meaning": {
+      "tr": "Pazar günü anne babamı arıyorum.",
+      "en": "On Sunday I call my parents."
+    },
+    "tiles": [
+      "Am Sonntag",
+      "rufe",
+      "ich",
+      "meine Eltern",
+      "an"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-danach-kino",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Sonra birlikte sinemaya gidiyoruz.",
+      "en": "Then we go to the cinema together."
+    },
+    "tiles": [
+      "Danach",
+      "gehen",
+      "wir",
+      "zusammen",
+      "ins Kino"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-ich-komme",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Türkiye'den geliyorum.",
+      "en": "I come from Turkey."
+    },
+    "tiles": [
+      "Ich",
+      "komme",
+      "aus der Türkei"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-ich-arbeite",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bir yıldır yazılımcı olarak çalışıyorum.",
+      "en": "I have worked as a programmer for a year."
+    },
+    "tiles": [
+      "Ich",
+      "arbeite",
+      "seit einem Jahr",
+      "als Programmierer"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-bruder-izmir",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Erkek kardeşim İzmir'de oturuyor.",
+      "en": "My brother lives in Izmir."
+    },
+    "tiles": [
+      "Mein Bruder",
+      "wohnt",
+      "in Izmir"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-sprache",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Türkçe ve İngilizce konuşuyorum.",
+      "en": "I speak Turkish and English."
+    },
+    "tiles": [
+      "Ich",
+      "spreche",
+      "Türkisch und Englisch"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-wohnung-zimmer",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Evin üç odası var.",
+      "en": "The flat has three rooms."
+    },
+    "tiles": [
+      "Die Wohnung",
+      "hat",
+      "drei Zimmer"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-kein-fleisch",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Et yemiyorum.",
+      "en": "I do not eat meat."
+    },
+    "tiles": [
+      "Ich",
+      "esse",
+      "kein Fleisch"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-gern-schwimmen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Hafta sonu yüzmeyi seviyorum.",
+      "en": "I like swimming at the weekend."
+    },
+    "tiles": [
+      "Ich",
+      "schwimme",
+      "am Wochenende",
+      "gern"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-wo-wohnen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Nerede oturuyorsunuz?",
+      "en": "Where do you live?"
+    },
+    "tiles": [
+      "Wo",
+      "wohnen",
+      "Sie"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-woher",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Nereden geliyorsunuz?",
+      "en": "Where do you come from?"
+    },
+    "tiles": [
+      "Woher",
+      "kommen",
+      "Sie"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-wann-kurs",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Kurs ne zaman başlıyor?",
+      "en": "When does the course start?"
+    },
+    "tiles": [
+      "Wann",
+      "beginnt",
+      "der Kurs"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-was-kostet",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Ekmek ne kadar?",
+      "en": "How much is the bread?"
+    },
+    "tiles": [
+      "Wie viel",
+      "kostet",
+      "das Brot"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-was-wochenende",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Hafta sonu ne yapıyorsun?",
+      "en": "What are you doing at the weekend?"
+    },
+    "tiles": [
+      "Was",
+      "machst",
+      "du",
+      "am Wochenende"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-wie-arbeit",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "İşe nasıl gidiyorsunuz?",
+      "en": "How do you get to work?"
+    },
+    "tiles": [
+      "Wie",
+      "kommen",
+      "Sie",
+      "zur Arbeit"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-welche-sprachen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Hangi dilleri konuşuyorsunuz?",
+      "en": "Which languages do you speak?"
+    },
+    "tiles": [
+      "Welche Sprachen",
+      "sprechen",
+      "Sie"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-um-wie-viel-uhr",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Saat kaçta geliyorsun?",
+      "en": "What time are you coming?"
+    },
+    "tiles": [
+      "Um wie viel Uhr",
+      "kommst",
+      "du"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-was-essen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Kahvaltıda ne yiyorsunuz?",
+      "en": "What do you eat for breakfast?"
+    },
+    "tiles": [
+      "Was",
+      "essen",
+      "Sie",
+      "zum Frühstück"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-wie-lange",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Ne zamandan beri Almanya'da yaşıyorsunuz?",
+      "en": "How long have you lived in Germany?"
+    },
+    "tiles": [
+      "Wie lange",
+      "leben",
+      "Sie",
+      "schon",
+      "in Deutschland"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-haben-kinder",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Çocuğunuz var mı?",
+      "en": "Do you have children?"
+    },
+    "tiles": [
+      "Haben",
+      "Sie",
+      "Kinder"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-kommst-party",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Partiye geliyor musun?",
+      "en": "Are you coming to the party?"
+    },
+    "tiles": [
+      "Kommst",
+      "du",
+      "zur Party"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-trinken-kaffee",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Kahve içmeyi sever misiniz?",
+      "en": "Do you like drinking coffee?"
+    },
+    "tiles": [
+      "Trinken",
+      "Sie",
+      "gern",
+      "Kaffee"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-arbeiten-samstag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Cumartesi de çalışıyor musunuz?",
+      "en": "Do you also work on Saturdays?"
+    },
+    "tiles": [
+      "Arbeiten",
+      "Sie",
+      "auch",
+      "am Samstag"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-ist-frei",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Burası boş mu?",
+      "en": "Is this seat free?"
+    },
+    "tiles": [
+      "Ist",
+      "der Platz",
+      "hier",
+      "frei"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-hast-zeit",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Yarın akşam vaktin var mı?",
+      "en": "Do you have time tomorrow evening?"
+    },
+    "tiles": [
+      "Hast",
+      "du",
+      "morgen Abend",
+      "Zeit"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-moechte-kaufen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Yeni bir telefon almak istiyorum.",
+      "en": "I would like to buy a new phone."
+    },
+    "tiles": [
+      "Ich",
+      "möchte",
+      "ein neues Handy",
+      "kaufen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-muss-arbeiten",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bugün saat altıya kadar çalışmalıyım.",
+      "en": "I have to work until six today."
+    },
+    "tiles": [
+      "Ich",
+      "muss",
+      "heute",
+      "bis sechs Uhr",
+      "arbeiten"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-kann-schwimmen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Kızım iyi yüzebiliyor.",
+      "en": "My daughter can swim well."
+    },
+    "tiles": [
+      "Meine Tochter",
+      "kann",
+      "gut",
+      "schwimmen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-duerfen-parken",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Burada park edemezsiniz.",
+      "en": "You may not park here."
+    },
+    "tiles": [
+      "Hier",
+      "dürfen",
+      "Sie",
+      "nicht",
+      "parken"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-wollen-gehen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Cumartesi sinemaya gitmek istiyoruz.",
+      "en": "We want to go to the cinema on Saturday."
+    },
+    "tiles": [
+      "Wir",
+      "wollen",
+      "am Samstag",
+      "ins Kino",
+      "gehen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-moechte-bezahlen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Hesabı ödemek istiyorum.",
+      "en": "I would like to pay."
+    },
+    "tiles": [
+      "Ich",
+      "möchte",
+      "bitte",
+      "bezahlen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-koennen-helfen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bana yardım edebilir misiniz?",
+      "en": "Can you help me?"
+    },
+    "tiles": [
+      "Können",
+      "Sie",
+      "mir",
+      "bitte",
+      "helfen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-koennen-wiederholen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bunu lütfen tekrar eder misiniz?",
+      "en": "Can you please repeat that?"
+    },
+    "tiles": [
+      "Können",
+      "Sie",
+      "das",
+      "bitte",
+      "wiederholen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-kannst-fenster",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Pencereyi açabilir misin lütfen?",
+      "en": "Can you please open the window?"
+    },
+    "tiles": [
+      "Kannst",
+      "du",
+      "bitte",
+      "das Fenster",
+      "öffnen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-geben-wasser",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bana bir bardak su verin lütfen.",
+      "en": "Please give me a glass of water."
+    },
+    "tiles": [
+      "Geben",
+      "Sie",
+      "mir",
+      "bitte",
+      "ein Glas Wasser"
+    ],
+    "verb": 0,
+    "end": "!",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-sprechen-langsam",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Yavaş konuşun lütfen.",
+      "en": "Please speak slowly."
+    },
+    "tiles": [
+      "Bitte",
+      "sprechen",
+      "Sie",
+      "langsam"
+    ],
+    "verb": 1,
+    "end": "!",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-haette-gern",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bir kahve alabilir miyim?",
+      "en": "I would like a coffee."
+    },
+    "tiles": [
+      "Ich",
+      "hätte",
+      "gern",
+      "einen Kaffee"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-einkaufen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Cumartesi alışveriş yapıyorum.",
+      "en": "I go shopping on Saturday."
+    },
+    "tiles": [
+      "Ich",
+      "kaufe",
+      "am Samstag",
+      "ein"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-anrufen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Seni yarın arıyorum.",
+      "en": "I will call you tomorrow."
+    },
+    "tiles": [
+      "Ich",
+      "rufe",
+      "dich",
+      "morgen",
+      "an"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-mitkommen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "separable",
+    "difficulty": 2,
+    "meaning": {
+      "tr": "Sinemaya geliyor musun?",
+      "en": "Are you coming along to the cinema?"
+    },
+    "tiles": [
+      "Kommst",
+      "du",
+      "mit",
+      "ins Kino"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-mitbringen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Bir pasta getiriyorum.",
+      "en": "I am bringing a cake."
+    },
+    "tiles": [
+      "Ich",
+      "bringe",
+      "einen Kuchen",
+      "mit"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-ankommen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "tr": "Tren saat sekizde varıyor.",
+      "en": "The train arrives at eight."
+    },
+    "tiles": [
+      "Der Zug",
+      "kommt",
+      "um acht Uhr",
+      "an"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "choice-v2-freizeit",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "In meiner Freizeit ich lese gern.",
+      "In meiner Freizeit lese ich gern."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Cümle zamanla başlarsa fiil hemen arkasından gelir, sonra ich.",
+      "en": "When the sentence starts with a time, the verb comes next, then ich."
+    }
+  },
+  {
+    "id": "choice-v2-montag",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "inversion",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Am Montag arbeite ich nicht.",
+      "Am Montag ich arbeite nicht.",
+      "Am Montag ich nicht arbeite."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Fiil her zaman ikinci sırada: Am Montag (1) arbeite (2) ich (3).",
+      "en": "The verb is always second: Am Montag (1) arbeite (2) ich (3)."
+    }
+  },
+  {
+    "id": "choice-v2-leider",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "inversion",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Leider ich habe keine Zeit.",
+      "Leider habe ich keine Zeit."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "leider birinci sırayı doldurur, fiil ikinci gelir.",
+      "en": "leider fills the first position, so the verb comes second."
+    }
+  },
+  {
+    "id": "choice-v2-jetzt",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "inversion",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Jetzt wohne ich in Berlin.",
+      "Jetzt ich wohne in Berlin."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Jetzt (1) wohne (2) ich (3).",
+      "en": "Jetzt (1) wohne (2) ich (3)."
+    }
+  },
+  {
+    "id": "choice-v2-familie",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "inversion",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Mit meiner Familie ich fahre nach Antalya.",
+      "Mit meiner Familie fahre ich nach Antalya."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "„Mit meiner Familie“ üç kelime ama tek bir parça. Fiil ondan sonra gelir.",
+      "en": "\"Mit meiner Familie\" is three words but one unit. The verb follows it."
+    }
+  },
+  {
+    "id": "choice-v2-und",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "inversion",
+    "difficulty": 2,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich koche und dann ich esse.",
+      "Ich koche und dann esse ich."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "und sıra saymaz, ama dann sayar: dann (1) esse (2) ich (3).",
+      "en": "und does not count as a position, but dann does: dann (1) esse (2) ich (3)."
+    }
+  },
+  {
+    "id": "choice-v2-aber",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "inversion",
+    "difficulty": 2,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Aber am Freitag habe ich Zeit.",
+      "Aber am Freitag ich habe Zeit."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "aber sıra saymaz. am Freitag birinci, fiil ikinci.",
+      "en": "aber does not count. am Freitag is first, the verb second."
+    }
+  },
+  {
+    "id": "choice-w-wo",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wo du wohnst?",
+      "Wo wohnst du?",
+      "Du wohnst wo?"
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Soru kelimesi + fiil + kişi: Wo wohnst du?",
+      "en": "Question word + verb + person: Wo wohnst du?"
+    }
+  },
+  {
+    "id": "choice-w-was",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Was machen Sie beruflich?",
+      "Was Sie machen beruflich?"
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Soru kelimesinden hemen sonra fiil gelir.",
+      "en": "The verb comes straight after the question word."
+    }
+  },
+  {
+    "id": "choice-w-wann",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wann du hast Zeit?",
+      "Wann hast du Zeit?"
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Wann (1) hast (2) du (3).",
+      "en": "Wann (1) hast (2) du (3)."
+    }
+  },
+  {
+    "id": "choice-wq-woher",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Boşluğa hangi soru kelimesi gelir?\n… kommen Sie? – Aus der Türkei.",
+      "en": "Which question word fits the gap?\n… kommen Sie? – Aus der Türkei."
+    },
+    "options": [
+      "Wo",
+      "Woher",
+      "Wohin"
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "woher nereden, wohin nereye, wo nerede.",
+      "en": "woher = where from, wohin = where to, wo = where."
+    }
+  },
+  {
+    "id": "choice-wq-wohin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Boşluğa hangi soru kelimesi gelir?\n… fährst du am Wochenende? – Nach Hamburg.",
+      "en": "Which question word fits the gap?\n… fährst du am Wochenende? – Nach Hamburg."
+    },
+    "options": [
+      "Wohin",
+      "Woher",
+      "Wann"
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Cevap „nach Hamburg“ yön bildiriyor: wohin.",
+      "en": "The answer \"nach Hamburg\" is a direction: wohin."
+    }
+  },
+  {
+    "id": "choice-wq-wiealt",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Boşluğa hangi soru kelimesi gelir?\n… alt sind Sie? – 32.",
+      "en": "Which question word fits the gap?\n… alt sind Sie? – 32."
+    },
+    "options": [
+      "Was",
+      "Wie",
+      "Wer"
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Yaş sorulurken: Wie alt …?",
+      "en": "To ask about age: Wie alt …?"
+    }
+  },
+  {
+    "id": "choice-wq-wer",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Boşluğa hangi soru kelimesi gelir?\n… ist das? – Das ist meine Schwester.",
+      "en": "Which question word fits the gap?\n… ist das? – Das ist meine Schwester."
+    },
+    "options": [
+      "Was",
+      "Wo",
+      "Wer"
+    ],
+    "correct": 2,
+    "explanation": {
+      "tr": "Kişi sorulurken wer (kim).",
+      "en": "Use wer (who) for people."
+    }
+  },
+  {
+    "id": "choice-wq-wie-lange",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Boşluğa hangi soru kelimesi gelir?\n… dauert der Kurs? – Drei Monate.",
+      "en": "Which question word fits the gap?\n… dauert der Kurs? – Drei Monate."
+    },
+    "options": [
+      "Wie lange",
+      "Wie viel",
+      "Wann"
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Süre sorulurken: Wie lange …?",
+      "en": "To ask about duration: Wie lange …?"
+    }
+  },
+  {
+    "id": "choice-yn-haben",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Sie haben Brot?",
+      "Haben Sie Brot?"
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Evet/hayır sorusu fiille başlar.",
+      "en": "A yes/no question starts with the verb."
+    }
+  },
+  {
+    "id": "choice-yn-sprechen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Sprechen Sie Englisch?",
+      "Sie sprechen Englisch?"
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Evet/hayır sorusu fiille başlar.",
+      "en": "A yes/no question starts with the verb."
+    }
+  },
+  {
+    "id": "choice-modal-auto",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich möchte kaufen ein Auto.",
+      "Ich möchte ein Auto kaufen."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "möchte ikinci sırada, kaufen en sonda.",
+      "en": "möchte is second, kaufen goes to the end."
+    }
+  },
+  {
+    "id": "choice-modal-helfen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich kann dir morgen helfen.",
+      "Ich kann helfen dir morgen.",
+      "Ich helfen kann dir morgen."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "kann ikinci sırada, helfen en sonda.",
+      "en": "kann is second, helfen goes to the end."
+    }
+  },
+  {
+    "id": "choice-modal-muss",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich muss zum Arzt gehen.",
+      "Ich muss gehen zum Arzt."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "muss ikinci sırada, gehen en sonda.",
+      "en": "muss is second, gehen goes to the end."
+    }
+  },
+  {
+    "id": "choice-req-fenster",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangisi yabancı birine söylenen kibar bir rica?",
+      "en": "Which one is a polite request to a stranger?"
+    },
+    "options": [
+      "Mach das Fenster zu!",
+      "Können Sie bitte das Fenster schließen?",
+      "Du musst das Fenster schließen."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "Können Sie bitte …? her zaman kibardır.",
+      "en": "Können Sie bitte …? is always polite."
+    }
+  },
+  {
+    "id": "choice-req-stift",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangisi yabancı birine söylenen kibar bir rica?",
+      "en": "Which one is a polite request to a stranger?"
+    },
+    "options": [
+      "Gib mir einen Stift!",
+      "Ich will einen Stift.",
+      "Kann ich bitte einen Stift haben?"
+    ],
+    "correct": 2,
+    "explanation": {
+      "tr": "Kann ich bitte … haben? bir şey isterken en güvenli kalıp.",
+      "en": "Kann ich bitte … haben? is the safest way to ask for something."
+    }
+  },
+  {
+    "id": "choice-req-reaktion",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Biri soruyor: „Können Sie mir bitte helfen?“ Nasıl cevap verirsin?",
+      "en": "Someone asks: \"Können Sie mir bitte helfen?\" How do you answer?"
+    },
+    "options": [
+      "Ja, gern.",
+      "Ja, ich bin.",
+      "Danke, gut."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "Ricaya cevap: Ja, gern. / Natürlich. / Tut mir leid, ich kann nicht.",
+      "en": "Answering a request: Ja, gern. / Natürlich. / Tut mir leid, ich kann nicht."
+    }
+  },
+  {
+    "id": "choice-sep-aufstehen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich aufstehe um sechs Uhr.",
+      "Ich stehe um sechs Uhr auf.",
+      "Ich stehe auf um sechs Uhr."
+    ],
+    "correct": 1,
+    "explanation": {
+      "tr": "aufstehen ayrılır: stehe ikinci sırada, auf en sonda.",
+      "en": "aufstehen splits: stehe is second, auf goes to the end."
+    }
+  },
+  {
+    "id": "choice-sep-fernsehen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "tr": "Hangi cümle doğru?",
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Am Abend sehe ich fern.",
+      "Am Abend ich fernsehe.",
+      "Am Abend fernsehe ich."
+    ],
+    "correct": 0,
+    "explanation": {
+      "tr": "fernsehen ayrılır: sehe … fern.",
+      "en": "fernsehen splits: sehe … fern."
+    }
+  }
+]

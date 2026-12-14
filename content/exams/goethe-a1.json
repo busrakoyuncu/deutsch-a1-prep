@@ -1,0 +1,159 @@
+{
+  "id": "goethe-a1",
+  "name": "Goethe-Zertifikat A1: Start Deutsch 1",
+  "provider": "goethe",
+  "level": "A1",
+  "rawTotal": 60,
+  "conversion": {
+    "factor": 1.66,
+    "roundParts": [
+      "S2"
+    ],
+    "roundModules": [
+      "sprechen"
+    ]
+  },
+  "reportedTotal": 100,
+  "pass": 60,
+  "grades": [
+    {
+      "min": 90,
+      "label": "sehr gut"
+    },
+    {
+      "min": 80,
+      "label": "gut"
+    },
+    {
+      "min": 70,
+      "label": "befriedigend"
+    },
+    {
+      "min": 60,
+      "label": "ausreichend"
+    },
+    {
+      "min": 0,
+      "label": "nicht bestanden"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "hoeren",
+      "minutes": 20,
+      "modules": [
+        {
+          "id": "hoeren",
+          "name": "Hören",
+          "parts": [
+            {
+              "id": "H1",
+              "name": "Gespräche",
+              "items": 6,
+              "points": 6,
+              "plays": 2
+            },
+            {
+              "id": "H2",
+              "name": "Durchsagen",
+              "items": 4,
+              "points": 4,
+              "plays": 1
+            },
+            {
+              "id": "H3",
+              "name": "Telefonansagen",
+              "items": 5,
+              "points": 5,
+              "plays": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "minutes": 25,
+      "modules": [
+        {
+          "id": "lesen",
+          "name": "Lesen",
+          "parts": [
+            {
+              "id": "L1",
+              "name": "Kurze Texte",
+              "items": 5,
+              "points": 5
+            },
+            {
+              "id": "L2",
+              "name": "Anzeigen",
+              "items": 5,
+              "points": 5
+            },
+            {
+              "id": "L3",
+              "name": "Schilder",
+              "items": 5,
+              "points": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "minutes": 20,
+      "modules": [
+        {
+          "id": "schreiben",
+          "name": "Schreiben",
+          "parts": [
+            {
+              "id": "S1",
+              "name": "Formular",
+              "items": 5,
+              "points": 5
+            },
+            {
+              "id": "S2",
+              "name": "Mitteilung",
+              "items": 1,
+              "points": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "minutes": 15,
+      "modules": [
+        {
+          "id": "sprechen",
+          "name": "Sprechen",
+          "parts": [
+            {
+              "id": "P1",
+              "name": "Sich vorstellen",
+              "items": 3,
+              "points": 3
+            },
+            {
+              "id": "P2",
+              "name": "Fragen und antworten",
+              "items": 4,
+              "points": 6
+            },
+            {
+              "id": "P3",
+              "name": "Bitten und reagieren",
+              "items": 4,
+              "points": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

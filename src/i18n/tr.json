@@ -1,0 +1,123 @@
+{
+  "app": "Deutsch A1",
+  "nav": { "label": "Ana menü", "start": "Başla", "practice": "Alıştırma", "lid": "Leben in Deutschland", "lidShort": "Leben in D.", "progress": "Durum", "guide": "Sınav rehberi", "settings": "Ayarlar" },
+  "common": {
+    "check": "Kontrol et", "next": "Devam", "finish": "Bitir", "back": "Geri", "close": "Alıştırmadan çık", "skip": "Atla", "save": "Kaydet", "saved": "Kaydedildi", "listen": "Dinle",
+    "minutes": "yaklaşık {{count}} dk", "points": "{{points}} puan", "pointsOf": "{{max}} puandan {{points}}", "right": "Doğru", "wrong": "Doğru değil", "partly": "{{max}} cevaptan {{points}} doğru",
+    "saveFailed": "Cevabın bu tarayıcıda kaydedilemedi. Gizli pencereler çoğu zaman kaydetmeyi engeller.", "keys": "Ek harfler", "yourAnswer": "Cevabın", "rightAnswer": "Doğru cevap", "itemOf": "Alıştırma {{current}} / {{total}}"
+  },
+  "parts": {
+    "H1": { "name": "Günlük konuşmalar", "de": "Hören Teil 1", "what": "6 kısa konuşma. a, b veya c resmini seç." },
+    "H2": { "name": "Anonslar", "de": "Hören Teil 2", "what": "Örneğin istasyonda 4 anons. Doğru mu, yanlış mı?" },
+    "H3": { "name": "Telefon mesajları", "de": "Hören Teil 3", "what": "5 mesaj. a, b veya c cevabını seç." },
+    "L1": { "name": "E-posta ve not oku", "de": "Lesen Teil 1", "what": "Kısa mesajlar. Her cümle doğru mu, yanlış mı?" },
+    "L2": { "name": "Doğru siteyi seç", "de": "Lesen Teil 2", "what": "Bir durum ve iki internet sitesi. Hangisi işe yarar?" },
+    "L3": { "name": "Tabela oku", "de": "Lesen Teil 3", "what": "Bir tabela ve onunla ilgili bir cümle. Doğru mu, yanlış mı?" },
+    "S1": { "name": "Form doldur", "de": "Schreiben Teil 1", "what": "Bir kişi hakkında oku ve 5 boş alanı doldur." },
+    "S2": { "name": "Kısa mesaj yaz", "de": "Schreiben Teil 2", "what": "3 noktaya cevap veren yaklaşık 30 kelime." },
+    "P1": { "name": "Kendini tanıt", "de": "Sprechen Teil 1", "what": "Kendinden bahset, sonra bir kelimeyi harf harf ve bir sayıyı söyle." },
+    "P2": { "name": "Sor ve cevapla", "de": "Sprechen Teil 2", "what": "Karttaki kelimeyle bir soru sor. Bir soruyu da cevapla." },
+    "P3": { "name": "Rica et", "de": "Sprechen Teil 3", "what": "Resimli karttaki şeyi rica et. Bir ricaya da tepki ver." },
+    "grammar": { "name": "Kelime sırası", "de": "Wortstellung", "what": "Cümleleri doğru sıraya koy." },
+    "vocab": { "name": "Kelimeler", "de": "Wortschatz", "what": "Her seferinde on kelime, örnek cümlelerle." }
+  },
+  "tips": {
+    "H1": "Her konuşmayı iki kez dinlersin. Başlamadan önce üç resme bak.",
+    "H2": "Her anonsu yalnızca bir kez dinlersin. Başlamadan önce cümleyi oku.",
+    "H3": "Her mesajı iki kez dinlersin. Sorular çoğunlukla saat, yer veya sayı sorar.",
+    "L1": "Cevap her zaman metnin içindedir. Cevabı kanıtlayan kelimeleri bul.",
+    "L2": "İki site de benzer kelimeler kullanır. Orada ne yapabileceğine bak: satın almak, kiralamak, tamir ettirmek, öğrenmek.",
+    "L3": "Önce günlere ve saatlere bak. Çoğu zaman \"nur\" veya \"ab\" gibi küçük bir kelime belirleyicidir.",
+    "S1": "Küçük yazım hataları puan götürmez. Sayılar ise tam doğru olmalı.",
+    "S2": "3 noktanın her biri en fazla 3 puan. Son puanı selamlama ve kapanış belirler. Cümlelerin kısa olsun.",
+    "P1": "7 cümle hazırla: ad, yaş, ülke, oturduğun yer, diller, meslek, hobi.",
+    "P2": "Kısa sorular yeterli. Önemli olan, karşındakinin seni anlaması.",
+    "P3": "\"Können Sie mir bitte … geben?\" neredeyse her kartta işe yarar.",
+    "grammar": "Normal bir cümlede fiil her zaman 2. sıradadır.",
+    "vocab": "Her ismi der, die veya das ile birlikte öğren."
+  },
+  "topics": { "person": "Kişisel bilgiler", "familie": "Aile ve arkadaşlar", "wohnen": "Ev", "einkaufen": "Alışveriş", "essen": "Yiyecek ve içecek", "arbeit": "İş", "freizeit": "Boş zaman", "termine": "Randevu ve zaman", "verkehr": "Ulaşım", "gesundheit": "Sağlık", "lernen": "Öğrenme", "alltag": "Günlük hayat" },
+  "rules": {
+    "statement": { "name": "Normal cümleler", "why": "Fiil 2. sıradadır." },
+    "inversion": { "name": "Zaman veya yer başta", "why": "Fiil 2. sırada kalır, kişi fiilin arkasına geçer." },
+    "w-question": { "name": "wo, wann, was … soruları", "why": "Önce soru kelimesi, sonra fiil, sonra kişi gelir." },
+    "yes-no": { "name": "Evet/hayır soruları", "why": "Fiil en başa gelir." },
+    "modal": { "name": "können, möchten, müssen", "why": "İkinci fiil cümlenin sonuna gider ve değişmez." },
+    "separable": { "name": "Ayrılabilen fiiller", "why": "Fiilin küçük parçası sona gider: Ich rufe … an." },
+    "request": { "name": "Kibar ricalar", "why": "Können Sie … başa, ikinci fiil sona gelir." }
+  },
+  "welcome": {
+    "title": "Almanca A1 sınavına hazırlan",
+    "text": "Sınavın her bölümü için kısa alıştırmalar. Program yok: vaktin olunca aç, istediğin zaman bırak.",
+    "language": "Dil", "continue": "Devam", "introTitle": "Kendini tanıt",
+    "introText": "Konuşma sınavı seninle başlar. İstediğin alanları doldur, uygulama Almanca cümlelerini kursun. Bunu sonra da yapabilirsin."
+  },
+  "intro": {
+    "name": "Ad", "age": "Yaş", "country": "Ülke, Almanca", "city": "Şehir", "languages": "Diller, Almanca", "job": "Meslek, Almanca", "hobby": "Hobi, Almanca",
+    "hintCountry": "der Türkei, Polen, Indien", "hintLanguages": "Türkisch und Englisch", "hintJob": "Koch, Lehrerin, Ingenieur", "hintHobby": "Kochen, Lesen, Fußball",
+    "result": "Cümlelerin", "empty": "Cümlelerin burada görünecek.", "spell": "Sonra bir kelimeyi harf harf söylemen istenir, çoğunlukla adını. Çalış:", "private": "Yalnızca bu cihazda saklanır.",
+    "practise": "Cümleleri, okumadan söyleyebilene kadar yüksek sesle tekrarla."
+  },
+  "start": {
+    "time": "Ne kadar vaktin var?", "anyTime": "Fark etmez", "minutes": "{{count}} dk", "begin": "Başla", "continue": "Devam et", "other": "Başka bir şey", "resume": "{{total}} alıştırmadan {{done}} tanesi bitti",
+    "new": "Sınavdaki {{total}} puanın {{points}} puanı. Henüz çalışmadın.", "known": "Sınavdaki {{total}} puanın {{points}} puanı. Burada hâlâ kazanabileceğin puan var.",
+    "support": { "grammar": "Doğru kelime sırası, yazdıklarını ve söylediklerini daha anlaşılır yapar.", "vocab": "Önce en gerekli kelimeler. Zorlandığın kelimeler yeniden gelir." },
+    "several": "{{count}} kısa tur", "total": "toplam yaklaşık {{count}} dk"
+  },
+  "practice": {
+    "title": "Alıştırma", "writing": "Schreiben", "reading": "Lesen", "speaking": "Sprechen", "basics": "Temel", "later": "Sırada dinleme ve daha fazla konuşma alıştırması var.",
+    "round": "Bir tur başlat", "choose": "Ya da kendin seç", "items": "{{count}} alıştırma", "words": "{{count}} kelime", "done": "Yapıldı", "doneBest": "Son sonuç: {{points}} / {{max}}", "tip": "Bilmekte fayda var"
+  },
+  "form": {
+    "instruction": "Metni oku ve beş boş alanı doldur.", "spelling": "Doğru. Tam yazılışı: {{answer}}. Sınavda seninki de kabul edilir.", "empty": "Boş kaldı. Doğrusu: {{answer}}",
+    "wrongField": "Bu bilgi \"{{label}}\" alanına ait. Buraya: {{answer}}", "number": "Rakamları kontrol et. Doğrusu: {{answer}}", "dateOrder": "Önce gün, sonra ay: {{answer}}", "wrongInfo": "Doğrusu: {{answer}}"
+  },
+  "message": {
+    "points": "Bu 3 nokta hakkında yaz", "label": "Mesajın", "words_one": "{{count}} kelime", "words_other": "{{count}} kelime", "goal": "yaklaşık 30 kelime", "phrases": "İşe yarayan kalıplar", "check": "Kontrol et", "edit": "Metnimi değiştir",
+    "findings": "Uygulamanın buldukları", "limits": "Uygulama basit kurallarla kontrol eder. Bazı hataları kaçırabilir.", "samples": "Bu mesajlarla karşılaştır", "score": "Kendine puan ver",
+    "scoreHelp": "Bunlar resmî puan basamakları. Almanca bilen biri yalnızca bir kısmını anlıyorsa yarım puan ver.", "full": "açık", "half": "kısmen açık", "none": "eksik veya anlaşılmıyor",
+    "style": "Selamlama ve kapanış", "styleFull": "ikisi de uygun", "styleHalf": "biri eksik veya uygun değil", "styleNone": "ikisi de eksik", "saveScore": "Puanı kaydet", "scoreFirst": "Her satırda bir basamak seç.",
+    "copy": "Yapay zekâ sohbeti için kopyala", "copied": "Kopyalandı", "copyHelp": "Görevi, metnini ve puanlama kurallarını kopyalar. Daha ayrıntılı geri bildirim için herhangi bir yapay zekâ sohbetine yapıştır.", "copyFailed": "Bu tarayıcıda kopyalama çalışmadı.",
+    "find": {
+      "pointGood": "{{n}}. nokta var: {{point}}", "pointLook": "{{n}}. nokta metninde var mı? {{point}}",
+      "greetingGood": "Selamlama uygun.", "greetingMissing": "Selamlama eksik. Şöyle başla: {{example}}", "greetingTooFormal": "Bu selamlama bir arkadaş için çok resmî. Daha iyisi: {{example}}", "greetingTooCasual": "Bu selamlama resmî bir yazı için fazla samimi. Daha iyisi: {{example}}",
+      "closingGood": "Kapanış uygun.", "closingMissing": "Kapanış eksik. Şöyle bitir: {{example}}", "closingNoName": "Sonda adın eksik.", "closingTooFormal": "Bu kapanış bir arkadaş için çok resmî. Daha iyisi: {{example}}", "closingTooCasual": "Bu kapanış resmî bir yazı için fazla samimi. Daha iyisi: {{example}}",
+      "registerDu": "Bir arkadaşına yazıyorsun. Şunların yerine du, dich, dein kullan: {{found}}", "registerSie": "Bu resmî bir mesaj. Şunların yerine Sie, Ihnen, Ihr kullan: {{found}}",
+      "spelling": "{{word}} büyük olasılıkla {{suggestion}} olmalı", "questionMark": "Bu bir soru mu? O zaman soru işaretiyle bitir: {{sentence}}",
+      "lengthGood": "Uzunluk iyi: {{count}} kelime.", "lengthShort": "{{count}} kelime kısa. Yaklaşık 30 kelime yaz.", "lengthLong": "{{count}} kelime gereğinden fazla. Yaklaşık 30 yeterli, kısa metinde daha az hata olur."
+    },
+    "order": {
+      "verb-second": "Fiil 2. sırada olmalı.", "question-order": "Soruda fiil kişiden önce gelir.", "infinitive-end": "İkinci fiil cümlenin sonuna gider.", "better": "Daha iyisi: {{sentence}}"
+    }
+  },
+  "reading": { "true": "Doğru", "false": "Yanlış", "instruction1": "Cümleler doğru mu, yanlış mı?", "instruction2": "Hangi site işe yarar?", "instruction3": "Cümle doğru mu, yanlış mı?", "inText": "Metinde: {{evidence}}" },
+  "drill": { "build": "Almanca cümleyi kur", "sentence": "Cümlen", "words": "Kelimeler", "emptySentence": "Kelimeleri sırayla seç.", "remove": "Çıkar: {{word}}", "alsoRight": "Doğru. Bu sıra da olur." },
+  "vocab": { "recognise": "Ne demek?", "produce": "Almancası ne?", "withArticle": "der, die veya das ile", "show": "Cevabı göster", "plural": "Çoğul", "again": "Bilmiyordum", "almost": "Az kalsın", "knew": "Biliyordum" },
+  "summary": { "title": "Tur bitti", "allRight": "Hepsi doğruydu.", "mistakes": "Bunlara tekrar bak", "retry": "Hataları çalış", "more": "Sıradaki öneri", "home": "Başa dön" },
+  "lid": {
+    "title": "Leben in Deutschland", "text": "Yerleşim izni ve vatandaşlık için gereken yurttaşlık testi. Sorular bu uygulamanın bir sonraki sürümünde geliyor.",
+    "facts": "Kısaca test", "questions": "Sorular", "questionsValue": "33: 30'u Almanya, 3'ü eyaletin hakkında", "answers": "Cevaplar", "answersValue": "4 seçenek, biri doğru", "time": "Süre", "timeValue": "60 dakika",
+    "pass": "Geçme", "passValue": "15 doğru cevap. Vatandaşlık için 17 gerekir.", "fee": "Ücret", "feeValue": "25 euro", "link": "BAMF'ın resmî sayfası"
+  },
+  "progress": {
+    "title": "Durum", "none": "Birkaç alıştırma yap, sonra burada büyük olasılıkla kaç puan alacağını görürsün.", "range": "Çalıştığın bölümlerde şu an büyük olasılıkla {{outOf}} puandan {{low}} ile {{high}} arası alırsın.",
+    "rangeNote": "Geçmek için sınavın tamamında {{total}} puandan {{pass}} gerekir. Bu, cevaplarına dayanan bir tahmindir, söz değildir.", "part": "Bölüm", "estimate": "Tahmin", "notEnough": "henüz yeterli cevap yok", "later": "sonra gelecek", "unscored": "uygulama henüz puan vermiyor",
+    "selfRated": "Mesajlara kendi verdiğin puanlar da buraya dahildir.", "weak": "Bunlar sık oluyor", "times": "{{count}} kez", "practise": "Çalış"
+  },
+  "tags": {
+    "form": { "empty": "Form: alan boş kaldı", "wrong-field": "Form: doğru bilgi, yanlış alan", "number": "Form: rakam hatası", "date-order": "Form: gün ve ay yer değiştirmiş", "wrong-info": "Form: yanlış bilgi" },
+    "order": { "verb-second": "Fiil 2. sırada değil", "question-order": "Sorularda kelime sırası", "infinitive-end": "İkinci fiil sonda değil" },
+    "message": { "greeting": "Mesaj: selamlama eksik", "closing": "Mesaj: kapanış veya ad eksik", "register": "Mesaj: du ve Sie karışık", "point-missing": "Mesaj: bir nokta eksik" }
+  },
+  "guide": {
+    "title": "Sınav rehberi", "scoring": "Puanlar", "scoringText": "{{total}} puandan {{pass}} ile geçersin. Yalnızca toplam sayılır, yani güçlü bir bölüm zayıf olanı telafi eder.", "minutes": "{{count}} dakika", "parts": "Bölümler",
+    "book": "Kayıt olurken", "bookText": "\"Start Deutsch 1 / telc Deutsch A1\" sınavına kaydol. \"telc Deutsch A1 für Zuwanderer\" ek bölümleri olan başka bir sınavdır.", "paper": "Sınavın kâğıtta mı bilgisayarda mı olduğunu sınav merkezine sor.",
+    "shared": "Okuma ve yazma için toplam {{count}} dakikan var. Nasıl böleceğine sen karar verirsin. Yazmaya yaklaşık 20 dakika ayır.", "source": "telc ve Goethe'nin resmî sınav belgelerine göre kontrol edildi. Son sözü sınav merkezin söyler."
+  },
+  "settings": {
+    "title": "Ayarlar", "language": "Dil", "provider": "Sınav", "providerHelp": "Görevler aynı. Yalnızca puan hesabı farklı.", "introduction": "Kendini tanıtma", "introductionEdit": "Değiştir",
+    "move": "İlerlemeyi cihazlar arasında taşı", "moveText": "İlerlemen yalnızca bu tarayıcıda saklanır. Burada dosya olarak kaydet ve dosyayı diğer cihazında aç. İkisi birleştirilir, hiçbir şey kaybolmaz.",
+    "export": "İlerlemeyi dosyaya kaydet", "import": "İlerleme dosyası aç", "imported_one": "{{count}} yeni kayıt eklendi.", "imported_other": "{{count}} yeni kayıt eklendi.", "importedNone": "Bu dosyadaki her şey zaten buradaydı.", "importFailed": "Bu dosya okunamadı. Bu uygulamanın kaydettiği bir dosya seç."
+  },
+  "notFound": { "title": "Böyle bir sayfa yok", "home": "Başa dön" }
+}
