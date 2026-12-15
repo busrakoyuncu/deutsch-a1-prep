@@ -2,7 +2,8 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { blueprint, exercise, type Exercise } from '../src/content/schema';
+import { blueprint, civicsAnswer, civicsTopics, exercise, type CivicsQuestion, type Exercise } from '../src/content/schema';
+import { joinCivics } from '../src/core/civics';
 import { checkForm } from '../src/core/form';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
@@ -117,6 +118,35 @@ if (unknown.size > 0) {
   fail('lexicon', `${unknown.size} words are not on the A1 list. Simplify them or add them to content/a1/lexicon.json: ${[...unknown].slice(0, 15).map(([w, id]) => `${w} (${id})`).join(', ')}`);
 }
 
+// ---- Leben in Deutschland: 300 general questions and 10 about Berlin, each with exactly one answer.
+const answerFile = readJson(join(root, 'civics', 'answers.json'));
+const answers = z.record(z.string(), civicsAnswer).safeParse(answerFile);
+if (!answers.success) fail('civics/answers.json', z.prettifyError(answers.error));
+else {
+  const expected = [...Array.from({ length: 300 }, (_, i) => `lid-${i + 1}`), ...Array.from({ length: 10 }, (_, i) => `lid-berlin-${i + 1}`)];
+  if (Object.keys(answers.data).join() !== expected.join()) fail('civics/answers.json', 'needs exactly the questions 1 to 300 and berlin 1 to 10, in order');
+  for (const [id, { topic }] of Object.entries(answers.data)) if ((topic === 'berlin') !== id.startsWith('lid-berlin-')) fail(id, `does not belong to "${topic}"`);
+}
+let civics: CivicsQuestion[] = [];
+const civicsPath = join(root, 'lid', 'questions.json');
+if (existsSync(civicsPath)) {
+  try {
+    civics = joinCivics(readJson(civicsPath), answerFile);
+  } catch (error) {
+    fail('lid/questions.json', error instanceof z.ZodError ? z.prettifyError(error) : String(error));
+  }
+  const general = civics.filter((q) => !q.state);
+  if (general.length !== 300 || civics.length !== 310) fail('lid/questions.json', `has ${general.length} general and ${civics.length - general.length} Berlin questions, expected 300 and 10`);
+  if (new Set(civics.map((q) => q.id)).size !== civics.length) fail('lid/questions.json', 'has a question twice');
+  for (const topic of civicsTopics) if (!civics.some((q) => q.topic === topic)) fail('lid/questions.json', `has no question about "${topic}"`);
+  for (const q of civics) {
+    if ([q.question, ...q.options].some((part) => part.trim() === '')) fail(q.id, 'has an empty text');
+    if (new Set(q.options).size !== 4) fail(q.id, 'has the same option twice');
+    if (q.id !== `lid-${q.state ? `${q.state}-` : ''}${q.number}`) fail(q.id, 'id and number do not match');
+    if (q.picture && !existsSync(join(root, 'lid', 'pictures', q.picture.file))) fail(q.id, `picture ${q.picture.file} is missing`);
+  }
+}
+
 const counts = new Map<string, number>();
 for (const item of all) counts.set(item.examPart, (counts.get(item.examPart) ?? 0) + 1);
 if (errors.length > 0) {
@@ -124,3 +154,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 console.log(`Content OK: ${all.length} exercises (${[...counts].map(([part, n]) => `${part} ${n}`).join(', ')})`);
+console.log(civics.length > 0 ? `Leben in Deutschland OK: ${civics.length} questions` : 'Leben in Deutschland: no questions in content/lid, so the app shows only the facts about the test');

@@ -18,3 +18,11 @@ export async function returning(page: Page, language: 'en' | 'tr' = 'en', sessio
     { language, session },
   );
 }
+
+/** Puts values into the browser's storage before the app starts. Call `returning` first. */
+export const prepare = (page: Page, values: Record<string, unknown>) =>
+  page.addInitScript((entries) => {
+    if (sessionStorage.getItem('filled')) return;
+    sessionStorage.setItem('filled', 'yes');
+    for (const [key, value] of Object.entries(entries)) localStorage.setItem(key, JSON.stringify(value));
+  }, values);

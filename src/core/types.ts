@@ -2,14 +2,11 @@ import type { ExamPart } from '@/content/schema';
 
 export type Mode = 'practice' | 'mock' | 'check';
 
-/** One answered exercise. Attempts are only ever added, never changed, so two devices can be merged safely. */
-export interface Attempt {
+interface Answered {
   id: string;
   deviceId: string;
   at: number;
-  track: 'a1' | 'lid';
   exerciseId: string;
-  examPart: ExamPart;
   mode: Mode;
   points: number;
   maxPoints: number;
@@ -18,6 +15,20 @@ export interface Attempt {
   durationMs: number;
   selfRated: boolean;
 }
+
+/** One answered exercise. Attempts are only ever added, never changed, so two devices can be merged safely. */
+export interface Attempt extends Answered {
+  track: 'a1';
+  examPart: ExamPart;
+}
+
+/** One answered "Leben in Deutschland" question. All answers of one test simulation share the same `at`. */
+export interface CivicsAttempt extends Answered {
+  track: 'lid';
+  examPart: 'lid';
+}
+
+export type StoredAttempt = Attempt | CivicsAttempt;
 
 /** 1 = did not know, 2 = almost, 3 = knew it */
 export type VocabRating = 1 | 2 | 3;

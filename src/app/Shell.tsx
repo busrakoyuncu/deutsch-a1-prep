@@ -38,7 +38,7 @@ export function Shell() {
   }, [pathname]);
 
   return (
-    <div className="lg:grid lg:grid-cols-[15.5rem_1fr]">
+    <div className="lg:grid lg:grid-cols-[17rem_1fr]">
       <aside className="sticky top-0 hidden h-dvh flex-col justify-between border-r border-line p-4 lg:flex">
         <div>
           <p className="mb-6 px-3 pt-2 text-lg font-bold" lang="de">{t('app')}</p>

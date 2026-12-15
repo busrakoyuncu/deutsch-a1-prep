@@ -2,13 +2,11 @@ import { z } from 'zod';
 import { examPart } from '@/content/schema';
 import type { AppDatabase } from './db';
 
-const attempt = z.object({
+const answered = {
   id: z.string().min(1),
   deviceId: z.string(),
   at: z.number(),
-  track: z.enum(['a1', 'lid']),
   exerciseId: z.string(),
-  examPart,
   mode: z.enum(['practice', 'mock', 'check']),
   points: z.number(),
   maxPoints: z.number(),
@@ -16,7 +14,11 @@ const attempt = z.object({
   errorTags: z.array(z.string()),
   durationMs: z.number(),
   selfRated: z.boolean(),
-});
+};
+const attempt = z.discriminatedUnion('track', [
+  z.object({ ...answered, track: z.literal('a1'), examPart }),
+  z.object({ ...answered, track: z.literal('lid'), examPart: z.literal('lid') }),
+]);
 
 const review = z.object({
   id: z.string().min(1),

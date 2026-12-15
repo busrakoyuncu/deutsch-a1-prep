@@ -24,7 +24,7 @@ export const topics = [
 
 const base = {
   id: z.string().regex(/^[a-z0-9-]+$/),
-  track: z.enum(['a1', 'lid']).default('a1'),
+  track: z.literal('a1').default('a1'),
   level: z.enum(['A1', 'B1']).default('A1'),
   topic: z.enum(topics),
   tags: z.array(z.string()).default([]),
@@ -224,7 +224,32 @@ export const blueprint = z
   })
   .strict();
 
+/** "Leben in Deutschland": our own part, kept in git. */
+export const civicsTopics = ['grundrechte', 'staat', 'wahlen', 'recht', 'alltag', 'verantwortung', 'teilung', 'europa', 'berlin'] as const;
+export const civicsAnswer = z.object({ correct: z.number().int().min(0).max(3), topic: z.enum(civicsTopics), explanation: translated }).strict();
+
+const fourOptions = z.tuple([z.string(), z.string(), z.string(), z.string()]);
+/** `options` is missing where names or numbers are the same in every language. */
+const civicsTranslation = z.object({ question: z.string(), options: fourOptions.optional() }).strict();
+
+/** "Leben in Deutschland": the official text and its translation. Stays out of git, see the README. */
+export const civicsText = z
+  .object({
+    id: z.string().regex(/^lid-[a-z0-9-]+$/),
+    /** Number in the official catalogue. Every state starts again at 1. */
+    number: z.number().int().min(1),
+    state: z.enum(['berlin']).optional(),
+    question: z.string(),
+    options: fourOptions,
+    picture: z.object({ file: z.string(), width: z.number(), height: z.number(), alt: translated, credit: z.string().optional() }).strict().optional(),
+    translation: z.object({ tr: civicsTranslation, en: civicsTranslation }).strict(),
+  })
+  .strict();
+
 export type Translated = z.infer<typeof translated>;
+export type CivicsTopic = (typeof civicsTopics)[number];
+export type CivicsAnswer = z.infer<typeof civicsAnswer>;
+export type CivicsQuestion = z.infer<typeof civicsText> & CivicsAnswer;
 export type ExamPart = z.infer<typeof examPart>;
 export type Topic = (typeof topics)[number];
 export type Exercise = z.infer<typeof exercise>;

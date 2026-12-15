@@ -1,5 +1,6 @@
 import { CheckCircleIcon, XCircleIcon } from '@phosphor-icons/react';
 import type { ReactNode } from 'react';
+import { useTranslation } from 'react-i18next';
 
 export interface ChoiceOption {
   value: string;
@@ -12,7 +13,7 @@ export interface ChoiceOption {
  */
 export function Choices({ name, label, options, value, onChange, solution, direction = 'column', numbered = false }: {
   name: string;
-  label: string;
+  label: ReactNode;
   options: ChoiceOption[];
   value: string | undefined;
   onChange: (value: string) => void;
@@ -20,6 +21,7 @@ export function Choices({ name, label, options, value, onChange, solution, direc
   direction?: 'column' | 'row' | 'ads';
   numbered?: boolean;
 }) {
+  const { t } = useTranslation();
   const checked = solution !== undefined;
   const layout = { column: 'grid gap-2', row: 'flex flex-wrap gap-2', ads: 'grid gap-4 sm:grid-cols-2' }[direction];
   return (
@@ -48,7 +50,10 @@ export function Choices({ name, label, options, value, onChange, solution, direc
             )}
             {isRight && <CheckCircleIcon size={22} weight="fill" className="mt-px shrink-0 text-good" aria-hidden />}
             {isWrong && <XCircleIcon size={22} weight="fill" className="mt-px shrink-0 text-bad" aria-hidden />}
-            <span className="min-w-0 flex-1">{option.label}</span>
+            <span className="min-w-0 flex-1">
+              {(isRight || isWrong) && <span className="sr-only">{t(isRight ? 'common.rightAnswer' : 'common.yourAnswer')}: </span>}
+              {option.label}
+            </span>
           </label>
         );
       })}

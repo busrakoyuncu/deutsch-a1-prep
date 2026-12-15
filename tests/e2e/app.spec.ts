@@ -125,25 +125,25 @@ test('very long input does not break a narrow phone', async ({ page }) => {
 });
 
 for (const language of ['en', 'tr'] as const) {
-  test(`every page is accessible, fits the screen and puts no pressure on (${language})`, async ({ page }) => {
-    test.slow();
-    const errors: string[] = [];
-    page.on('pageerror', (error) => errors.push(error.message));
-    page.on('console', (message) => message.type() === 'error' && errors.push(message.text()));
-    await returning(page, language);
-    for (const scheme of ['light', 'dark'] as const) {
+  for (const scheme of ['light', 'dark'] as const) {
+    test(`every page is accessible, fits the screen and puts no pressure on (${language}, ${scheme})`, async ({ page }) => {
+      test.slow();
+      const errors: string[] = [];
+      page.on('pageerror', (error) => errors.push(error.message));
+      page.on('console', (message) => message.type() === 'error' && errors.push(message.text()));
+      await returning(page, language);
       await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
       for (const path of pages) {
         await page.goto(path);
         await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
         const { violations } = await new AxeBuilder({ page }).analyze();
-        expect(violations.map((v) => `${path} ${scheme}: ${v.id} ${v.nodes[0]?.html}`)).toEqual([]);
+        expect(violations.map((v) => `${path}: ${v.id} ${v.nodes[0]?.html}`)).toEqual([]);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${path} is wider than the screen`).toBeLessThanOrEqual(0);
         expect(await page.locator('body').innerText()).not.toMatch(/streak|overdue|days? left|daily|gecik|kaçırd|günlük hedef/i);
       }
-    }
-    expect(errors).toEqual([]);
-  });
+      expect(errors).toEqual([]);
+    });
+  }
 
   test(`every exercise type is accessible and fits a narrow phone (${language})`, async ({ page }) => {
     test.slow();
