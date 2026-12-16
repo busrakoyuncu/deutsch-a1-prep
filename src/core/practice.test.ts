@@ -3,7 +3,7 @@ import telcJson from '../../content/exams/telc-a1.json';
 import { blueprint, type ExamPart } from '../content/schema';
 import { estimateScore, masteryOf, weakSpots } from './mastery';
 import { cardsFrom, pickCards } from './srs';
-import { pickItems, suggest } from './suggest';
+import { levelCheck, pickItems, suggest } from './suggest';
 import type { Attempt, Review } from './types';
 
 const telc = blueprint.parse(telcJson);
@@ -34,6 +34,26 @@ describe('estimate', () => {
     const score = estimateScore(telc, many(3, () => attempt('S1', 5, 5)));
     expect(score.outOf).toBe(5);
     expect(score.high).toBeLessThanOrEqual(5);
+  });
+
+  it('gives a first estimate after one level check, but not for parts the check leaves out', () => {
+    const worth: Partial<Record<ExamPart, number>> = { L1: 3, S1: 5 };
+    const attempts = levelCheck.steps.flatMap(({ part, items }) => many(items, () => attempt(part, worth[part] ?? 1, worth[part] ?? 1, { mode: 'check' })));
+    const { modules, outOf, low, high } = estimateScore(telc, attempts);
+    expect(modules.map((m) => [m.id, m.outOf])).toEqual([['hoeren', 15], ['lesen', 15], ['schreiben', 5], ['sprechen', 0]]);
+    expect(outOf).toBe(35);
+    expect(low).toBeGreaterThan(15);
+    expect(high).toBeLessThanOrEqual(35);
+  });
+
+  it('keeps the own result of a part once it has enough answers', () => {
+    const attempts = [...many(8, () => attempt('L2', 1, 1)), ...many(8, () => attempt('L3', 0, 1)), attempt('L1', 1, 2)];
+    const parts = estimateScore(telc, attempts).modules.find(({ id }) => id === 'lesen')!.parts;
+    const estimates = Object.fromEntries(parts.map(({ id, mastery }) => [id, mastery.estimate]));
+    expect(estimates.L2).toBeGreaterThan(0.8);
+    expect(estimates.L3).toBeLessThan(0.2);
+    expect(estimates.L1).toBeGreaterThan(0.3);
+    expect(estimates.L1).toBeLessThan(0.7);
   });
 });
 

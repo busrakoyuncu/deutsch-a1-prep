@@ -7,6 +7,7 @@ const regular = [
   'schreiben', 'bleiben', 'finden', 'beginnen', 'bekommen', 'stehen', 'liegen', 'sitzen', 'singen', 'ziehen', 'bedeuten', 'erklären',
   'wünschen', 'freuen', 'treffen', 'öffnen', 'schließen', 'heißen', 'bitten', 'bestellen', 'probieren', 'grillen', 'malen', 'stellen', 'rufen',
   'buchstabieren', 'kennen', 'denken', 'unterrichten', 'mögen', 'passen', 'dauern', 'reservieren', 'anmelden', 'melden', 'fehlen', 'schmecken',
+  'drücken', 'enden', 'steigen', 'landen', 'scheinen', 'regnen', 'schneien', 'funktionieren', 'backen',
 ];
 
 const irregular = `

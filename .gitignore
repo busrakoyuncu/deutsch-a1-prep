@@ -10,3 +10,5 @@ playwright-report
 content/lid/
 # Design skills for Claude Code, installed with the commands in the README
 .claude/skills/
+# Speech program and voices for the listening audio, see the README
+.audio/

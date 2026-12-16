@@ -16,6 +16,7 @@ Then open http://localhost:5173.
 |---|---|
 | `npm test` | Content check and unit tests |
 | `npm run test:e2e` | Browser tests on laptop and phone size, with accessibility checks. Uses the installed Chrome. |
+| `npm run audio` | Makes the recordings for new and changed listening exercises, see below |
 | `npm run build` | Content check, type check and production build in `dist/` |
 
 ## Where things are
@@ -31,6 +32,30 @@ Then open http://localhost:5173.
 
 - All exercises are original. They copy the format of the exam, never its texts.
 - The official "Leben in Deutschland" questions are not in this repository. They stay in `content/lid/`, which git ignores, until their reuse is cleared.
+
+## Recordings
+
+The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The recordings are in git, so you only need this section to change or add some.
+
+1. Edit `content/a1/listening.json`.
+2. Run `npm run audio`. It makes only new and changed recordings.
+3. Run `npm test`. It fails when a recording is missing or older than its text.
+
+The speech program [Piper](https://github.com/OHF-Voice/piper1-gpl) runs on your own computer. It needs `ffmpeg`, Python 3 and about 350 MB in `.audio/`, which git ignores:
+
+```bash
+python3 -m venv .audio/venv
+.audio/venv/bin/pip install piper-tts==1.9.2
+.audio/venv/bin/python -m piper_tts.download_voices --download-dir .audio/voices de_DE-thorsten-medium de_DE-kerstin-medium de_DE-mls-medium
+```
+
+`scripts/audio-jobs.ts` says which voice, pace and pitch each speaker has. `src/core/german/spoken.ts` writes out numbers, times and prices, because the program reads many of them wrong.
+
+| Speakers | Voice | Licence |
+|---|---|---|
+| `w1`, `w2` | Kerstin | CC0 |
+| `m1`, `m2` | Thorsten | CC0 |
+| `w3`, `m3` | Multilingual LibriSpeech, speakers 3244 and 13494 | CC BY 4.0, credited in the settings |
 
 ## Leben in Deutschland
 

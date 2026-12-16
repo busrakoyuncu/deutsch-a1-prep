@@ -9,6 +9,8 @@ export function solutionOf(exercise: Exercise): { german: string; note?: Transla
     case 'text_truefalse': return { german: exercise.statements.map((s) => `${s.text} (${s.correct ? 'richtig' : 'falsch'})`).join('\n') };
     case 'ad_choice': return { german: `${exercise.situation} → ${exercise.ads[exercise.correct].heading}`, note: exercise.explanation };
     case 'sign_truefalse': return { german: `${exercise.statement} (${exercise.correct ? 'richtig' : 'falsch'})`, note: exercise.explanation };
+    case 'audio_choice': return { german: `${exercise.question} → ${exercise.options[exercise.correct]?.text}`, note: exercise.explanation };
+    case 'audio_truefalse': return { german: `${exercise.statement} (${exercise.correct ? 'richtig' : 'falsch'})`, note: exercise.explanation };
     case 'drill_order': return { german: solution(exercise), note: exercise.meaning };
     case 'drill_choice': return { german: exercise.options[exercise.correct] ?? '', note: exercise.explanation };
     case 'vocab': return { german: exercise.article ? `${exercise.article} ${exercise.de}` : exercise.de, note: exercise.meaning };

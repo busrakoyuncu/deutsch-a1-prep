@@ -36,7 +36,7 @@ function Resume() {
     <>
       <div className="flex items-center gap-3">
         <PartBadge part={current.examPart} />
-        <h1>{t(`parts.${current.examPart}.name`)}</h1>
+        <h1>{session.mode === 'check' ? t('check.title') : t(`parts.${current.examPart}.name`)}</h1>
       </div>
       <p className="mt-3 text-lg text-muted">{t('start.resume', { done: session.results.length, total: session.items.length })}</p>
       <div className="mt-8 flex flex-wrap items-center gap-3">

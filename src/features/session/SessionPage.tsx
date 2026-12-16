@@ -40,7 +40,7 @@ function Runner({ session, progress }: { session: Session; progress: Progress })
   const save = (result: Result) => {
     const { points, maxPoints } = result;
     sessionStore.set({ ...session, draft: null, results: [...session.results, { exerciseId: exercise.id, points, maxPoints }] });
-    recordResult(exercise, result, Date.now() - startedAt.current).catch(() => setSaveFailed(true));
+    recordResult(exercise, result, Date.now() - startedAt.current, session.mode).catch(() => setSaveFailed(true));
   };
 
   return (

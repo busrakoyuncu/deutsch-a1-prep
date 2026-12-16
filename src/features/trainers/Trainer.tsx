@@ -1,5 +1,6 @@
 import type { Exercise } from '@/content/schema';
 import { FormTrainer } from './FormTrainer';
+import { AudioChoiceTrainer, AudioTrueFalseTrainer } from './ListeningTrainer';
 import { MessageTrainer } from './MessageTrainer';
 import { OrderTrainer } from './OrderTrainer';
 import { AdTrainer, DrillChoiceTrainer, SignTrainer } from './simple';
@@ -15,6 +16,8 @@ export function Trainer({ exercise, ...props }: TrainerProps<Exercise>) {
     case 'text_truefalse': return <TextTrainer exercise={exercise} {...props} />;
     case 'ad_choice': return <AdTrainer exercise={exercise} {...props} />;
     case 'sign_truefalse': return <SignTrainer exercise={exercise} {...props} />;
+    case 'audio_choice': return <AudioChoiceTrainer exercise={exercise} {...props} />;
+    case 'audio_truefalse': return <AudioTrueFalseTrainer exercise={exercise} {...props} />;
     case 'drill_order': return <OrderTrainer exercise={exercise} {...props} />;
     case 'drill_choice': return <DrillChoiceTrainer exercise={exercise} {...props} />;
     case 'vocab': return <VocabTrainer exercise={exercise} {...props} />;

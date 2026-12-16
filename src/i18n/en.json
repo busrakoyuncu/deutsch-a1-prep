@@ -65,7 +65,7 @@
     "several": "{{count}} short rounds", "total": "about {{count}} min in total"
   },
   "practice": {
-    "title": "Practice", "writing": "Schreiben", "reading": "Lesen", "speaking": "Sprechen", "basics": "Basics", "later": "Listening and more speaking practice come next.",
+    "title": "Practice", "writing": "Schreiben", "listening": "Hören", "reading": "Lesen", "speaking": "Sprechen", "basics": "Basics", "later": "More speaking practice comes next.",
     "round": "Start a round", "choose": "Or choose one", "items": "{{count}} exercises", "words": "{{count}} words", "done": "Done", "doneBest": "Last time: {{points}} of {{max}}", "tip": "Good to know"
   },
   "form": {
@@ -91,9 +91,17 @@
     }
   },
   "reading": { "true": "Right", "false": "Wrong", "instruction1": "Are the sentences right or wrong?", "instruction2": "Which website helps?", "instruction3": "Is the sentence right or wrong?", "inText": "In the text: {{evidence}}" },
+  "listening": {
+    "play": "Play", "playing": "Playing", "again": "Listen again", "pause": "Pause", "slow": "Slower", "limit_one": "You hear it once, as in the exam.", "limit_other": "You hear it up to {{count}} times, as in the exam.", "left_one": "You can play it once more.", "left_other": "You can play it {{count}} more times.",
+    "used": "Choose an answer. After checking you can listen again.", "transcript": "What you heard", "failed": "The recording could not be played. Check your connection and try again."
+  },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
   "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With der, die or das", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
   "summary": { "title": "Round finished", "allRight": "Everything was right.", "mistakes": "Look at these again", "retry": "Practise the mistakes", "more": "Next suggestion", "home": "Back to start" },
+  "check": {
+    "title": "Level check", "text": "A few exercises from almost every part. Afterwards you see a first estimate. Writing a message and speaking are not included.", "start": "Start the level check",
+    "done": "Level check finished", "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toProgress": "See my estimate"
+  },
   "lid": {
     "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.",
     "known": "{{known}} of {{total}} questions known", "knownHelp": "A question counts as known when your last answer was right.",
@@ -114,8 +122,8 @@
     "pass": "Passed", "passValue": "15 right answers. For citizenship you need 17.", "fee": "Fee", "feeValue": "25 euros", "link": "Official page of the BAMF"
   },
   "progress": {
-    "title": "Progress", "none": "Do a few exercises, then you can see here how many points you would probably get.", "range": "Right now you would probably get {{low}} to {{high}} of {{outOf}} points in the parts you have practised.",
-    "rangeNote": "To pass you need {{pass}} of {{total}} points in the whole exam. This is an estimate from your answers, not a promise.", "part": "Part", "estimate": "Probably", "notEnough": "not enough answers yet", "later": "comes later", "unscored": "not scored in the app yet",
+    "title": "Progress", "none": "Do a few exercises or the level check. Then you see here how many points you would probably get.", "range": "Right now you would probably get {{low}} to {{high}} of {{outOf}} points in the parts you have practised.",
+    "rangeNote": "To pass you need {{pass}} of {{total}} points in the whole exam. This is an estimate from your answers, not a promise.", "part": "Part", "estimate": "Probably", "notEnough": "not enough answers yet", "passMark": "{{pass}} to pass", "sure": "probably at least", "possible": "possible", "unknown": "not practised yet", "noEstimate": "no estimate yet", "later": "comes later", "unscored": "not scored in the app yet",
     "selfRated": "Your own points for messages count here, too.", "weak": "This happens often", "times": "{{count}} times", "practise": "Practise"
   },
   "tags": {
@@ -131,7 +139,8 @@
   "settings": {
     "title": "Settings", "language": "Language", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.", "introduction": "Your introduction", "introductionEdit": "Change",
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
-    "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app."
+    "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.",
+    "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."
   },
   "notFound": { "title": "This page does not exist", "home": "Back to start" }
 }

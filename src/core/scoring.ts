@@ -79,3 +79,7 @@ export function partPointsOf(blueprint: Blueprint, part: ExamPart): number {
   }
   return 0;
 }
+
+/** How often a recording may be played in the exam. */
+export const playsOf = (blueprint: Blueprint, part: ExamPart): number =>
+  blueprint.blocks.flatMap((block) => block.modules.flatMap((module) => module.parts)).find(({ id }) => id === part)?.plays ?? 1;

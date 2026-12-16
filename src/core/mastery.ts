@@ -15,9 +15,9 @@ export interface Mastery {
 const HALF_LIFE = 15;
 export const ENOUGH_ANSWERS = 5;
 
-/** Estimates how well a part is known, with a range that gets narrower the more has been answered. */
-export function masteryOf(attempts: Attempt[], part: ExamPart): Mastery {
-  const relevant = attempts.filter((a) => a.examPart === part && a.maxPoints > 0).sort((a, b) => b.at - a.at);
+/** Estimates how well one or more parts are known, with a range that gets narrower the more has been answered. */
+export function masteryOf(attempts: Attempt[], ...parts: ExamPart[]): Mastery {
+  const relevant = attempts.filter((a) => parts.includes(a.examPart) && a.maxPoints > 0).sort((a, b) => b.at - a.at);
   let age = 0;
   let won = 1;
   let lost = 1;
@@ -42,32 +42,55 @@ export function masteryOf(attempts: Attempt[], part: ExamPart): Mastery {
   };
 }
 
-export interface ScoreEstimate {
+export interface ModuleEstimate {
+  id: string;
+  name: string;
+  points: number;
   /** Range of expected points, only for the parts with enough answers. */
   low: number;
   high: number;
-  /** Points those parts are worth. 60 once every part has been practised. */
+  /** Points those parts are worth. */
+  outOf: number;
+  parts: { id: ExamPart; points: number; mastery: Mastery }[];
+}
+
+export interface ScoreEstimate {
+  low: number;
+  high: number;
+  /** 60 once every part has been practised. */
   outOf: number;
   total: number;
-  parts: { id: ExamPart; name: string; module: string; points: number; mastery: Mastery }[];
+  modules: ModuleEstimate[];
 }
 
 const toHalf = (value: number) => Math.round(value * 2) / 2;
+const sum = <T>(items: T[], value: (item: T) => number) => items.reduce((total, item) => total + value(item), 0);
+
+/** A part with only a few answers borrows from the rest of its module, so that a short level check is enough for a first estimate. */
+function partMasteries(attempts: Attempt[], parts: ExamPart[]): Map<ExamPart, Mastery> {
+  const own = new Map(parts.map((part) => [part, masteryOf(attempts, part)]));
+  const tried = parts.filter((part) => own.get(part)!.answered > 0);
+  const together = masteryOf(attempts, ...tried);
+  for (const part of tried) if (!own.get(part)!.enough && together.enough) own.set(part, { ...together, answered: own.get(part)!.answered });
+  return own;
+}
 
 export function estimateScore(blueprint: Blueprint, attempts: Attempt[]): ScoreEstimate {
-  const parts = blueprint.blocks.flatMap((block) =>
-    block.modules.flatMap((module) =>
-      module.parts.map((part) => ({ id: part.id, name: part.name, module: module.name, points: part.points, mastery: masteryOf(attempts, part.id) })),
-    ),
-  );
-  const known = parts.filter((part) => part.mastery.enough);
-  return {
-    low: toHalf(known.reduce((sum, part) => sum + part.mastery.low * part.points, 0)),
-    high: toHalf(known.reduce((sum, part) => sum + part.mastery.high * part.points, 0)),
-    outOf: known.reduce((sum, part) => sum + part.points, 0),
-    total: blueprint.rawTotal,
-    parts,
-  };
+  const modules = blueprint.blocks.flatMap((block) => block.modules).map(({ id, name, parts }): ModuleEstimate => {
+    const masteries = partMasteries(attempts, parts.map((part) => part.id));
+    const estimates = parts.map((part) => ({ id: part.id, points: part.points, mastery: masteries.get(part.id)! }));
+    const known = estimates.filter((part) => part.mastery.enough);
+    return {
+      id,
+      name,
+      points: sum(parts, (part) => part.points),
+      low: toHalf(sum(known, (part) => part.mastery.low * part.points)),
+      high: toHalf(sum(known, (part) => part.mastery.high * part.points)),
+      outOf: sum(known, (part) => part.points),
+      parts: estimates,
+    };
+  });
+  return { low: sum(modules, (m) => m.low), high: sum(modules, (m) => m.high), outOf: sum(modules, (m) => m.outOf), total: blueprint.rawTotal, modules };
 }
 
 /** Counts the most frequent error tags among the most recent attempts. */

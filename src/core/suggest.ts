@@ -10,6 +10,9 @@ export interface Step {
 
 /** What one round of practice contains and about how long it takes. */
 export const rounds: Partial<Record<ExamPart, { items: number; minutes: number }>> = {
+  H1: { items: 5, minutes: 5 },
+  H2: { items: 4, minutes: 3 },
+  H3: { items: 5, minutes: 5 },
   S1: { items: 1, minutes: 4 },
   S2: { items: 1, minutes: 12 },
   L1: { items: 2, minutes: 5 },
@@ -17,6 +20,16 @@ export const rounds: Partial<Record<ExamPart, { items: number; minutes: number }
   L3: { items: 5, minutes: 3 },
   grammar: { items: 8, minutes: 4 },
   vocab: { items: 10, minutes: 4 },
+};
+
+/** A short look at every part that the app can score on its own. Messages and speaking take too long or are self-rated. */
+export const levelCheck: { minutes: number; steps: { part: ExamPart; items: number }[] } = {
+  minutes: 15,
+  steps: [
+    { part: 'H1', items: 2 }, { part: 'H2', items: 2 }, { part: 'H3', items: 2 },
+    { part: 'L1', items: 1 }, { part: 'L2', items: 2 }, { part: 'L3', items: 2 },
+    { part: 'S1', items: 1 }, { part: 'grammar', items: 4 },
+  ],
 };
 
 /** Grammar and vocabulary earn no points themselves, but support writing and speaking. */

@@ -131,6 +131,64 @@ export const signTrueFalse = z
   })
   .strict();
 
+/** Who speaks in a recording. Which program voice that is, is decided in `scripts/audio-jobs.ts`. */
+export const voiceIds = ['w1', 'm1', 'w2', 'm2', 'w3', 'm3'] as const;
+
+export const pictureIcons = [
+  'bag', 'bank', 'bed', 'bike', 'bird', 'book', 'bread', 'bus', 'cake', 'car', 'cat', 'chair', 'cheese', 'cinema', 'city', 'coffee', 'computer', 'cook', 'cooking', 'doctor', 'dog', 'dress', 'drinks', 'ear', 'egg', 'fish',
+  'flower', 'football', 'guitar', 'hand', 'lamp', 'mountains', 'museum', 'music', 'pharmacy', 'pizza', 'post', 'rain', 'sea', 'shoes', 'snow', 'soup', 'sun', 'swim', 'table', 'taxi', 'tea', 'teacher', 'tooth', 'train',
+  'tree', 'trousers', 'tv', 'walk', 'washer', 'water',
+] as const;
+
+export const picture = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('icon'), name: z.enum(pictureIcons) }).strict(),
+  z.object({ kind: z.literal('clock'), time: z.string().regex(/^\d{1,2}:\d{2}$/) }).strict(),
+  z.object({ kind: z.literal('price'), amount: z.string() }).strict(),
+  /** A calendar page: a weekday, or a day with its month on top. */
+  z.object({ kind: z.literal('date'), top: z.string().optional(), main: z.string() }).strict(),
+  z.object({ kind: z.literal('sign'), text: z.string() }).strict(),
+]);
+
+const audioLine = z
+  .object({
+    voice: z.enum(voiceIds),
+    text: z.string(),
+    /** What the program says, only where the automatic reading of numbers does not fit. */
+    say: z.string().optional(),
+  })
+  .strict();
+
+const listening = {
+  ...base,
+  /** The recording, one entry per speaker turn. Shown as text after checking. */
+  lines: z.array(audioLine).min(1),
+  /** Exact words in the recording that prove the answer. */
+  evidence: z.string(),
+  explanation: translated,
+};
+
+/** Pictures for conversations (H1), text for phone messages (H3). */
+export const audioChoice = z
+  .object({
+    ...listening,
+    type: z.literal('audio_choice'),
+    examPart: z.enum(['H1', 'H3']),
+    question: z.string(),
+    options: z.array(z.object({ text: z.string(), meaning: translated.optional(), picture: picture.optional() }).strict()).length(3),
+    correct: z.union([z.literal(0), z.literal(1), z.literal(2)]),
+  })
+  .strict();
+
+export const audioTrueFalse = z
+  .object({
+    ...listening,
+    type: z.literal('audio_truefalse'),
+    examPart: z.literal('H2'),
+    statement: z.string(),
+    correct: z.boolean(),
+  })
+  .strict();
+
 export const drillRules = ['statement', 'inversion', 'w-question', 'yes-no', 'modal', 'separable', 'request'] as const;
 
 export const drillOrder = z
@@ -183,6 +241,8 @@ export const exercise = z.discriminatedUnion('type', [
   textTrueFalse,
   adChoice,
   signTrueFalse,
+  audioChoice,
+  audioTrueFalse,
   drillOrder,
   drillChoice,
   vocabItem,
@@ -260,6 +320,12 @@ export type MessageExercise = z.infer<typeof messageExercise>;
 export type TextTrueFalse = z.infer<typeof textTrueFalse>;
 export type AdChoice = z.infer<typeof adChoice>;
 export type SignTrueFalse = z.infer<typeof signTrueFalse>;
+export type AudioChoice = z.infer<typeof audioChoice>;
+export type AudioTrueFalse = z.infer<typeof audioTrueFalse>;
+export type Listening = AudioChoice | AudioTrueFalse;
+export type Picture = z.infer<typeof picture>;
+export type PictureIcon = (typeof pictureIcons)[number];
+export type VoiceId = (typeof voiceIds)[number];
 export type DrillOrder = z.infer<typeof drillOrder>;
 export type DrillChoice = z.infer<typeof drillChoice>;
 export type VocabItem = z.infer<typeof vocabItem>;

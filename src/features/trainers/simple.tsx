@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import type { AdChoice, DrillChoice, SignTrueFalse } from '@/content/schema';
 import { drillTag } from '@/core/drill';
 import { useLanguage } from '@/i18n';
+import type { ChoiceOption } from '@/ui/Choice';
 import { German } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
 import { ChoiceTask } from './ChoiceTask';
@@ -32,6 +33,15 @@ export function AdTrainer(props: TrainerProps<AdChoice>) {
   );
 }
 
+/** The words on the answer sheet, with a translation. */
+export function useTrueFalse(): ChoiceOption[] {
+  const { t } = useTranslation();
+  return [
+    { value: 'true', label: <><German>richtig</German><span className="text-muted"> · {t('reading.true')}</span></> },
+    { value: 'false', label: <><German>falsch</German><span className="text-muted"> · {t('reading.false')}</span></> },
+  ];
+}
+
 export function SignTrainer(props: TrainerProps<SignTrueFalse>) {
   const { t } = useTranslation();
   const { exercise } = props;
@@ -49,10 +59,7 @@ export function SignTrainer(props: TrainerProps<SignTrueFalse>) {
       }
       question={t('reading.instruction3')}
       direction="row"
-      options={[
-        { value: 'true', label: <><German>richtig</German><span className="text-muted"> · {t('reading.true')}</span></> },
-        { value: 'false', label: <><German>falsch</German><span className="text-muted"> · {t('reading.false')}</span></> },
-      ]}
+      options={useTrueFalse()}
       solution={String(exercise.correct)}
       explanation={exercise.explanation}
     />

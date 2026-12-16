@@ -76,6 +76,9 @@ export function SettingsPage() {
         </div>
         <div aria-live="polite" className="mt-4">{message && <Note tone={message.tone} boxed>{message.text}</Note>}</div>
       </Section>
+      <Section title={t('settings.voices')}>
+        <p className="max-w-[60ch] text-muted">{t('settings.voicesText')} <a href="https://www.openslr.org/94/" className="underline">openslr.org/94</a></p>
+      </Section>
     </Page>
   );
 }

@@ -8,6 +8,7 @@ import { checkForm } from '../src/core/form';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkMessage } from '../src/core/message';
+import { jobOf } from './audio-jobs';
 
 const root = join(import.meta.dirname, '..', 'content');
 const errors: string[] = [];
@@ -28,6 +29,9 @@ for (const file of readdirSync(join(root, 'exams'))) {
     if (sum !== result.data.rawTotal) fail(file, `parts add up to ${sum}, expected ${result.data.rawTotal}`);
   }
 }
+
+const audioIndexPath = join(root, 'a1', 'audio', 'index.json');
+const audioIndex = existsSync(audioIndexPath) ? z.record(z.string(), z.string()).parse(readJson(audioIndexPath)) : {};
 
 const ids = new Set<string>();
 for (const item of all) {
@@ -65,6 +69,20 @@ for (const item of all) {
     case 'text_truefalse':
       for (const s of item.statements) if (!item.text.includes(s.evidence)) fail(item.id, `evidence "${s.evidence}" is not in the text`);
       break;
+    case 'audio_choice':
+    case 'audio_truefalse': {
+      const { job, hash } = jobOf(item);
+      if (job.lines.some((line) => /\d/.test(line.text))) fail(item.id, 'a number in the recording is not written out, see src/core/german/spoken.ts');
+      if (!item.lines.some((line) => line.text.includes(item.evidence))) fail(item.id, `evidence "${item.evidence}" is not in the recording`);
+      if (audioIndex[item.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${item.id}.mp3`))) fail(item.id, 'the recording is missing or out of date. Run "npm run audio"');
+      if (item.examPart === 'H1' && item.lines.some((line) => line.voice === 'w3' || line.voice === 'm3')) fail(item.id, 'the voices w3 and m3 are not steady enough for conversations');
+      if (item.type === 'audio_choice') {
+        if (new Set(item.options.map((o) => o.text)).size !== item.options.length) fail(item.id, 'duplicate options');
+        const pictures = item.options.filter((o) => o.picture && o.meaning).length;
+        if (pictures !== (item.examPart === 'H1' ? 3 : 0)) fail(item.id, 'conversations need a picture and a meaning for every option, phone messages have only text');
+      }
+      break;
+    }
     case 'drill_choice':
       if (item.correct >= item.options.length) fail(item.id, 'correct option does not exist');
       if (new Set(item.options).size !== item.options.length) fail(item.id, 'duplicate options');
@@ -98,6 +116,8 @@ const germanOf = (item: Exercise): string[] => {
     case 'text_truefalse': return [item.text, ...item.statements.map((s) => s.text)];
     case 'ad_choice': return [item.situation, ...item.ads.flatMap((a) => [a.heading, ...a.lines])];
     case 'sign_truefalse': return [item.place, ...item.sign, item.statement];
+    case 'audio_choice': return [item.question, ...item.lines.map((l) => l.text), ...item.options.map((o) => o.text)];
+    case 'audio_truefalse': return [item.statement, ...item.lines.map((l) => l.text)];
     case 'drill_order': return [item.tiles.join(' ')];
     case 'drill_choice': return [item.options[item.correct] ?? ''];
     case 'vocab': return [item.example];

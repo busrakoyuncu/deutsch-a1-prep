@@ -65,7 +65,7 @@
     "several": "{{count}} kısa tur", "total": "toplam yaklaşık {{count}} dk"
   },
   "practice": {
-    "title": "Alıştırma", "writing": "Schreiben", "reading": "Lesen", "speaking": "Sprechen", "basics": "Temel", "later": "Sırada dinleme ve daha fazla konuşma alıştırması var.",
+    "title": "Alıştırma", "writing": "Schreiben", "listening": "Hören", "reading": "Lesen", "speaking": "Sprechen", "basics": "Temel", "later": "Sırada daha fazla konuşma alıştırması var.",
     "round": "Bir tur başlat", "choose": "Ya da kendin seç", "items": "{{count}} alıştırma", "words": "{{count}} kelime", "done": "Yapıldı", "doneBest": "Son sonuç: {{points}} / {{max}}", "tip": "Bilmekte fayda var"
   },
   "form": {
@@ -91,9 +91,17 @@
     }
   },
   "reading": { "true": "Doğru", "false": "Yanlış", "instruction1": "Cümleler doğru mu, yanlış mı?", "instruction2": "Hangi site işe yarar?", "instruction3": "Cümle doğru mu, yanlış mı?", "inText": "Metinde: {{evidence}}" },
+  "listening": {
+    "play": "Oynat", "playing": "Çalıyor", "again": "Tekrar dinle", "pause": "Duraklat", "slow": "Daha yavaş", "limit_one": "Sınavdaki gibi yalnızca bir kez dinlersin.", "limit_other": "Sınavdaki gibi en fazla {{count}} kez dinlersin.", "left_one": "Bir kez daha dinleyebilirsin.", "left_other": "{{count}} kez daha dinleyebilirsin.",
+    "used": "Bir cevap seç. Kontrolden sonra tekrar dinleyebilirsin.", "transcript": "Dinlediğin metin", "failed": "Kayıt çalınamadı. Bağlantını kontrol et ve tekrar dene."
+  },
   "drill": { "build": "Almanca cümleyi kur", "sentence": "Cümlen", "words": "Kelimeler", "emptySentence": "Kelimeleri sırayla seç.", "remove": "Çıkar: {{word}}", "alsoRight": "Doğru. Bu sıra da olur." },
   "vocab": { "recognise": "Ne demek?", "produce": "Almancası ne?", "withArticle": "der, die veya das ile", "show": "Cevabı göster", "plural": "Çoğul", "again": "Bilmiyordum", "almost": "Az kalsın", "knew": "Biliyordum" },
   "summary": { "title": "Tur bitti", "allRight": "Hepsi doğruydu.", "mistakes": "Bunlara tekrar bak", "retry": "Hataları çalış", "more": "Sıradaki öneri", "home": "Başa dön" },
+  "check": {
+    "title": "Seviye kontrolü", "text": "Neredeyse her bölümden birkaç alıştırma. Sonunda ilk tahmini görürsün. Mesaj yazma ve konuşma dahil değildir.", "start": "Seviye kontrolünü başlat",
+    "done": "Seviye kontrolü bitti", "parts": "Bölümlere göre sonuç", "leftOut": "Mesaj yazma (10 puan) ve konuşma (15 puan) bu kontrolde yok.", "toProgress": "Tahminimi göster"
+  },
   "lid": {
     "title": "Leben in Deutschland", "text": "Yerleşim izni ve vatandaşlık için yurttaşlık testi.",
     "known": "{{total}} sorudan {{known}} tanesini biliyorsun", "knownHelp": "Son cevabın doğruysa soru bilinen sayılır.",
@@ -114,8 +122,8 @@
     "pass": "Geçme", "passValue": "15 doğru cevap. Vatandaşlık için 17 gerekir.", "fee": "Ücret", "feeValue": "25 euro", "link": "BAMF'ın resmî sayfası"
   },
   "progress": {
-    "title": "Durum", "none": "Birkaç alıştırma yap, sonra burada büyük olasılıkla kaç puan alacağını görürsün.", "range": "Çalıştığın bölümlerde şu an büyük olasılıkla {{outOf}} puandan {{low}} ile {{high}} arası alırsın.",
-    "rangeNote": "Geçmek için sınavın tamamında {{total}} puandan {{pass}} gerekir. Bu, cevaplarına dayanan bir tahmindir, söz değildir.", "part": "Bölüm", "estimate": "Tahmin", "notEnough": "henüz yeterli cevap yok", "later": "sonra gelecek", "unscored": "uygulama henüz puan vermiyor",
+    "title": "Durum", "none": "Birkaç alıştırma ya da seviye kontrolünü yap. Sonra burada büyük olasılıkla kaç puan alacağını görürsün.", "range": "Çalıştığın bölümlerde şu an büyük olasılıkla {{outOf}} puandan {{low}} ile {{high}} arası alırsın.",
+    "rangeNote": "Geçmek için sınavın tamamında {{total}} puandan {{pass}} gerekir. Bu, cevaplarına dayanan bir tahmindir, söz değildir.", "part": "Bölüm", "estimate": "Tahmin", "notEnough": "henüz yeterli cevap yok", "passMark": "geçme sınırı {{pass}}", "sure": "büyük olasılıkla en az", "possible": "mümkün", "unknown": "henüz çalışılmadı", "noEstimate": "henüz tahmin yok", "later": "sonra gelecek", "unscored": "uygulama henüz puan vermiyor",
     "selfRated": "Mesajlara kendi verdiğin puanlar da buraya dahildir.", "weak": "Bunlar sık oluyor", "times": "{{count}} kez", "practise": "Çalış"
   },
   "tags": {
@@ -131,7 +139,8 @@
   "settings": {
     "title": "Ayarlar", "language": "Dil", "provider": "Sınav", "providerHelp": "Görevler aynı. Yalnızca puan hesabı farklı.", "introduction": "Kendini tanıtma", "introductionEdit": "Değiştir",
     "move": "İlerlemeyi cihazlar arasında taşı", "moveText": "İlerlemen yalnızca bu tarayıcıda saklanır. Burada dosya olarak kaydet ve dosyayı diğer cihazında aç. İkisi birleştirilir, hiçbir şey kaybolmaz.",
-    "export": "İlerlemeyi dosyaya kaydet", "import": "İlerleme dosyası aç", "imported_one": "{{count}} yeni kayıt eklendi.", "imported_other": "{{count}} yeni kayıt eklendi.", "importedNone": "Bu dosyadaki her şey zaten buradaydı.", "importFailed": "Bu dosya okunamadı. Bu uygulamanın kaydettiği bir dosya seç."
+    "export": "İlerlemeyi dosyaya kaydet", "import": "İlerleme dosyası aç", "imported_one": "{{count}} yeni kayıt eklendi.", "imported_other": "{{count}} yeni kayıt eklendi.", "importedNone": "Bu dosyadaki her şey zaten buradaydı.", "importFailed": "Bu dosya okunamadı. Bu uygulamanın kaydettiği bir dosya seç.",
+    "voices": "Kayıtlardaki sesler", "voicesText": "Kayıtlar Piper adlı konuşma programıyla hazırlandı. Sesler: Thorsten ve Kerstin (serbest kullanım) ile Multilingual LibriSpeech konuşmacıları (CC BY 4.0, değiştirildi)."
   },
   "notFound": { "title": "Böyle bir sayfa yok", "home": "Başa dön" }
 }

@@ -8,17 +8,21 @@ import { useKeys } from '@/ui/useKeys';
 import { Explanation, Frame } from './Frame';
 import type { TrainerProps } from './types';
 
-/** One question, one right option. Used for websites, signs and grammar choices. */
-export function ChoiceTask({ trainer, question, stimulus, options, solution, explanation, direction, errorTag, after }: {
+/** One question, one right option. Used for recordings, websites, signs and grammar choices. */
+export function ChoiceTask({ trainer, question, stimulus, options, solution, explanation, direction, errorTag, after, extra, blocked = false }: {
   trainer: TrainerProps<Exercise>;
-  question: string;
+  question: ReactNode;
   stimulus?: ReactNode;
   options: ChoiceOption[];
   solution: string;
   explanation: Translated;
-  direction?: 'column' | 'row' | 'ads';
+  direction?: 'column' | 'row' | 'ads' | 'pictures';
   errorTag?: string;
   after?: ReactNode;
+  /** Stands next to the main button once the answer has been checked. */
+  extra?: ReactNode;
+  /** True while something has to happen before the answer can be checked, such as listening. */
+  blocked?: boolean;
 }) {
   const { t } = useTranslation();
   const { pick } = useLanguage();
@@ -32,7 +36,7 @@ export function ChoiceTask({ trainer, question, stimulus, options, solution, exp
     onDraft(choice);
   };
   const check = () => {
-    if (value === undefined || checked) return;
+    if (value === undefined || checked || blocked) return;
     setChecked(true);
     onResult({ points: right ? 1 : 0, maxPoints: 1, responses: value, errorTags: right || !errorTag ? [] : [errorTag] });
   };
@@ -45,7 +49,8 @@ export function ChoiceTask({ trainer, question, stimulus, options, solution, exp
   return (
     <Frame
       verdict={checked ? { tone: right ? 'right' : 'wrong', text: t(right ? 'common.right' : 'common.wrong') } : undefined}
-      action={<Button look="primary" onClick={act} disabled={value === undefined}>{checked ? next.label : t('common.check')}</Button>}
+      extra={checked && extra}
+      action={<Button look="primary" onClick={act} disabled={!checked && (value === undefined || blocked)}>{checked ? next.label : t('common.check')}</Button>}
     >
       {stimulus}
       <h2 className={stimulus ? 'mt-8 mb-3' : 'mb-4'}>{question}</h2>

@@ -1,6 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import type { Exercise } from '@/content/schema';
-import type { Attempt, CivicsAttempt, Review, VocabRating } from '@/core/types';
+import type { Attempt, CivicsAttempt, Mode, Review, VocabRating } from '@/core/types';
 import { db } from './db';
 import { newId } from './id';
 import { deviceId } from './local';
@@ -15,12 +15,12 @@ export interface Result {
   rating?: VocabRating;
 }
 
-export async function recordResult(exercise: Exercise, result: Result, durationMs: number): Promise<void> {
+export async function recordResult(exercise: Exercise, result: Result, durationMs: number, mode: Mode = 'practice'): Promise<void> {
   const shared = { deviceId: deviceId(), at: Date.now(), exerciseId: exercise.id };
   const { points, maxPoints, responses, errorTags = [], selfRated = false, rating } = result;
   await db.transaction('rw', db.attempts, db.reviews, async () => {
     await db.attempts.add({
-      ...shared, id: newId(), track: exercise.track, examPart: exercise.examPart, mode: 'practice', points, maxPoints, responses, errorTags, durationMs, selfRated,
+      ...shared, id: newId(), track: exercise.track, examPart: exercise.examPart, mode, points, maxPoints, responses, errorTags, durationMs, selfRated,
     });
     if (rating) await db.reviews.add({ ...shared, id: newId(), rating });
   });

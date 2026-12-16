@@ -4,12 +4,15 @@ import { Link } from 'react-router';
 import { useBlueprint } from '@/content/exam';
 import type { ExamPart } from '@/content/schema';
 import { partPointsOf } from '@/core/scoring';
+import { useProgress } from '@/db/progress';
+import { LevelCheck } from '@/features/session/LevelCheck';
 import { useLanguage } from '@/i18n';
 import { Page } from '@/ui/Page';
 import { PartBadge } from '@/ui/PartBadge';
 
-const groups: { key: 'writing' | 'reading' | 'speaking' | 'basics'; german: boolean; parts: ExamPart[] }[] = [
+const groups: { key: 'writing' | 'listening' | 'reading' | 'speaking' | 'basics'; german: boolean; parts: ExamPart[] }[] = [
   { key: 'writing', german: true, parts: ['S2', 'S1'] },
+  { key: 'listening', german: true, parts: ['H1', 'H2', 'H3'] },
   { key: 'reading', german: true, parts: ['L1', 'L2', 'L3'] },
   { key: 'speaking', german: true, parts: ['P1'] },
   { key: 'basics', german: false, parts: ['grammar', 'vocab'] },
@@ -19,6 +22,7 @@ export function PracticePage() {
   const { t } = useTranslation();
   const { number } = useLanguage();
   const blueprint = useBlueprint();
+  const progress = useProgress();
   return (
     <Page title={t('practice.title')}>
       <div className="grid gap-9">
@@ -47,6 +51,7 @@ export function PracticePage() {
             </ul>
           </section>
         ))}
+        {progress && <LevelCheck progress={progress} />}
         <p className="text-muted">{t('practice.later')}</p>
       </div>
     </Page>

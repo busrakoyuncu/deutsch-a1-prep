@@ -1,10 +1,12 @@
 import type { ExamPart, Exercise } from '@/content/schema';
 import { pickCards } from '@/core/srs';
-import { pickItems, rounds, type Step } from '@/core/suggest';
-import type { Attempt, Review } from '@/core/types';
+import { pickItems, rounds } from '@/core/suggest';
+import type { Attempt, Mode, Review } from '@/core/types';
 
 export interface Session {
   id: string;
+  /** Practice, if nothing else is said. */
+  mode?: Mode;
   /** Exercise ids in order. */
   items: string[];
   results: { exerciseId: string; points: number; maxPoints: number }[];
@@ -28,15 +30,16 @@ export function mixKinds(items: Exercise[]): Exercise[] {
 
 /** Chooses the exercises for one or more rounds. */
 export function buildItems(options: {
-  steps: Pick<Step, 'part'>[];
+  /** `items` overrides how many exercises a normal round of this part has. */
+  steps: { part: ExamPart; items?: number }[];
   itemsOf: (part: ExamPart) => Exercise[];
   attempts: Attempt[];
   reviews: Review[];
   now: number;
 }): string[] {
   const { steps, itemsOf, attempts, reviews, now } = options;
-  return steps.flatMap(({ part }) => {
-    const count = rounds[part]?.items ?? 5;
+  return steps.flatMap(({ part, items: wanted }) => {
+    const count = wanted ?? rounds[part]?.items ?? 5;
     const items = itemsOf(part);
     const picked = part === 'vocab' ? pickCards(items, reviews, now, count) : pickItems(part === 'grammar' ? mixKinds(items) : items, attempts, count);
     return picked.map((item) => item.id);
