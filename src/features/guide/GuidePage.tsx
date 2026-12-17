@@ -9,11 +9,25 @@ export function GuidePage() {
   const { number } = useLanguage();
   const blueprint = useBlueprint();
   return (
-    <Page title={t('guide.title')} lead={blueprint.name}>
-      <h2>{t('guide.scoring')}</h2>
-      <p className="mt-2 max-w-[65ch]">{t('guide.scoringText', { pass: blueprint.pass, total: blueprint.reportedTotal })}</p>
-
-      <div className="mt-10 grid gap-10">
+    <Page
+      title={t('guide.title')}
+      lead={blueprint.name}
+      aside={(
+        <div className="grid gap-8">
+          <section>
+            <h2>{t('guide.scoring')}</h2>
+            <p className="mt-1">{t('guide.scoringText', { pass: blueprint.pass, total: blueprint.reportedTotal })}</p>
+          </section>
+          <section>
+            <h2>{t('guide.book')}</h2>
+            {blueprint.provider === 'telc' && <p className="mt-1">{t('guide.bookText')}</p>}
+            <p className="mt-2">{t('guide.paper')}</p>
+          </section>
+          <p className="text-muted">{t('guide.source')}</p>
+        </div>
+      )}
+    >
+      <div className="grid gap-10">
         {blueprint.blocks.map((block) => (
           <section key={block.id}>
             <h2 className="flex items-baseline justify-between gap-4">
@@ -38,12 +52,6 @@ export function GuidePage() {
             </ul>
           </section>
         ))}
-        <section>
-          <h2>{t('guide.book')}</h2>
-          {blueprint.provider === 'telc' && <p className="mt-2 max-w-[65ch]">{t('guide.bookText')}</p>}
-          <p className="mt-2 max-w-[65ch]">{t('guide.paper')}</p>
-        </section>
-        <p className="max-w-[65ch] border-t border-line pt-5 text-muted">{t('guide.source')}</p>
       </div>
     </Page>
   );

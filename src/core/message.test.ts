@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { MessageExercise } from '../content/schema';
 import { checkMessage, countWords, type MessageFinding } from './message';
 
-const t = { tr: '-', en: '-' };
+const t = { en: '-' };
 const base: MessageExercise = {
   id: 'test', type: 'message', track: 'a1', level: 'A1', examPart: 'S2', topic: 'freizeit', tags: [], difficulty: 1, pool: 'practice', reviewStatus: 'draft',
   title: 'Einladung', register: 'du', situation: '', situationHelp: t, explanation: t,

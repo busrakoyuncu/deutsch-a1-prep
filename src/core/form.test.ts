@@ -3,7 +3,7 @@ import type { FormExercise, FormField } from '../content/schema';
 import { checkForm } from './form';
 import { parseGermanDate } from './german/dates';
 
-const t = { tr: '-', en: '-' };
+const t = { en: '-' };
 const field = (id: string, kind: FormField['kind'], accepted: string[], options?: string[]): FormField => ({ id, label: id, meaning: t, kind, accepted, options });
 
 const form: FormExercise = {

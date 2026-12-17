@@ -1,16 +1,17 @@
 import { CaretDownIcon, TimerIcon } from '@phosphor-icons/react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, Navigate } from 'react-router';
+import { Navigate } from 'react-router';
 import { civicsById } from '@/content/civics';
 import type { CivicsQuestion } from '@/content/schema';
 import { civicsTest, verdictOf } from '@/core/civics';
-import { recordCivics } from '@/db/progress';
+import { recordCivics, useCivicsAttempts } from '@/db/progress';
 import { SessionFrame } from '@/features/session/SessionFrame';
 import { Frame } from '@/features/trainers/Frame';
-import { Button, buttonClass } from '@/ui/Button';
+import { Button } from '@/ui/Button';
 import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
+import { BackLink, RoundEnd } from '@/ui/RoundEnd';
 import { useKeys } from '@/ui/useKeys';
 import { Mistakes } from './Mistakes';
 import { Question } from './Question';
@@ -45,7 +46,7 @@ function Timer({ left }: { left: number }) {
         aria-label={t('lid.timer')}
         title={t('lid.timer')}
         onClick={() => timerStore.set(!on)}
-        className="inline-flex size-11 items-center justify-center press rounded-lg hover:bg-line aria-pressed:bg-accent-soft"
+        className="inline-flex size-11 items-center justify-center press rounded-lg hover:bg-ink/10 aria-pressed:bg-ink/15"
       >
         <TimerIcon size={22} weight={on ? 'fill' : 'regular'} aria-hidden />
       </button>
@@ -100,7 +101,7 @@ function Running({ run }: { run: TestRun }) {
   const back = position > 0 && <Button onClick={() => change({ position: position - 1 })}>{t('common.back')}</Button>;
 
   return (
-    <SessionFrame title={t('lid.testTitle')} closeTo="/lid" index={position} total={total} aside={<Timer left={left} />}>
+    <SessionFrame title={t('lid.testTitle')} hue="civics" closeTo="/lid" index={position} total={total} aside={<Timer left={left} />}>
       <Frame
         extra={back}
         action={question ? <Button look="primary" onClick={() => change({ position: position + 1 })}>{t('common.next')}</Button> : <Button look="primary" onClick={finish}>{t('lid.showResult')}</Button>}
@@ -154,10 +155,8 @@ function ResultLine({ right, total }: { right: number; total: number }) {
 
 function Result({ run }: { run: TestRun }) {
   const { t } = useTranslation();
-  const { practise, test } = useStartCivics();
+  const { practise, test } = useStartCivics(useCivicsAttempts());
   const timer = timerStore.use();
-  usePageTitle(t('lid.testTitle'));
-  useEffect(() => { window.scrollTo(0, 0); }, []);
 
   const answered = run.items.flatMap((id) => {
     const question: CivicsQuestion | undefined = civicsById(id);
@@ -167,20 +166,17 @@ function Result({ run }: { run: TestRun }) {
   const right = answered.length - mistakes.length;
 
   return (
-    <main className="mx-auto max-w-[44rem] px-4 pt-10 pb-16 sm:px-8 sm:pt-16">
-      <p className="text-muted">{t('lid.testTitle')}</p>
-      <h1 className="mt-1">{t('common.partly', { points: right, max: run.items.length })}</h1>
-      <p className="mt-2 max-w-[52ch] text-lg">{t(`lid.verdict.${verdictOf(right)}`)}</p>
-      <div className="mt-6"><ResultLine right={right} total={run.items.length} /></div>
+    <RoundEnd page={t('lid.testTitle')} title={t('common.partly', { points: right, max: run.items.length })} result={<p className="max-w-[52ch]">{t(`lid.verdict.${verdictOf(right)}`)}</p>} hue="civics">
+      <ResultLine right={right} total={run.items.length} />
       {timer && <p className="mt-3 text-muted">{t('lid.timeUsed', { time: clock(run.seconds) })}</p>}
       {run.saveFailed && <div className="mt-6"><Note tone="wrong" boxed>{t('common.saveFailed')}</Note></div>}
       <div className="mt-8 flex flex-wrap items-center gap-3">
-        {mistakes.length > 0 && <Button look="primary" onClick={() => practise(mistakes.map(({ question }) => question.id))}>{t('summary.retry')}</Button>}
+        {mistakes.length > 0 && <Button look="primary" onClick={() => practise('mistakes', { items: mistakes.map(({ question }) => question.id) })}>{t('summary.retry')}</Button>}
         <Button look={mistakes.length > 0 ? 'secondary' : 'primary'} onClick={test}>{t('lid.testNew')}</Button>
-        <Link to="/lid" className={buttonClass('quiet')}>{t('lid.backToPage')}</Link>
+        <BackLink to="/lid">{t('lid.backToPage')}</BackLink>
       </div>
       <Mistakes items={mistakes} />
-    </main>
+    </RoundEnd>
   );
 }
 

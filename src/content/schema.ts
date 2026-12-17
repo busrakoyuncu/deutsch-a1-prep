@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 /** Text shown in the learner's language. Add a language here and every content file is checked for it. */
-export const translated = z.object({ tr: z.string().min(1), en: z.string().min(1) }).strict();
+export const translated = z.object({ en: z.string().min(1) }).strict();
 
 /** Exam parts as they appear on the answer sheet, plus two supporting areas that earn no points themselves. */
 export const examPartIds = ['H1', 'H2', 'H3', 'L1', 'L2', 'L3', 'S1', 'S2', 'P1', 'P2', 'P3', 'grammar', 'vocab'] as const;
@@ -292,6 +292,9 @@ const fourOptions = z.tuple([z.string(), z.string(), z.string(), z.string()]);
 /** `options` is missing where names or numbers are the same in every language. */
 const civicsTranslation = z.object({ question: z.string(), options: fourOptions.optional() }).strict();
 
+/** The file with the official questions is not in git. It may hold more languages than the app shows. */
+const officialText = z.object({ en: z.string().min(1) });
+
 /** "Leben in Deutschland": the official text and its translation. Stays out of git, see the README. */
 export const civicsText = z
   .object({
@@ -301,8 +304,8 @@ export const civicsText = z
     state: z.enum(['berlin']).optional(),
     question: z.string(),
     options: fourOptions,
-    picture: z.object({ file: z.string(), width: z.number(), height: z.number(), alt: translated, credit: z.string().optional() }).strict().optional(),
-    translation: z.object({ tr: civicsTranslation, en: civicsTranslation }).strict(),
+    picture: z.object({ file: z.string(), width: z.number(), height: z.number(), alt: officialText, credit: z.string().optional() }).strict().optional(),
+    translation: z.object({ en: civicsTranslation }),
   })
   .strict();
 

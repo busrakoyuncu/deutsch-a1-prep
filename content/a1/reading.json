@@ -12,7 +12,6 @@
         "correct": false,
         "evidence": "wir haben endlich eine neue Wohnung",
         "explanation": {
-          "tr": "Ev aramıyor: \"wir haben endlich eine neue Wohnung\" yani evi artık var.",
           "en": "She is not looking for one: \"wir haben endlich eine neue Wohnung\" means she already has it."
         }
       },
@@ -21,7 +20,6 @@
         "correct": true,
         "evidence": "Wir brauchen Hilfe und ein großes Auto",
         "explanation": {
-          "tr": "Paul'ün arabası çok küçük, bu yüzden büyük bir araba gerekiyor.",
           "en": "Paul's car is too small, so she needs a big one."
         }
       },
@@ -30,7 +28,6 @@
         "correct": false,
         "evidence": "Am Abend kochen wir für alle",
         "explanation": {
-          "tr": "Restoran yok: akşam evde herkese yemek pişiriyorlar.",
           "en": "No restaurant: they are cooking for everyone in the evening."
         }
       }
@@ -49,7 +46,6 @@
         "correct": true,
         "evidence": "nur bis 12 Uhr im Büro",
         "explanation": {
-          "tr": "Saat 12'ye kadar ofiste, öğleden sonra diş hekiminde.",
           "en": "She is in the office until 12 and at the dentist in the afternoon."
         }
       },
@@ -58,7 +54,6 @@
         "correct": false,
         "evidence": "von Mittwoch auf Donnerstag",
         "explanation": {
-          "tr": "\"von Mittwoch auf Donnerstag ändern\": çarşambadan perşembeye alıyor.",
           "en": "\"von Mittwoch auf Donnerstag ändern\": he is moving it from Wednesday to Thursday."
         }
       }
@@ -77,7 +72,6 @@
         "correct": false,
         "evidence": "bleiben noch eine Woche",
         "explanation": {
-          "tr": "Bir hafta daha kalıyorlar. Yarın bisikletle Rostock'a gidiyorlar.",
           "en": "They are staying another week. Tomorrow they are cycling to Rostock."
         }
       },
@@ -86,7 +80,6 @@
         "correct": true,
         "evidence": "Es regnet oft",
         "explanation": {
-          "tr": "\"nicht so gut\" ve \"Es regnet oft\" kötü hava demek.",
           "en": "\"nicht so gut\" and \"Es regnet oft\" mean bad weather."
         }
       },
@@ -95,7 +88,6 @@
         "correct": false,
         "evidence": "die Kinder spielen viel mit anderen Kindern",
         "explanation": {
-          "tr": "Çocuklar diğer çocuklarla çok oynuyor, sıkılmıyorlar.",
           "en": "The children play a lot with other children, so they are not bored."
         }
       }
@@ -114,7 +106,6 @@
         "correct": true,
         "evidence": "Dann kommen Sie gern ab 19 Uhr",
         "explanation": {
-          "tr": "\"Haben Sie Lust? Dann kommen Sie gern\": komşuları davet ediyor.",
           "en": "\"Haben Sie Lust? Dann kommen Sie gern\": he is inviting the neighbours."
         }
       },
@@ -123,7 +114,6 @@
         "correct": false,
         "evidence": "Sie müssen nichts mitbringen",
         "explanation": {
-          "tr": "\"nichts mitbringen\": hiçbir şey getirmeleri gerekmiyor.",
           "en": "\"nichts mitbringen\": they do not need to bring anything."
         }
       }
@@ -155,7 +145,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "A sadece tamir ediyor (reparieren). B'de kullanılmış (gebraucht) bisiklet satılıyor.",
       "en": "A only repairs bikes (reparieren). B sells used ones (gebraucht)."
     }
   },
@@ -185,7 +174,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "17'ye kadar çalışıyorsun: sadece akşam kursu (18.30) uyar.",
       "en": "You work until 5 pm: only the evening course (6.30 pm) fits."
     }
   },
@@ -215,7 +203,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "A tek kişilik bir oda. Dört kişilik aile için B uygun.",
       "en": "A is a room for one person. B suits a family of four."
     }
   },
@@ -245,7 +232,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "A hafta sonu kapalı. Notdienst acil servis demek ve cumartesi açık.",
       "en": "A is closed at weekends. Notdienst is the emergency service, open on Saturday."
     }
   },
@@ -275,7 +261,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "B Leipzig'de bir şehir turu. Oraya gitmek için A (otobüs) gerekiyor.",
       "en": "B is a tour inside Leipzig. To get there you need A, the bus."
     }
   },
@@ -305,7 +290,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "B sadece eve servis yapıyor. Ruhetag kapalı gün demek: A pazartesi kapalı, pazar açık.",
       "en": "B only delivers to your home. Ruhetag is the closing day: A is closed on Monday but open on Sunday."
     }
   },
@@ -335,7 +319,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "A çocuk kıyafeti satıyor. B'de akşamları çocuk bakan bir öğrenci var.",
       "en": "A sells children's clothes. B is a student who looks after children in the evening."
     }
   },
@@ -365,7 +348,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "B hafta içi tam zamanlı. Hafta sonu için A uygun.",
       "en": "B is full time on weekdays. A is for the weekend."
     }
   },
@@ -395,7 +377,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "B bilgisayar kursu veriyor. Tamir için A geliyor, hem de bugün (noch heute).",
       "en": "B teaches computer courses. A comes to fix it, and today (noch heute)."
     }
   },
@@ -425,7 +406,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Freibad açık hava yüzme havuzu, kışın kapalı. Hallenbad kapalı havuz, bütün yıl açık.",
       "en": "A Freibad is outdoors and closed in winter. A Hallenbad is indoors and open all year."
     }
   },
@@ -443,7 +423,6 @@
     "statement": "Sie können am 10. August hier Brot kaufen.",
     "correct": false,
     "explanation": {
-      "tr": "1–14 Ağustos arası kapalı (geschlossen).",
       "en": "It is closed (geschlossen) from 1 to 14 August."
     }
   },
@@ -460,7 +439,6 @@
     "statement": "Im Wartezimmer dürfen Sie telefonieren.",
     "correct": false,
     "explanation": {
-      "tr": "ausschalten kapatmak demek: telefon edilmez.",
       "en": "ausschalten means switch off: no phone calls."
     }
   },
@@ -477,7 +455,6 @@
     "statement": "Sie möchten nach Potsdam. Sie gehen zu Gleis 7.",
     "correct": true,
     "explanation": {
-      "tr": "Tren bugün 7. perondan kalkıyor.",
       "en": "Today the train leaves from platform 7."
     }
   },
@@ -494,7 +471,6 @@
     "statement": "Der Kurs von Frau Roth fällt heute aus.",
     "correct": false,
     "explanation": {
-      "tr": "Kurs iptal değil, sadece oda 12'de.",
       "en": "The course is not cancelled, it is simply in room 12."
     }
   },
@@ -511,7 +487,6 @@
     "statement": "Sie können an Kasse 4 bezahlen.",
     "correct": true,
     "explanation": {
-      "tr": "Kasa 2 kapalı, kasa 4 açık.",
       "en": "Till 2 is closed, till 4 is open."
     }
   },
@@ -528,7 +503,6 @@
     "statement": "Sie dürfen Ihren Hund mitbringen.",
     "correct": false,
     "explanation": {
-      "tr": "verboten yasak demek.",
       "en": "verboten means forbidden."
     }
   },
@@ -545,7 +519,6 @@
     "statement": "Kinder müssen nichts bezahlen.",
     "correct": true,
     "explanation": {
-      "tr": "\"Kinder frei\": çocuklar için ücretsiz.",
       "en": "\"Kinder frei\": free for children."
     }
   },
@@ -562,7 +535,6 @@
     "statement": "Heute können Sie mit dem Aufzug fahren.",
     "correct": false,
     "explanation": {
-      "tr": "Asansör bozuk, teknisyen yarın geliyor.",
       "en": "The lift is broken and the technician comes tomorrow."
     }
   },
@@ -579,7 +551,6 @@
     "statement": "Sie können heute hier nicht essen.",
     "correct": true,
     "explanation": {
-      "tr": "geschlossene Gesellschaft özel davet demek: bugün misafir alınmıyor.",
       "en": "geschlossene Gesellschaft is a private event: no other guests today."
     }
   },
@@ -596,7 +567,6 @@
     "statement": "Nach 18 Uhr können Sie keine Bücher zurückgeben.",
     "correct": false,
     "explanation": {
-      "tr": "18'den sonra kapının yanındaki kutuya (Bücherbox) bırakabilirsin.",
       "en": "After 6 pm you can use the box (Bücherbox) next to the door."
     }
   },
@@ -613,7 +583,6 @@
         "correct": true,
         "evidence": "immer am Dienstag und Donnerstag",
         "explanation": {
-          "tr": "Salı ve perşembe: haftada iki kez (zweimal).",
           "en": "Tuesday and Thursday: twice (zweimal) a week."
         }
       },
@@ -622,7 +591,6 @@
         "correct": false,
         "evidence": "Das Buch müssen Sie selbst kaufen",
         "explanation": {
-          "tr": "\"selbst kaufen\": kitabı kendisi satın almalı.",
           "en": "\"selbst kaufen\": she has to buy the book herself."
         }
       },
@@ -631,7 +599,6 @@
         "correct": true,
         "evidence": "am ersten Tag schon um 17.30 Uhr",
         "explanation": {
-          "tr": "Ders 18.00'de, ilk gün 17.30'da gelmeli.",
           "en": "Class is at 6 pm, but on the first day she should come at 5.30."
         }
       }
@@ -650,7 +617,6 @@
         "correct": false,
         "evidence": "möchte dich in Hamburg besuchen",
         "explanation": {
-          "tr": "Hamburg'da oturan Deniz. Olga onu ziyaret etmek istiyor.",
           "en": "Deniz lives in Hamburg. Olga wants to visit."
         }
       },
@@ -659,7 +625,6 @@
         "correct": false,
         "evidence": "Ich kann im Hotel schlafen",
         "explanation": {
-          "tr": "Daire küçük olduğu için otelde kalabilir.",
           "en": "The flat is small, so she can stay at a hotel."
         }
       }
@@ -678,7 +643,6 @@
         "correct": false,
         "evidence": "Die Kinder haben schon gegessen",
         "explanation": {
-          "tr": "Çocuklar yemeklerini yemiş (schon gegessen).",
           "en": "The children have already eaten (schon gegessen)."
         }
       },
@@ -687,7 +651,6 @@
         "correct": true,
         "evidence": "Jonas darf bis 20 Uhr spielen",
         "explanation": {
-          "tr": "Mia 19.30'da, Jonas 20.00'de yatıyor.",
           "en": "Mia goes to bed at 7.30, Jonas at 8."
         }
       },
@@ -696,7 +659,6 @@
         "correct": true,
         "evidence": "Bitte kein Fernsehen heute",
         "explanation": {
-          "tr": "\"kein Fernsehen\": televizyon yok.",
           "en": "\"kein Fernsehen\": no television."
         }
       }
@@ -715,7 +677,6 @@
         "correct": true,
         "evidence": "unser neuer Kollege heißt Stefan Roth",
         "explanation": {
-          "tr": "\"neuer Kollege\" yeni iş arkadaşı demek.",
           "en": "\"neuer Kollege\" means new colleague."
         }
       },
@@ -724,7 +685,6 @@
         "correct": false,
         "evidence": "Ich bringe Kuchen mit",
         "explanation": {
-          "tr": "\"Ich\" burada Maria Lind: e-postayı o yazıyor.",
           "en": "\"Ich\" is Maria Lind: she wrote the email."
         }
       }
@@ -743,7 +703,6 @@
         "correct": false,
         "evidence": "in unserer Bank in der Schulstraße abholen",
         "explanation": {
-          "tr": "Kart eve gelmiyor, bankadan alınacak (abholen).",
           "en": "The card is not sent. He has to pick it up (abholen) at the bank."
         }
       },
@@ -752,7 +711,6 @@
         "correct": true,
         "evidence": "Bitte bringen Sie Ihren Ausweis mit",
         "explanation": {
-          "tr": "\"mitbringen\" yanında getirmek demek.",
           "en": "\"mitbringen\" means bring along."
         }
       },
@@ -761,7 +719,6 @@
         "correct": false,
         "evidence": "Ihre alte Karte funktioniert noch",
         "explanation": {
-          "tr": "\"funktioniert noch\": hâlâ çalışıyor.",
           "en": "\"funktioniert noch\": it still works."
         }
       }
@@ -780,7 +737,6 @@
         "correct": false,
         "evidence": "Wir feiern nicht bei mir zu Hause",
         "explanation": {
-          "tr": "Daire küçük, parti parkta.",
           "en": "The flat is too small. The party is in the park."
         }
       },
@@ -789,7 +745,6 @@
         "correct": true,
         "evidence": "Bei Regen gehen wir ins Café Krone",
         "explanation": {
-          "tr": "Yağmurda (bei Regen) kafeye gidiyorlar.",
           "en": "If it rains (bei Regen), they go to the café."
         }
       },
@@ -798,7 +753,6 @@
         "correct": true,
         "evidence": "gern etwas zu essen",
         "explanation": {
-          "tr": "Hediye istemiyor ama yiyecek olur.",
           "en": "No presents, but food is welcome."
         }
       }
@@ -830,7 +784,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "\"mieten\" kiralamak, \"kaufen\" satın almak. B kiralıyor.",
       "en": "\"mieten\" means rent, \"kaufen\" means buy. B rents cars out."
     }
   },
@@ -860,7 +813,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "B'deki ürünler 6 yaştan itibaren (ab 6 Jahren). Bebek için A uygun.",
       "en": "The things at B are for children from 6 (ab 6 Jahren). A is right for a baby."
     }
   },
@@ -890,7 +842,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Hava durumunu (Wetter) B gösteriyor. A otel sayfası.",
       "en": "B shows the weather (Wetter). A is about hotels."
     }
   },
@@ -920,7 +871,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Öğrenmek (lernen) için kurs gerekli: A. B yalnızca havuz.",
       "en": "To learn (lernen) she needs a course: A. B is only a pool."
     }
   },
@@ -950,7 +900,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "A her gün 8'den itibaren açık. B ancak 16.00'da açılıyor.",
       "en": "A is open every day from 8. B only opens at 4 pm."
     }
   },
@@ -980,7 +929,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Tek kişi, küçük ve ucuz: 1 odalı daire (B).",
       "en": "One person, small and cheap: the one-room flat (B)."
     }
   },
@@ -1010,7 +958,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Brille = gözlük. B kitap satıyor.",
       "en": "Brille = glasses. B sells books."
     }
   },
@@ -1040,7 +987,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Yeni almak istemiyorsun: tamir (reparieren) gerekli, yani B.",
       "en": "You do not want a new one, so you need a repair (reparieren): B."
     }
   },
@@ -1070,7 +1016,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Bilet (Fahrkarte) A'da. B Prag hakkında bir kitap.",
       "en": "A sells tickets (Fahrkarten). B is a book about Prague."
     }
   },
@@ -1100,7 +1045,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Oynamak (spielen) istiyorsun, izlemek (sehen) değil: spor kulübü B.",
       "en": "You want to play (spielen), not watch (sehen): the sports club, B."
     }
   },
@@ -1130,7 +1074,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "A'da ikinci el (gebraucht) masalar 10 avrodan başlıyor. B çok pahalı.",
       "en": "A has used (gebraucht) tables from 10 euros. B is very expensive."
     }
   },
@@ -1160,7 +1103,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "\"bestellen\" sipariş etmek: B. A'da pasta yapmayı öğreniyorsun.",
       "en": "\"bestellen\" means order: B. At A you learn to bake."
     }
   },
@@ -1190,7 +1132,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "İki yerde de İngilizce konuşuluyor ama B veteriner (Tierarzt).",
       "en": "Both speak English, but B is a vet (Tierarzt)."
     }
   },
@@ -1220,7 +1161,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Postane 18.00'de kapanıyor. B gece gündüz açık (Tag und Nacht offen).",
       "en": "The post office closes at 6 pm. B is open day and night."
     }
   },
@@ -1250,7 +1190,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Öğrenmek istiyor: 60 yaş üstü için kurs (B). A yalnızca bilgisayar satıyor.",
       "en": "She wants to learn: the course for people over 60 (B). A only sells computers."
     }
   },
@@ -1268,7 +1207,6 @@
     "statement": "Am Samstag können Sie um 15 Uhr Tabletten kaufen.",
     "correct": false,
     "explanation": {
-      "tr": "Cumartesi (Sa) saat 13.00'e kadar açık.",
       "en": "On Saturday (Sa) it is open until 1 pm."
     }
   },
@@ -1285,7 +1223,6 @@
     "statement": "Die Post ist jetzt in der Bergstraße.",
     "correct": true,
     "explanation": {
-      "tr": "\"umgezogen\" taşındık demek. Yeni adres Bergstraße 12.",
       "en": "\"umgezogen\" means they have moved. The new address is Bergstraße 12."
     }
   },
@@ -1303,7 +1240,6 @@
     "statement": "Am Sonntag können Sie mit der U-Bahn fahren.",
     "correct": true,
     "explanation": {
-      "tr": "Pazar günü otobüs yok (kein), metro var.",
       "en": "There is no bus (kein) on Sunday, but there is the underground."
     }
   },
@@ -1320,7 +1256,6 @@
     "statement": "An Kasse 3 können Sie mit Bargeld bezahlen.",
     "correct": false,
     "explanation": {
-      "tr": "\"nur mit Karte\": yalnızca kartla. Nakit (Bargeld) geçmiyor.",
       "en": "\"nur mit Karte\" means card only. No cash (Bargeld)."
     }
   },
@@ -1337,7 +1272,6 @@
     "statement": "Ihr Hund darf auf die Wiese am See.",
     "correct": true,
     "explanation": {
-      "tr": "Oyun alanına giremez ama göl kenarındaki çayıra (Wiese) girebilir.",
       "en": "Dogs are not allowed on the playground, but the meadow (Wiese) is fine."
     }
   },
@@ -1355,7 +1289,6 @@
     "statement": "Der Deutschkurs ist heute in Raum 12.",
     "correct": false,
     "explanation": {
-      "tr": "\"nicht in Raum 12\": bugün 21 numaralı odada.",
       "en": "\"nicht in Raum 12\": today it is in room 21."
     }
   },
@@ -1372,7 +1305,6 @@
     "statement": "Um 23 Uhr dürfen Sie hier waschen.",
     "correct": false,
     "explanation": {
-      "tr": "22.00'den sonra (nach) çamaşır yıkanmaz.",
       "en": "No washing after (nach) 10 pm."
     }
   },
@@ -1389,7 +1321,6 @@
     "statement": "Heute bezahlen Sie für jeden Film 6 Euro.",
     "correct": true,
     "explanation": {
-      "tr": "Bugün bütün (alle) filmler 6 avro.",
       "en": "Today all (alle) films cost 6 euros."
     }
   },
@@ -1406,7 +1337,6 @@
     "statement": "Herr Brandt ist im Urlaub.",
     "correct": false,
     "explanation": {
-      "tr": "Tatilde olan Seidel Hanım. Brandt Bey 8 numaralı odada.",
       "en": "Ms Seidel is on holiday. Mr Brandt is in room 8."
     }
   },
@@ -1423,7 +1353,6 @@
     "statement": "Kunden dürfen hier drei Stunden parken.",
     "correct": false,
     "explanation": {
-      "tr": "\"maximal 2 Stunden\": en fazla iki saat.",
       "en": "\"maximal 2 Stunden\": two hours at most."
     }
   },
@@ -1441,7 +1370,6 @@
     "statement": "Am Sonntag können Sie um 10.30 Uhr frühstücken.",
     "correct": true,
     "explanation": {
-      "tr": "Hafta sonu (Sa und So) kahvaltı 11.00'e kadar.",
       "en": "At the weekend (Sa und So) breakfast is until 11."
     }
   },
@@ -1459,7 +1387,6 @@
     "statement": "Drei Kilo Tomaten kosten sechs Euro.",
     "correct": false,
     "explanation": {
-      "tr": "Üç kilo yalnızca (nur) 5 avro.",
       "en": "Three kilos cost only (nur) 5 euros."
     }
   },
@@ -1476,7 +1403,6 @@
     "statement": "Sie sollen hier nicht telefonieren.",
     "correct": true,
     "explanation": {
-      "tr": "Sessiz bölüm: telefonla konuşulmaz.",
       "en": "This is the quiet area: no phone calls."
     }
   },
@@ -1493,7 +1419,6 @@
     "statement": "Von 8 bis 9 Uhr brauchen Sie keinen Termin.",
     "correct": true,
     "explanation": {
-      "tr": "\"ohne Termin\": randevusuz. 8 ile 9 arası gelinebilir.",
       "en": "\"ohne Termin\" means without an appointment. You can come between 8 and 9."
     }
   },
@@ -1510,7 +1435,6 @@
     "statement": "Ein Kind mit sechs Jahren darf allein schwimmen gehen.",
     "correct": false,
     "explanation": {
-      "tr": "8 yaşından küçükler (unter 8) yalnız giremez.",
       "en": "Children under (unter) 8 need an adult."
     }
   }

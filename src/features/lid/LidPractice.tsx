@@ -1,21 +1,20 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, Navigate } from 'react-router';
-import { civicsById, civicsQuestions } from '@/content/civics';
+import { Navigate } from 'react-router';
+import { civicsById } from '@/content/civics';
 import type { CivicsQuestion } from '@/content/schema';
-import { pickQuestions } from '@/core/civics';
-import { newId } from '@/db/id';
 import { recordCivics, useCivicsAttempts } from '@/db/progress';
 import { SessionFrame } from '@/features/session/SessionFrame';
 import { Explanation, Frame } from '@/features/trainers/Frame';
 import { useLanguage } from '@/i18n';
-import { Button, buttonClass } from '@/ui/Button';
+import { Button } from '@/ui/Button';
 import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
+import { BackLink, RoundEnd } from '@/ui/RoundEnd';
 import { useKeys } from '@/ui/useKeys';
 import { Mistakes } from './Mistakes';
 import { Question, TranslationToggle } from './Question';
-import { practiceStore, ROUND, translationStore, useStartCivics, type PracticeRound } from './store';
+import { civicsKey, practiceStore, translationStore, useStartCivics, type PracticeRound } from './store';
 
 function Step({ question, round, last, onNext }: { question: CivicsQuestion; round: PracticeRound; last: boolean; onNext: () => void }) {
   const { t } = useTranslation();
@@ -39,7 +38,7 @@ function Step({ question, round, last, onNext }: { question: CivicsQuestion; rou
   const check = () => {
     if (value === undefined || checked) return;
     setChecked(true);
-    practiceStore.set({ id: round.id, items: round.items, answers: [...round.answers, value] });
+    practiceStore.set({ ...round, draft: undefined, answers: [...round.answers, value] });
     recordCivics([{ questionId: question.id, right, response: value, durationMs: Date.now() - startedAt.current }], 'practice').catch(() => setSaveFailed(true));
   };
   const act = checked ? onNext : check;
@@ -63,31 +62,29 @@ function Step({ question, round, last, onNext }: { question: CivicsQuestion; rou
 
 function Summary({ round }: { round: PracticeRound }) {
   const { t } = useTranslation();
-  const { practise } = useStartCivics();
   const attempts = useCivicsAttempts();
+  const { practise } = useStartCivics(attempts);
+  const key = civicsKey(round);
   const answered = round.items.flatMap((id, i) => {
     const question = civicsById(id);
     return question ? [{ question, answer: round.answers[i] }] : [];
   });
   const mistakes = answered.filter(({ question, answer }) => answer !== question.correct);
-  const more = () => {
-    const id = newId();
-    practise(pickQuestions(civicsQuestions, attempts ?? [], ROUND, id), id);
-  };
 
   return (
-    <main className="mx-auto max-w-[44rem] px-4 pt-10 pb-16 sm:px-8 sm:pt-16">
-      <h1>{t('summary.title')}</h1>
-      <p className="mt-2 text-xl tabular-nums">
-        {mistakes.length === 0 ? t('summary.allRight') : t('common.partly', { points: answered.length - mistakes.length, max: answered.length })}
-      </p>
-      <div className="mt-8 flex flex-wrap items-center gap-3">
-        {mistakes.length > 0 && <Button look="primary" onClick={() => practise(mistakes.map(({ question }) => question.id))}>{t('summary.retry')}</Button>}
-        <Button look={mistakes.length > 0 ? 'secondary' : 'primary'} onClick={more}>{t('lid.more')}</Button>
-        <Link to="/lid" className={buttonClass('quiet')}>{t('lid.backToPage')}</Link>
+    <RoundEnd
+      page={t('summary.title')}
+      title={t('summary.title')}
+      result={mistakes.length === 0 ? t('summary.allRight') : t('common.partly', { points: answered.length - mistakes.length, max: answered.length })}
+      hue="civics"
+    >
+      <div className="flex flex-wrap items-center gap-3">
+        {mistakes.length > 0 && <Button look="primary" onClick={() => practise(key, { items: mistakes.map(({ question }) => question.id) })}>{t('summary.retry')}</Button>}
+        <Button look={mistakes.length > 0 ? 'secondary' : 'primary'} onClick={() => practise(key === 'mistakes' ? 'all' : key)}>{t('summary.again')}</Button>
+        <BackLink to="/lid">{t('lid.backToPage')}</BackLink>
       </div>
       <Mistakes items={mistakes} />
-    </main>
+    </RoundEnd>
   );
 }
 
@@ -96,13 +93,13 @@ function Round({ round }: { round: PracticeRound }) {
   const [index, setIndex] = useState(round.answers.length);
   const total = round.items.length;
   const question = civicsById(round.items[index] ?? '');
-  usePageTitle(index >= total ? t('summary.title') : t('lid.title'));
+  usePageTitle(t('lid.title'));
 
   if (index >= total) return <Summary round={round} />;
   // The questions changed since this round was started.
   if (!question) return <Navigate to="/lid" replace />;
   return (
-    <SessionFrame title={t('lid.title')} closeTo="/lid" index={index} total={total} longTitle>
+    <SessionFrame title={t('lid.title')} hue="civics" closeTo="/lid" index={index} total={total} longTitle>
       <Step key={index} question={question} round={round} last={index + 1 === total} onNext={() => setIndex(index + 1)} />
     </SessionFrame>
   );

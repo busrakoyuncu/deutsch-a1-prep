@@ -1,6 +1,6 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { prepare, returning } from './helpers';
+import { prepare, withRound } from './helpers';
 
 const play = (page: Page) => page.getByRole('button', { name: 'Play', exact: true });
 /** Gives the test access to the audio element, which is not part of the page. */
@@ -20,7 +20,7 @@ const onAudio = (page: Page, act: 'pause' | 'skip') =>
 const draft = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('a1.session')!) as { draft: { plays: number } | null }).draft);
 
 test('an announcement is heard once, even after a reload', async ({ page }) => {
-  await returning(page, 'en', ['h2-flughafen']);
+  await withRound(page, ['h2-flughafen']);
   await page.goto('/session');
   await expect(page.getByText('You hear it once, as in the exam.')).toBeVisible();
   await page.getByText('falsch').click();
@@ -43,7 +43,7 @@ test('an announcement is heard once, even after a reload', async ({ page }) => {
 });
 
 test('a conversation is heard twice and answered with the keyboard', async ({ page }) => {
-  await returning(page, 'en', ['h1-zum-bahnhof']);
+  await withRound(page, ['h1-zum-bahnhof']);
   await watchAudio(page);
   await page.goto('/session');
   await expect(page.getByText('You hear it up to 2 times, as in the exam.')).toBeVisible();
@@ -67,7 +67,7 @@ test('a conversation is heard twice and answered with the keyboard', async ({ pa
 });
 
 test('an interruption can be continued and is not a second play', async ({ page }) => {
-  await returning(page, 'en', ['h2-flughafen']);
+  await withRound(page, ['h2-flughafen']);
   await watchAudio(page);
   await page.goto('/session');
   await play(page).click();
@@ -81,7 +81,7 @@ test('an interruption can be continued and is not a second play', async ({ page 
 });
 
 test('pressing play right after the end counts as the second play', async ({ page }) => {
-  await returning(page, 'en', ['h1-zum-bahnhof']);
+  await withRound(page, ['h1-zum-bahnhof']);
   await watchAudio(page);
   await page.goto('/session');
   await play(page).click();
@@ -102,7 +102,7 @@ test('pressing play right after the end counts as the second play', async ({ pag
 
 test('a recording that cannot be loaded does not count and blocks nobody', async ({ page }) => {
   await page.route(/\.mp3/, (route) => route.abort());
-  await returning(page, 'en', ['h3-praxis']);
+  await withRound(page, ['h3-praxis']);
   await page.goto('/session');
   await play(page).click();
   await expect(page.getByText('The recording could not be played.')).toBeVisible();
@@ -113,12 +113,9 @@ test('a recording that cannot be loaded does not count and blocks nobody', async
 });
 
 test('the level check leads to a first estimate', async ({ page }) => {
-  await returning(page);
   // Six reading answers are enough for an estimate of this module.
   await prepare(page, { 'a1.session': { id: 'check', mode: 'check', items: ['l3-baeckerei', 'l3-praxis', 'l3-bahnhof', 'l2-fahrrad', 'l2-kochen', 'l2-job'], results: [], draft: null } });
-  await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Level check');
-  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.goto('/session');
   for (let i = 1; i <= 6; i++) {
     await expect(page.getByText(`Exercise ${i} of 6`)).toBeAttached();
     await page.getByRole('radio').first().check({ force: true });
@@ -128,15 +125,13 @@ test('the level check leads to a first estimate', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Level check finished');
   await expect(page.getByText(/\d of 3 right/)).toHaveCount(2);
   await page.getByRole('link', { name: 'See my estimate' }).click();
-  await expect(page.getByText(/of 10 points in the parts you have practised/)).toBeVisible();
+  await expect(page.getByText(/^Right now you would probably get .* of the 10 points you have practised\.$/)).toBeVisible();
   await expect(page.getByText('36 to pass')).toBeVisible();
-  await page.getByRole('link', { name: /Phone messages/ }).click();
-  await expect(page).toHaveURL(/practice\/H3/);
+  await expect(page.getByRole('button', { name: /^Read signs/ })).toContainText('probably');
 });
 
-test('the level check starts from the empty progress page and covers almost every part', async ({ page }) => {
-  await returning(page);
-  await page.goto('/progress');
+test('the level check starts from the map and covers almost every part', async ({ page }) => {
+  await page.goto('/');
   await page.getByRole('button', { name: 'Start the level check' }).click();
   await expect(page.getByText('Exercise 1 of 16')).toBeAttached();
   const session = await page.evaluate(() => JSON.parse(localStorage.getItem('a1.session')!) as { mode: string; items: string[] });

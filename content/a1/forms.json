@@ -14,7 +14,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -24,7 +23,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -34,7 +32,6 @@
         "id": "geburt",
         "label": "Geburtsdatum",
         "meaning": {
-          "tr": "Doğum tarihi",
           "en": "Date of birth"
         },
         "kind": "date",
@@ -47,7 +44,6 @@
         "id": "strasse",
         "label": "Straße, Hausnummer",
         "meaning": {
-          "tr": "Sokak ve kapı numarası",
           "en": "Street and house number"
         },
         "kind": "text",
@@ -61,7 +57,6 @@
         "id": "plz",
         "label": "Postleitzahl",
         "meaning": {
-          "tr": "Posta kodu",
           "en": "Postcode"
         },
         "kind": "number",
@@ -74,7 +69,6 @@
         "id": "zeit",
         "label": "Trainingszeit",
         "meaning": {
-          "tr": "Antrenman zamanı",
           "en": "Training time"
         },
         "kind": "choice",
@@ -92,7 +86,6 @@
         "id": "beginn",
         "label": "Beginn",
         "meaning": {
-          "tr": "Başlangıç tarihi",
           "en": "Start date"
         },
         "kind": "date",
@@ -103,7 +96,6 @@
       }
     ],
     "explanation": {
-      "tr": "Metinde iki tarih var: doğum tarihi ve başlangıç tarihi. Önce alanın adını oku, sonra tarihi yaz.",
       "en": "There are two dates in the text: date of birth and start date. Read the field name first, then write the date."
     }
   },
@@ -122,7 +114,6 @@
         "id": "nachname",
         "label": "Nachname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -135,7 +126,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -145,7 +135,6 @@
         "id": "strasse",
         "label": "Straße, Hausnummer",
         "meaning": {
-          "tr": "Sokak ve kapı numarası",
           "en": "Street and house number"
         },
         "kind": "text",
@@ -155,7 +144,6 @@
         "id": "plz",
         "label": "Postleitzahl",
         "meaning": {
-          "tr": "Posta kodu",
           "en": "Postcode"
         },
         "kind": "number",
@@ -168,7 +156,6 @@
         "id": "ort",
         "label": "Wohnort",
         "meaning": {
-          "tr": "Yaşadığı şehir",
           "en": "City where the person lives"
         },
         "kind": "text",
@@ -181,7 +168,6 @@
         "id": "beruf",
         "label": "Beruf",
         "meaning": {
-          "tr": "Mesleği",
           "en": "Job"
         },
         "kind": "text",
@@ -194,7 +180,6 @@
         "id": "telefon",
         "label": "Telefon",
         "meaning": {
-          "tr": "Telefon numarası",
           "en": "Phone number"
         },
         "kind": "number",
@@ -205,7 +190,6 @@
       }
     ],
     "explanation": {
-      "tr": "Wohnort, şu anda yaşanan şehirdir. Geldiği şehir (Bursa) buraya yazılmaz.",
       "en": "Wohnort is the city where someone lives now. The city he comes from (Bursa) does not belong here."
     }
   },
@@ -224,7 +208,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -237,7 +220,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -247,7 +229,6 @@
         "id": "land",
         "label": "Staatsangehörigkeit",
         "meaning": {
-          "tr": "Vatandaşlık",
           "en": "Nationality"
         },
         "kind": "text",
@@ -257,7 +238,6 @@
         "id": "personen",
         "label": "Personen",
         "meaning": {
-          "tr": "Kişi sayısı",
           "en": "Number of people"
         },
         "kind": "number",
@@ -271,7 +251,6 @@
         "id": "an",
         "label": "Anreise",
         "meaning": {
-          "tr": "Geliş tarihi",
           "en": "Arrival date"
         },
         "kind": "date",
@@ -284,7 +263,6 @@
         "id": "ab",
         "label": "Abreise",
         "meaning": {
-          "tr": "Gidiş tarihi",
           "en": "Departure date"
         },
         "kind": "date",
@@ -297,7 +275,6 @@
         "id": "zahlung",
         "label": "Bezahlung",
         "meaning": {
-          "tr": "Ödeme şekli",
           "en": "Payment"
         },
         "kind": "choice",
@@ -313,7 +290,6 @@
       }
     ],
     "explanation": {
-      "tr": "Kişi sayısını hesaplamalısın: Frau Petrowa + eşi + iki çocuk = 4. Anreise geliş, Abreise gidiş demek.",
       "en": "You have to work out the number of people: Frau Petrowa + husband + two children = 4. Anreise is arrival, Abreise is departure."
     }
   },
@@ -332,7 +308,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -342,7 +317,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -355,7 +329,6 @@
         "id": "ort",
         "label": "Geburtsort",
         "meaning": {
-          "tr": "Doğum yeri (şehir)",
           "en": "Place of birth (city)"
         },
         "kind": "text",
@@ -368,7 +341,6 @@
         "id": "wohnort",
         "label": "Wohnort",
         "meaning": {
-          "tr": "Yaşadığı şehir",
           "en": "City where the person lives"
         },
         "kind": "text",
@@ -378,7 +350,6 @@
         "id": "sprache",
         "label": "Muttersprache",
         "meaning": {
-          "tr": "Ana dili",
           "en": "Native language"
         },
         "kind": "text",
@@ -391,7 +362,6 @@
         "id": "andere",
         "label": "Andere Sprachen",
         "meaning": {
-          "tr": "Diğer diller",
           "en": "Other languages"
         },
         "kind": "text",
@@ -404,7 +374,6 @@
         "id": "zeit",
         "label": "Kurszeit",
         "meaning": {
-          "tr": "Kurs saati",
           "en": "Course time"
         },
         "kind": "choice",
@@ -420,7 +389,6 @@
       }
     ],
     "explanation": {
-      "tr": "Familienname ile Vorname farkına dikkat et. Muttersprache, evde konuşulan ilk dildir.",
       "en": "Watch the difference between Familienname and Vorname. Muttersprache is the first language, spoken at home."
     }
   },
@@ -439,7 +407,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -449,7 +416,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -459,7 +425,6 @@
         "id": "geburt",
         "label": "Geburtsdatum",
         "meaning": {
-          "tr": "Doğum tarihi",
           "en": "Date of birth"
         },
         "kind": "date",
@@ -472,7 +437,6 @@
         "id": "stand",
         "label": "Familienstand",
         "meaning": {
-          "tr": "Medeni hâli",
           "en": "Marital status"
         },
         "kind": "text",
@@ -485,7 +449,6 @@
         "id": "beruf",
         "label": "Beruf",
         "meaning": {
-          "tr": "Mesleği",
           "en": "Job"
         },
         "kind": "text",
@@ -498,7 +461,6 @@
         "id": "kasse",
         "label": "Krankenkasse",
         "meaning": {
-          "tr": "Sağlık sigortası",
           "en": "Health insurance"
         },
         "kind": "text",
@@ -511,7 +473,6 @@
         "id": "grund",
         "label": "Warum kommen Sie?",
         "meaning": {
-          "tr": "Neden geliyorsunuz?",
           "en": "Why are you here?"
         },
         "kind": "text",
@@ -525,7 +486,6 @@
       }
     ],
     "explanation": {
-      "tr": "Familienstand: ledig (bekâr), verheiratet (evli), geschieden (boşanmış). Çocuk sayısı buraya yazılmaz.",
       "en": "Familienstand: ledig (single), verheiratet (married), geschieden (divorced). Children do not belong here."
     }
   },
@@ -546,7 +506,6 @@
         "id": "kind",
         "label": "Name des Kindes",
         "meaning": {
-          "tr": "Çocuğun adı",
           "en": "Child's name"
         },
         "kind": "text",
@@ -560,7 +519,6 @@
         "id": "geburt",
         "label": "Geburtsdatum des Kindes",
         "meaning": {
-          "tr": "Çocuğun doğum tarihi",
           "en": "Child's date of birth"
         },
         "kind": "date",
@@ -573,7 +531,6 @@
         "id": "geburtsort",
         "label": "Geburtsort des Kindes",
         "meaning": {
-          "tr": "Çocuğun doğum yeri",
           "en": "Child's place of birth"
         },
         "kind": "text",
@@ -583,7 +540,6 @@
         "id": "vater",
         "label": "Name der Mutter / des Vaters",
         "meaning": {
-          "tr": "Annenin / babanın adı",
           "en": "Mother's or father's name"
         },
         "kind": "text",
@@ -597,7 +553,6 @@
         "id": "sprache",
         "label": "Sprache zu Hause",
         "meaning": {
-          "tr": "Evde konuşulan dil",
           "en": "Language at home"
         },
         "kind": "text",
@@ -610,7 +565,6 @@
         "id": "telefon",
         "label": "Telefon",
         "meaning": {
-          "tr": "Telefon numarası",
           "en": "Phone number"
         },
         "kind": "number",
@@ -623,7 +577,6 @@
         "id": "essen",
         "label": "Essen",
         "meaning": {
-          "tr": "Yemek",
           "en": "Food"
         },
         "kind": "text",
@@ -631,7 +584,6 @@
       }
     ],
     "explanation": {
-      "tr": "Bu formda iki kişi var: çocuk ve baba. Her alanda kimin sorulduğunu oku.",
       "en": "There are two people in this form: the child and the father. Check who each field asks about."
     }
   },
@@ -650,7 +602,6 @@
         "id": "name",
         "label": "Name",
         "meaning": {
-          "tr": "Ad soyad",
           "en": "Name"
         },
         "kind": "text",
@@ -660,7 +611,6 @@
         "id": "strasse",
         "label": "Straße, Hausnummer",
         "meaning": {
-          "tr": "Sokak ve kapı numarası",
           "en": "Street and house number"
         },
         "kind": "text",
@@ -674,7 +624,6 @@
         "id": "ort",
         "label": "Postleitzahl, Ort",
         "meaning": {
-          "tr": "Posta kodu, şehir",
           "en": "Postcode, city"
         },
         "kind": "text",
@@ -684,7 +633,6 @@
         "id": "stock",
         "label": "Stock",
         "meaning": {
-          "tr": "Kat",
           "en": "Floor"
         },
         "kind": "number",
@@ -701,7 +649,6 @@
         "id": "stuehle",
         "label": "Wie viele Stühle?",
         "meaning": {
-          "tr": "Kaç sandalye?",
           "en": "How many chairs?"
         },
         "kind": "number",
@@ -715,7 +662,6 @@
         "id": "tag",
         "label": "Liefertag",
         "meaning": {
-          "tr": "Teslimat günü",
           "en": "Delivery day"
         },
         "kind": "text",
@@ -729,7 +675,6 @@
         "id": "zahlung",
         "label": "Bezahlung",
         "meaning": {
-          "tr": "Ödeme şekli",
           "en": "Payment"
         },
         "kind": "choice",
@@ -745,7 +690,6 @@
       }
     ],
     "explanation": {
-      "tr": "Montag bis Freitag çalıştığı günler. Sorulan, mobilyaların geleceği gün: Liefertag.",
       "en": "Monday to Friday are his working days. The form asks for the day the furniture arrives: Liefertag."
     }
   },
@@ -764,7 +708,6 @@
         "id": "kind",
         "label": "Vorname des Kindes",
         "meaning": {
-          "tr": "Çocuğun adı",
           "en": "Child's first name"
         },
         "kind": "text",
@@ -777,7 +720,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -787,7 +729,6 @@
         "id": "alter",
         "label": "Alter",
         "meaning": {
-          "tr": "Yaş",
           "en": "Age"
         },
         "kind": "number",
@@ -802,7 +743,6 @@
         "id": "sport",
         "label": "Sportart",
         "meaning": {
-          "tr": "Spor dalı",
           "en": "Sport"
         },
         "kind": "text",
@@ -815,7 +755,6 @@
         "id": "tag",
         "label": "Trainingstag",
         "meaning": {
-          "tr": "Antrenman günü",
           "en": "Training day"
         },
         "kind": "text",
@@ -829,7 +768,6 @@
         "id": "uhr",
         "label": "Uhrzeit",
         "meaning": {
-          "tr": "Saat",
           "en": "Time"
         },
         "kind": "number",
@@ -844,7 +782,6 @@
         "id": "mail",
         "label": "E-Mail",
         "meaning": {
-          "tr": "E-posta adresi",
           "en": "Email address"
         },
         "kind": "text",
@@ -852,7 +789,6 @@
       }
     ],
     "explanation": {
-      "tr": "Sayılar karışabilir: zehn yaşını, vierte Klasse sınıfını gösterir. Alter sadece yaşı sorar.",
       "en": "Numbers can get mixed up: zehn is the age, vierte Klasse is the school year. Alter asks only for the age."
     }
   },
@@ -871,7 +807,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -884,7 +819,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -894,7 +828,6 @@
         "id": "strasse",
         "label": "Straße, Hausnummer",
         "meaning": {
-          "tr": "Sokak ve kapı numarası",
           "en": "Street and house number"
         },
         "kind": "text",
@@ -908,7 +841,6 @@
         "id": "ort",
         "label": "Postleitzahl, Ort",
         "meaning": {
-          "tr": "Posta kodu, şehir",
           "en": "Postcode, city"
         },
         "kind": "text",
@@ -918,7 +850,6 @@
         "id": "von",
         "label": "Mietbeginn",
         "meaning": {
-          "tr": "Kiralama başlangıcı",
           "en": "Rental start"
         },
         "kind": "date",
@@ -931,7 +862,6 @@
         "id": "bis",
         "label": "Mietende",
         "meaning": {
-          "tr": "Kiralama bitişi",
           "en": "Rental end"
         },
         "kind": "date",
@@ -944,7 +874,6 @@
         "id": "seit",
         "label": "Führerschein seit",
         "meaning": {
-          "tr": "Ehliyet tarihi (yıl)",
           "en": "Driving licence since (year)"
         },
         "kind": "number",
@@ -955,7 +884,6 @@
       }
     ],
     "explanation": {
-      "tr": "-beginn başlangıç, -ende bitiş demek. Bu iki ek birçok formda tekrar eder.",
       "en": "-beginn means start, -ende means end. You will see both in many forms."
     }
   },
@@ -974,7 +902,6 @@
         "id": "nachname",
         "label": "Familienname",
         "meaning": {
-          "tr": "Soyadı",
           "en": "Last name"
         },
         "kind": "text",
@@ -984,7 +911,6 @@
         "id": "vorname",
         "label": "Vorname",
         "meaning": {
-          "tr": "Adı",
           "en": "First name"
         },
         "kind": "text",
@@ -997,7 +923,6 @@
         "id": "geburt",
         "label": "Geburtsdatum",
         "meaning": {
-          "tr": "Doğum tarihi",
           "en": "Date of birth"
         },
         "kind": "date",
@@ -1010,7 +935,6 @@
         "id": "ort",
         "label": "Wohnort",
         "meaning": {
-          "tr": "Yaşadığı şehir",
           "en": "City where the person lives"
         },
         "kind": "text",
@@ -1023,7 +947,6 @@
         "id": "stand",
         "label": "Familienstand",
         "meaning": {
-          "tr": "Medeni hâli",
           "en": "Marital status"
         },
         "kind": "choice",
@@ -1041,7 +964,6 @@
         "id": "beruf",
         "label": "Beruf",
         "meaning": {
-          "tr": "Mesleği",
           "en": "Job"
         },
         "kind": "text",
@@ -1051,7 +973,6 @@
         "id": "telefon",
         "label": "Telefon",
         "meaning": {
-          "tr": "Telefon numarası",
           "en": "Phone number"
         },
         "kind": "number",
@@ -1062,7 +983,6 @@
       }
     ],
     "explanation": {
-      "tr": "„Nicht verheiratet“ formda ledig olarak geçer.",
       "en": "\"Nicht verheiratet\" appears as ledig on forms."
     }
   },
@@ -1081,7 +1001,6 @@
         "id": "name",
         "label": "Name",
         "meaning": {
-          "tr": "Ad soyad",
           "en": "Name"
         },
         "kind": "text",
@@ -1091,7 +1010,6 @@
         "id": "nummer",
         "label": "Kursnummer",
         "meaning": {
-          "tr": "Kurs numarası",
           "en": "Course number"
         },
         "kind": "text",
@@ -1106,7 +1024,6 @@
         "id": "datum",
         "label": "Kursdatum",
         "meaning": {
-          "tr": "Kurs tarihi",
           "en": "Course date"
         },
         "kind": "date",
@@ -1119,7 +1036,6 @@
         "id": "personen",
         "label": "Wie viele Personen?",
         "meaning": {
-          "tr": "Kaç kişi?",
           "en": "How many people?"
         },
         "kind": "number",
@@ -1133,7 +1049,6 @@
         "id": "preis",
         "label": "Preis pro Person",
         "meaning": {
-          "tr": "Kişi başı fiyat",
           "en": "Price per person"
         },
         "kind": "number",
@@ -1148,7 +1063,6 @@
         "id": "essen",
         "label": "Das esse ich nicht",
         "meaning": {
-          "tr": "Yemediğim şeyler",
           "en": "Things I do not eat"
         },
         "kind": "text",
@@ -1162,7 +1076,6 @@
         "id": "kurs",
         "label": "Kurs",
         "meaning": {
-          "tr": "Kurs",
           "en": "Course"
         },
         "kind": "text",
@@ -1170,7 +1083,6 @@
       }
     ],
     "explanation": {
-      "tr": "Metinde çok sayı var: fiyat, kurs numarası, saat. Önce alanı oku, sonra doğru sayıyı ara.",
       "en": "There are many numbers in the text: price, course number, time. Read the field first, then look for the right number."
     }
   },
@@ -1191,7 +1103,6 @@
         "id": "name",
         "label": "Name",
         "meaning": {
-          "tr": "Ad soyad",
           "en": "Name"
         },
         "kind": "text",
@@ -1201,7 +1112,6 @@
         "id": "alt",
         "label": "Alte Adresse: Straße, Hausnummer",
         "meaning": {
-          "tr": "Eski adres: sokak, numara",
           "en": "Old address: street, number"
         },
         "kind": "text",
@@ -1215,7 +1125,6 @@
         "id": "altplz",
         "label": "Alte Adresse: Postleitzahl",
         "meaning": {
-          "tr": "Eski adres: posta kodu",
           "en": "Old address: postcode"
         },
         "kind": "text",
@@ -1225,7 +1134,6 @@
         "id": "neu",
         "label": "Neue Adresse: Straße, Hausnummer",
         "meaning": {
-          "tr": "Yeni adres: sokak, numara",
           "en": "New address: street, number"
         },
         "kind": "text",
@@ -1239,7 +1147,6 @@
         "id": "neuplz",
         "label": "Neue Adresse: Postleitzahl",
         "meaning": {
-          "tr": "Yeni adres: posta kodu",
           "en": "New address: postcode"
         },
         "kind": "number",
@@ -1252,7 +1159,6 @@
         "id": "ab",
         "label": "Neue Adresse ab",
         "meaning": {
-          "tr": "Yeni adresin başladığı tarih",
           "en": "New address from"
         },
         "kind": "date",
@@ -1265,7 +1171,6 @@
         "id": "personen",
         "label": "Wie viele Personen?",
         "meaning": {
-          "tr": "Kaç kişi?",
           "en": "How many people?"
         },
         "kind": "number",
@@ -1279,7 +1184,6 @@
       }
     ],
     "explanation": {
-      "tr": "Eski ve yeni adres aynı formda. alt = eski, neu = yeni, ab = …den itibaren.",
       "en": "Old and new address are on the same form. alt = old, neu = new, ab = starting from."
     }
   }

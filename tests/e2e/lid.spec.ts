@@ -1,7 +1,7 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { existsSync, readFileSync } from 'node:fs';
-import { prepare, returning } from './helpers';
+import { prepare } from './helpers';
 
 // The official questions are not in git, so these tests read them from the local file and only run where it exists.
 const file = 'content/lid/questions.json';
@@ -23,7 +23,6 @@ const testRun = (count: number, change = {}) => ({
 
 test('practising explains mistakes and remembers them', async ({ page }) => {
   const [emblem, threshold] = [official('lid-21'), official('lid-127')];
-  await returning(page);
   await prepare(page, { 'a1.lid-practice': { id: 'x', items: [emblem.id, threshold.id], answers: [] } });
   await page.goto('/lid/practice');
   // Picture questions keep their order, so the third key is "Bild 3".
@@ -45,29 +44,27 @@ test('practising explains mistakes and remembers them', async ({ page }) => {
 
   await page.getByRole('link', { name: 'Back to the overview' }).click();
   await expect(page.getByText('1 of 310 questions known')).toBeVisible();
-  await page.getByRole('button', { name: 'Only my mistakes (1)' }).click();
+  await page.getByRole('button', { name: 'My mistakes (1)' }).click();
   await expect(page.getByRole('heading', { name: emblem.question })).toBeVisible();
 
   // The civics test has nothing to do with the A1 points.
-  await page.goto('/progress');
-  await expect(page.getByText('Do a few exercises')).toBeVisible();
+  await page.goto('/');
+  await expect(page.getByText('Every block below is one part of the exam.')).toBeVisible();
 });
 
 test('leaving a round keeps the place and the choice', async ({ page }) => {
-  await returning(page);
   await page.goto('/lid');
-  await page.getByRole('button', { name: 'Practise 10 questions' }).click();
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
   await expect(page.getByRole('radio')).toHaveCount(4);
   await page.keyboard.press('2');
   const chosen = await page.locator('input:checked').inputValue();
   await page.getByRole('link', { name: 'Leave exercise' }).click();
   await page.reload();
-  await page.getByRole('link', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
   await expect(page.locator(`input[value="${chosen}"]`)).toBeChecked();
 });
 
 test('a test shows no answers before the end and keeps the timer optional', async ({ page }) => {
-  await returning(page);
   await page.goto('/lid');
   await page.getByRole('button', { name: 'Start a test' }).click();
   await expect(page.getByRole('radio')).toHaveCount(4);
@@ -94,7 +91,6 @@ for (const [count, verdict, short] of [
   [17, 'In the real test this is a pass, and it is enough for citizenship, too.', 'passed, enough for citizenship'],
 ] as const) {
   test(`${count} right answers: ${short}`, async ({ page }) => {
-    await returning(page);
     await prepare(page, { 'a1.lid-test': testRun(count) });
     await page.goto('/lid/test');
     await page.getByRole('button', { name: 'Show my result' }).click();
@@ -104,12 +100,11 @@ for (const [count, verdict, short] of [
     await page.getByRole('link', { name: 'Back to the overview' }).click();
     await expect(page.getByText(short, { exact: true })).toBeVisible();
     await expect(page.getByText(`${count} of 310 questions known`)).toBeVisible();
-    await expect(page.getByRole('button', { name: `Only my mistakes (${33 - count})` })).toBeVisible();
+    await expect(page.getByRole('button', { name: `My mistakes (${33 - count})` })).toBeVisible();
   });
 }
 
 test('when the hour is over, nothing is cut off', async ({ page }) => {
-  await returning(page);
   await prepare(page, { 'a1.lid-test': testRun(10, { position: 4, seconds: 3600 }), 'a1.lid-timer': true });
   await page.goto('/lid/test');
   await expect(page.getByText('You can finish calmly here.')).toBeVisible();
@@ -131,50 +126,47 @@ async function checkScreen(page: Page, name: string) {
   await page.setViewportSize(size);
 }
 
-for (const language of ['en', 'tr'] as const) {
-  for (const scheme of ['light', 'dark'] as const) {
-    test(`civics screens are accessible and fit a narrow phone (${language}, ${scheme})`, async ({ page }) => {
-      test.slow();
-      const errors: string[] = [];
-      page.on('pageerror', (error) => errors.push(error.message));
-      page.on('console', (message) => message.type() === 'error' && errors.push(message.text()));
-      await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
-      await returning(page, language);
-      // A picture with a credit, the longest options, and a long German word.
-      await prepare(page, {
-        'a1.lid-practice': { id: 'x', items: ['lid-70', 'lid-201', 'lid-262'], answers: [] },
-        'a1.lid-test': testRun(16, { position: 30 }), 'a1.lid-translation': true, 'a1.lid-timer': true,
-      });
-      await page.goto('/lid/practice');
-      for (let i = 0; i < 3; i += 1) {
-        await expect(page.getByRole('radio')).toHaveCount(4);
-        await page.keyboard.press('1');
-        await checkScreen(page, `question ${i}`);
-        await page.keyboard.press('Enter');
-        await expect(page.getByRole('radio').first()).toBeDisabled();
-        await checkScreen(page, `answer ${i}`);
-        await page.keyboard.press('Enter');
-      }
-      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-      await checkScreen(page, 'round summary');
-      await page.goto('/lid/test');
-      await page.locator('summary').click();
-      await checkScreen(page, 'test');
-      await page.locator('summary').click();
-      for (const position of [31, 32, 33]) {
-        await expect(page.locator('header')).toContainText(`${position} / 33`);
-        await page.keyboard.press('1');
-        await page.keyboard.press('Enter');
-      }
-      await expect(page.getByRole('radio')).toHaveCount(0);
-      await checkScreen(page, 'end of the test');
-      await page.getByRole('button').last().click();
-      await expect(page.getByRole('heading', { level: 3 })).toHaveCount(17);
-      await checkScreen(page, 'result');
-      await page.goto('/lid');
-      await expect(page.getByRole('heading', { level: 3 })).toBeVisible();
-      await checkScreen(page, 'overview');
-      expect(errors).toEqual([]);
+for (const scheme of ['light', 'dark'] as const) {
+  test(`civics screens are accessible and fit a narrow phone (${scheme})`, async ({ page }) => {
+    test.slow();
+    const errors: string[] = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on('console', (message) => message.type() === 'error' && errors.push(message.text()));
+    await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
+    // A picture with a credit, the longest options, and a long German word.
+    await prepare(page, {
+      'a1.lid-practice': { id: 'x', items: ['lid-70', 'lid-201', 'lid-262'], answers: [] },
+      'a1.lid-test': testRun(16, { position: 30 }), 'a1.lid-translation': true, 'a1.lid-timer': true,
     });
-  }
+    await page.goto('/lid/practice');
+    for (let i = 0; i < 3; i += 1) {
+      await expect(page.getByRole('radio')).toHaveCount(4);
+      await page.keyboard.press('1');
+      await checkScreen(page, `question ${i}`);
+      await page.keyboard.press('Enter');
+      await expect(page.getByRole('radio').first()).toBeDisabled();
+      await checkScreen(page, `answer ${i}`);
+      await page.keyboard.press('Enter');
+    }
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await checkScreen(page, 'round summary');
+    await page.goto('/lid/test');
+    await page.locator('summary').click();
+    await checkScreen(page, 'test');
+    await page.locator('summary').click();
+    for (const position of [31, 32, 33]) {
+      await expect(page.locator('header')).toContainText(`${position} / 33`);
+      await page.keyboard.press('1');
+      await page.keyboard.press('Enter');
+    }
+    await expect(page.getByRole('radio')).toHaveCount(0);
+    await checkScreen(page, 'end of the test');
+    await page.getByRole('button').last().click();
+    await expect(page.getByRole('heading', { level: 3 })).toHaveCount(17);
+    await checkScreen(page, 'result');
+    await page.goto('/lid');
+    await expect(page.getByRole('heading', { level: 3 })).toBeVisible();
+    await checkScreen(page, 'overview');
+    expect(errors).toEqual([]);
+  });
 }

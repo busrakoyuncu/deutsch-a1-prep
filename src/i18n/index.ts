@@ -2,37 +2,18 @@ import i18next from 'i18next';
 import { initReactI18next, useTranslation } from 'react-i18next';
 import type { Translated } from '@/content/schema';
 import en from './en.json';
-import tr from './tr.json';
 
+/**
+ * The app is in English. To add a language: put its file next to `en.json`, add it to `resources` below and to `translated`
+ * in the content schema, translate the content, and let people choose it in the settings.
+ */
 export type Language = keyof Translated;
 
-/** To add a language: add its file here, add it to `translated` in the content schema, and translate the content. */
-export const languages: { id: Language; name: string }[] = [
-  { id: 'tr', name: 'Türkçe' },
-  { id: 'en', name: 'English' },
-];
-
-const stored = localStorage.getItem('a1.language');
-const isLanguage = (value: string | null): value is Language => languages.some((language) => language.id === value);
-const initial: Language = isLanguage(stored) ? stored : navigator.language.startsWith('tr') ? 'tr' : 'en';
-
-const applyToDocument = (language: string) => {
-  document.documentElement.lang = language;
-  document.documentElement.dir = i18next.dir(language);
-};
-i18next.on('languageChanged', applyToDocument);
-
 void i18next.use(initReactI18next).init({
-  resources: { tr: { translation: tr }, en: { translation: en } },
-  lng: initial,
-  fallbackLng: 'en',
+  resources: { en: { translation: en } },
+  lng: 'en',
   interpolation: { escapeValue: false },
 });
-
-export function setLanguage(language: Language): void {
-  localStorage.setItem('a1.language', language);
-  void i18next.changeLanguage(language);
-}
 
 export function useLanguage() {
   const { i18n } = useTranslation();

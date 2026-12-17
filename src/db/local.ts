@@ -44,14 +44,13 @@ export function createStore<T>(key: string, initial: T): Store<T> {
 }
 
 export interface Settings {
-  welcomed: boolean;
   provider: 'telc' | 'goethe';
   introduction: IntroductionData;
 }
 
 export const emptyIntroduction: IntroductionData = { name: '', age: '', country: '', city: '', languages: '', job: '', hobby: '' };
 
-export const settingsStore = createStore<Settings>('a1.settings', { welcomed: false, provider: 'telc', introduction: emptyIntroduction });
+export const settingsStore = createStore<Settings>('a1.settings', { provider: 'telc', introduction: emptyIntroduction });
 export const updateSettings = (change: Partial<Settings>) => settingsStore.set({ ...settingsStore.get(), ...change });
 
 const deviceStore = createStore<string>('a1.device', '');

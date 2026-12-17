@@ -1,7 +1,7 @@
 import type { MessageExercise } from '@/content/schema';
 import type { Language } from '@/i18n';
 
-const answerIn: Record<Language, string> = { tr: 'Turkish', en: 'English' };
+const answerIn: Record<Language, string> = { en: 'English' };
 
 /** A ready-made request for any AI chat. It contains only the task and the text, no personal details from the app. */
 export const assistantPrompt = (exercise: MessageExercise, text: string, language: Language): string => `You are marking a short message from the German A1 exam (Start Deutsch 1, writing part 2).

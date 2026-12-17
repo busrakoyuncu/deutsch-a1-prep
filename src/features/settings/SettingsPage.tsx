@@ -1,18 +1,16 @@
 import { DownloadSimpleIcon, UploadSimpleIcon } from '@phosphor-icons/react';
 import { useRef, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router';
 import { createBackup, mergeBackup } from '@/db/backup';
 import { db } from '@/db/db';
 import { settingsStore, updateSettings, type Settings } from '@/db/local';
-import { Button, buttonClass } from '@/ui/Button';
+import { Button } from '@/ui/Button';
 import { Choices } from '@/ui/Choice';
 import { Note, type Tone } from '@/ui/Note';
 import { Page } from '@/ui/Page';
-import { LanguagePicker } from './LanguagePicker';
 
 const Section = ({ title, children }: { title: string; children: ReactNode }) => (
-  <section className="border-t border-line py-6">
+  <section className="border-t border-line py-6 first:border-0 first:pt-0">
     <h2 className="mb-3">{title}</h2>
     {children}
   </section>
@@ -41,7 +39,6 @@ export function SettingsPage() {
 
   return (
     <Page title={t('settings.title')}>
-      <Section title={t('settings.language')}><LanguagePicker /></Section>
       <Section title={t('settings.provider')}>
         <Choices
           name="provider"
@@ -52,9 +49,6 @@ export function SettingsPage() {
           onChange={(value) => updateSettings({ provider: value as Settings['provider'] })}
         />
         <p className="mt-3 text-muted">{t('settings.providerHelp')}</p>
-      </Section>
-      <Section title={t('settings.introduction')}>
-        <Link to="/practice/P1" className={buttonClass()}>{t('settings.introductionEdit')}</Link>
       </Section>
       <Section title={t('settings.move')}>
         <p className="max-w-[60ch]">{t('settings.moveText')}</p>

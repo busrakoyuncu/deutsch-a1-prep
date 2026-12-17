@@ -1,15 +1,15 @@
 import { useTranslation } from 'react-i18next';
-import { IntroductionForm } from './IntroductionForm';
-import { BackToPractice, PartHeader } from './PartPage';
+import { hueOf } from '@/ui/hue';
+import { Page } from '@/ui/Page';
+import { BackToStart } from './ChoosePage';
+import { IntroductionForm, IntroductionSentences } from './IntroductionForm';
 
 export function IntroductionPage() {
   const { t } = useTranslation();
   return (
-    <div className="mx-auto max-w-[56rem]">
-      <BackToPractice />
-      <PartHeader part="P1" />
-      <p className="mt-2 mb-10 max-w-[60ch]">{t('tips.P1')}</p>
+    <Page title={t('parts.P1.name')} lead={t('tips.P1')} hue={hueOf('P1')} aside={<IntroductionSentences />}>
       <IntroductionForm />
-    </div>
+      <p className="mt-8"><BackToStart /></p>
+    </Page>
   );
 }

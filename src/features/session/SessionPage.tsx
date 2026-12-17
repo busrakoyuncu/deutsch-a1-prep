@@ -2,14 +2,17 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Navigate } from 'react-router';
 import { exerciseById } from '@/content/loader';
+import { drillRules } from '@/content/schema';
 import type { VocabRating } from '@/core/types';
 import { recordResult, useProgress, type Progress, type Result } from '@/db/progress';
+import { Tip } from '@/features/trainers/Frame';
 import { Trainer } from '@/features/trainers/Trainer';
+import { hueOf } from '@/ui/hue';
 import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
 import type { Session } from './session';
 import { SessionFrame } from './SessionFrame';
-import { sessionStore } from './store';
+import { keyOf, sessionStore } from './store';
 import { Summary } from './Summary';
 
 function Runner({ session, progress }: { session: Session; progress: Progress }) {
@@ -43,19 +46,24 @@ function Runner({ session, progress }: { session: Session; progress: Progress })
     recordResult(exercise, result, Date.now() - startedAt.current, session.mode).catch(() => setSaveFailed(true));
   };
 
+  const rule = drillRules.find((id) => keyOf(session) === `grammar:${id}`);
+  const tip = index > 0 || session.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
+
   return (
-    <SessionFrame title={t(`parts.${exercise.examPart}.name`)} closeTo="/" index={index} total={total}>
+    <SessionFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/" index={index} total={total}>
       {saveFailed && <div className="mx-auto mt-4 max-w-[44rem] px-4"><Note tone="wrong" boxed>{t('common.saveFailed')}</Note></div>}
-      <Trainer
-        key={`${index}-${exercise.id}`}
-        exercise={exercise}
-        seed={`${session.id}${index}`}
-        draft={session.draft}
-        onDraft={(draft) => sessionStore.set({ ...session, draft })}
-        onResult={save}
-        next={{ label: t(index + 1 === total ? 'common.finish' : 'common.next'), go: () => setIndex(index + 1) }}
-        lastRating={ratings.get(exercise.id)}
-      />
+      <Tip value={tip}>
+        <Trainer
+          key={`${index}-${exercise.id}`}
+          exercise={exercise}
+          seed={`${session.id}${index}`}
+          draft={session.draft}
+          onDraft={(draft) => sessionStore.set({ ...session, draft })}
+          onResult={save}
+          next={{ label: t(index + 1 === total ? 'common.finish' : 'common.next'), go: () => setIndex(index + 1) }}
+          lastRating={ratings.get(exercise.id)}
+        />
+      </Tip>
     </SessionFrame>
   );
 }

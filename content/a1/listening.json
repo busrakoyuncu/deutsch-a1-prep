@@ -16,23 +16,23 @@
     "options": [
       {
         "text": "zu Fuß",
-        "meaning": { "tr": "yürüyerek", "en": "on foot" },
+        "meaning": { "en": "on foot" },
         "picture": { "kind": "icon", "name": "walk" }
       },
       {
         "text": "mit dem Bus",
-        "meaning": { "tr": "otobüsle", "en": "by bus" },
+        "meaning": { "en": "by bus" },
         "picture": { "kind": "icon", "name": "bus" }
       },
       {
         "text": "mit dem Taxi",
-        "meaning": { "tr": "taksiyle", "en": "by taxi" },
+        "meaning": { "en": "by taxi" },
         "picture": { "kind": "icon", "name": "taxi" }
       }
     ],
     "correct": 0,
     "evidence": "dann gehe ich zu Fuß",
-    "explanation": { "tr": "Otobüs geç geliyor. Sonunda \"dann gehe ich zu Fuß\" diyor: yürüyor.", "en": "The bus comes late. At the end he says \"dann gehe ich zu Fuß\": he walks." }
+    "explanation": { "en": "The bus comes late. At the end he says \"dann gehe ich zu Fuß\": he walks." }
   },
   {
     "id": "h1-pullover",
@@ -51,23 +51,23 @@
     "options": [
       {
         "text": "19 Euro",
-        "meaning": { "tr": "19 avro", "en": "19 euros" },
+        "meaning": { "en": "19 euros" },
         "picture": { "kind": "price", "amount": "19 €" }
       },
       {
         "text": "29 Euro",
-        "meaning": { "tr": "29 avro", "en": "29 euros" },
+        "meaning": { "en": "29 euros" },
         "picture": { "kind": "price", "amount": "29 €" }
       },
       {
         "text": "39 Euro",
-        "meaning": { "tr": "39 avro", "en": "39 euros" },
+        "meaning": { "en": "39 euros" },
         "picture": { "kind": "price", "amount": "39 €" }
       }
     ],
     "correct": 1,
     "evidence": "Der rote kostet heute nur 29 Euro",
-    "explanation": { "tr": "Mavi kazak 39, tişörtler 19 avro. Kırmızı kazak 29 avro.", "en": "The blue one costs 39 euros, the T-shirts 19. The red one costs 29." }
+    "explanation": { "en": "The blue one costs 39 euros, the T-shirts 19. The red one costs 29." }
   },
   {
     "id": "h1-zahnarzt",
@@ -87,23 +87,23 @@
     "options": [
       {
         "text": "am Montag",
-        "meaning": { "tr": "pazartesi", "en": "on Monday" },
+        "meaning": { "en": "on Monday" },
         "picture": { "kind": "date", "main": "Mo" }
       },
       {
         "text": "am Mittwoch",
-        "meaning": { "tr": "çarşamba", "en": "on Wednesday" },
+        "meaning": { "en": "on Wednesday" },
         "picture": { "kind": "date", "main": "Mi" }
       },
       {
         "text": "am Freitag",
-        "meaning": { "tr": "cuma", "en": "on Friday" },
+        "meaning": { "en": "on Friday" },
         "picture": { "kind": "date", "main": "Fr" }
       }
     ],
     "correct": 1,
     "evidence": "Mittwoch ist gut",
-    "explanation": { "tr": "Pazartesi adam çalışıyor, cuma muayenehane dolu. Çarşamba ikisine de uyuyor.", "en": "On Monday he works, on Friday the practice is full. Wednesday works for both." }
+    "explanation": { "en": "On Monday he works, on Friday the practice is full. Wednesday works for both." }
   },
   {
     "id": "h1-tee",
@@ -123,23 +123,23 @@
     "options": [
       {
         "text": "Kaffee",
-        "meaning": { "tr": "kahve", "en": "coffee" },
+        "meaning": { "en": "coffee" },
         "picture": { "kind": "icon", "name": "coffee" }
       },
       {
         "text": "Wasser",
-        "meaning": { "tr": "su", "en": "water" },
+        "meaning": { "en": "water" },
         "picture": { "kind": "icon", "name": "water" }
       },
       {
         "text": "Tee",
-        "meaning": { "tr": "çay", "en": "tea" },
+        "meaning": { "en": "tea" },
         "picture": { "kind": "icon", "name": "tea" }
       }
     ],
     "correct": 2,
     "evidence": "Ich trinke lieber einen Tee",
-    "explanation": { "tr": "\"lieber\" tercihini gösterir: kahve ya da su değil, çay istiyor.", "en": "\"lieber\" shows what she prefers: tea, not coffee or water." }
+    "explanation": { "en": "\"lieber\" shows what she prefers: tea, not coffee or water." }
   },
   {
     "id": "h1-sonntag",
@@ -158,23 +158,23 @@
     "options": [
       {
         "text": "schwimmen",
-        "meaning": { "tr": "yüzmek", "en": "swimming" },
+        "meaning": { "en": "swimming" },
         "picture": { "kind": "icon", "name": "swim" }
       },
       {
         "text": "ins Kino gehen",
-        "meaning": { "tr": "sinemaya gitmek", "en": "going to the cinema" },
+        "meaning": { "en": "going to the cinema" },
         "picture": { "kind": "icon", "name": "cinema" }
       },
       {
         "text": "ins Museum gehen",
-        "meaning": { "tr": "müzeye gitmek", "en": "going to the museum" },
+        "meaning": { "en": "going to the museum" },
         "picture": { "kind": "icon", "name": "museum" }
       }
     ],
     "correct": 1,
     "evidence": "Im Kino läuft ein neuer Film",
-    "explanation": { "tr": "Yüzmek için hava soğuk, müzeye gitmişler. Film önerisine \"das machen wir\" diyor.", "en": "It is too cold to swim and they have been to the museum. To the film she says \"das machen wir\"." }
+    "explanation": { "en": "It is too cold to swim and they have been to the museum. To the film she says \"das machen wir\"." }
   },
   {
     "id": "h1-raum",
@@ -193,23 +193,23 @@
     "options": [
       {
         "text": "Raum 3",
-        "meaning": { "tr": "3 numaralı oda", "en": "room 3" },
+        "meaning": { "en": "room 3" },
         "picture": { "kind": "sign", "text": "Raum 3" }
       },
       {
         "text": "Raum 13",
-        "meaning": { "tr": "13 numaralı oda", "en": "room 13" },
+        "meaning": { "en": "room 13" },
         "picture": { "kind": "sign", "text": "Raum 13" }
       },
       {
         "text": "Raum 30",
-        "meaning": { "tr": "30 numaralı oda", "en": "room 30" },
+        "meaning": { "en": "room 30" },
         "picture": { "kind": "sign", "text": "Raum 30" }
       }
     ],
     "correct": 2,
     "evidence": "nein, in Raum 30",
-    "explanation": { "tr": "Önce 13 diyor, sonra düzeltiyor: 30. dreizehn = 13, dreißig = 30.", "en": "First he says 13, then he corrects himself: 30. dreizehn = 13, dreißig = 30." }
+    "explanation": { "en": "First he says 13, then he corrects himself: 30. dreizehn = 13, dreißig = 30." }
   },
   {
     "id": "h1-kino",
@@ -227,23 +227,23 @@
     "options": [
       {
         "text": "um halb acht",
-        "meaning": { "tr": "yedi buçukta", "en": "at half past seven" },
+        "meaning": { "en": "at half past seven" },
         "picture": { "kind": "clock", "time": "7:30" }
       },
       {
         "text": "um acht",
-        "meaning": { "tr": "sekizde", "en": "at eight" },
+        "meaning": { "en": "at eight" },
         "picture": { "kind": "clock", "time": "8:00" }
       },
       {
         "text": "um Viertel nach acht",
-        "meaning": { "tr": "sekizi çeyrek geçe", "en": "at a quarter past eight" },
+        "meaning": { "en": "at a quarter past eight" },
         "picture": { "kind": "clock", "time": "8:15" }
       }
     ],
     "correct": 2,
     "evidence": "heute beginnt er um Viertel nach acht",
-    "explanation": { "tr": "halb acht = 7.30, bu buluşma saati. Film 8.15'te (Viertel nach acht) başlıyor.", "en": "halb acht = 7.30, that is when they meet. The film starts at 8.15 (Viertel nach acht)." }
+    "explanation": { "en": "halb acht = 7.30, that is when they meet. The film starts at 8.15 (Viertel nach acht)." }
   },
   {
     "id": "h1-geschenk",
@@ -262,23 +262,23 @@
     "options": [
       {
         "text": "Blumen",
-        "meaning": { "tr": "çiçek", "en": "flowers" },
+        "meaning": { "en": "flowers" },
         "picture": { "kind": "icon", "name": "flower" }
       },
       {
         "text": "ein Buch",
-        "meaning": { "tr": "kitap", "en": "a book" },
+        "meaning": { "en": "a book" },
         "picture": { "kind": "icon", "name": "book" }
       },
       {
         "text": "einen Kuchen",
-        "meaning": { "tr": "pasta", "en": "a cake" },
+        "meaning": { "en": "a cake" },
         "picture": { "kind": "icon", "name": "cake" }
       }
     ],
     "correct": 0,
     "evidence": "Dann kaufen wir Blumen",
-    "explanation": { "tr": "Kitabı babası almış, pastayı annesi yapıyor. Onlar çiçek alıyor.", "en": "Dad already gave her a book and Mum is making the cake. They buy flowers." }
+    "explanation": { "en": "Dad already gave her a book and Mum is making the cake. They buy flowers." }
   },
   {
     "id": "h1-restaurant",
@@ -298,23 +298,23 @@
     "options": [
       {
         "text": "eine Suppe",
-        "meaning": { "tr": "çorba", "en": "a soup" },
+        "meaning": { "en": "a soup" },
         "picture": { "kind": "icon", "name": "soup" }
       },
       {
         "text": "eine Pizza",
-        "meaning": { "tr": "pizza", "en": "a pizza" },
+        "meaning": { "en": "a pizza" },
         "picture": { "kind": "icon", "name": "pizza" }
       },
       {
         "text": "Fisch",
-        "meaning": { "tr": "balık", "en": "fish" },
+        "meaning": { "en": "fish" },
         "picture": { "kind": "icon", "name": "fish" }
       }
     ],
     "correct": 0,
     "evidence": "dann nehme ich die Suppe",
-    "explanation": { "tr": "Pizza yok, balığı sevmiyor. \"dann nehme ich die Suppe\": çorbayı alıyor.", "en": "There is no pizza and he does not like fish. \"dann nehme ich die Suppe\": he takes the soup." }
+    "explanation": { "en": "There is no pizza and he does not like fish. \"dann nehme ich die Suppe\": he takes the soup." }
   },
   {
     "id": "h1-wetter",
@@ -332,23 +332,23 @@
     "options": [
       {
         "text": "Die Sonne scheint.",
-        "meaning": { "tr": "Güneş açmış.", "en": "The sun is shining." },
+        "meaning": { "en": "The sun is shining." },
         "picture": { "kind": "icon", "name": "sun" }
       },
       {
         "text": "Es regnet.",
-        "meaning": { "tr": "Yağmur yağıyor.", "en": "It is raining." },
+        "meaning": { "en": "It is raining." },
         "picture": { "kind": "icon", "name": "rain" }
       },
       {
         "text": "Es schneit.",
-        "meaning": { "tr": "Kar yağıyor.", "en": "It is snowing." },
+        "meaning": { "en": "It is snowing." },
         "picture": { "kind": "icon", "name": "snow" }
       }
     ],
     "correct": 1,
     "evidence": "Hier regnet es schon den ganzen Tag",
-    "explanation": { "tr": "Güneş Münih'te. Hamburg'da (kızının olduğu yer) bütün gün yağmur var.", "en": "The sun is in Munich. In Hamburg, where the daughter is, it has been raining all day." }
+    "explanation": { "en": "The sun is in Munich. In Hamburg, where the daughter is, it has been raining all day." }
   },
   {
     "id": "h1-kinder",
@@ -365,23 +365,23 @@
     "options": [
       {
         "text": "eins",
-        "meaning": { "tr": "bir", "en": "one" },
+        "meaning": { "en": "one" },
         "picture": { "kind": "sign", "text": "1" }
       },
       {
         "text": "zwei",
-        "meaning": { "tr": "iki", "en": "two" },
+        "meaning": { "en": "two" },
         "picture": { "kind": "sign", "text": "2" }
       },
       {
         "text": "drei",
-        "meaning": { "tr": "üç", "en": "three" },
+        "meaning": { "en": "three" },
         "picture": { "kind": "sign", "text": "3" }
       }
     ],
     "correct": 2,
     "evidence": "ich habe drei Kinder",
-    "explanation": { "tr": "İki oğlu ve bir kızı var: toplam üç çocuk.", "en": "Two sons and one daughter: three children." }
+    "explanation": { "en": "Two sons and one daughter: three children." }
   },
   {
     "id": "h1-arbeitsweg",
@@ -399,23 +399,23 @@
     "options": [
       {
         "text": "mit dem Auto",
-        "meaning": { "tr": "arabayla", "en": "by car" },
+        "meaning": { "en": "by car" },
         "picture": { "kind": "icon", "name": "car" }
       },
       {
         "text": "mit dem Fahrrad",
-        "meaning": { "tr": "bisikletle", "en": "by bike" },
+        "meaning": { "en": "by bike" },
         "picture": { "kind": "icon", "name": "bike" }
       },
       {
         "text": "mit dem Zug",
-        "meaning": { "tr": "trenle", "en": "by train" },
+        "meaning": { "en": "by train" },
         "picture": { "kind": "icon", "name": "train" }
       }
     ],
     "correct": 2,
     "evidence": "Heute nehme ich den Zug",
-    "explanation": { "tr": "Bisiklet yazın, arabayı eşi kullanıyor. Bugün trene biniyor.", "en": "He cycles in summer, and his wife needs the car. Today he takes the train." }
+    "explanation": { "en": "He cycles in summer, and his wife needs the car. Today he takes the train." }
   },
   {
     "id": "h1-schluessel",
@@ -434,23 +434,23 @@
     "options": [
       {
         "text": "im Auto",
-        "meaning": { "tr": "arabada", "en": "in the car" },
+        "meaning": { "en": "in the car" },
         "picture": { "kind": "icon", "name": "car" }
       },
       {
         "text": "in der Tasche",
-        "meaning": { "tr": "çantada", "en": "in the bag" },
+        "meaning": { "en": "in the bag" },
         "picture": { "kind": "icon", "name": "bag" }
       },
       {
         "text": "auf dem Tisch",
-        "meaning": { "tr": "masanın üstünde", "en": "on the table" },
+        "meaning": { "en": "on the table" },
         "picture": { "kind": "icon", "name": "table" }
       }
     ],
     "correct": 0,
     "evidence": "hier ist er, im Auto",
-    "explanation": { "tr": "Masada ve çantada yok (nicht). Arabada buluyor.", "en": "It is not on the table and not in the bag. He finds it in the car." }
+    "explanation": { "en": "It is not on the table and not in the bag. He finds it in the car." }
   },
   {
     "id": "h1-schmerzen",
@@ -469,23 +469,23 @@
     "options": [
       {
         "text": "das Ohr",
-        "meaning": { "tr": "kulak", "en": "the ear" },
+        "meaning": { "en": "the ear" },
         "picture": { "kind": "icon", "name": "ear" }
       },
       {
         "text": "der Zahn",
-        "meaning": { "tr": "diş", "en": "the tooth" },
+        "meaning": { "en": "the tooth" },
         "picture": { "kind": "icon", "name": "tooth" }
       },
       {
         "text": "die Hand",
-        "meaning": { "tr": "el", "en": "the hand" },
+        "meaning": { "en": "the hand" },
         "picture": { "kind": "icon", "name": "hand" }
       }
     ],
     "correct": 0,
     "evidence": "mein Ohr tut weh",
-    "explanation": { "tr": "Dişleri iyi. \"mein Ohr tut weh\": kulağı ağrıyor.", "en": "Her teeth are fine. \"mein Ohr tut weh\": her ear hurts." }
+    "explanation": { "en": "Her teeth are fine. \"mein Ohr tut weh\": her ear hurts." }
   },
   {
     "id": "h1-moebel",
@@ -503,23 +503,23 @@
     "options": [
       {
         "text": "ein Bett",
-        "meaning": { "tr": "yatak", "en": "a bed" },
+        "meaning": { "en": "a bed" },
         "picture": { "kind": "icon", "name": "bed" }
       },
       {
         "text": "eine Lampe",
-        "meaning": { "tr": "lamba", "en": "a lamp" },
+        "meaning": { "en": "a lamp" },
         "picture": { "kind": "icon", "name": "lamp" }
       },
       {
         "text": "einen Stuhl",
-        "meaning": { "tr": "sandalye", "en": "a chair" },
+        "meaning": { "en": "a chair" },
         "picture": { "kind": "icon", "name": "chair" }
       }
     ],
     "correct": 2,
     "evidence": "Ich nehme nur den Stuhl",
-    "explanation": { "tr": "Yatağı var, lamba çok büyük. \"Ich nehme nur den Stuhl\": yalnızca sandalyeyi alıyor.", "en": "She has a bed and the lamp is too big. \"Ich nehme nur den Stuhl\": she only takes the chair." }
+    "explanation": { "en": "She has a bed and the lamp is too big. \"Ich nehme nur den Stuhl\": she only takes the chair." }
   },
   {
     "id": "h1-handynummer",
@@ -538,23 +538,23 @@
     "options": [
       {
         "text": "0176 22 45 60",
-        "meaning": { "tr": "0176 22 45 60", "en": "0176 22 45 60" },
+        "meaning": { "en": "0176 22 45 60" },
         "picture": { "kind": "sign", "text": "0176 22 45 60" }
       },
       {
         "text": "0176 22 54 60",
-        "meaning": { "tr": "0176 22 54 60", "en": "0176 22 54 60" },
+        "meaning": { "en": "0176 22 54 60" },
         "picture": { "kind": "sign", "text": "0176 22 54 60" }
       },
       {
         "text": "0176 22 45 16",
-        "meaning": { "tr": "0176 22 45 16", "en": "0176 22 45 16" },
+        "meaning": { "en": "0176 22 45 16" },
         "picture": { "kind": "sign", "text": "0176 22 45 16" }
       }
     ],
     "correct": 0,
     "evidence": "nicht 54, sondern 45",
-    "explanation": { "tr": "fünfundvierzig = 45: Almancada önce birler (fünf), sonra onlar (vierzig) söylenir.", "en": "fünfundvierzig = 45: German says the ones (fünf) first, then the tens (vierzig)." }
+    "explanation": { "en": "fünfundvierzig = 45: German says the ones (fünf) first, then the tens (vierzig)." }
   },
   {
     "id": "h1-zug",
@@ -573,23 +573,23 @@
     "options": [
       {
         "text": "um 9.05 Uhr",
-        "meaning": { "tr": "9.05'te", "en": "at 9.05" },
+        "meaning": { "en": "at 9.05" },
         "picture": { "kind": "clock", "time": "9:05" }
       },
       {
         "text": "um 9.50 Uhr",
-        "meaning": { "tr": "9.50'de", "en": "at 9.50" },
+        "meaning": { "en": "at 9.50" },
         "picture": { "kind": "clock", "time": "9:50" }
       },
       {
         "text": "um 10.20 Uhr",
-        "meaning": { "tr": "10.20'de", "en": "at 10.20" },
+        "meaning": { "en": "at 10.20" },
         "picture": { "kind": "clock", "time": "10:20" }
       }
     ],
     "correct": 1,
     "evidence": "Der nächste Zug fährt um 9.50 Uhr",
-    "explanation": { "tr": "9.05 treni gitmiş. Sıradaki 9.50'de kalkıyor, 10.20 varış saati.", "en": "The 9.05 has left. The next one leaves at 9.50, and 10.20 is the arrival." }
+    "explanation": { "en": "The 9.05 has left. The next one leaves at 9.50, and 10.20 is the arrival." }
   },
   {
     "id": "h1-beruf",
@@ -607,23 +607,23 @@
     "options": [
       {
         "text": "Lehrerin",
-        "meaning": { "tr": "öğretmen", "en": "a teacher" },
+        "meaning": { "en": "a teacher" },
         "picture": { "kind": "icon", "name": "teacher" }
       },
       {
         "text": "Köchin",
-        "meaning": { "tr": "aşçı", "en": "a cook" },
+        "meaning": { "en": "a cook" },
         "picture": { "kind": "icon", "name": "cook" }
       },
       {
         "text": "Ärztin",
-        "meaning": { "tr": "doktor", "en": "a doctor" },
+        "meaning": { "en": "a doctor" },
         "picture": { "kind": "icon", "name": "doctor" }
       }
     ],
     "correct": 2,
     "evidence": "Ich bin Ärztin",
-    "explanation": { "tr": "Öğretmen eşi, aşçı kız kardeşi. Kendisi doktor: \"Ich bin Ärztin.\"", "en": "Her husband is the teacher and her sister the cook. She says \"Ich bin Ärztin.\"" }
+    "explanation": { "en": "Her husband is the teacher and her sister the cook. She says \"Ich bin Ärztin.\"" }
   },
   {
     "id": "h1-hobby",
@@ -641,23 +641,23 @@
     "options": [
       {
         "text": "Fußball spielen",
-        "meaning": { "tr": "futbol oynamak", "en": "playing football" },
+        "meaning": { "en": "playing football" },
         "picture": { "kind": "icon", "name": "football" }
       },
       {
         "text": "Gitarre spielen",
-        "meaning": { "tr": "gitar çalmak", "en": "playing the guitar" },
+        "meaning": { "en": "playing the guitar" },
         "picture": { "kind": "icon", "name": "guitar" }
       },
       {
         "text": "kochen",
-        "meaning": { "tr": "yemek yapmak", "en": "cooking" },
+        "meaning": { "en": "cooking" },
         "picture": { "kind": "icon", "name": "cooking" }
       }
     ],
     "correct": 1,
     "evidence": "Ich spiele lieber Gitarre",
-    "explanation": { "tr": "Spor sıkıcı diyor, yemeği kardeşi yapıyor. Paul gitar çalmayı seviyor.", "en": "He finds sport boring and his brother does the cooking. Paul likes playing the guitar." }
+    "explanation": { "en": "He finds sport boring and his brother does the cooking. Paul likes playing the guitar." }
   },
   {
     "id": "h1-geburtstag",
@@ -675,23 +675,23 @@
     "options": [
       {
         "text": "am 13. März",
-        "meaning": { "tr": "13 Mart", "en": "on 13 March" },
+        "meaning": { "en": "on 13 March" },
         "picture": { "kind": "date", "main": "13", "top": "März" }
       },
       {
         "text": "am 13. Mai",
-        "meaning": { "tr": "13 Mayıs", "en": "on 13 May" },
+        "meaning": { "en": "on 13 May" },
         "picture": { "kind": "date", "main": "13", "top": "Mai" }
       },
       {
         "text": "am 30. Mai",
-        "meaning": { "tr": "30 Mayıs", "en": "on 30 May" },
+        "meaning": { "en": "on 30 May" },
         "picture": { "kind": "date", "main": "30", "top": "Mai" }
       }
     ],
     "correct": 1,
     "evidence": "Am 13. Mai",
-    "explanation": { "tr": "Doğum günü 13 Mayıs. 30 Mayıs parti günü.", "en": "Her birthday is on 13 May. 30 May is the party." }
+    "explanation": { "en": "Her birthday is on 13 May. 30 May is the party." }
   },
   {
     "id": "h1-einkaufen",
@@ -709,23 +709,23 @@
     "options": [
       {
         "text": "Brot",
-        "meaning": { "tr": "ekmek", "en": "bread" },
+        "meaning": { "en": "bread" },
         "picture": { "kind": "icon", "name": "bread" }
       },
       {
         "text": "Käse",
-        "meaning": { "tr": "peynir", "en": "cheese" },
+        "meaning": { "en": "cheese" },
         "picture": { "kind": "icon", "name": "cheese" }
       },
       {
         "text": "Eier",
-        "meaning": { "tr": "yumurta", "en": "eggs" },
+        "meaning": { "en": "eggs" },
         "picture": { "kind": "icon", "name": "egg" }
       }
     ],
     "correct": 2,
     "evidence": "Dann brauchen wir nur noch Eier",
-    "explanation": { "tr": "Ekmek ve peynir tamam. \"nur noch Eier\": geriye sadece yumurta kalıyor.", "en": "He has the bread and the cheese. \"nur noch Eier\": only eggs are missing." }
+    "explanation": { "en": "He has the bread and the cheese. \"nur noch Eier\": only eggs are missing." }
   },
   {
     "id": "h1-tier",
@@ -743,23 +743,23 @@
     "options": [
       {
         "text": "eine Katze",
-        "meaning": { "tr": "kedi", "en": "a cat" },
+        "meaning": { "en": "a cat" },
         "picture": { "kind": "icon", "name": "cat" }
       },
       {
         "text": "einen Hund",
-        "meaning": { "tr": "köpek", "en": "a dog" },
+        "meaning": { "en": "a dog" },
         "picture": { "kind": "icon", "name": "dog" }
       },
       {
         "text": "einen Vogel",
-        "meaning": { "tr": "kuş", "en": "a bird" },
+        "meaning": { "en": "a bird" },
         "picture": { "kind": "icon", "name": "bird" }
       }
     ],
     "correct": 0,
     "evidence": "Wir haben eine Katze",
-    "explanation": { "tr": "Köpek komşunun, kuş bahçede yaşıyor. Kaya ailesinin kedisi var.", "en": "The dog belongs to the neighbour and the bird lives in the garden. The Kayas have a cat." }
+    "explanation": { "en": "The dog belongs to the neighbour and the bird lives in the garden. The Kayas have a cat." }
   },
   {
     "id": "h1-stock",
@@ -777,23 +777,23 @@
     "options": [
       {
         "text": "im ersten Stock",
-        "meaning": { "tr": "1. kat", "en": "1st floor" },
+        "meaning": { "en": "1st floor" },
         "picture": { "kind": "sign", "text": "1. Stock" }
       },
       {
         "text": "im dritten Stock",
-        "meaning": { "tr": "3. kat", "en": "3rd floor" },
+        "meaning": { "en": "3rd floor" },
         "picture": { "kind": "sign", "text": "3. Stock" }
       },
       {
         "text": "im vierten Stock",
-        "meaning": { "tr": "4. kat", "en": "4th floor" },
+        "meaning": { "en": "4th floor" },
         "picture": { "kind": "sign", "text": "4. Stock" }
       }
     ],
     "correct": 2,
     "evidence": "Herr Can wohnt im vierten Stock",
-    "explanation": { "tr": "Birinci katta konuşan adam oturuyor, asansör üçüncü kata kadar. Can Bey dördüncü katta.", "en": "The man himself lives on the first floor and the lift only goes to the third. Mr Can lives on the fourth." }
+    "explanation": { "en": "The man himself lives on the first floor and the lift only goes to the third. Mr Can lives on the fourth." }
   },
   {
     "id": "h1-kleidung",
@@ -811,23 +811,23 @@
     "options": [
       {
         "text": "ein Kleid",
-        "meaning": { "tr": "elbise", "en": "a dress" },
+        "meaning": { "en": "a dress" },
         "picture": { "kind": "icon", "name": "dress" }
       },
       {
         "text": "Schuhe",
-        "meaning": { "tr": "ayakkabı", "en": "shoes" },
+        "meaning": { "en": "shoes" },
         "picture": { "kind": "icon", "name": "shoes" }
       },
       {
         "text": "eine Hose",
-        "meaning": { "tr": "pantolon", "en": "trousers" },
+        "meaning": { "en": "trousers" },
         "picture": { "kind": "icon", "name": "trousers" }
       }
     ],
     "correct": 1,
     "evidence": "ich nehme die Schuhe",
-    "explanation": { "tr": "Elbise küçük, pantolona ihtiyacı yok. Ayakkabıyı alıyor.", "en": "The dress is too small and she does not need trousers. She takes the shoes." }
+    "explanation": { "en": "The dress is too small and she does not need trousers. She takes the shoes." }
   },
   {
     "id": "h1-wohin",
@@ -845,23 +845,23 @@
     "options": [
       {
         "text": "zur Post",
-        "meaning": { "tr": "postaneye", "en": "to the post office" },
+        "meaning": { "en": "to the post office" },
         "picture": { "kind": "icon", "name": "post" }
       },
       {
         "text": "zur Bank",
-        "meaning": { "tr": "bankaya", "en": "to the bank" },
+        "meaning": { "en": "to the bank" },
         "picture": { "kind": "icon", "name": "bank" }
       },
       {
         "text": "in die Apotheke",
-        "meaning": { "tr": "eczaneye", "en": "to the pharmacy" },
+        "meaning": { "en": "to the pharmacy" },
         "picture": { "kind": "icon", "name": "pharmacy" }
       }
     ],
     "correct": 2,
     "evidence": "Jetzt muss ich in die Apotheke",
-    "explanation": { "tr": "Postaneye yarın gidiyor, banka kapalı. \"Jetzt\" eczaneye gidiyor.", "en": "The post office is for tomorrow and the bank is closed. \"Jetzt\" she goes to the pharmacy." }
+    "explanation": { "en": "The post office is for tomorrow and the bank is closed. \"Jetzt\" she goes to the pharmacy." }
   },
   {
     "id": "h1-urlaub",
@@ -880,23 +880,23 @@
     "options": [
       {
         "text": "ans Meer",
-        "meaning": { "tr": "denize", "en": "to the sea" },
+        "meaning": { "en": "to the sea" },
         "picture": { "kind": "icon", "name": "sea" }
       },
       {
         "text": "in die Berge",
-        "meaning": { "tr": "dağlara", "en": "to the mountains" },
+        "meaning": { "en": "to the mountains" },
         "picture": { "kind": "icon", "name": "mountains" }
       },
       {
         "text": "in eine Stadt",
-        "meaning": { "tr": "bir şehre", "en": "to a city" },
+        "meaning": { "en": "to a city" },
         "picture": { "kind": "icon", "name": "city" }
       }
     ],
     "correct": 1,
     "evidence": "Nur in die Berge",
-    "explanation": { "tr": "Denize üç kez gitmişler, şehir yazın çok sıcak. Dağlara gidiyorlar.", "en": "They have been to the sea three times and a city is too hot. They go to the mountains." }
+    "explanation": { "en": "They have been to the sea three times and a city is too hot. They go to the mountains." }
   },
   {
     "id": "h1-kaputt",
@@ -914,23 +914,23 @@
     "options": [
       {
         "text": "die Waschmaschine",
-        "meaning": { "tr": "çamaşır makinesi", "en": "the washing machine" },
+        "meaning": { "en": "the washing machine" },
         "picture": { "kind": "icon", "name": "washer" }
       },
       {
         "text": "der Fernseher",
-        "meaning": { "tr": "televizyon", "en": "the television" },
+        "meaning": { "en": "the television" },
         "picture": { "kind": "icon", "name": "tv" }
       },
       {
         "text": "der Computer",
-        "meaning": { "tr": "bilgisayar", "en": "the computer" },
+        "meaning": { "en": "the computer" },
         "picture": { "kind": "icon", "name": "computer" }
       }
     ],
     "correct": 0,
     "evidence": "Die Waschmaschine ist kaputt",
-    "explanation": { "tr": "Televizyon çalışıyor (funktioniert), bilgisayarla çalışıyor. Bozuk olan çamaşır makinesi.", "en": "The television works and she is working on the computer. The washing machine is broken." }
+    "explanation": { "en": "The television works and she is working on the computer. The washing machine is broken." }
   },
   {
     "id": "h1-treffpunkt",
@@ -948,23 +948,23 @@
     "options": [
       {
         "text": "im Park",
-        "meaning": { "tr": "parkta", "en": "in the park" },
+        "meaning": { "en": "in the park" },
         "picture": { "kind": "icon", "name": "tree" }
       },
       {
         "text": "im Café",
-        "meaning": { "tr": "kafede", "en": "in the café" },
+        "meaning": { "en": "in the café" },
         "picture": { "kind": "icon", "name": "coffee" }
       },
       {
         "text": "im Bahnhof",
-        "meaning": { "tr": "istasyonda", "en": "in the station" },
+        "meaning": { "en": "in the station" },
         "picture": { "kind": "icon", "name": "train" }
       }
     ],
     "correct": 1,
     "evidence": "Um drei im Café",
-    "explanation": { "tr": "Yağmur yüzünden park olmuyor. İstasyonun yanındaki kafede buluşuyorlar.", "en": "It will rain, so not in the park. They meet in the café near the station." }
+    "explanation": { "en": "It will rain, so not in the park. They meet in the café near the station." }
   },
   {
     "id": "h1-fahrkarte",
@@ -982,23 +982,23 @@
     "options": [
       {
         "text": "1,80 Euro",
-        "meaning": { "tr": "1,80 avro", "en": "1,80 euros" },
+        "meaning": { "en": "1,80 euros" },
         "picture": { "kind": "price", "amount": "1,80 €" }
       },
       {
         "text": "3,50 Euro",
-        "meaning": { "tr": "3,50 avro", "en": "3,50 euros" },
+        "meaning": { "en": "3,50 euros" },
         "picture": { "kind": "price", "amount": "3,50 €" }
       },
       {
         "text": "5,30 Euro",
-        "meaning": { "tr": "5,30 avro", "en": "5,30 euros" },
+        "meaning": { "en": "5,30 euros" },
         "picture": { "kind": "price", "amount": "5,30 €" }
       }
     ],
     "correct": 0,
     "evidence": "Für Kinder kostet sie 1,80 Euro",
-    "explanation": { "tr": "Yetişkin 3,50, ikisi birlikte 5,30. Çocuk bileti 1,80 avro.", "en": "Adults pay 3.50 and both together cost 5.30. A child pays 1.80 euros." }
+    "explanation": { "en": "Adults pay 3.50 and both together cost 5.30. A child pays 1.80 euros." }
   },
   {
     "id": "h1-party",
@@ -1017,23 +1017,23 @@
     "options": [
       {
         "text": "Getränke",
-        "meaning": { "tr": "içecek", "en": "drinks" },
+        "meaning": { "en": "drinks" },
         "picture": { "kind": "icon", "name": "drinks" }
       },
       {
         "text": "Musik",
-        "meaning": { "tr": "müzik", "en": "music" },
+        "meaning": { "en": "music" },
         "picture": { "kind": "icon", "name": "music" }
       },
       {
         "text": "einen Kuchen",
-        "meaning": { "tr": "pasta", "en": "a cake" },
+        "meaning": { "en": "a cake" },
         "picture": { "kind": "icon", "name": "cake" }
       }
     ],
     "correct": 0,
     "evidence": "dann bring bitte Getränke mit",
-    "explanation": { "tr": "Pasta yeterince var, müziği yok. İçecek getiriyor.", "en": "There is enough cake and she has no music. She brings drinks." }
+    "explanation": { "en": "There is enough cake and she has no music. She brings drinks." }
   },
   {
     "id": "h2-zug-spaet",
@@ -1047,7 +1047,7 @@
     "statement": "Der Zug nach München ist pünktlich.",
     "correct": false,
     "evidence": "kommt heute 30 Minuten später",
-    "explanation": { "tr": "\"30 Minuten später\": yarım saat geç, yani dakik (pünktlich) değil.", "en": "\"30 Minuten später\" means half an hour late, so not on time (pünktlich)." }
+    "explanation": { "en": "\"30 Minuten später\" means half an hour late, so not on time (pünktlich)." }
   },
   {
     "id": "h2-gleis",
@@ -1061,7 +1061,7 @@
     "statement": "Der Zug nach Potsdam fährt heute von Gleis 8.",
     "correct": true,
     "evidence": "Er fährt von Gleis 8",
-    "explanation": { "tr": "\"nicht von Gleis 3\": 3 değil, 8 numaralı peron.", "en": "\"nicht von Gleis 3\": not platform 3 but platform 8." }
+    "explanation": { "en": "\"nicht von Gleis 3\": not platform 3 but platform 8." }
   },
   {
     "id": "h2-kinderschuhe",
@@ -1075,7 +1075,7 @@
     "statement": "Im dritten Stock gibt es heute günstige Kinderschuhe.",
     "correct": true,
     "evidence": "Sie finden die Schuhe im dritten Stock",
-    "explanation": { "tr": "Ayakkabılar üçüncü katta ve indirimde (im Angebot).", "en": "The shoes are on the third floor and on offer (im Angebot)." }
+    "explanation": { "en": "The shoes are on the third floor and on offer (im Angebot)." }
   },
   {
     "id": "h2-markt-schliesst",
@@ -1089,7 +1089,7 @@
     "statement": "Der Supermarkt schließt um 20 Uhr.",
     "correct": true,
     "evidence": "schließt in 15 Minuten",
-    "explanation": { "tr": "Saat 19.45 ve 15 dakika sonra kapanıyor: 20.00.", "en": "It is 19.45 and the shop closes in 15 minutes: at 20.00." }
+    "explanation": { "en": "It is 19.45 and the shop closes in 15 minutes: at 20.00." }
   },
   {
     "id": "h2-flughafen",
@@ -1103,7 +1103,7 @@
     "statement": "Herr Santos soll zu Ausgang B 20 gehen.",
     "correct": false,
     "evidence": "sofort zu Ausgang B 12",
-    "explanation": { "tr": "zwölf = 12, zwanzig = 20. Doğru kapı B 12.", "en": "zwölf = 12, zwanzig = 20. The right gate is B 12." }
+    "explanation": { "en": "zwölf = 12, zwanzig = 20. The right gate is B 12." }
   },
   {
     "id": "h2-mia",
@@ -1117,7 +1117,7 @@
     "statement": "Mia wartet an der Information.",
     "correct": true,
     "evidence": "Sie wartet an der Information",
-    "explanation": { "tr": "Mia danışmada (Information) bekliyor.", "en": "Mia is waiting at the information desk." }
+    "explanation": { "en": "Mia is waiting at the information desk." }
   },
   {
     "id": "h2-bus-endet",
@@ -1131,7 +1131,7 @@
     "statement": "Dieser Bus fährt weiter zum Bahnhof.",
     "correct": false,
     "evidence": "Dieser Bus endet hier",
-    "explanation": { "tr": "\"endet hier\": otobüs burada bitiyor. İstasyona 12 numara gidiyor.", "en": "\"endet hier\": the bus stops here for good. Line 12 goes to the station." }
+    "explanation": { "en": "\"endet hier\": the bus stops here for good. Line 12 goes to the station." }
   },
   {
     "id": "h2-auto-weg",
@@ -1145,7 +1145,7 @@
     "statement": "Das rote Auto darf vor dem Eingang stehen.",
     "correct": false,
     "evidence": "Hier ist Parken verboten",
-    "explanation": { "tr": "\"verboten\" yasak demek: araba orada duramaz.", "en": "\"verboten\" means not allowed: the car must not stay there." }
+    "explanation": { "en": "\"verboten\" means not allowed: the car must not stay there." }
   },
   {
     "id": "h2-schwimmbad",
@@ -1159,7 +1159,7 @@
     "statement": "Heute können Sie bis 20 Uhr schwimmen.",
     "correct": false,
     "evidence": "schließt heute schon um 18 Uhr",
-    "explanation": { "tr": "Bugün (heute) 18.00, yarın (morgen) 20.00. Saati doğru güne bağla.", "en": "Today (heute) it is 18.00, tomorrow (morgen) 20.00. Match the time to the right day." }
+    "explanation": { "en": "Today (heute) it is 18.00, tomorrow (morgen) 20.00. Match the time to the right day." }
   },
   {
     "id": "h2-fuehrung",
@@ -1173,7 +1173,7 @@
     "statement": "Die Führung kostet zehn Euro.",
     "correct": false,
     "evidence": "Die Führung kostet heute nichts",
-    "explanation": { "tr": "\"zehn\" burada dakika. \"kostet nichts\": ücretsiz.", "en": "\"zehn\" is about minutes here. \"kostet nichts\": it is free." }
+    "explanation": { "en": "\"zehn\" is about minutes here. \"kostet nichts\": it is free." }
   },
   {
     "id": "h2-zugrestaurant",
@@ -1187,7 +1187,7 @@
     "statement": "In Wagen 9 können Sie etwas essen.",
     "correct": true,
     "evidence": "Unser Restaurant ist in Wagen 9",
-    "explanation": { "tr": "Restoran 9 numaralı vagonda, sıcak yemek var.", "en": "The restaurant is in coach 9, with warm food." }
+    "explanation": { "en": "The restaurant is in coach 9, with warm food." }
   },
   {
     "id": "h2-wetter",
@@ -1201,7 +1201,7 @@
     "statement": "Morgen regnet es im Süden.",
     "correct": false,
     "evidence": "Im Norden regnet es",
-    "explanation": { "tr": "Yağmur kuzeyde (Norden), güneş güneyde (Süden).", "en": "The rain is in the north (Norden), the sun in the south (Süden)." }
+    "explanation": { "en": "The rain is in the north (Norden), the sun in the south (Süden)." }
   },
   {
     "id": "h2-saal",
@@ -1215,7 +1215,7 @@
     "statement": "Der Film in Saal 4 beginnt später.",
     "correct": true,
     "evidence": "beginnt heute 20 Minuten später",
-    "explanation": { "tr": "\"20 Minuten später\": film 20 dakika geç başlıyor.", "en": "\"20 Minuten später\": the film starts 20 minutes late." }
+    "explanation": { "en": "\"20 Minuten später\": the film starts 20 minutes late." }
   },
   {
     "id": "h2-koffer",
@@ -1229,7 +1229,7 @@
     "statement": "Sie sollen Ihren Koffer nicht allein lassen.",
     "correct": true,
     "evidence": "Bitte bleiben Sie immer bei Ihrem Koffer",
-    "explanation": { "tr": "Bavulun yanında kalmak = onu yalnız bırakmamak.", "en": "Staying with your suitcase = not leaving it alone." }
+    "explanation": { "en": "Staying with your suitcase = not leaving it alone." }
   },
   {
     "id": "h2-praxis",
@@ -1243,7 +1243,7 @@
     "statement": "Frau Haddad soll im Wartezimmer bleiben.",
     "correct": false,
     "evidence": "kommen Sie bitte in Zimmer 2",
-    "explanation": { "tr": "2 numaralı odaya gitmeli, beklememeli.", "en": "She should go to room 2, not keep waiting." }
+    "explanation": { "en": "She should go to room 2, not keep waiting." }
   },
   {
     "id": "h2-u-bahn",
@@ -1257,7 +1257,7 @@
     "statement": "Am Wochenende müssen Sie den Bus nehmen.",
     "correct": true,
     "evidence": "nehmen Sie am Wochenende den Bus",
-    "explanation": { "tr": "U7 hafta sonu çalışmıyor, yerine otobüs var.", "en": "The U7 does not run at the weekend, so there is a bus." }
+    "explanation": { "en": "The U7 does not run at the weekend, so there is a bus." }
   },
   {
     "id": "h2-stadtrundfahrt",
@@ -1271,7 +1271,7 @@
     "statement": "Die Fahrt hat eine Pause.",
     "correct": true,
     "evidence": "Nach einer Stunde machen wir eine Pause",
-    "explanation": { "tr": "Bir saat sonra mola (Pause) var.", "en": "There is a break (Pause) after one hour." }
+    "explanation": { "en": "There is a break (Pause) after one hour." }
   },
   {
     "id": "h2-zoo",
@@ -1285,7 +1285,7 @@
     "statement": "Um 15 Uhr können Sie die Elefanten sehen.",
     "correct": true,
     "evidence": "Um 15 Uhr bekommen unsere Elefanten ihr Essen",
-    "explanation": { "tr": "Saat 15.00'te fillere yemek veriliyor ve izleyebiliyorsun.", "en": "The elephants are fed at 3 pm and you can watch." }
+    "explanation": { "en": "The elephants are fed at 3 pm and you can watch." }
   },
   {
     "id": "h2-bibliothek",
@@ -1299,7 +1299,7 @@
     "statement": "Nach zehn Minuten können Sie keine Bücher mehr zurückgeben.",
     "correct": false,
     "evidence": "Das geht auch am Abend",
-    "explanation": { "tr": "Kapının yanındaki otomatla akşam da geri verebilirsin.", "en": "You can return books in the evening, too, at the machine next to the door." }
+    "explanation": { "en": "You can return books in the evening, too, at the machine next to the door." }
   },
   {
     "id": "h2-aepfel",
@@ -1313,7 +1313,7 @@
     "statement": "Ein Kilo Äpfel kostet heute 2,49 Euro.",
     "correct": false,
     "evidence": "ein Kilo Äpfel für 1,99 Euro",
-    "explanation": { "tr": "Elma 1,99. 2,49 domatesin fiyatı.", "en": "Apples cost 1.99. 2.49 is the price of the tomatoes." }
+    "explanation": { "en": "Apples cost 1.99. 2.49 is the price of the tomatoes." }
   },
   {
     "id": "h3-praxis",
@@ -1332,7 +1332,7 @@
     ],
     "correct": 2,
     "evidence": "am Donnerstag um 11 Uhr kommen",
-    "explanation": { "tr": "Salı 9 iptal oldu (\"geht leider nicht\"). Yeni randevu perşembe 11.", "en": "Tuesday at 9 is cancelled (\"geht leider nicht\"). The new time is Thursday at 11." }
+    "explanation": { "en": "Tuesday at 9 is cancelled (\"geht leider nicht\"). The new time is Thursday at 11." }
   },
   {
     "id": "h3-kino",
@@ -1351,7 +1351,7 @@
     ],
     "correct": 1,
     "evidence": "nicht um sechs, sondern um sieben",
-    "explanation": { "tr": "\"nicht ..., sondern ...\": altı değil, yedi. 19.30 filmin saati.", "en": "\"nicht ..., sondern ...\": not six but seven. 7.30 is when the film starts." }
+    "explanation": { "en": "\"nicht ..., sondern ...\": not six but seven. 7.30 is when the film starts." }
   },
   {
     "id": "h3-werkstatt",
@@ -1370,7 +1370,7 @@
     ],
     "correct": 1,
     "evidence": "Die Reparatur kostet 180 Euro",
-    "explanation": { "tr": "hundertachtzig = 180, hundertachtzehn = 118. Sona dikkat: -zig / -zehn.", "en": "hundertachtzig = 180, hundertachtzehn = 118. Listen to the ending: -zig or -zehn." }
+    "explanation": { "en": "hundertachtzig = 180, hundertachtzehn = 118. Listen to the ending: -zig or -zehn." }
   },
   {
     "id": "h3-neue-nummer",
@@ -1389,7 +1389,7 @@
     ],
     "correct": 2,
     "evidence": "0151 30 72 64",
-    "explanation": { "tr": "Rakamlar tek tek söyleniyor: ... sieben zwei, sechs vier.", "en": "The digits are read one by one: ... sieben zwei, sechs vier." }
+    "explanation": { "en": "The digits are read one by one: ... sieben zwei, sechs vier." }
   },
   {
     "id": "h3-bibliothek",
@@ -1408,7 +1408,7 @@
     ],
     "correct": 1,
     "evidence": "am Samstag nur von 10 bis 14 Uhr",
-    "explanation": { "tr": "19.00 hafta içi için. Cumartesi yalnızca (nur) 14.00'e kadar.", "en": "7 pm is for weekdays. On Saturday it is only (nur) open until 2 pm." }
+    "explanation": { "en": "7 pm is for weekdays. On Saturday it is only (nur) open until 2 pm." }
   },
   {
     "id": "h3-einkauf",
@@ -1427,7 +1427,7 @@
     ],
     "correct": 1,
     "evidence": "Wir brauchen Milch und Brot",
-    "explanation": { "tr": "Tereyağı evde var (haben wir noch), meyveyi anne alıyor.", "en": "They still have butter (haben wir noch) and Mum buys the fruit." }
+    "explanation": { "en": "They still have butter (haben wir noch) and Mum buys the fruit." }
   },
   {
     "id": "h3-wohnung",
@@ -1446,7 +1446,7 @@
     ],
     "correct": 2,
     "evidence": "Lindenstraße 42",
-    "explanation": { "tr": "zweiundvierzig = 42: önce 2, sonra 40. 24 ise vierundzwanzig.", "en": "zweiundvierzig = 42: first the 2, then the 40. 24 would be vierundzwanzig." }
+    "explanation": { "en": "zweiundvierzig = 42: first the 2, then the 40. 24 would be vierundzwanzig." }
   },
   {
     "id": "h3-kurs",
@@ -1465,7 +1465,7 @@
     ],
     "correct": 2,
     "evidence": "Am Donnerstag ist wieder Kurs",
-    "explanation": { "tr": "Bugün ve yarın ders yok (kein). Perşembe yeniden (wieder) var.", "en": "No class (kein) today and tomorrow. It starts again (wieder) on Thursday." }
+    "explanation": { "en": "No class (kein) today and tomorrow. It starts again (wieder) on Thursday." }
   },
   {
     "id": "h3-paket",
@@ -1484,7 +1484,7 @@
     ],
     "correct": 0,
     "evidence": "Ihr Nachbar, Herr Wolf im ersten Stock, hat jetzt das Paket",
-    "explanation": { "tr": "Evde kimse yoktu. Paket şimdi komşuda (Nachbar).", "en": "Nobody was at home. The neighbour (Nachbar) has the parcel now." }
+    "explanation": { "en": "Nobody was at home. The neighbour (Nachbar) has the parcel now." }
   },
   {
     "id": "h3-oma",
@@ -1503,7 +1503,7 @@
     ],
     "correct": 0,
     "evidence": "Ich nehme den Bus",
-    "explanation": { "tr": "Tren pahalı, babanın vakti yok. Otobüse biniyor.", "en": "The train is too expensive and Can's father has no time. She takes the bus." }
+    "explanation": { "en": "The train is too expensive and Can's father has no time. She takes the bus." }
   },
   {
     "id": "h3-hotel",
@@ -1522,7 +1522,7 @@
     ],
     "correct": 1,
     "evidence": "Drei Nächte kosten 210 Euro",
-    "explanation": { "tr": "3-6 Ağustos: üç gece. \"drei Nächte\" açıkça söyleniyor.", "en": "3 to 6 August is three nights. The message says \"drei Nächte\"." }
+    "explanation": { "en": "3 to 6 August is three nights. The message says \"drei Nächte\"." }
   },
   {
     "id": "h3-neue-arbeit",
@@ -1541,7 +1541,7 @@
     ],
     "correct": 0,
     "evidence": "Bringen Sie bitte Ihren Pass mit",
-    "explanation": { "tr": "Bilgisayar ve telefonu firma veriyor. Pasaportunu getirmeli.", "en": "The company gives him the computer and the phone. He should bring his passport." }
+    "explanation": { "en": "The company gives him the computer and the phone. He should bring his passport." }
   },
   {
     "id": "h3-tisch",
@@ -1560,7 +1560,7 @@
     ],
     "correct": 2,
     "evidence": "Wir sind also sechs Personen",
-    "explanation": { "tr": "Önce dört kişi, iki arkadaş daha geliyor: altı kişi.", "en": "First four people, then two more friends: six people." }
+    "explanation": { "en": "First four people, then two more friends: six people." }
   },
   {
     "id": "h3-training",
@@ -1579,7 +1579,7 @@
     ],
     "correct": 1,
     "evidence": "wir spielen in der Schule",
-    "explanation": { "tr": "Yağmur yağıyor, parkta değil (nicht). Antrenman okulda, kafe sonra.", "en": "It is raining, so not (nicht) in the park. Training is at the school, the café comes later." }
+    "explanation": { "en": "It is raining, so not (nicht) in the park. Training is at the school, the café comes later." }
   },
   {
     "id": "h3-krank",
@@ -1598,7 +1598,7 @@
     ],
     "correct": 0,
     "evidence": "Mein Sohn ist krank",
-    "explanation": { "tr": "Hasta olan Nina değil, oğlu (Sohn).", "en": "It is not Nina who is ill but her son (Sohn)." }
+    "explanation": { "en": "It is not Nina who is ill but her son (Sohn)." }
   },
   {
     "id": "h3-auskunft",
@@ -1617,7 +1617,7 @@
     ],
     "correct": 2,
     "evidence": "von Gleis 12",
-    "explanation": { "tr": "7 saatin parçası (7.52). Peron 12.", "en": "7 belongs to the time (7.52). The platform is 12." }
+    "explanation": { "en": "7 belongs to the time (7.52). The platform is 12." }
   },
   {
     "id": "h3-computer",
@@ -1636,7 +1636,7 @@
     ],
     "correct": 2,
     "evidence": "ab Mittwoch abholen",
-    "explanation": { "tr": "Bugün hazır değil. \"ab Mittwoch\": çarşambadan itibaren.", "en": "It is not ready today. \"ab Mittwoch\": from Wednesday on." }
+    "explanation": { "en": "It is not ready today. \"ab Mittwoch\": from Wednesday on." }
   },
   {
     "id": "h3-kita",
@@ -1655,7 +1655,7 @@
     ],
     "correct": 0,
     "evidence": "Können Sie Defne bitte jetzt abholen",
-    "explanation": { "tr": "\"abholen\" gelip almak demek. Kızını kreşten almalı.", "en": "\"abholen\" means pick up. He should fetch his daughter." }
+    "explanation": { "en": "\"abholen\" means pick up. He should fetch his daughter." }
   },
   {
     "id": "h3-apotheke",
@@ -1674,7 +1674,7 @@
     ],
     "correct": 1,
     "evidence": "Ihre Tabletten kommen heute um 15 Uhr",
-    "explanation": { "tr": "Saat 15.00 - 18.30 arası: bugün öğleden sonra. Yarın kapalı.", "en": "Between 3 pm and 6.30 pm: this afternoon. Tomorrow they are closed." }
+    "explanation": { "en": "Between 3 pm and 6.30 pm: this afternoon. Tomorrow they are closed." }
   },
   {
     "id": "h3-urlaubsgruss",
@@ -1693,7 +1693,7 @@
     ],
     "correct": 2,
     "evidence": "Nur das Wetter ist schlecht",
-    "explanation": { "tr": "Otel güzel, yemek süper. Yalnızca (nur) hava kötü.", "en": "The hotel is nice and the food is great. Only (nur) the weather is bad." }
+    "explanation": { "en": "The hotel is nice and the food is great. Only (nur) the weather is bad." }
   },
   {
     "id": "h3-tasten",
@@ -1712,7 +1712,7 @@
     ],
     "correct": 1,
     "evidence": "Karten kaufen? Dann drücken Sie bitte die 2",
-    "explanation": { "tr": "Bilet için 2. Sıra karışık söyleniyor, dikkat et.", "en": "2 is for tickets. The numbers are not in order, so listen closely." }
+    "explanation": { "en": "2 is for tickets. The numbers are not in order, so listen closely." }
   },
   {
     "id": "h3-mail-schreiben",
@@ -1731,7 +1731,7 @@
     ],
     "correct": 0,
     "evidence": "Schreiben Sie ihm bitte eine E-Mail",
-    "explanation": { "tr": "Uçakta olduğu için aranamaz. Ona e-posta yazmalı.", "en": "He is on a plane, so she cannot call him. She should write an email." }
+    "explanation": { "en": "He is on a plane, so she cannot call him. She should write an email." }
   },
   {
     "id": "h3-salat",
@@ -1750,7 +1750,7 @@
     ],
     "correct": 0,
     "evidence": "Kannst du bitte einen Salat mitbringen",
-    "explanation": { "tr": "Pasta ve içecek hazır (habe ich schon). Salata getirmeli.", "en": "He already has cake and drinks (habe ich schon). She should bring a salad." }
+    "explanation": { "en": "He already has cake and drinks (habe ich schon). She should bring a salad." }
   },
   {
     "id": "h3-flughafen",
@@ -1769,7 +1769,7 @@
     ],
     "correct": 2,
     "evidence": "Um 21.10 Uhr bin ich in Berlin",
-    "explanation": { "tr": "20.00 kalkış saati. Berlin'e 21.10'da varıyor.", "en": "8 pm is when the plane leaves. She arrives in Berlin at 9.10 pm." }
+    "explanation": { "en": "8 pm is when the plane leaves. She arrives in Berlin at 9.10 pm." }
   },
   {
     "id": "h3-sofa",
@@ -1788,6 +1788,6 @@
     ],
     "correct": 0,
     "evidence": "am Freitag zwischen 8 und 12 Uhr",
-    "explanation": { "tr": "8 ile 12 arası sabah (Vormittag). Cumartesi çalışmıyorlar.", "en": "Between 8 and 12 is the morning (Vormittag). They do not work on Saturday." }
+    "explanation": { "en": "Between 8 and 12 is the morning (Vormittag). They do not work on Saturday." }
   }
 ]

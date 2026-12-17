@@ -1,15 +1,15 @@
 {
   "app": "Deutsch A1",
-  "nav": { "label": "Main", "start": "Start", "practice": "Practice", "lid": "Leben in Deutschland", "lidShort": "Leben in D.", "progress": "Progress", "guide": "Exam guide", "settings": "Settings" },
+  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "lidShort": "Leben in D.", "guide": "Exam guide", "settings": "Settings" },
   "common": {
-    "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "skip": "Skip", "save": "Save", "saved": "Saved", "listen": "Listen",
+    "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen",
     "minutes": "about {{count}} min", "points": "{{points}} points", "pointsOf": "{{points}} of {{max}} points", "right": "Right", "wrong": "Not right", "partly": "{{points}} of {{max}} right",
     "saveFailed": "Your answer could not be saved in this browser. Private windows often block storage.", "keys": "Extra letters", "yourAnswer": "Your answer", "rightAnswer": "Right answer", "itemOf": "Exercise {{current}} of {{total}}"
   },
   "parts": {
-    "H1": { "name": "Everyday conversations", "de": "Hören Teil 1", "what": "6 short conversations. Choose picture a, b or c." },
-    "H2": { "name": "Announcements", "de": "Hören Teil 2", "what": "4 announcements, for example at a station. Right or wrong?" },
-    "H3": { "name": "Phone messages", "de": "Hören Teil 3", "what": "5 messages. Choose answer a, b or c." },
+    "H1": { "name": "Everyday conversations", "de": "Hören Teil 1", "what": "6 short conversations, each played twice. Choose picture a, b or c." },
+    "H2": { "name": "Announcements", "de": "Hören Teil 2", "what": "4 announcements, for example at a station, each played only once. Right or wrong?" },
+    "H3": { "name": "Phone messages", "de": "Hören Teil 3", "what": "5 messages, each played twice. Choose answer a, b or c." },
     "L1": { "name": "Read emails and notes", "de": "Lesen Teil 1", "what": "Short messages. Is each sentence right or wrong?" },
     "L2": { "name": "Choose the right website", "de": "Lesen Teil 2", "what": "A situation and two websites. Which one helps?" },
     "L3": { "name": "Read signs", "de": "Lesen Teil 3", "what": "A sign and a sentence about it. Right or wrong?" },
@@ -22,9 +22,9 @@
     "vocab": { "name": "Vocabulary", "de": "Wortschatz", "what": "Ten words at a time, with example sentences." }
   },
   "tips": {
-    "H1": "You hear each conversation twice. Look at the three pictures before it starts.",
-    "H2": "You hear each announcement only once. Read the sentence before it starts.",
-    "H3": "You hear each message twice. Most questions ask for a time, a place or a number.",
+    "H1": "Look at the three pictures before it starts.",
+    "H2": "Read the sentence before it starts.",
+    "H3": "Most questions ask for a time, a place or a number.",
     "L1": "The answer is always in the text. Find the words that prove it.",
     "L2": "Both websites use similar words. Check what you can do there: buy, rent, repair or learn.",
     "L3": "Check days and times first. One small word such as \"nur\" or \"ab\" often decides.",
@@ -46,12 +46,6 @@
     "separable": { "name": "Separable verbs", "why": "The small part of the verb goes to the end: Ich rufe … an." },
     "request": { "name": "Polite requests", "why": "Können Sie … goes first, the second verb goes to the end." }
   },
-  "welcome": {
-    "title": "Practise for the German A1 exam",
-    "text": "Short exercises for every part of the exam. There is no schedule: open the app when you have time and stop whenever you like.",
-    "language": "Language", "continue": "Continue", "introTitle": "Your introduction",
-    "introText": "The speaking exam starts with you. Fill in what you like and the app builds your German sentences. You can do this later, too."
-  },
   "intro": {
     "name": "First name", "age": "Age", "country": "Country, in German", "city": "City", "languages": "Languages, in German", "job": "Job, in German", "hobby": "Hobby, in German",
     "hintCountry": "der Türkei, Polen, Indien", "hintLanguages": "Türkisch und Englisch", "hintJob": "Koch, Lehrerin, Ingenieur", "hintHobby": "Kochen, Lesen, Fußball",
@@ -59,15 +53,20 @@
     "practise": "Say the sentences aloud until you no longer need to read them."
   },
   "start": {
-    "time": "How much time do you have?", "anyTime": "Any", "minutes": "{{count}} min", "begin": "Start", "continue": "Continue", "other": "Something else", "resume": "{{done}} of {{total}} done",
-    "new": "Worth {{points}} of {{total}} exam points. You have not practised it yet.", "known": "Worth {{points}} of {{total}} exam points. There is still something to win here.",
-    "support": { "grammar": "Right word order makes your messages and your speaking easier to understand.", "vocab": "Useful words first. Words you found hard come back." },
-    "several": "{{count}} short rounds", "total": "about {{count}} min in total"
+    "title": "{{total}} points. You pass with {{pass}}.", "standing": "Right now you would probably get <0>{{range}}</0> of the {{outOf}} points you have practised.", "empty": "Every block below is one part of the exam. The bigger it is, the more points it is worth.",
+    "passMark": "{{pass}} to pass", "range": "{{low}} to {{high}}", "minutes": "{{count}} min", "begin": "Start, {{count}} min", "continue": "Continue", "resume": "{{done}} of {{total}} done", "begun": "not finished yet",
+    "first": "This part is worth the most points.", "most": "You can win the most points here right now.",
+    "support": { "grammar": "Right word order makes your messages easier to understand.", "vocab": "Useful words first. Words you found hard come back." },
+    "map": "The exam, part by part", "skills": { "hoeren": "Listening", "lesen": "Reading", "schreiben": "Writing", "sprechen": "Speaking" }, "shared": "{{count}} min with {{other}}",
+    "status": { "open": "{{progress}}. Continue", "known": "probably {{range}}", "few": "too few answers for an estimate", "new": "not practised yet", "unscored": "write and practise your sentences", "later": "comes with the speaking coach" },
+    "choose": "Choose", "chooseS1": "Choose from {{count}} forms", "chooseS2": "Choose from {{count}} messages",
+    "each": "Each skill is worth {{count}} points.", "yours": "probably yours", "possible": "possible", "left": "still to win", "estimate": "This is an estimate from your answers, not a promise.",
+    "goethe": "On the Goethe certificate, {{total}} points become 100 and {{pass}} points become 60.",
+    "weak": "This happens often", "times": "{{count}} times", "practise": "Practise",
+    "words": "Ten words at a time, {{count}} min. Pick a topic:", "usefulWords": "Most useful words", "rules": "Eight sentences at a time, {{count}} min. Pick a rule:", "mixed": "A bit of everything",
+    "mock": "Mock exam", "mockText": "The whole exam with the real times, about {{count}} min. It comes later."
   },
-  "practice": {
-    "title": "Practice", "writing": "Schreiben", "listening": "Hören", "reading": "Lesen", "speaking": "Sprechen", "basics": "Basics", "later": "More speaking practice comes next.",
-    "round": "Start a round", "choose": "Or choose one", "items": "{{count}} exercises", "words": "{{count}} words", "done": "Done", "doneBest": "Last time: {{points}} of {{max}}", "tip": "Good to know"
-  },
+  "choose": { "S1": "Choose a form", "S2": "Choose a message", "last": "Last time: {{points}} of {{max}}", "tip": "Good to know" },
   "form": {
     "instruction": "Read the text and fill in the five empty fields.", "spelling": "Right. Exact spelling: {{answer}}. The exam accepts yours, too.", "empty": "Left empty. Right: {{answer}}",
     "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right: {{answer}}"
@@ -90,22 +89,22 @@
       "verb-second": "The verb must be in position 2.", "question-order": "In a question, the verb comes before the person.", "infinitive-end": "The second verb goes to the end.", "better": "Better: {{sentence}}"
     }
   },
-  "reading": { "true": "Right", "false": "Wrong", "instruction1": "Are the sentences right or wrong?", "instruction2": "Which website helps?", "instruction3": "Is the sentence right or wrong?", "inText": "In the text: {{evidence}}" },
+  "reading": { "true": "Right", "false": "Wrong", "instruction1": "Are the sentences right or wrong?", "instruction2": "Which website helps?", "instruction3": "Is the sentence right or wrong?" },
   "listening": {
     "play": "Play", "playing": "Playing", "again": "Listen again", "pause": "Pause", "slow": "Slower", "limit_one": "You hear it once, as in the exam.", "limit_other": "You hear it up to {{count}} times, as in the exam.", "left_one": "You can play it once more.", "left_other": "You can play it {{count}} more times.",
     "used": "Choose an answer. After checking you can listen again.", "transcript": "What you heard", "failed": "The recording could not be played. Check your connection and try again."
   },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
   "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With der, die or das", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
-  "summary": { "title": "Round finished", "allRight": "Everything was right.", "mistakes": "Look at these again", "retry": "Practise the mistakes", "more": "Next suggestion", "home": "Back to start" },
+  "summary": { "title": "Round finished", "allRight": "Everything was right.", "mistakes": "Look at these again", "retry": "Practise the mistakes", "again": "Another round", "more": "Next: {{part}}", "home": "Back to start" },
   "check": {
-    "title": "Level check", "text": "A few exercises from almost every part. Afterwards you see a first estimate. Writing a message and speaking are not included.", "start": "Start the level check",
-    "done": "Level check finished", "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toProgress": "See my estimate"
+    "title": "Level check", "text": "{{items}} exercises from almost every part, {{count}} min. Then the map fills up. Writing a message and speaking are not included.", "start": "Start the level check",
+    "done": "Level check finished", "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toMap": "See my estimate"
   },
   "lid": {
-    "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.",
+    "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.", "lead": "The real test picks {{total}} of them. You pass with {{pass}} right answers, for citizenship you need {{citizenship}}.",
     "known": "{{known}} of {{total}} questions known", "knownHelp": "A question counts as known when your last answer was right.",
-    "practise": "Practise {{count}} questions", "newRound": "New round", "onlyMistakes": "Only my mistakes ({{total}})", "more": "10 more questions", "backToPage": "Back to the overview",
+    "practise": "Practise {{count}} questions", "practiseText": "New questions, mixed with some you got wrong.", "openRound": "Your open round", "start": "Start", "roundOpen": "round open", "onlyMistakes": "My mistakes ({{total}})", "backToPage": "Back to the overview",
     "topicsTitle": "By topic", "topicKnown": "{{known}} of {{total}}",
     "topics": { "grundrechte": "Basic rights", "staat": "State and government", "wahlen": "Elections and parties", "recht": "Law, courts and offices", "alltag": "Family, school and everyday life", "verantwortung": "Nazi era and responsibility", "teilung": "Divided and united Germany", "europa": "Europe", "berlin": "Berlin" },
     "translation": "Translation", "noAnswer": "No answer",
@@ -118,13 +117,7 @@
     "short": { "citizenship": "passed, enough for citizenship", "passed": "passed", "notYet": "not passed yet" },
     "missing": "The official questions are not part of this copy of the app. The README explains how to add them.",
     "source": "Questions: BAMF catalogue of 7 May 2025. The answers were checked against the BAMF online test centre. Translations and explanations are our own. In the test only the German text counts.",
-    "facts": "The test at a glance", "questions": "Questions", "questionsValue": "33: 30 about Germany, 3 about your state", "answers": "Answers", "answersValue": "4 options, one is right", "time": "Time", "timeValue": "60 minutes",
-    "pass": "Passed", "passValue": "15 right answers. For citizenship you need 17.", "fee": "Fee", "feeValue": "25 euros", "link": "Official page of the BAMF"
-  },
-  "progress": {
-    "title": "Progress", "none": "Do a few exercises or the level check. Then you see here how many points you would probably get.", "range": "Right now you would probably get {{low}} to {{high}} of {{outOf}} points in the parts you have practised.",
-    "rangeNote": "To pass you need {{pass}} of {{total}} points in the whole exam. This is an estimate from your answers, not a promise.", "part": "Part", "estimate": "Probably", "notEnough": "not enough answers yet", "passMark": "{{pass}} to pass", "sure": "probably at least", "possible": "possible", "unknown": "not practised yet", "noEstimate": "no estimate yet", "later": "comes later", "unscored": "not scored in the app yet",
-    "selfRated": "Your own points for messages count here, too.", "weak": "This happens often", "times": "{{count}} times", "practise": "Practise"
+    "facts": "The real test", "factsText": "{{general}} questions about Germany and {{state}} about your state, 4 answers each, {{minutes}} minutes, 25 euros.", "link": "Official page of the BAMF"
   },
   "tags": {
     "form": { "empty": "Form: field left empty", "wrong-field": "Form: right information, wrong field", "number": "Form: wrong digits", "date-order": "Form: day and month swapped", "wrong-info": "Form: wrong information" },
@@ -132,12 +125,12 @@
     "message": { "greeting": "Message: greeting missing", "closing": "Message: closing or name missing", "register": "Message: du and Sie mixed", "point-missing": "Message: a point is missing" }
   },
   "guide": {
-    "title": "Exam guide", "scoring": "Points", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.", "minutes": "{{count}} minutes", "parts": "The parts",
+    "title": "Exam guide", "scoring": "Points", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.",
     "book": "When you book", "bookText": "Book \"Start Deutsch 1 / telc Deutsch A1\". \"telc Deutsch A1 für Zuwanderer\" is a different test with extra parts.", "paper": "Ask your test centre if the exam is on paper or on a computer.",
     "shared": "Reading and writing share {{count}} minutes. You decide how to split them. Keep about 20 minutes for writing.", "source": "Checked against the official exam documents of telc and Goethe. Your test centre has the final word."
   },
   "settings": {
-    "title": "Settings", "language": "Language", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.", "introduction": "Your introduction", "introductionEdit": "Change",
+    "title": "Settings", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.",
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.",
     "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."

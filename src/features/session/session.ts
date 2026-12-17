@@ -5,6 +5,8 @@ import type { Attempt, Mode, Review } from '@/core/types';
 
 export interface Session {
   id: string;
+  /** What the round is about, see `keyOf`. Missing in rounds from older versions. */
+  key?: string;
   /** Practice, if nothing else is said. */
   mode?: Mode;
   /** Exercise ids in order. */
@@ -15,6 +17,21 @@ export interface Session {
 }
 
 export const isOpen = (session: Session | null): session is Session => session !== null && session.results.length < session.items.length;
+
+/** Forms and messages are practised one at a time, so each of them is a round of its own. */
+export const isSingle = (part: ExamPart) => part === 'S1' || part === 'S2';
+
+/**
+ * Names a round, so that it can be continued where it was started:
+ * a part (`L3`), a topic or rule (`vocab:wohnen`, `grammar:modal`), one form or message (`S2:msg-kurs`), or `check`.
+ */
+export function keyOf(session: Session, partOf: (id: string) => ExamPart | undefined): string {
+  if (session.key) return session.key;
+  if (session.mode === 'check') return 'check';
+  const [first = ''] = session.items;
+  const part = partOf(first);
+  return part === undefined ? '' : isSingle(part) ? `${part}:${first}` : part;
+}
 
 /** Takes one item per kind in turn, so a round of drills does not repeat the same pattern. */
 export function mixKinds(items: Exercise[]): Exercise[] {

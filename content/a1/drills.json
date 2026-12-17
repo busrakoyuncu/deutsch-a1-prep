@@ -7,7 +7,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Boş zamanımda satranç oynuyorum.",
       "en": "I play chess in my free time."
     },
     "tiles": [
@@ -29,7 +28,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Cumartesi doğum günüm.",
       "en": "It is my birthday on Saturday."
     },
     "tiles": [
@@ -51,7 +49,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bugün maalesef gelemiyorum.",
       "en": "Unfortunately I cannot come today."
     },
     "tiles": [
@@ -75,7 +72,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Maalesef hastayım.",
       "en": "Unfortunately I am ill."
     },
     "tiles": [
@@ -97,7 +93,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Akşam ailem için yemek pişiriyorum.",
       "en": "In the evening I cook for my family."
     },
     "tiles": [
@@ -119,7 +114,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "İşten sonra eve gidiyorum.",
       "en": "After work I go home."
     },
     "tiles": [
@@ -141,7 +135,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Yazın Türkiye'ye gidiyoruz.",
       "en": "In summer we go to Turkey."
     },
     "tiles": [
@@ -163,7 +156,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Pazartesi kurs saat altıda başlıyor.",
       "en": "On Monday the course starts at six."
     },
     "tiles": [
@@ -185,7 +177,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Hafta sonu çalışmak zorunda değilim.",
       "en": "I do not have to work at the weekend."
     },
     "tiles": [
@@ -208,7 +199,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Yarın vaktim var.",
       "en": "I have time tomorrow."
     },
     "tiles": [
@@ -230,7 +220,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bir yıldır Berlin'de oturuyorum.",
       "en": "I have lived in Berlin for a year."
     },
     "tiles": [
@@ -252,7 +241,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Buradan hastaneye otobüs gidiyor.",
       "en": "A bus goes from here to the hospital."
     },
     "tiles": [
@@ -274,7 +262,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Saat yedide kalkıyorum.",
       "en": "I get up at seven."
     },
     "tiles": [
@@ -296,7 +283,6 @@
     "rule": "inversion",
     "difficulty": 2,
     "meaning": {
-      "tr": "Pazar günü anne babamı arıyorum.",
       "en": "On Sunday I call my parents."
     },
     "tiles": [
@@ -319,7 +305,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "meaning": {
-      "tr": "Sonra birlikte sinemaya gidiyoruz.",
       "en": "Then we go to the cinema together."
     },
     "tiles": [
@@ -342,7 +327,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Türkiye'den geliyorum.",
       "en": "I come from Turkey."
     },
     "tiles": [
@@ -363,7 +347,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bir yıldır yazılımcı olarak çalışıyorum.",
       "en": "I have worked as a programmer for a year."
     },
     "tiles": [
@@ -392,7 +375,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Erkek kardeşim İzmir'de oturuyor.",
       "en": "My brother lives in Izmir."
     },
     "tiles": [
@@ -413,7 +395,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Türkçe ve İngilizce konuşuyorum.",
       "en": "I speak Turkish and English."
     },
     "tiles": [
@@ -434,7 +415,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Evin üç odası var.",
       "en": "The flat has three rooms."
     },
     "tiles": [
@@ -455,7 +435,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Et yemiyorum.",
       "en": "I do not eat meat."
     },
     "tiles": [
@@ -476,7 +455,6 @@
     "rule": "statement",
     "difficulty": 1,
     "meaning": {
-      "tr": "Hafta sonu yüzmeyi seviyorum.",
       "en": "I like swimming at the weekend."
     },
     "tiles": [
@@ -505,7 +483,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Nerede oturuyorsunuz?",
       "en": "Where do you live?"
     },
     "tiles": [
@@ -526,7 +503,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Nereden geliyorsunuz?",
       "en": "Where do you come from?"
     },
     "tiles": [
@@ -547,7 +523,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Kurs ne zaman başlıyor?",
       "en": "When does the course start?"
     },
     "tiles": [
@@ -568,7 +543,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Ekmek ne kadar?",
       "en": "How much is the bread?"
     },
     "tiles": [
@@ -589,7 +563,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Hafta sonu ne yapıyorsun?",
       "en": "What are you doing at the weekend?"
     },
     "tiles": [
@@ -611,7 +584,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "İşe nasıl gidiyorsunuz?",
       "en": "How do you get to work?"
     },
     "tiles": [
@@ -633,7 +605,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Hangi dilleri konuşuyorsunuz?",
       "en": "Which languages do you speak?"
     },
     "tiles": [
@@ -654,7 +625,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Saat kaçta geliyorsun?",
       "en": "What time are you coming?"
     },
     "tiles": [
@@ -675,7 +645,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Kahvaltıda ne yiyorsunuz?",
       "en": "What do you eat for breakfast?"
     },
     "tiles": [
@@ -697,7 +666,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "meaning": {
-      "tr": "Ne zamandan beri Almanya'da yaşıyorsunuz?",
       "en": "How long have you lived in Germany?"
     },
     "tiles": [
@@ -720,7 +688,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Çocuğunuz var mı?",
       "en": "Do you have children?"
     },
     "tiles": [
@@ -741,7 +708,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Partiye geliyor musun?",
       "en": "Are you coming to the party?"
     },
     "tiles": [
@@ -762,7 +728,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Kahve içmeyi sever misiniz?",
       "en": "Do you like drinking coffee?"
     },
     "tiles": [
@@ -784,7 +749,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Cumartesi de çalışıyor musunuz?",
       "en": "Do you also work on Saturdays?"
     },
     "tiles": [
@@ -806,7 +770,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Burası boş mu?",
       "en": "Is this seat free?"
     },
     "tiles": [
@@ -828,7 +791,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "meaning": {
-      "tr": "Yarın akşam vaktin var mı?",
       "en": "Do you have time tomorrow evening?"
     },
     "tiles": [
@@ -850,7 +812,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Yeni bir telefon almak istiyorum.",
       "en": "I would like to buy a new phone."
     },
     "tiles": [
@@ -872,7 +833,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bugün saat altıya kadar çalışmalıyım.",
       "en": "I have to work until six today."
     },
     "tiles": [
@@ -895,7 +855,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Kızım iyi yüzebiliyor.",
       "en": "My daughter can swim well."
     },
     "tiles": [
@@ -917,7 +876,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Burada park edemezsiniz.",
       "en": "You may not park here."
     },
     "tiles": [
@@ -940,7 +898,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Cumartesi sinemaya gitmek istiyoruz.",
       "en": "We want to go to the cinema on Saturday."
     },
     "tiles": [
@@ -963,7 +920,6 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "tr": "Hesabı ödemek istiyorum.",
       "en": "I would like to pay."
     },
     "tiles": [
@@ -985,7 +941,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bana yardım edebilir misiniz?",
       "en": "Can you help me?"
     },
     "tiles": [
@@ -1016,7 +971,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bunu lütfen tekrar eder misiniz?",
       "en": "Can you please repeat that?"
     },
     "tiles": [
@@ -1047,7 +1001,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Pencereyi açabilir misin lütfen?",
       "en": "Can you please open the window?"
     },
     "tiles": [
@@ -1078,7 +1031,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bana bir bardak su verin lütfen.",
       "en": "Please give me a glass of water."
     },
     "tiles": [
@@ -1109,7 +1061,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Yavaş konuşun lütfen.",
       "en": "Please speak slowly."
     },
     "tiles": [
@@ -1131,7 +1082,6 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bir kahve alabilir miyim?",
       "en": "I would like a coffee."
     },
     "tiles": [
@@ -1153,7 +1103,6 @@
     "rule": "separable",
     "difficulty": 1,
     "meaning": {
-      "tr": "Cumartesi alışveriş yapıyorum.",
       "en": "I go shopping on Saturday."
     },
     "tiles": [
@@ -1175,7 +1124,6 @@
     "rule": "separable",
     "difficulty": 1,
     "meaning": {
-      "tr": "Seni yarın arıyorum.",
       "en": "I will call you tomorrow."
     },
     "tiles": [
@@ -1198,7 +1146,6 @@
     "rule": "separable",
     "difficulty": 2,
     "meaning": {
-      "tr": "Sinemaya geliyor musun?",
       "en": "Are you coming along to the cinema?"
     },
     "tiles": [
@@ -1227,7 +1174,6 @@
     "rule": "separable",
     "difficulty": 1,
     "meaning": {
-      "tr": "Bir pasta getiriyorum.",
       "en": "I am bringing a cake."
     },
     "tiles": [
@@ -1249,7 +1195,6 @@
     "rule": "separable",
     "difficulty": 1,
     "meaning": {
-      "tr": "Tren saat sekizde varıyor.",
       "en": "The train arrives at eight."
     },
     "tiles": [
@@ -1271,7 +1216,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1280,7 +1224,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Cümle zamanla başlarsa fiil hemen arkasından gelir, sonra ich.",
       "en": "When the sentence starts with a time, the verb comes next, then ich."
     }
   },
@@ -1292,7 +1235,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1302,7 +1244,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Fiil her zaman ikinci sırada: Am Montag (1) arbeite (2) ich (3).",
       "en": "The verb is always second: Am Montag (1) arbeite (2) ich (3)."
     }
   },
@@ -1314,7 +1255,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1323,7 +1263,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "leider birinci sırayı doldurur, fiil ikinci gelir.",
       "en": "leider fills the first position, so the verb comes second."
     }
   },
@@ -1335,7 +1274,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1344,7 +1282,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Jetzt (1) wohne (2) ich (3).",
       "en": "Jetzt (1) wohne (2) ich (3)."
     }
   },
@@ -1356,7 +1293,6 @@
     "rule": "inversion",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1365,7 +1301,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "„Mit meiner Familie“ üç kelime ama tek bir parça. Fiil ondan sonra gelir.",
       "en": "\"Mit meiner Familie\" is three words but one unit. The verb follows it."
     }
   },
@@ -1377,7 +1312,6 @@
     "rule": "inversion",
     "difficulty": 2,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1386,7 +1320,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "und sıra saymaz, ama dann sayar: dann (1) esse (2) ich (3).",
       "en": "und does not count as a position, but dann does: dann (1) esse (2) ich (3)."
     }
   },
@@ -1398,7 +1331,6 @@
     "rule": "inversion",
     "difficulty": 2,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1407,7 +1339,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "aber sıra saymaz. am Freitag birinci, fiil ikinci.",
       "en": "aber does not count. am Freitag is first, the verb second."
     }
   },
@@ -1419,7 +1350,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1429,7 +1359,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Soru kelimesi + fiil + kişi: Wo wohnst du?",
       "en": "Question word + verb + person: Wo wohnst du?"
     }
   },
@@ -1441,7 +1370,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1450,7 +1378,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Soru kelimesinden hemen sonra fiil gelir.",
       "en": "The verb comes straight after the question word."
     }
   },
@@ -1462,7 +1389,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1471,7 +1397,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Wann (1) hast (2) du (3).",
       "en": "Wann (1) hast (2) du (3)."
     }
   },
@@ -1483,7 +1408,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Boşluğa hangi soru kelimesi gelir?\n… kommen Sie? – Aus der Türkei.",
       "en": "Which question word fits the gap?\n… kommen Sie? – Aus der Türkei."
     },
     "options": [
@@ -1493,7 +1417,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "woher nereden, wohin nereye, wo nerede.",
       "en": "woher = where from, wohin = where to, wo = where."
     }
   },
@@ -1505,7 +1428,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Boşluğa hangi soru kelimesi gelir?\n… fährst du am Wochenende? – Nach Hamburg.",
       "en": "Which question word fits the gap?\n… fährst du am Wochenende? – Nach Hamburg."
     },
     "options": [
@@ -1515,7 +1437,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Cevap „nach Hamburg“ yön bildiriyor: wohin.",
       "en": "The answer \"nach Hamburg\" is a direction: wohin."
     }
   },
@@ -1527,7 +1448,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Boşluğa hangi soru kelimesi gelir?\n… alt sind Sie? – 32.",
       "en": "Which question word fits the gap?\n… alt sind Sie? – 32."
     },
     "options": [
@@ -1537,7 +1457,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Yaş sorulurken: Wie alt …?",
       "en": "To ask about age: Wie alt …?"
     }
   },
@@ -1549,7 +1468,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Boşluğa hangi soru kelimesi gelir?\n… ist das? – Das ist meine Schwester.",
       "en": "Which question word fits the gap?\n… ist das? – Das ist meine Schwester."
     },
     "options": [
@@ -1559,7 +1477,6 @@
     ],
     "correct": 2,
     "explanation": {
-      "tr": "Kişi sorulurken wer (kim).",
       "en": "Use wer (who) for people."
     }
   },
@@ -1571,7 +1488,6 @@
     "rule": "w-question",
     "difficulty": 1,
     "prompt": {
-      "tr": "Boşluğa hangi soru kelimesi gelir?\n… dauert der Kurs? – Drei Monate.",
       "en": "Which question word fits the gap?\n… dauert der Kurs? – Drei Monate."
     },
     "options": [
@@ -1581,7 +1497,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Süre sorulurken: Wie lange …?",
       "en": "To ask about duration: Wie lange …?"
     }
   },
@@ -1593,7 +1508,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1602,7 +1516,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Evet/hayır sorusu fiille başlar.",
       "en": "A yes/no question starts with the verb."
     }
   },
@@ -1614,7 +1527,6 @@
     "rule": "yes-no",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1623,7 +1535,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Evet/hayır sorusu fiille başlar.",
       "en": "A yes/no question starts with the verb."
     }
   },
@@ -1635,7 +1546,6 @@
     "rule": "modal",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1644,7 +1554,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "möchte ikinci sırada, kaufen en sonda.",
       "en": "möchte is second, kaufen goes to the end."
     }
   },
@@ -1656,7 +1565,6 @@
     "rule": "modal",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1666,7 +1574,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "kann ikinci sırada, helfen en sonda.",
       "en": "kann is second, helfen goes to the end."
     }
   },
@@ -1678,7 +1585,6 @@
     "rule": "modal",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1687,7 +1593,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "muss ikinci sırada, gehen en sonda.",
       "en": "muss is second, gehen goes to the end."
     }
   },
@@ -1699,7 +1604,6 @@
     "rule": "request",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangisi yabancı birine söylenen kibar bir rica?",
       "en": "Which one is a polite request to a stranger?"
     },
     "options": [
@@ -1709,7 +1613,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "Können Sie bitte …? her zaman kibardır.",
       "en": "Können Sie bitte …? is always polite."
     }
   },
@@ -1721,7 +1624,6 @@
     "rule": "request",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangisi yabancı birine söylenen kibar bir rica?",
       "en": "Which one is a polite request to a stranger?"
     },
     "options": [
@@ -1731,7 +1633,6 @@
     ],
     "correct": 2,
     "explanation": {
-      "tr": "Kann ich bitte … haben? bir şey isterken en güvenli kalıp.",
       "en": "Kann ich bitte … haben? is the safest way to ask for something."
     }
   },
@@ -1743,7 +1644,6 @@
     "rule": "request",
     "difficulty": 1,
     "prompt": {
-      "tr": "Biri soruyor: „Können Sie mir bitte helfen?“ Nasıl cevap verirsin?",
       "en": "Someone asks: \"Können Sie mir bitte helfen?\" How do you answer?"
     },
     "options": [
@@ -1753,7 +1653,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "Ricaya cevap: Ja, gern. / Natürlich. / Tut mir leid, ich kann nicht.",
       "en": "Answering a request: Ja, gern. / Natürlich. / Tut mir leid, ich kann nicht."
     }
   },
@@ -1765,7 +1664,6 @@
     "rule": "separable",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1775,7 +1673,6 @@
     ],
     "correct": 1,
     "explanation": {
-      "tr": "aufstehen ayrılır: stehe ikinci sırada, auf en sonda.",
       "en": "aufstehen splits: stehe is second, auf goes to the end."
     }
   },
@@ -1787,7 +1684,6 @@
     "rule": "separable",
     "difficulty": 1,
     "prompt": {
-      "tr": "Hangi cümle doğru?",
       "en": "Which sentence is correct?"
     },
     "options": [
@@ -1797,7 +1693,6 @@
     ],
     "correct": 0,
     "explanation": {
-      "tr": "fernsehen ayrılır: sehe … fern.",
       "en": "fernsehen splits: sehe … fern."
     }
   }

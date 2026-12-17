@@ -3,9 +3,9 @@ import type { CivicsQuestion } from '@/content/schema';
 import { civicsTest, drawTest, joinCivics, optionOrder, pastTests, pickQuestions, standings, verdictOf } from './civics';
 import type { CivicsAttempt } from './types';
 
-const text = { tr: 'x', en: 'x' };
+const text = { en: 'x' };
 const question = (id: string, change: Partial<CivicsQuestion> = {}): CivicsQuestion => ({
-  id, number: 1, question: 'Frage?', options: ['eins', 'zwei', 'drei', 'vier'], translation: { tr: { question: 'x' }, en: { question: 'x' } },
+  id, number: 1, question: 'Frage?', options: ['eins', 'zwei', 'drei', 'vier'], translation: { en: { question: 'x' } },
   correct: 0, topic: 'staat', explanation: text, ...change,
 });
 let next = 0;

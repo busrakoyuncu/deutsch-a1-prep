@@ -1,52 +1,75 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/atkinson-hyperlegible-next';
 
+/*
+ * Light blue, green, orange and yellow, as on the signs of the 1972 games in Munich.
+ * Each skill has three steps: `hue` is probably yours, `mid` is possible, `soft` is still to win. Ink is readable on all of them.
+ */
 :root {
   color-scheme: light dark;
-  --bg: #f7f9fb;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --ink: #16202b;
-  --muted: #51606f;
-  --line: #dbe1e7;
-  --edge: #7b8896;
-  --accent: #ffcc00;
-  --accent-hover: #f2c100;
-  --accent-soft: #fff4c2;
-  --on-accent: #16202b;
-  --focus: #0b5cad;
+  --ink: #10283b;
+  --muted: #4b6172;
+  --line: #dce6ed;
+  --edge: #7a90a0;
+  --accent: #0b5fa5;
+  --accent-hover: #084d87;
+  --accent-soft: #d9effc;
+  --on-accent: #ffffff;
+  --focus: #0b5fa5;
   --good: #14713f;
-  --good-soft: #e3f4ea;
+  --good-soft: #e1f4de;
   --bad: #b3261e;
   --bad-soft: #fdeceb;
-  --info: #0b5cad;
-  --info-soft: #e6f0fa;
-  --paper-edge: rgb(22 32 43 / 0.09);
-  --paper-shade: rgb(22 32 43 / 0.1);
+  --info: #0b5fa5;
+  --info-soft: #e6f4fd;
+  --sky: #a5d9f7;
+  --hoeren: #6dbdf0; --hoeren-mid: #a9d9f7; --hoeren-soft: #e1f2fd;
+  --lesen: #82cf7c; --lesen-mid: #b7e4b3; --lesen-soft: #e6f6e4;
+  --schreiben: #ffab4a; --schreiben-mid: #ffcf97; --schreiben-soft: #ffefdc;
+  --sprechen: #ffdd55; --sprechen-mid: #ffec9c; --sprechen-soft: #fff8db;
+  --civics: #6fcfc4; --civics-mid: #a9e3dc; --civics-soft: #e0f5f2;
+  --paper-edge: rgb(16 40 59 / 0.1);
+  --paper-shade: rgb(16 40 59 / 0.1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #10161d;
-    --surface: #18212b;
-    --ink: #e9eef3;
-    --muted: #a3b1be;
-    --line: #2c3945;
-    --edge: #718191;
-    --accent: #ffd21f;
-    --accent-hover: #ffdc52;
-    --accent-soft: #3a3310;
-    --on-accent: #16202b;
-    --focus: #8cc2f5;
-    --good: #6fd39a;
-    --good-soft: #143324;
+    --bg: #0e1a24;
+    --surface: #172734;
+    --ink: #e8f1f8;
+    --muted: #a5b8c7;
+    --line: #2a3d4c;
+    --edge: #728a9c;
+    --accent: #7cc4f2;
+    --accent-hover: #9bd3f7;
+    --accent-soft: #17405a;
+    --on-accent: #0c1f2e;
+    --focus: #7cc4f2;
+    --good: #79d69a;
+    --good-soft: #143526;
     --bad: #ff9d94;
-    --bad-soft: #3d1c1a;
-    --info: #8cc2f5;
-    --info-soft: #16304a;
-    --paper-edge: rgb(233 238 243 / 0.1);
+    --bad-soft: #3f1d1b;
+    --info: #7cc4f2;
+    --info-soft: #14334a;
+    --sky: #14394f;
+    --hoeren: #1d6a9e; --hoeren-mid: #174b6d; --hoeren-soft: #142f43;
+    --lesen: #2c7a36; --lesen-mid: #215529; --lesen-soft: #18351f;
+    --schreiben: #a0560a; --schreiben-mid: #6e410f; --schreiben-soft: #3b2a17;
+    --sprechen: #836800; --sprechen-mid: #5b4b0c; --sprechen-soft: #322d14;
+    --civics: #157468; --civics-mid: #14524b; --civics-soft: #133431;
+    --paper-edge: rgb(232 241 248 / 0.1);
     --paper-shade: rgb(0 0 0 / 0.4);
   }
 }
+
+/* Everything that belongs to a skill takes its colour. Without one it is light blue. */
+:root { --hue: var(--sky); --mid: var(--sky); --soft: var(--accent-soft); }
+[data-hue='hoeren'] { --hue: var(--hoeren); --mid: var(--hoeren-mid); --soft: var(--hoeren-soft); }
+[data-hue='lesen'] { --hue: var(--lesen); --mid: var(--lesen-mid); --soft: var(--lesen-soft); }
+[data-hue='schreiben'] { --hue: var(--schreiben); --mid: var(--schreiben-mid); --soft: var(--schreiben-soft); }
+[data-hue='sprechen'] { --hue: var(--sprechen); --mid: var(--sprechen-mid); --soft: var(--sprechen-soft); }
+[data-hue='civics'] { --hue: var(--civics); --mid: var(--civics-mid); --soft: var(--civics-soft); }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -66,10 +89,14 @@
   --color-bad-soft: var(--bad-soft);
   --color-info: var(--info);
   --color-info-soft: var(--info-soft);
+  --color-sky: var(--sky);
+  --color-hue: var(--hue);
+  --color-mid: var(--mid);
+  --color-soft: var(--soft);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --default-transition-duration: 150ms;
   --default-transition-timing-function: ease;
-  --font-sans: 'Atkinson Hyperlegible Next Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
 @layer base {
@@ -94,9 +121,9 @@
   h1, h2, h3 {
     text-wrap: balance;
     font-weight: 700;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
   }
-  h1 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.02em; }
+  h1 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.02em; }
   h2 { font-size: 1.1875rem; line-height: 1.3; }
   h3 { font-size: 1rem; line-height: 1.4; }
   p { text-wrap: pretty; }
@@ -152,4 +179,42 @@
 @media (prefers-reduced-motion: reduce) {
   .press:active:not(:disabled, :has(:disabled)) { transform: none; }
   .reveal { @starting-style { transform: none; } }
+}
+
+/* A row of the map. On a phone the height of a block shows what it is worth, on a laptop its width does. */
+.map-row {
+  --unit: 15px;
+  display: grid;
+  gap: 4px;
+}
+.map-block {
+  position: relative;
+  display: grid;
+  min-height: max(44px, calc(var(--worth) * var(--unit)));
+  border-radius: 6px;
+  background: linear-gradient(to right, var(--hue) 0 var(--low), var(--mid) var(--low) var(--high), var(--soft) var(--high) 100%);
+}
+.map-block::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 2px transparent;
+  transition: box-shadow 150ms ease;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .map-block:has(> .map-go:hover)::after { box-shadow: inset 0 0 0 2px var(--ink); }
+}
+.map-block { transition: transform 140ms var(--ease-out); }
+.map-block:has(> .map-go:active) { transform: scale(0.99); }
+.map-go:focus-visible { outline-offset: -4px; }
+.map-later { background: repeating-linear-gradient(-45deg, var(--soft) 0 6px, transparent 6px 12px); }
+
+@media (min-width: 1024px) {
+  .map-row { grid-template-columns: var(--columns); }
+  .map-block { min-height: var(--tall, 7.25rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-block:has(> .map-go:active) { transform: none; }
 }

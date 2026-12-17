@@ -58,29 +58,13 @@ function partsByRecency(attempts: Attempt[]): ExamPart[] {
   return [...new Set([...attempts].sort((a, b) => b.at - a.at).map((a) => a.examPart))];
 }
 
-/**
- * Picks what to practise next. Without a time limit it returns one round.
- * With one, it fills the time with the most useful different rounds. Dates and goals play no role.
- */
-export function suggest(options: { attempts: Attempt[]; blueprint: Blueprint; available: ExamPart[]; minutes?: number; skip?: ExamPart[] }): Step[] {
-  const { attempts, blueprint, available, minutes, skip = [] } = options;
+/** Picks the one part to practise next. Dates and goals play no role. */
+export function suggest({ attempts, blueprint, available }: { attempts: Attempt[]; blueprint: Blueprint; available: ExamPart[] }): Step | undefined {
   const recent = partsByRecency(attempts);
-  const open = available.filter((part) => rounds[part]);
-  const wanted = open.filter((part) => !skip.includes(part));
-  const ranked = (wanted.length > 0 ? wanted : open)
-    .map((part) => ({ part, minutes: rounds[part]!.minutes, value: valueOf(part, attempts, blueprint, recent) }))
+  const [best] = available
+    .flatMap((part) => (rounds[part] ? [{ part, minutes: rounds[part].minutes, value: valueOf(part, attempts, blueprint, recent) }] : []))
     .sort((a, b) => b.value - a.value);
-
-  if (minutes === undefined) return ranked.slice(0, 1).map(({ part, minutes: m }) => ({ part, minutes: m }));
-
-  const steps: Step[] = [];
-  let left = minutes;
-  for (const candidate of ranked) {
-    if (candidate.minutes > left) continue;
-    steps.push({ part: candidate.part, minutes: candidate.minutes });
-    left -= candidate.minutes;
-  }
-  return steps;
+  return best && { part: best.part, minutes: best.minutes };
 }
 
 /** Chooses exercises for one round: new ones first, then those that went worst, then those not seen for longest. */

@@ -10,14 +10,12 @@
     "register": "du",
     "situation": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie Ihrer Freundin Lena eine E-Mail.",
     "situationHelp": {
-      "tr": "Cumartesi doğum günün var ve parti veriyorsun. Arkadaşın Lena'ya e-posta yaz.",
       "en": "It is your birthday on Saturday and you are having a party. Write an email to your friend Lena."
     },
     "points": [
       {
         "text": "Warum schreiben Sie?",
         "help": {
-          "tr": "Neden yazıyorsun?",
           "en": "Why are you writing?"
         },
         "cues": [
@@ -32,7 +30,6 @@
       {
         "text": "Wann und wo ist die Party?",
         "help": {
-          "tr": "Parti ne zaman ve nerede?",
           "en": "When and where is the party?"
         },
         "cues": [
@@ -55,7 +52,6 @@
       {
         "text": "Was soll Lena mitbringen?",
         "help": {
-          "tr": "Lena ne getirsin?",
           "en": "What should Lena bring?"
         },
         "cues": [
@@ -70,28 +66,24 @@
       {
         "de": "Ich möchte dich einladen.",
         "meaning": {
-          "tr": "Seni davet etmek istiyorum.",
           "en": "I would like to invite you."
         }
       },
       {
         "de": "Die Party beginnt um … Uhr.",
         "meaning": {
-          "tr": "Parti saat …'de başlıyor.",
           "en": "The party starts at …"
         }
       },
       {
         "de": "Kannst du bitte … mitbringen?",
         "meaning": {
-          "tr": "Lütfen … getirebilir misin?",
           "en": "Can you please bring …?"
         }
       },
       {
         "de": "Ich freue mich!",
         "meaning": {
-          "tr": "Çok sevinirim!",
           "en": "I am looking forward to it!"
         }
       }
@@ -101,7 +93,6 @@
         "points": 10,
         "text": "Liebe Lena,\nam Samstag habe ich Geburtstag und mache eine Party. Ich möchte dich einladen. Die Party beginnt um 19 Uhr bei mir zu Hause.\nKannst du bitte einen Salat mitbringen? Ich freue mich!\nViele Grüße\nElif",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -109,13 +100,11 @@
         "points": 6.5,
         "text": "Hallo Lena,\nich habe Geburtstag am Samstag. Du kommst zu Party? Beginnt 19 Uhr. Bitte bringen Salat.\nElif",
         "note": {
-          "tr": "Anlaşılıyor ama yer eksik ve \"Bitte bringen Salat\" cümlesi yarım. Kapanış sözü yok.",
           "en": "It is understandable, but the place is missing and \"Bitte bringen Salat\" is incomplete. There is no closing phrase."
         }
       }
     ],
     "explanation": {
-      "tr": "Davet mesajında sıra hep aynı: neden, ne zaman ve nerede, rica.",
       "en": "Invitations always follow the same order: why, when and where, request."
     }
   },
@@ -130,14 +119,12 @@
     "register": "sie",
     "situation": "Sie sind krank und können heute nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin, Frau Klein.",
     "situationHelp": {
-      "tr": "Hastasın ve bugün Almanca kursuna gidemiyorsun. Öğretmenin Frau Klein'a yaz.",
       "en": "You are ill and cannot go to your German course today. Write to your teacher, Frau Klein."
     },
     "points": [
       {
         "text": "Warum schreiben Sie?",
         "help": {
-          "tr": "Neden yazıyorsun?",
           "en": "Why are you writing?"
         },
         "cues": [
@@ -157,7 +144,6 @@
       {
         "text": "Wann kommen Sie wieder?",
         "help": {
-          "tr": "Ne zaman tekrar geleceksin?",
           "en": "When will you come back?"
         },
         "cues": [
@@ -176,7 +162,6 @@
       {
         "text": "Fragen Sie: Hausaufgaben?",
         "help": {
-          "tr": "Ev ödevlerini sor.",
           "en": "Ask about the homework."
         },
         "cues": [
@@ -190,28 +175,24 @@
       {
         "de": "Leider bin ich krank.",
         "meaning": {
-          "tr": "Maalesef hastayım.",
           "en": "Unfortunately I am ill."
         }
       },
       {
         "de": "Ich kann heute nicht kommen.",
         "meaning": {
-          "tr": "Bugün gelemiyorum.",
           "en": "I cannot come today."
         }
       },
       {
         "de": "Am Montag komme ich wieder.",
         "meaning": {
-          "tr": "Pazartesi tekrar geliyorum.",
           "en": "I will be back on Monday."
         }
       },
       {
         "de": "Was sind die Hausaufgaben?",
         "meaning": {
-          "tr": "Ev ödevleri neler?",
           "en": "What is the homework?"
         }
       }
@@ -221,7 +202,6 @@
         "points": 10,
         "text": "Sehr geehrte Frau Klein,\nleider bin ich krank und kann heute nicht zum Kurs kommen. Ich habe Fieber. Am Montag komme ich wieder.\nWas sind die Hausaufgaben? Können Sie mir bitte schreiben?\nMit freundlichen Grüßen\nCan Demir",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -229,13 +209,11 @@
         "points": 7,
         "text": "Hallo Frau Klein,\nich krank heute. Ich komme nicht Kurs. Ich komme am Montag.\nWas ist Hausaufgabe?\nViele Grüße\nCan",
         "note": {
-          "tr": "Üç nokta da var. \"ich krank heute\" cümlesinde fiil (bin) eksik, bu yüzden ilk nokta yarım puan. Frau Klein'a \"Hallo\" yazmak biraz samimi.",
           "en": "All three points are there. The verb (bin) is missing in \"ich krank heute\", so the first point gets half. \"Hallo\" is a little casual for Frau Klein."
         }
       }
     ],
     "explanation": {
-      "tr": "Frau/Herr + soyadı görünce Sie kullan. \"Leider\" ile başlarsan fiil hemen arkasından gelir: Leider bin ich krank.",
       "en": "With Frau/Herr + last name, use Sie. After \"Leider\" the verb comes next: Leider bin ich krank."
     }
   },
@@ -250,14 +228,12 @@
     "register": "sie",
     "situation": "Sie haben am Dienstag um 10 Uhr einen Termin bei Doktor Weber. Sie können nicht kommen. Schreiben Sie eine E-Mail an die Praxis.",
     "situationHelp": {
-      "tr": "Salı saat 10'da Doktor Weber'de randevun var ama gidemiyorsun. Muayenehaneye e-posta yaz.",
       "en": "You have an appointment with Doctor Weber on Tuesday at 10. You cannot go. Write an email to the practice."
     },
     "points": [
       {
         "text": "Welchen Termin haben Sie?",
         "help": {
-          "tr": "Hangi randevun var?",
           "en": "Which appointment do you have?"
         },
         "cues": [
@@ -273,7 +249,6 @@
       {
         "text": "Warum können Sie nicht kommen?",
         "help": {
-          "tr": "Neden gelemiyorsun?",
           "en": "Why can you not come?"
         },
         "cues": [
@@ -290,7 +265,6 @@
       {
         "text": "Bitten Sie um einen neuen Termin.",
         "help": {
-          "tr": "Yeni bir randevu iste.",
           "en": "Ask for a new appointment."
         },
         "cues": [
@@ -309,28 +283,24 @@
       {
         "de": "Ich habe am Dienstag um 10 Uhr einen Termin.",
         "meaning": {
-          "tr": "Salı saat 10'da randevum var.",
           "en": "I have an appointment on Tuesday at 10."
         }
       },
       {
         "de": "Leider kann ich nicht kommen.",
         "meaning": {
-          "tr": "Maalesef gelemiyorum.",
           "en": "Unfortunately I cannot come."
         }
       },
       {
         "de": "Ich muss arbeiten.",
         "meaning": {
-          "tr": "Çalışmam gerekiyor.",
           "en": "I have to work."
         }
       },
       {
         "de": "Kann ich bitte einen neuen Termin haben?",
         "meaning": {
-          "tr": "Yeni bir randevu alabilir miyim?",
           "en": "Can I please have a new appointment?"
         }
       }
@@ -340,7 +310,6 @@
         "points": 10,
         "text": "Sehr geehrte Damen und Herren,\nich habe am Dienstag um 10 Uhr einen Termin bei Doktor Weber. Leider kann ich nicht kommen, ich muss arbeiten.\nKann ich bitte einen neuen Termin haben? Am Donnerstag habe ich Zeit.\nMit freundlichen Grüßen\nAmira Haddad",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -348,13 +317,11 @@
         "points": 5.5,
         "text": "Guten Tag,\nich kann nicht kommen. Ich arbeite. Bitte neue Termin.\nMit freundlichen Grüßen\nAmira Haddad",
         "note": {
-          "tr": "Hangi randevu olduğu yazmıyor: ilk nokta 0 puan. Son nokta anlaşılıyor ama cümle eksik: yarım puan.",
           "en": "It does not say which appointment: the first point gets 0. The last point is understandable but not a full sentence: half."
         }
       }
     ],
     "explanation": {
-      "tr": "İsim bilmiyorsan \"Sehr geehrte Damen und Herren\" her zaman doğrudur.",
       "en": "If you do not know a name, \"Sehr geehrte Damen und Herren\" is always right."
     }
   },
@@ -369,14 +336,12 @@
     "register": "sie",
     "situation": "Sie möchten im August in Dresden Urlaub machen. Schreiben Sie an das Hotel „Elbblick“.",
     "situationHelp": {
-      "tr": "Ağustosta Dresden'de tatil yapmak istiyorsun. \"Elbblick\" oteline yaz.",
       "en": "You want to go on holiday in Dresden in August. Write to the hotel \"Elbblick\"."
     },
     "points": [
       {
         "text": "Wann möchten Sie kommen und wie lange?",
         "help": {
-          "tr": "Ne zaman ve ne kadar kalmak istiyorsun?",
           "en": "When do you want to come and for how long?"
         },
         "cues": [
@@ -395,7 +360,6 @@
       {
         "text": "Was für ein Zimmer brauchen Sie?",
         "help": {
-          "tr": "Nasıl bir oda istiyorsun?",
           "en": "What kind of room do you need?"
         },
         "cues": [
@@ -407,7 +371,6 @@
       {
         "text": "Fragen Sie nach dem Preis.",
         "help": {
-          "tr": "Fiyatı sor.",
           "en": "Ask about the price."
         },
         "cues": [
@@ -424,28 +387,24 @@
       {
         "de": "Ich möchte vom … bis … August kommen.",
         "meaning": {
-          "tr": "… ile … Ağustos arası gelmek istiyorum.",
           "en": "I would like to come from … to … August."
         }
       },
       {
         "de": "Ich brauche ein Zimmer für zwei Personen.",
         "meaning": {
-          "tr": "İki kişilik bir odaya ihtiyacım var.",
           "en": "I need a room for two people."
         }
       },
       {
         "de": "Wie viel kostet das Zimmer?",
         "meaning": {
-          "tr": "Oda ne kadar?",
           "en": "How much is the room?"
         }
       },
       {
         "de": "Haben Sie ein Zimmer frei?",
         "meaning": {
-          "tr": "Boş odanız var mı?",
           "en": "Do you have a room available?"
         }
       }
@@ -455,7 +414,6 @@
         "points": 10,
         "text": "Sehr geehrte Damen und Herren,\nich möchte vom 3. bis 7. August nach Dresden kommen. Haben Sie ein Zimmer frei? Ich brauche ein Zimmer für zwei Personen mit Bad.\nWie viel kostet das Zimmer mit Frühstück?\nMit freundlichen Grüßen\nTomasz Nowak",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -463,13 +421,11 @@
         "points": 7,
         "text": "Sehr geehrte Damen und Herren,\nich kommen im August. Ich möchte Zimmer für zwei Personen. Wie viel kostet?\nMit freundlichen Grüßen\nTomasz Nowak",
         "note": {
-          "tr": "İlk noktada süre yok, üçüncüde neyin fiyatı olduğu eksik. Yine de anlaşılıyor.",
           "en": "The first point does not say how long, the third does not say what costs money. It is still understandable."
         }
       }
     ],
     "explanation": {
-      "tr": "Otel ve kurumlara Sie ile yazılır. Tarih aralığı: vom 3. bis 7. August.",
       "en": "Write to hotels and offices with Sie. For a date range: vom 3. bis 7. August."
     }
   },
@@ -484,14 +440,12 @@
     "register": "du",
     "situation": "Sie möchten heute Abend mit Ihrem Freund Jonas ins Kino gehen. Sie können nicht kommen. Schreiben Sie ihm.",
     "situationHelp": {
-      "tr": "Bu akşam arkadaşın Jonas ile sinemaya gidecektin ama gidemiyorsun. Ona yaz.",
       "en": "You planned to go to the cinema with your friend Jonas tonight. You cannot go. Write to him."
     },
     "points": [
       {
         "text": "Entschuldigen Sie sich.",
         "help": {
-          "tr": "Özür dile.",
           "en": "Apologise."
         },
         "cues": [
@@ -505,7 +459,6 @@
       {
         "text": "Warum können Sie nicht kommen?",
         "help": {
-          "tr": "Neden gelemiyorsun?",
           "en": "Why can you not come?"
         },
         "cues": [
@@ -523,7 +476,6 @@
       {
         "text": "Machen Sie einen neuen Vorschlag.",
         "help": {
-          "tr": "Yeni bir öneri yap.",
           "en": "Suggest another time."
         },
         "cues": [
@@ -546,28 +498,24 @@
       {
         "de": "Es tut mir leid.",
         "meaning": {
-          "tr": "Üzgünüm.",
           "en": "I am sorry."
         }
       },
       {
         "de": "Ich kann heute Abend nicht kommen.",
         "meaning": {
-          "tr": "Bu akşam gelemiyorum.",
           "en": "I cannot come tonight."
         }
       },
       {
         "de": "Hast du am Freitag Zeit?",
         "meaning": {
-          "tr": "Cuma vaktin var mı?",
           "en": "Do you have time on Friday?"
         }
       },
       {
         "de": "Wollen wir am Samstag gehen?",
         "meaning": {
-          "tr": "Cumartesi gidelim mi?",
           "en": "Shall we go on Saturday?"
         }
       }
@@ -577,7 +525,6 @@
         "points": 10,
         "text": "Lieber Jonas,\nes tut mir leid, ich kann heute Abend nicht ins Kino kommen. Ich muss lange arbeiten.\nHast du am Samstag Zeit? Der Film beginnt um 20 Uhr.\nViele Grüße\nMarco",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -585,13 +532,11 @@
         "points": 7,
         "text": "Hallo Jonas,\nich kann nicht kommen. Ich muss arbeiten. Am Samstag ich habe Zeit. Und du?\nBis bald\nMarco",
         "note": {
-          "tr": "Özür yok: ilk nokta 0 puan. \"Am Samstag ich habe\" yerine \"Am Samstag habe ich\" olmalı, ama anlaşılıyor.",
           "en": "There is no apology: the first point gets 0. It should be \"Am Samstag habe ich\", but it is understandable."
         }
       }
     ],
     "explanation": {
-      "tr": "\"Es tut mir leid\" ezberlemeye değer: özür her sınavda çıkabilir.",
       "en": "Learn \"Es tut mir leid\" by heart: apologies can come up in any exam."
     }
   },
@@ -606,14 +551,12 @@
     "register": "sie",
     "situation": "Die Heizung in Ihrer Wohnung ist kaputt. Schreiben Sie Ihrem Vermieter, Herrn Schulz.",
     "situationHelp": {
-      "tr": "Evinde kalorifer bozuk. Ev sahibin Herr Schulz'a yaz.",
       "en": "The heating in your flat is broken. Write to your landlord, Herr Schulz."
     },
     "points": [
       {
         "text": "Was ist das Problem?",
         "help": {
-          "tr": "Sorun ne?",
           "en": "What is the problem?"
         },
         "cues": [
@@ -631,7 +574,6 @@
       {
         "text": "Seit wann gibt es das Problem?",
         "help": {
-          "tr": "Sorun ne zamandan beri var?",
           "en": "Since when has there been a problem?"
         },
         "cues": [
@@ -646,7 +588,6 @@
       {
         "text": "Bitten Sie um Hilfe. Wann sind Sie zu Hause?",
         "help": {
-          "tr": "Yardım iste. Ne zaman evdesin?",
           "en": "Ask for help. When are you at home?"
         },
         "cues": [
@@ -669,28 +610,24 @@
       {
         "de": "Die Heizung ist kaputt.",
         "meaning": {
-          "tr": "Kalorifer bozuk.",
           "en": "The heating is broken."
         }
       },
       {
         "de": "Seit gestern ist es sehr kalt.",
         "meaning": {
-          "tr": "Dünden beri çok soğuk.",
           "en": "It has been very cold since yesterday."
         }
       },
       {
         "de": "Können Sie bitte einen Techniker schicken?",
         "meaning": {
-          "tr": "Lütfen bir teknisyen gönderebilir misiniz?",
           "en": "Can you please send a technician?"
         }
       },
       {
         "de": "Ich bin ab 17 Uhr zu Hause.",
         "meaning": {
-          "tr": "Saat 17'den itibaren evdeyim.",
           "en": "I am at home from 5 pm."
         }
       }
@@ -700,7 +637,6 @@
         "points": 10,
         "text": "Sehr geehrter Herr Schulz,\ndie Heizung in meiner Wohnung ist kaputt. Seit zwei Tagen ist es sehr kalt.\nKönnen Sie bitte einen Techniker schicken? Ich bin jeden Tag ab 17 Uhr zu Hause.\nMit freundlichen Grüßen\nDeniz Aydın",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -708,13 +644,11 @@
         "points": 6.5,
         "text": "Guten Tag Herr Schulz,\nHeizung ist kaputt. Es ist kalt. Können Sie kommen? Ich bin zu Hause am Abend.\nDeniz",
         "note": {
-          "tr": "Ne zamandan beri olduğu yazmıyor: 0 puan. Kapanış sözü eksik: yarım puan.",
           "en": "It does not say since when: 0. The closing phrase is missing: half a point."
         }
       }
     ],
     "explanation": {
-      "tr": "\"Seit\" + zaman: seit gestern, seit zwei Tagen, seit Montag. Fiil şimdiki zamanda kalır.",
       "en": "\"Seit\" + time: seit gestern, seit zwei Tagen, seit Montag. The verb stays in the present tense."
     }
   },
@@ -729,14 +663,12 @@
     "register": "du",
     "situation": "Sie ziehen am Wochenende in eine neue Wohnung. Schreiben Sie Ihrer Kollegin Sara.",
     "situationHelp": {
-      "tr": "Hafta sonu yeni bir eve taşınıyorsun. İş arkadaşın Sara'ya yaz.",
       "en": "You are moving to a new flat at the weekend. Write to your colleague Sara."
     },
     "points": [
       {
         "text": "Warum schreiben Sie?",
         "help": {
-          "tr": "Neden yazıyorsun?",
           "en": "Why are you writing?"
         },
         "cues": [
@@ -751,7 +683,6 @@
       {
         "text": "Bitten Sie um Hilfe. Wann?",
         "help": {
-          "tr": "Yardım iste. Ne zaman?",
           "en": "Ask for help. When?"
         },
         "cues": [
@@ -771,7 +702,6 @@
       {
         "text": "Wo ist die neue Wohnung?",
         "help": {
-          "tr": "Yeni ev nerede?",
           "en": "Where is the new flat?"
         },
         "cues": [
@@ -792,28 +722,24 @@
       {
         "de": "Ich habe eine neue Wohnung.",
         "meaning": {
-          "tr": "Yeni bir evim var.",
           "en": "I have a new flat."
         }
       },
       {
         "de": "Kannst du mir helfen?",
         "meaning": {
-          "tr": "Bana yardım edebilir misin?",
           "en": "Can you help me?"
         }
       },
       {
         "de": "Wir beginnen um 9 Uhr.",
         "meaning": {
-          "tr": "Saat 9'da başlıyoruz.",
           "en": "We start at 9."
         }
       },
       {
         "de": "Die Wohnung ist in der …straße.",
         "meaning": {
-          "tr": "Ev … sokağında.",
           "en": "The flat is in … street."
         }
       }
@@ -823,7 +749,6 @@
         "points": 10,
         "text": "Hallo Sara,\nich habe eine neue Wohnung und ziehe am Samstag um. Kannst du mir bitte helfen? Wir beginnen um 9 Uhr.\nDie neue Wohnung ist in der Seestraße 40, im zweiten Stock. Danach essen wir zusammen Pizza!\nViele Grüße\nDeniz",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -831,13 +756,11 @@
         "points": 8.5,
         "text": "Hallo Sara,\nich habe eine neue Wohnung. Kannst du helfen mir am Samstag um 9 Uhr? Wohnung ist Seestraße 40.\nViele Grüße\nDeniz",
         "note": {
-          "tr": "Kelime sırası hatası (helfen sona gider) ve eksik artikel anlaşılmayı az etkiliyor.",
           "en": "The word order mistake (helfen goes to the end) and the missing article barely affect understanding."
         }
       }
     ],
     "explanation": {
-      "tr": "Kannst du mir bitte helfen? Yardımcı fiil başta, asıl fiil en sonda.",
       "en": "Kannst du mir bitte helfen? The modal verb comes first, the main verb last."
     }
   },
@@ -852,14 +775,12 @@
     "register": "sie",
     "situation": "Sie möchten einen Computerkurs machen. Schreiben Sie an die Volkshochschule.",
     "situationHelp": {
-      "tr": "Bilgisayar kursuna gitmek istiyorsun. Halk eğitim merkezine (Volkshochschule) yaz.",
       "en": "You want to take a computer course. Write to the adult education centre (Volkshochschule)."
     },
     "points": [
       {
         "text": "Warum schreiben Sie?",
         "help": {
-          "tr": "Neden yazıyorsun?",
           "en": "Why are you writing?"
         },
         "cues": [
@@ -879,7 +800,6 @@
       {
         "text": "Wann haben Sie Zeit?",
         "help": {
-          "tr": "Ne zaman vaktin var?",
           "en": "When do you have time?"
         },
         "cues": [
@@ -901,7 +821,6 @@
       {
         "text": "Fragen Sie: Beginn und Preis?",
         "help": {
-          "tr": "Başlangıcı ve fiyatı sor.",
           "en": "Ask about the start and the price."
         },
         "cues": [
@@ -924,28 +843,24 @@
       {
         "de": "Ich möchte einen Computerkurs machen.",
         "meaning": {
-          "tr": "Bilgisayar kursuna gitmek istiyorum.",
           "en": "I would like to take a computer course."
         }
       },
       {
         "de": "Ich habe nur am Abend Zeit.",
         "meaning": {
-          "tr": "Sadece akşamları vaktim var.",
           "en": "I only have time in the evening."
         }
       },
       {
         "de": "Wann beginnt der Kurs?",
         "meaning": {
-          "tr": "Kurs ne zaman başlıyor?",
           "en": "When does the course start?"
         }
       },
       {
         "de": "Wie viel kostet der Kurs?",
         "meaning": {
-          "tr": "Kurs ne kadar?",
           "en": "How much is the course?"
         }
       }
@@ -955,7 +870,6 @@
         "points": 10,
         "text": "Sehr geehrte Damen und Herren,\nich möchte einen Computerkurs machen. Am Vormittag arbeite ich, aber am Abend habe ich Zeit.\nWann beginnt der nächste Kurs und wie viel kostet er?\nVielen Dank!\nMit freundlichen Grüßen\nLeila Rahimi",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -963,13 +877,11 @@
         "points": 7,
         "text": "Guten Tag,\nich möchte Computerkurs. Ich habe Zeit am Abend. Wann beginnt?\nMit freundlichen Grüßen\nLeila Rahimi",
         "note": {
-          "tr": "Fiyat sorusu eksik: üçüncü nokta yarım puan. İlk cümlede machen ve artikel yok: yarım puan.",
           "en": "The price question is missing: half for point three. The first sentence has no \"machen\" and no article: half."
         }
       }
     ],
     "explanation": {
-      "tr": "Üçüncü nokta bazen iki soru ister (Beginn ve Preis). İkisini de yaz.",
       "en": "The third point sometimes asks for two things (start and price). Write both."
     }
   },
@@ -984,14 +896,12 @@
     "register": "sie",
     "situation": "Sie fahren zwei Wochen in die Türkei. Schreiben Sie Ihrer Nachbarin, Frau Lange.",
     "situationHelp": {
-      "tr": "İki haftalığına Türkiye'ye gidiyorsun. Komşun Frau Lange'ye yaz.",
       "en": "You are going to Turkey for two weeks. Write to your neighbour, Frau Lange."
     },
     "points": [
       {
         "text": "Wann fahren Sie weg und wie lange?",
         "help": {
-          "tr": "Ne zaman ve ne kadar süreyle gidiyorsun?",
           "en": "When are you leaving and for how long?"
         },
         "cues": [
@@ -1012,7 +922,6 @@
       {
         "text": "Bitten Sie: Blumen und Post?",
         "help": {
-          "tr": "Çiçekler ve posta için rica et.",
           "en": "Ask her to look after the flowers and the post."
         },
         "cues": [
@@ -1029,7 +938,6 @@
       {
         "text": "Wo ist der Schlüssel?",
         "help": {
-          "tr": "Anahtar nerede?",
           "en": "Where is the key?"
         },
         "cues": [
@@ -1043,28 +951,24 @@
       {
         "de": "Ich fahre zwei Wochen in die Türkei.",
         "meaning": {
-          "tr": "İki haftalığına Türkiye'ye gidiyorum.",
           "en": "I am going to Turkey for two weeks."
         }
       },
       {
         "de": "Können Sie bitte meine Blumen gießen?",
         "meaning": {
-          "tr": "Lütfen çiçeklerimi sulayabilir misiniz?",
           "en": "Can you please water my flowers?"
         }
       },
       {
         "de": "Können Sie bitte meine Post nehmen?",
         "meaning": {
-          "tr": "Lütfen postamı alabilir misiniz?",
           "en": "Can you please take in my post?"
         }
       },
       {
         "de": "Der Schlüssel ist bei Herrn Wolf.",
         "meaning": {
-          "tr": "Anahtar Herr Wolf'ta.",
           "en": "Herr Wolf has the key."
         }
       }
@@ -1074,7 +978,6 @@
         "points": 10,
         "text": "Liebe Frau Lange,\nam Freitag fliege ich für zwei Wochen in die Türkei. Können Sie bitte meine Blumen gießen und meine Post nehmen?\nDer Schlüssel ist bei Herrn Wolf im ersten Stock. Vielen Dank!\nViele Grüße\nElif Kaya",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -1082,13 +985,11 @@
         "points": 8.5,
         "text": "Liebe Frau Lange,\nich fahre in die Türkei zwei Wochen. Bitte Blumen gießen und Post nehmen. Der Schlüssel ist bei Herr Wolf.\nViele Grüße\nElif Kaya",
         "note": {
-          "tr": "\"Bitte Blumen gießen\" anlaşılıyor ama tam cümle değil: yarım puan. Können Sie …? daha kibar.",
           "en": "\"Bitte Blumen gießen\" is understandable but not a full sentence: half. Können Sie …? is more polite."
         }
       }
     ],
     "explanation": {
-      "tr": "Tanıdığın biri için \"Liebe Frau Lange\" + Sie doğrudur. Liebe yazmak du demek değildir.",
       "en": "For someone you know, \"Liebe Frau Lange\" with Sie is correct. Liebe does not mean du."
     }
   },
@@ -1103,14 +1004,12 @@
     "register": "du",
     "situation": "Sie waren am Wochenende bei Ihren Freunden Paul und Mia in Hamburg. Schreiben Sie Paul.",
     "situationHelp": {
-      "tr": "Hafta sonu Hamburg'da arkadaşların Paul ve Mia'daydın. Paul'e yaz.",
       "en": "You visited your friends Paul and Mia in Hamburg at the weekend. Write to Paul."
     },
     "points": [
       {
         "text": "Danken Sie für das Wochenende.",
         "help": {
-          "tr": "Hafta sonu için teşekkür et.",
           "en": "Say thank you for the weekend."
         },
         "cues": [
@@ -1122,7 +1021,6 @@
       {
         "text": "Was war besonders schön?",
         "help": {
-          "tr": "En güzel olan neydi?",
           "en": "What was especially nice?"
         },
         "cues": [
@@ -1139,7 +1037,6 @@
       {
         "text": "Laden Sie Paul und Mia ein.",
         "help": {
-          "tr": "Paul ve Mia'yı davet et.",
           "en": "Invite Paul and Mia."
         },
         "cues": [
@@ -1155,28 +1052,24 @@
       {
         "de": "Vielen Dank für das schöne Wochenende!",
         "meaning": {
-          "tr": "Güzel hafta sonu için çok teşekkürler!",
           "en": "Thank you for the lovely weekend!"
         }
       },
       {
         "de": "Das Essen war sehr lecker.",
         "meaning": {
-          "tr": "Yemek çok lezzetliydi.",
           "en": "The food was delicious."
         }
       },
       {
         "de": "Möchtet ihr mich besuchen?",
         "meaning": {
-          "tr": "Beni ziyaret etmek ister misiniz?",
           "en": "Would you like to visit me?"
         }
       },
       {
         "de": "Im Mai habe ich Zeit.",
         "meaning": {
-          "tr": "Mayısta vaktim var.",
           "en": "I have time in May."
         }
       }
@@ -1186,7 +1079,6 @@
         "points": 10,
         "text": "Lieber Paul,\nvielen Dank für das schöne Wochenende in Hamburg! Der Hafen war super und das Essen war sehr lecker.\nMöchtet ihr mich im Mai in Berlin besuchen? Meine Wohnung ist groß.\nLiebe Grüße auch an Mia\nPriya",
         "note": {
-          "tr": "3 nokta da var, selamlama ve kapanış doğru.",
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
@@ -1194,13 +1086,11 @@
         "points": 8.5,
         "text": "Hallo Paul,\ndanke für Wochenende. Hamburg war schön. Du und Mia kommen nach Berlin im Mai?\nViele Grüße\nPriya",
         "note": {
-          "tr": "Üç nokta da var. Son soruda fiil başa gelmeli: Kommt ihr im Mai nach Berlin?",
           "en": "All three points are there. The last question should start with the verb: Kommt ihr im Mai nach Berlin?"
         }
       }
     ],
     "explanation": {
-      "tr": "Geçmiş için A1'de war ve hatte yeter: Das Essen war gut.",
       "en": "For the past, war and hatte are enough at A1: Das Essen war gut."
     }
   }

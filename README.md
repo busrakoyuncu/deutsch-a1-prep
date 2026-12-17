@@ -1,6 +1,6 @@
 # Deutsch A1
 
-Practice app for the German A1 exam (telc Deutsch A1 / Start Deutsch 1) in English and Turkish. Everything is stored in the browser. There is no account and no server.
+Practice app for the German A1 exam (telc Deutsch A1 / Start Deutsch 1), explained in English. Everything is stored in the browser. There is no account and no server.
 
 ## Run it
 
@@ -62,7 +62,7 @@ python3 -m venv .audio/venv
 The questions come from the BAMF catalogue of 7 May 2025: 300 general ones and 10 for Berlin. **`content/lid/` is not in git, so a fresh clone does not have it.** Keep your own copy of the folder: the translations in it were written by hand and no script can create them again.
 
 ```
-content/lid/questions.json   German text, Turkish and English translation, picture descriptions
+content/lid/questions.json   German text, English translation, picture descriptions
 content/lid/pictures/*.webp  the 13 pictures
 ```
 

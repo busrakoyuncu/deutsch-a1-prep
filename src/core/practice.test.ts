@@ -59,40 +59,24 @@ describe('estimate', () => {
 
 describe('suggestion', () => {
   it('starts with the part worth the most points', () => {
-    expect(suggest({ attempts: [], blueprint: telc, available })).toEqual([{ part: 'S2', minutes: 12 }]);
+    expect(suggest({ attempts: [], blueprint: telc, available })).toEqual({ part: 'S2', minutes: 12 });
   });
 
   it('prefers parts where points are lost', () => {
     const attempts = [...many(4, () => attempt('S2', 9.5, 10)), ...many(4, () => attempt('L2', 5, 5)), ...many(4, () => attempt('L1', 0, 5)), ...many(3, () => attempt('S1', 5, 5)), ...many(3, () => attempt('L3', 5, 5)), ...many(8, () => attempt('grammar', 1, 1)), ...many(10, () => attempt('vocab', 1, 1))];
-    expect(suggest({ attempts, blueprint: telc, available })[0]?.part).toBe('L1');
+    expect(suggest({ attempts, blueprint: telc, available })?.part).toBe('L1');
   });
 
   it('does not offer the same part again and again', () => {
     const attempts = [attempt('S2', 3, 10)];
-    expect(suggest({ attempts, blueprint: telc, available })[0]?.part).not.toBe('S2');
-  });
-
-  it('respects the time filter and never repeats a part within it', () => {
-    for (const minutes of [5, 15, 30]) {
-      const steps = suggest({ attempts: [], blueprint: telc, available, minutes });
-      expect(steps.reduce((sum, s) => sum + s.minutes, 0)).toBeLessThanOrEqual(minutes);
-      expect(steps.length).toBeGreaterThan(0);
-      expect(new Set(steps.map((s) => s.part)).size).toBe(steps.length);
-    }
-  });
-
-  it('offers something else when asked, and starts over when everything was skipped', () => {
-    const first = suggest({ attempts: [], blueprint: telc, available })[0]!.part;
-    expect(suggest({ attempts: [], blueprint: telc, available, skip: [first] })[0]?.part).not.toBe(first);
-    expect(suggest({ attempts: [], blueprint: telc, available, skip: available })).toHaveLength(1);
+    expect(suggest({ attempts, blueprint: telc, available })?.part).not.toBe('S2');
   });
 
   it('raises word-order drills after word-order mistakes in messages', () => {
     const base = many(6, () => attempt('S2', 10, 10));
     const tagged = many(6, () => attempt('S2', 10, 10, { errorTags: ['order.verb-second'] }));
-    const rank = (attempts: Attempt[]) => suggest({ attempts, blueprint: telc, available, minutes: 60 }).findIndex((s) => s.part === 'grammar');
-    expect(rank(tagged)).toBeLessThan(rank(base));
-    expect(suggest({ attempts: tagged, blueprint: telc, available })[0]?.part).toBe('grammar');
+    expect(suggest({ attempts: base, blueprint: telc, available })?.part).not.toBe('grammar');
+    expect(suggest({ attempts: tagged, blueprint: telc, available })?.part).toBe('grammar');
   });
 
   it('is the same whenever it is asked: time passing creates no pressure', () => {
