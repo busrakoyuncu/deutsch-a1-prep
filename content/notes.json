@@ -1,0 +1,72 @@
+{
+  "H1": [
+    { "point": { "en": "Read the question and the three answers before the recording starts." }, "more": { "en": "They tell you what to listen for: a time, a price, a place or a thing." } },
+    { "point": { "en": "Often all three answers are mentioned. Only one answers the question." }, "more": { "en": "Listen for what the two people agree on at the end. Small words such as \"nein\" and \"lieber\" change the answer." }, "examples": [{ "de": "Um drei? Nein, lieber um vier.", "meaning": { "en": "At three? No, better at four." } }] },
+    { "point": { "en": "Numbers are the most common trap." }, "more": { "en": "German says the ones before the tens: 25 is five-and-twenty. Write the number down while you listen." }, "examples": [{ "de": "Das kostet fünfundzwanzig Euro.", "meaning": { "en": "That costs 25 euros." } }] },
+    { "point": { "en": "Decide after the first playing. Use the second one to check." }, "more": { "en": "If you are still unsure, the second playing only has to settle between two answers." } }
+  ],
+  "H2": [
+    { "point": { "en": "You hear every announcement only once." }, "more": { "en": "Read the sentence first and decide what would make it right or wrong. Then listen only for that." } },
+    { "point": { "en": "One detail decides: a time, a platform, a price or a day." }, "more": { "en": "The rest of the sentence is usually true. Compare exactly this one detail." }, "examples": [{ "de": "Der Zug nach Hamburg fährt heute von Gleis 8.", "meaning": { "en": "Today the train to Hamburg leaves from platform 8." } }] },
+    { "point": { "en": "Announcements come from a few places: the station, the airport, a shop." }, "more": { "en": "The same words return every time, such as \"Gleis\", \"Abfahrt\", \"geöffnet\" and \"geschlossen\". Learn them once." } },
+    { "point": { "en": "Do not stop at a word you do not know." }, "more": { "en": "You do not need every word. Keep listening for the detail from the sentence." } }
+  ],
+  "H3": [
+    { "point": { "en": "Somebody speaks on an answering machine. The question asks for one detail." }, "more": { "en": "Mostly a time, a day, a place or a phone number. The question tells you which." } },
+    { "point": { "en": "Messages often change a plan." }, "more": { "en": "First you hear the old plan, then the new one. The answer is what is valid at the end." }, "examples": [{ "de": "Der Termin ist nicht am Montag. Er ist am Dienstag.", "meaning": { "en": "The appointment is not on Monday. It is on Tuesday." } }] },
+    { "point": { "en": "Clock times have an official and an everyday form." }, "more": { "en": "\"halb drei\" means half an hour before three, so 2:30. It does not mean 3:30." }, "examples": [{ "de": "Ich komme um halb drei.", "meaning": { "en": "I am coming at 2:30." } }] },
+    { "point": { "en": "Phone numbers are read digit by digit or in pairs." }, "more": { "en": "Write down what you hear, then compare it with the three answers." } }
+  ],
+  "L1": [
+    { "point": { "en": "Read the sentences first, then the text." }, "more": { "en": "With a sentence in mind you find the right place in the text much faster." } },
+    { "point": { "en": "The answer is always in the text. Find the words that prove it." }, "more": { "en": "If you cannot point at the place, read again. Never answer from what seems likely." } },
+    { "point": { "en": "Check who does what, and when." }, "more": { "en": "The sentence often changes one thing: the person, the day or a \"nicht\"." }, "examples": [{ "de": "Ich kann am Samstag leider nicht kommen.", "meaning": { "en": "Sadly I cannot come on Saturday." } }] },
+    { "point": { "en": "You only need the part the sentence is about." }, "more": { "en": "A new word somewhere else in the text is not a problem. Leave it and move on." } }
+  ],
+  "L2": [
+    { "point": { "en": "Find out first what the person needs." }, "more": { "en": "Buy, rent, repair or learn? Where, and when?" } },
+    { "point": { "en": "Both websites use words from the situation. Only one offers what the person wants." }, "more": { "en": "One shop sells bicycles, the other one repairs them. Look at the verb." }, "examples": [{ "de": "Wir reparieren Ihr Fahrrad in zwei Tagen.", "meaning": { "en": "We repair your bicycle in two days." } }] },
+    { "point": { "en": "Then check the details: place, day, price, and who it is for." }, "more": { "en": "A course for children does not help an adult. A shop in Hamburg does not help in Berlin." } },
+    { "point": { "en": "You do not have to read every line." }, "more": { "en": "Read the headings and the short lines. Decide as soon as one website clearly does not fit." } }
+  ],
+  "L3": [
+    { "point": { "en": "First ask: where does this sign hang?" }, "more": { "en": "The place gives you half of the meaning: a doctor's door, a shop, a station." } },
+    { "point": { "en": "Small words decide." }, "more": { "en": "\"nur\" means only, \"ab\" means from, \"bis\" means until, \"kein\" means no." }, "examples": [{ "de": "Geöffnet: Montag bis Freitag, 9 bis 18 Uhr", "meaning": { "en": "Open Monday to Friday, 9 am to 6 pm" } }] },
+    { "point": { "en": "Compare days and times with the sentence, one by one." }, "more": { "en": "Monday to Friday means closed on Saturday. \"ab 18 Uhr\" means from 6 pm, not before." } },
+    { "point": { "en": "Signs say what is allowed and what is not." }, "more": { "en": "\"verboten\" and \"kein\" forbid something. \"Bitte\" asks you to do something." }, "examples": [{ "de": "Rauchen verboten", "meaning": { "en": "No smoking" } }] }
+  ],
+  "S1": [
+    { "point": { "en": "Everything you need is in the text about the person." }, "more": { "en": "You never invent anything. Find the fact and copy it into the right field." } },
+    { "point": { "en": "The words on forms are always the same. Learn them once." }, "examples": [{ "de": "Familienname · Vorname · Wohnort · Postleitzahl", "meaning": { "en": "surname · first name · town · postcode" } }] },
+    { "point": { "en": "Small spelling mistakes are forgiven. Numbers must be exactly right." }, "more": { "en": "Copy postcodes, phone numbers and dates digit by digit." } },
+    { "point": { "en": "German dates go day, month, year." }, "more": { "en": "12.03.1990 is the 12th of March, not the 3rd of December." } },
+    { "point": { "en": "Put the fact into the field that asks for it." }, "more": { "en": "The most common mistake is the right answer in the wrong field, for example the town under \"Straße\"." } }
+  ],
+  "S2": [
+    { "point": { "en": "The task gives you three points. Write one or two sentences for each." }, "more": { "en": "Each point is worth up to 3 of the 10 points. A point you leave out earns nothing, whatever else you write." } },
+    { "point": { "en": "Begin and end like a letter." }, "more": { "en": "The last point is for greeting and closing. Use \"Sie\" for offices and strangers and \"du\" for friends, never both in one message." }, "examples": [{ "de": "Sehr geehrte Frau Kaya, … Mit freundlichen Grüßen", "meaning": { "en": "To an office or a stranger" } }, { "de": "Liebe Lena, … Viele Grüße", "meaning": { "en": "To a friend" } }] },
+    { "point": { "en": "Short sentences are safer than long ones." }, "more": { "en": "Person, verb, rest. About 30 words are enough." }, "examples": [{ "de": "Ich komme am Freitag um 15 Uhr.", "meaning": { "en": "I am coming on Friday at 3 pm." } }] },
+    { "point": { "en": "Keep a few sentences ready that fit almost every task." }, "examples": [{ "de": "Ich habe eine Frage.", "meaning": { "en": "I have a question." } }, { "de": "Können Sie mir bitte helfen?", "meaning": { "en": "Could you please help me?" } }] },
+    { "point": { "en": "Read your message once more at the end." }, "more": { "en": "Three points answered? Greeting and closing there? Nouns with a capital letter?" } }
+  ],
+  "P1": [
+    { "point": { "en": "You talk about yourself. Seven short sentences are enough." }, "more": { "en": "Name, age, country, home, languages, job, hobby. Write them here and learn them by heart." } },
+    { "point": { "en": "Then the examiner asks you to spell a word and to say a number." }, "more": { "en": "Often it is your name or your street, and your phone number or postcode. Practise the German alphabet with your own name." } },
+    { "point": { "en": "What counts is that the examiner understands you." }, "more": { "en": "Speak slowly and clearly. A small mistake costs little when your sentence is understood." } },
+    { "point": { "en": "Know your first sentence by heart." }, "more": { "en": "It gets you started, and the next sentences follow more easily." }, "examples": [{ "de": "Ich heiße Elif und komme aus der Türkei.", "meaning": { "en": "My name is Elif and I come from Turkey." } }] }
+  ],
+  "vocab": [
+    { "point": { "en": "Learn every noun together with der, die or das." }, "more": { "en": "The article belongs to the word. You need it for almost every sentence later." }, "examples": [{ "de": "der Tisch, die Lampe, das Bett", "meaning": { "en": "the table, the lamp, the bed" } }] },
+    { "point": { "en": "Nouns always begin with a capital letter." }, "more": { "en": "That is how you find them in every text, and examiners look for it in your message." }, "examples": [{ "de": "Ich kaufe Brot und Milch.", "meaning": { "en": "I am buying bread and milk." } }] },
+    { "point": { "en": "Learn the plural with the word." }, "more": { "en": "German plurals follow no single rule, so each card shows its plural." }, "examples": [{ "de": "ein Kind, zwei Kinder", "meaning": { "en": "one child, two children" } }] },
+    { "point": { "en": "A word stays longer when you know it in a sentence." }, "more": { "en": "Every card has an example. Say it aloud once." } },
+    { "point": { "en": "Be honest when you rate yourself." }, "more": { "en": "\"Almost\" keeps the tile half. The word returns in a later round until you know it." } }
+  ],
+  "grammar": [
+    { "point": { "en": "In a normal sentence the verb is in position 2." }, "more": { "en": "Position 1 can be the person, a time or a place. The verb does not move." }, "examples": [{ "de": "Ich lerne heute Deutsch.", "meaning": { "en": "I am learning German today." } }, { "de": "Heute lerne ich Deutsch.", "meaning": { "en": "Today I am learning German." } }] },
+    { "point": { "en": "A question with a question word: question word, verb, person." }, "examples": [{ "de": "Wo wohnen Sie?", "meaning": { "en": "Where do you live?" } }] },
+    { "point": { "en": "A yes/no question begins with the verb." }, "examples": [{ "de": "Kommen Sie aus Berlin?", "meaning": { "en": "Do you come from Berlin?" } }] },
+    { "point": { "en": "With können, möchten and müssen the second verb goes to the end." }, "examples": [{ "de": "Ich möchte einen Termin machen.", "meaning": { "en": "I would like to make an appointment." } }] },
+    { "point": { "en": "Separable verbs split. The small part goes to the end." }, "examples": [{ "de": "Ich rufe Sie morgen an.", "meaning": { "en": "I will call you tomorrow." } }] }
+  ]
+}

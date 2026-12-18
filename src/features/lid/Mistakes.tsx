@@ -1,7 +1,7 @@
-import { CheckCircleIcon, XCircleIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 import type { CivicsQuestion } from '@/content/schema';
 import { useLanguage } from '@/i18n';
+import { Mark } from '@/ui/Choice';
 import { Picture, TranslationToggle } from './Question';
 import { translationStore } from './store';
 
@@ -14,17 +14,17 @@ export function Mistakes({ items }: { items: { question: CivicsQuestion; answer:
 
   return (
     <section className="mt-12">
-      <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t-[1.5px] border-ink pt-3">
         <h2>{t('summary.mistakes')}</h2>
         <TranslationToggle />
       </div>
-      <ul className="divide-y divide-line border-y border-line">
+      <ul className="divide-y divide-track">
         {items.map(({ question, answer }) => {
           const translation = translate ? question.translation[language] : undefined;
           const option = (index: number) => (
             <span className="min-w-0 flex-1">
               <span lang="de" className="block">{question.options[index]}</span>
-              {translation?.options && <span className="block text-[0.95rem] text-muted">{translation.options[index]}</span>}
+              {translation?.options && <span className="block text-sm text-muted">{translation.options[index]}</span>}
             </span>
           );
           return (
@@ -33,12 +33,12 @@ export function Mistakes({ items }: { items: { question: CivicsQuestion; answer:
               {translation && <p className="text-muted">{translation.question}</p>}
               {question.picture && <div className="mt-3"><Picture question={question} small /></div>}
               <p className="mt-2.5 flex items-start gap-2">
-                <XCircleIcon size={22} weight="fill" className="mt-0.5 shrink-0 text-bad" aria-hidden />
+                <Mark right={false} />
                 <span className="sr-only">{t('common.yourAnswer')}:</span>
                 {answer === undefined ? <span className="text-muted">{t('lid.noAnswer')}</span> : option(answer)}
               </p>
               <p className="mt-1 flex items-start gap-2 font-semibold">
-                <CheckCircleIcon size={22} weight="fill" className="mt-0.5 shrink-0 text-good" aria-hidden />
+                <Mark right />
                 <span className="sr-only">{t('common.rightAnswer')}:</span>
                 {option(question.correct)}
               </p>

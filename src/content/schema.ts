@@ -7,6 +7,20 @@ export const translated = z.object({ en: z.string().min(1) }).strict();
 export const examPartIds = ['H1', 'H2', 'H3', 'L1', 'L2', 'L3', 'S1', 'S2', 'P1', 'P2', 'P3', 'grammar', 'vocab'] as const;
 export const examPart = z.enum(examPartIds);
 
+/**
+ * Work notes for one station: what the part is, how it works and where people lose points.
+ * One bold sentence, at most two plain ones, and German examples where they help.
+ */
+export const note = z
+  .object({
+    point: translated,
+    more: translated.optional(),
+    examples: z.array(z.object({ de: z.string().min(1), meaning: translated }).strict()).min(1).max(2).optional(),
+  })
+  .strict();
+export const notes = z.partialRecord(examPart, z.array(note).min(3).max(5));
+export type Note = z.infer<typeof note>;
+
 export const topics = [
   'person',
   'familie',

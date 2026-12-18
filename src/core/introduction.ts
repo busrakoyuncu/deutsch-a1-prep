@@ -24,5 +24,6 @@ export function introductionSentences(data: IntroductionData): string[] {
   return sentences.filter(([key]) => value(key) !== '').map(([, sentence]) => sentence);
 }
 
-/** "Elif" becomes "E – L – I – F". Letters outside the German alphabet stay as they are. */
-export const spelled = (word: string): string => [...word.trim().toLocaleUpperCase('de')].filter((letter) => letter !== ' ').join(' – ');
+/** "Elif" becomes "E – L – I – F". Letters outside the German alphabet stay as they are, and "ß" stays one letter instead of turning into "SS". */
+export const spelled = (word: string): string =>
+  [...word.trim()].filter((letter) => letter !== ' ').map((letter) => (letter === 'ß' ? letter : letter.toLocaleUpperCase('de'))).join(' – ');

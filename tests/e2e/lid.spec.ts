@@ -42,25 +42,34 @@ test('practising explains mistakes and remembers them', async ({ page }) => {
   await expect(page.getByText('1 of 2 right')).toBeVisible();
   await expect(page.getByRole('heading', { name: emblem.question })).toBeVisible();
 
-  await page.getByRole('link', { name: 'Back to the overview' }).click();
-  await expect(page.getByText('1 of 310 questions known')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Round done');
+  await expect(page.getByRole('img', { name: '1 right, 1 tried, 0 open' })).toBeVisible();
+
+  await page.getByRole('link', { name: 'The line' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^1\s*question answered right$/);
+  await expect(page.getByText('310 in the catalogue')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'You are here' })).toBeVisible();
   await page.getByRole('button', { name: 'My mistakes (1)' }).click();
   await expect(page.getByRole('heading', { name: emblem.question })).toBeVisible();
 
-  // The civics test has nothing to do with the A1 points.
+  // The civics test has nothing to do with the A1 tiles.
   await page.goto('/');
-  await expect(page.getByText('Every block below is one part of the exam.')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^0\s*tiles laid$/);
 });
 
 test('leaving a round keeps the place and the choice', async ({ page }) => {
   await page.goto('/lid');
-  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/^0\s*questions answered right$/);
+  const start = page.getByRole('region', { name: 'Start here' });
+  await expect(start.getByRole('heading')).toHaveText('Basic rights');
+  await start.getByRole('button', { name: 'Start', exact: true }).click();
   await expect(page.getByRole('radio')).toHaveCount(4);
   await page.keyboard.press('2');
   const chosen = await page.locator('input:checked').inputValue();
   await page.getByRole('link', { name: 'Leave exercise' }).click();
   await page.reload();
-  await page.getByRole('button', { name: 'Continue' }).click();
+  await expect(page.getByRole('button', { name: /^Basic rights/ })).toContainText('round open');
+  await page.getByRole('region', { name: 'You are here' }).getByRole('button', { name: 'Continue', exact: true }).click();
   await expect(page.locator(`input[value="${chosen}"]`)).toBeChecked();
 });
 
@@ -97,9 +106,10 @@ for (const [count, verdict, short] of [
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(`${count} of 33 right`);
     await expect(page.getByText(verdict)).toBeVisible();
     await expect(page.getByText('No answer')).toHaveCount(1);
-    await page.getByRole('link', { name: 'Back to the overview' }).click();
+    await page.getByRole('link', { name: 'The line' }).click();
     await expect(page.getByText(short, { exact: true })).toBeVisible();
-    await expect(page.getByText(`${count} of 310 questions known`)).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(new RegExp(`^${count}\\s*questions answered right$`));
+    await expect(page.getByText(/^Estimate today: about \d+ of 33 right in a test\./)).toBeVisible();
     await expect(page.getByRole('button', { name: `My mistakes (${33 - count})` })).toBeVisible();
   });
 }

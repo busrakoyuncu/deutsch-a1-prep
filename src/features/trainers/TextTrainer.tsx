@@ -43,8 +43,8 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
       verdict={checked ? { tone: points === statements.length ? 'right' : 'wrong', text: points === statements.length ? t('common.right') : t('common.partly', { points: number(points), max: statements.length }) } : undefined}
       action={<Button look="primary" onClick={act} disabled={!complete}>{checked ? next.label : t('common.check')}</Button>}
     >
-      <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
-        <p lang="de" className="paper rounded-lg p-5 leading-relaxed whitespace-pre-line lg:sticky lg:top-24">
+      <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">
+        <p lang="de" className="paper p-5 leading-relaxed whitespace-pre-line desk:sticky desk:top-20">
           <Highlighted text={exercise.text} passages={checked ? statements.map((s) => s.evidence) : []} />
         </p>
         <div>

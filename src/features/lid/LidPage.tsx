@@ -1,96 +1,58 @@
 import { ArrowRightIcon } from '@phosphor-icons/react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import { civicsQuestions } from '@/content/civics';
-import type { CivicsTopic } from '@/content/schema';
+import { civicsById, civicsQuestions } from '@/content/civics';
+import { civicsTopics, type CivicsTopic } from '@/content/schema';
 import { civicsTest, knownOf, mistakesOf, pastTests, standings, verdictOf } from '@/core/civics';
+import { countTiles, isComplete, tilesOf, tileStates, whereAmI } from '@/core/tiles';
 import type { CivicsAttempt } from '@/core/types';
 import { useCivicsAttempts } from '@/db/progress';
+import { useLanguage } from '@/i18n';
 import { Button, buttonClass } from '@/ui/Button';
-import { MapBlock, MapRow } from '@/ui/MapBlock';
+import { HereCard, hereLink, HereLinks } from '@/ui/HereCard';
+import { LineDown, type Stop } from '@/ui/Line';
 import { Note } from '@/ui/Note';
-import { Line, Opening } from '@/ui/Opening';
-import { wide } from '@/ui/Page';
-import { ROUND, testStore, useOpenCivics, useStartCivics } from './store';
+import { Page, Sheet, usePageTitle } from '@/ui/Page';
+import { testStore, useOpenCivics, useStartCivics } from './store';
 
 const officialPage = 'https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html';
 const SHOWN_TESTS = 3;
+/** With fewer answered questions an estimate would say little. */
+const ENOUGH_ANSWERS = 20;
 
-/** Every row has about the same number of questions, so that the widths can be compared. */
-const rows: CivicsTopic[][] = [['staat', 'wahlen'], ['recht', 'alltag', 'grundrechte'], ['verantwortung', 'teilung', 'europa', 'berlin']];
+const isTopic = (key: string): key is CivicsTopic => (civicsTopics as readonly string[]).includes(key);
 
-function Topics({ attempts }: { attempts: CivicsAttempt[] }) {
-  const { t } = useTranslation();
-  const { practise } = useStartCivics(attempts);
-  const open = useOpenCivics();
-  const standing = standings(attempts);
-  return (
-    <section aria-label={t('lid.topicsTitle')} data-hue="civics" className="grid gap-1 [--tall:4.75rem]">
-      {rows.map((topics) => {
-        const blocks = topics.map((topic) => {
-          const pool = civicsQuestions.filter((question) => question.topic === topic);
-          return { topic, total: pool.length, known: knownOf(pool, standing).length };
-        });
-        return (
-          <MapRow key={topics[0]} columns={blocks.map(({ total }) => `minmax(max-content, ${total}fr)`).join(' ')}>
-            {blocks.map(({ topic, known, total }) => (
-              <MapBlock key={topic} worth={total / 10} low={known / total} go={() => practise(topic)} className="flex items-center justify-between gap-3 px-3 py-2 lg:flex-col lg:items-start lg:justify-center lg:gap-0 lg:px-3.5">
-                <span className="font-bold">{t(`lid.topics.${topic}`)}</span>
-                <span className="shrink-0 text-[0.95rem] tabular-nums">{t('lid.topicKnown', { known, total })}{open.some(({ key }) => key === topic) && ` · ${t('lid.roundOpen')}`}</span>
-              </MapBlock>
-            ))}
-          </MapRow>
-        );
-      })}
-    </section>
-  );
-}
-
-function Next({ attempts, mistakes }: { attempts: CivicsAttempt[]; mistakes: number }) {
-  const { t } = useTranslation();
-  const { practise } = useStartCivics(attempts);
-  const [open] = useOpenCivics();
-  return (
-    <>
-      <h2>{open ? t('lid.openRound') : t('lid.practise', { count: ROUND })}</h2>
-      <p className="text-muted">{open ? t('start.resume', open) : t('lid.practiseText')}</p>
-      <div className="mt-3 grid gap-2 max-lg:grid-cols-[auto_1fr]">
-        <Button look="primary" onClick={() => practise(open?.key ?? 'all')}>{t(open ? 'start.continue' : 'lid.start')}<ArrowRightIcon size={18} weight="bold" aria-hidden /></Button>
-        {mistakes > 0 && open?.key !== 'mistakes' && <Button onClick={() => practise('mistakes')}>{t('lid.onlyMistakes', { total: mistakes })}</Button>}
-      </div>
-    </>
-  );
-}
-
-function TestSection({ attempts }: { attempts: CivicsAttempt[] }) {
+/** The end of the line: a test like the real one, and how the last ones went. */
+function Test({ attempts }: { attempts: CivicsAttempt[] }) {
   const { t } = useTranslation();
   const { test } = useStartCivics(attempts);
   const run = testStore.use();
   const finished = pastTests(attempts).slice(0, SHOWN_TESTS);
   return (
-    <section>
-      <h2>{t('lid.testTitle')}</h2>
-      <p className="mt-1 max-w-[60ch] text-muted">{t('lid.testText')}</p>
-      <div className="mt-4 flex flex-wrap items-center gap-3">
+    <section aria-labelledby="test">
+      <h2 id="test" className="text-base">{t('lid.testTitle')}</h2>
+      <p className="text-sm text-muted">{t('lid.testText')}</p>
+      <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
         {run && !run.finished ? (
           <>
             <Link to="/lid/test" className={buttonClass('secondary')}>{t('lid.testContinue')}</Link>
-            <span className="text-muted tabular-nums">{t('start.resume', { done: Object.keys(run.answers).length, total: run.items.length })}</span>
-            <Button look="quiet" onClick={() => testStore.set(null)}>{t('lid.testDiscard')}</Button>
+            <span className="text-sm text-muted tabular-nums">{t('lid.answered', { done: Object.keys(run.answers).length, total: run.items.length })}</span>
+            <button type="button" onClick={() => testStore.set(null)} className={hereLink}>{t('lid.testDiscard')}</button>
           </>
         ) : (
           <>
             <Button onClick={test}>{t('lid.testStart')}</Button>
-            {run && <Link to="/lid/test" className={buttonClass('quiet')}>{t('lid.lastResult')}</Link>}
+            {run && <Link to="/lid/test" className={hereLink}>{t('lid.lastResult')}</Link>}
           </>
         )}
       </div>
       {finished.length > 0 && (
         <>
-          <h3 className="mt-6 mb-1">{t('lid.results')}</h3>
-          <ul className="divide-y divide-line border-y border-line">
+          <h3 className="mt-5 text-sm font-normal text-muted">{t('lid.results')}</h3>
+          <ul>
             {finished.map(({ at, right, total }) => (
-              <li key={at} className="flex flex-wrap justify-between gap-x-4 py-2.5">
+              <li key={at} className="flex flex-wrap justify-between gap-x-4 py-1">
                 <span className="font-semibold tabular-nums">{t('common.partly', { points: right, max: total })}</span>
                 <span className="text-muted">{t(`lid.short.${verdictOf(right)}`)}</span>
               </li>
@@ -105,47 +67,121 @@ function TestSection({ attempts }: { attempts: CivicsAttempt[] }) {
 function Facts({ complete }: { complete: boolean }) {
   const { t } = useTranslation();
   return (
-    <section>
-      <h2>{t('lid.facts')}</h2>
-      <p className="mt-1 max-w-[60ch] text-muted">{t('lid.factsText', civicsTest)}</p>
-      <p className="mt-2"><a href={officialPage} target="_blank" rel="noreferrer" className="text-focus underline">{t('lid.link')}</a></p>
-      {complete && <p className="mt-6 max-w-[60ch] text-[0.95rem] text-muted">{t('lid.source')}</p>}
+    <section aria-labelledby="facts">
+      <h2 id="facts" className="border-t-[1.5px] border-ink pt-3">{t('lid.facts')}</h2>
+      <p className="mt-2 text-muted">{t('lid.factsText', civicsTest)}</p>
+      <p className="mt-1"><a href={officialPage} target="_blank" rel="noreferrer" className={hereLink}>{t('lid.link')}</a></p>
+      {complete && <p className="mt-4 text-sm text-muted">{t('lid.source')}</p>}
     </section>
+  );
+}
+
+function Home({ attempts }: { attempts: CivicsAttempt[] }) {
+  const { t } = useTranslation();
+  const { number } = useLanguage();
+  const { practise } = useStartCivics(attempts);
+  const open = useOpenCivics();
+  usePageTitle(t('lid.title'));
+
+  const states = useMemo(() => tileStates(attempts), [attempts]);
+  const idsOf = useMemo(() => {
+    const topics = new Map<CivicsTopic, string[]>(civicsTopics.map((topic) => [topic, civicsQuestions.filter((question) => question.topic === topic).map((question) => question.id)]));
+    return (topic: CivicsTopic) => topics.get(topic) ?? [];
+  }, []);
+  const tiles = (topic: CivicsTopic) => tilesOf(idsOf(topic), states);
+  const count = countTiles(tilesOf(civicsQuestions.map((question) => question.id), states));
+
+  // The estimate looks at the latest answer to every question, because a test asks what you know now.
+  const standing = standings(attempts);
+  const known = knownOf(civicsQuestions, standing).length;
+  const mistakes = mistakesOf(civicsQuestions, standing).length;
+  const answered = known + mistakes;
+
+  const line = civicsTopics.filter((topic) => idsOf(topic).length > 0);
+  const where = whereAmI({
+    line,
+    visits: attempts.flatMap(({ exerciseId, at }) => { const topic = civicsById(exerciseId)?.topic; return topic ? [{ station: topic, at }] : []; }),
+    open: open.map((round) => round.key).filter(isTopic),
+    complete: (topic) => isComplete(tiles(topic)),
+  });
+  const [round, ...others] = open;
+  const nameOf = (key: string) => (key === 'all' ? t('lid.mixed') : key === 'mistakes' ? t('lid.mistakesRound') : isTopic(key) ? t(`lid.topics.${key}`) : key);
+  const here = round?.key ?? where.station;
+  const first = where.first && !round;
+  const before = where.before.filter((topic) => topic !== here);
+
+  const stops: Stop[] = line.map((topic) => ({
+    id: topic,
+    name: nameOf(topic),
+    tiles: tiles(topic),
+    here: topic === here,
+    go: () => practise(topic),
+    aside: open.some(({ key }) => key === topic) ? t('line.roundOpen') : undefined,
+  }));
+  const more = [
+    ...others.map(({ key }) => ({ key, label: nameOf(key) })),
+    ...(open.some(({ key }) => key === 'all') ? [] : [{ key: 'all', label: t('lid.mixed') }]),
+    ...(mistakes > 0 && !open.some(({ key }) => key === 'mistakes') ? [{ key: 'mistakes', label: t('lid.onlyMistakes', { total: mistakes }) }] : []),
+  ];
+
+  return (
+    <div data-hue="civics">
+      <Sheet width="home" className="pt-2 pb-24 desk:pt-6">
+        <div className="grid gap-y-8 desk:grid-cols-[minmax(0,1fr)_26rem] desk:items-end desk:gap-x-16">
+          <div>
+            <h1 className="flex flex-wrap items-end gap-x-3 gap-y-1">
+              <span className="font-display text-[clamp(3.75rem,14vw,6rem)] leading-[0.85] tabular-nums">{number(count.whole)}</span>
+              <span className="pb-0.5 font-display text-xl leading-tight">{t('lid.laid', { count: count.whole })}</span>
+            </h1>
+            <p className="mt-3 text-sm text-muted tabular-nums">{t('lid.whole', { count: count.total })}</p>
+            <p className="mt-7 max-w-[34rem] text-muted">
+              {answered >= ENOUGH_ANSWERS ? t('lid.estimate', { ...civicsTest, right: Math.round((known / answered) * civicsTest.total) }) : t('lid.noEstimate', civicsTest)}
+            </p>
+          </div>
+
+          <HereCard
+            label={t(first ? 'line.startHere' : 'line.here')}
+            title={here && nameOf(here)}
+            round={round}
+            hue="civics"
+            action={(
+              <Button look="primary" onClick={() => here && practise(here)}>
+                {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
+              </Button>
+            )}
+          >
+            {before.length > 0 && (
+              <HereLinks label={t('line.before')}>
+                {before.map((topic) => <button key={topic} type="button" onClick={() => practise(topic)} className={hereLink}>{nameOf(topic)}</button>)}
+              </HereLinks>
+            )}
+            {more.length > 0 && (
+              <HereLinks label={t('lid.other')}>
+                {more.map(({ key, label }) => <button key={key} type="button" onClick={() => practise(key)} className={hereLink}>{label}</button>)}
+              </HereLinks>
+            )}
+          </HereCard>
+        </div>
+
+        <div className="mt-12 grid gap-y-12 desk:mt-16 desk:grid-cols-[minmax(0,1fr)_26rem] desk:gap-x-16">
+          <LineDown stretches={[{ id: 'topics', hue: 'civics', name: t('lid.topicsTitle'), stops }]} end={<Test attempts={attempts} />} />
+          <Facts complete />
+        </div>
+      </Sheet>
+    </div>
   );
 }
 
 export function LidPage() {
   const { t } = useTranslation();
   const attempts = useCivicsAttempts();
-  const total = civicsQuestions.length;
   if (!attempts) return null;
-  if (total === 0) {
+  if (civicsQuestions.length === 0) {
     return (
-      <>
-        <Opening page={t('lid.title')} title={t('lid.title')} lead={t('lid.text')} />
-        <div className={`${wide} grid gap-8 pt-7 pb-20`}><Note tone="info" boxed>{t('lid.missing')}</Note><Facts complete={false} /></div>
-      </>
+      <Page title={t('lid.title')} lead={t('lid.text')} back={false}>
+        <div className="grid gap-8"><Note tone="info" boxed>{t('lid.missing')}</Note><Facts complete={false} /></div>
+      </Page>
     );
   }
-  const standing = standings(attempts);
-  const known = knownOf(civicsQuestions, standing).length;
-  return (
-    <>
-      <Opening
-        page={t('lid.title')}
-        title={t('lid.known', { known, total })}
-        lead={t('lid.lead', civicsTest)}
-        line={<Line low={known} total={total} />}
-        next={<Next attempts={attempts} mistakes={mistakesOf(civicsQuestions, standing).length} />}
-      />
-      <div className={`${wide} pt-7 pb-20`}>
-        <Topics attempts={attempts} />
-        <p className="mt-3 text-[0.95rem] text-muted">{t('lid.knownHelp')}</p>
-        <div className="mt-12 grid gap-x-12 gap-y-10 lg:grid-cols-2">
-          <TestSection attempts={attempts} />
-          <Facts complete />
-        </div>
-      </div>
-    </>
-  );
+  return <Home attempts={attempts} />;
 }

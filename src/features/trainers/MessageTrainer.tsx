@@ -23,14 +23,14 @@ function LevelRow<T extends number>({ name, label, levels, value, onChange }: {
 }) {
   const { number } = useLanguage();
   return (
-    <fieldset className="border-t border-line py-4">
+    <fieldset className="border-t border-track py-4">
       <legend className="float-left mb-2 w-full font-semibold">{label}</legend>
-      <div className="clear-both grid gap-2 sm:grid-cols-3">
+      <div className="clear-both grid gap-2 md:grid-cols-3">
         {levels.map((level) => (
-          <label key={level.value} className="flex min-h-11 items-center gap-2.5 rounded-lg border border-edge press bg-surface px-3 py-2 leading-tight hover:border-ink has-checked:border-ink has-checked:bg-accent-soft has-checked:ring-1 has-checked:ring-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus">
+          <label key={level.value} className="flex option min-h-12 items-center gap-2.5 leading-tight">
             <input type="radio" name={name} checked={value === level.value} onChange={() => onChange(level.value)} className="sr-only" />
-            <span className="min-w-6 text-lg font-bold tabular-nums">{number(level.value)}</span>
-            <span className="text-[0.95rem]">{level.text}</span>
+            <span className="min-w-6 font-display text-lg font-semibold tabular-nums">{number(level.value)}</span>
+            <span className="text-sm">{level.text}</span>
           </label>
         ))}
       </div>
@@ -78,7 +78,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
       <ul className="mt-2 grid gap-2">
         {exercise.points.map((point) => (
           <li key={point.text} className="flex gap-3">
-            <span aria-hidden className="mt-2.5 size-1.5 shrink-0 rounded-full bg-ink" />
+            <span aria-hidden className="mt-2.5 size-1.5 shrink-0 bg-ink" />
             <span>
               <German className="font-semibold">{point.text}</German>
               <span className="block text-muted">{pick(point.help)}</span>
@@ -92,10 +92,10 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
   if (!found) {
     return (
       <Frame wide extra={<ExtraKeys />} action={<Button look="primary" onClick={() => void check()} disabled={words === 0}>{t('message.check')}</Button>}>
-        <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
+        <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">
           <div>
             {task}
-            <details className="mt-6 border-t border-line pt-3">
+            <details className="mt-8 border-t-[1.5px] border-ink pt-1">
               <summary className="min-h-11 py-2 font-semibold">{t('message.phrases')}</summary>
               <ul className="grid gap-3 pb-2">
                 {exercise.phrases.map((phrase) => (
@@ -106,7 +106,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
           </div>
           <div>
             <div className="mb-2 flex items-baseline justify-between gap-4">
-              <label htmlFor="message" className="text-[1.1875rem] font-bold">{t('message.label')}</label>
+              <label htmlFor="message" className="text-xl leading-tight font-semibold">{t('message.label')}</label>
               <span className="text-muted tabular-nums">{t('message.words', { count: words })} · {t('message.goal')}</span>
             </div>
             <textarea
@@ -120,7 +120,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
               }}
               autoCorrect="off"
               spellCheck={false}
-              className="block w-full resize-y rounded-lg border border-edge bg-surface p-4 text-lg leading-relaxed"
+              className="field block w-full resize-y p-4 text-lg leading-relaxed"
             />
           </div>
         </div>
@@ -146,14 +146,14 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
       extra={<Button onClick={() => setFound(undefined)}>{t('message.edit')}</Button>}
       action={<Button look="primary" onClick={save} disabled={!rubric}>{t('message.saveScore')}</Button>}
     >
-      <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+      <div className="grid items-start gap-10 desk:grid-cols-2 desk:gap-12">
         <div>
           <h2>{t('message.label')}</h2>
-          <p lang="de" className="paper mt-2 rounded-lg p-4 leading-relaxed whitespace-pre-line">{text.trim()}</p>
+          <p lang="de" className="paper mt-2 p-4 leading-relaxed whitespace-pre-line">{text.trim()}</p>
           <h2 className="mt-8 mb-3">{t('message.findings')}</h2>
           <Findings exercise={exercise} feedback={found} />
           <p className="mt-4 text-muted">{t('message.limits')}</p>
-          <div className="mt-6 border-t border-line pt-5">
+          <div className="mt-8">
             <Button onClick={() => void copy()}><CopyIcon size={20} aria-hidden />{t('message.copy')}</Button>
             <p aria-live="polite" className="mt-2 text-muted">{copied === 'yes' ? t('message.copied') : copied === 'failed' ? t('message.copyFailed') : t('message.copyHelp')}</p>
           </div>
@@ -164,7 +164,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
             {exercise.samples.map((sample) => (
               <figure key={sample.text}>
                 <figcaption className="mb-1.5"><strong className="tabular-nums">{t('common.pointsOf', { points: number(sample.points), max: MESSAGE_MAX })}.</strong> {pick(sample.note)}</figcaption>
-                <p lang="de" className="paper rounded-lg p-4 leading-relaxed whitespace-pre-line">{sample.text}</p>
+                <p lang="de" className="paper p-4 leading-relaxed whitespace-pre-line">{sample.text}</p>
               </figure>
             ))}
           </div>

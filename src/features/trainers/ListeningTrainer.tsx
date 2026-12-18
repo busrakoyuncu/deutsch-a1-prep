@@ -34,33 +34,44 @@ function Player({ recording, plays, allowed, checked }: { recording: Recording; 
   const act = checked && playing ? pause : play;
   useKeys({ p: () => !locked && act() });
 
-  const label = checked ? t(playing ? 'listening.pause' : 'listening.again') : t(playing ? 'listening.playing' : paused ? 'start.continue' : 'listening.play');
+  const label = checked ? t(playing ? 'listening.pause' : 'listening.again') : t(playing ? 'listening.playing' : paused ? 'common.continue' : 'listening.play');
   const hint = plays === 0 ? t('listening.limit', { count: allowed }) : plays < allowed ? t('listening.left', { count: allowed - plays }) : t('listening.used');
   return (
-    <div className="rounded-lg border border-line bg-surface p-3 sm:p-4">
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+    <div>
+      <div className="flex items-center gap-4">
+        {/* The one round control of an exercise. Its name says what it does now: Play, Playing, Listen again, Pause. */}
         <button
           type="button"
           onClick={act}
           disabled={locked}
-          className="inline-flex min-h-12 items-center gap-2.5 press rounded-lg bg-ink px-5 font-semibold text-bg hover:opacity-90 disabled:bg-line disabled:text-muted disabled:opacity-100"
+          aria-label={label}
+          className={`inline-flex size-14 shrink-0 items-center justify-center rounded-full press ${locked && !playing ? 'bg-track text-muted' : 'bg-ink text-paper enabled:hover:bg-ink-hover'}`}
         >
-          {checked && playing ? <PauseIcon size={22} weight="fill" aria-hidden /> : playing ? <SpeakerHighIcon size={22} weight="fill" aria-hidden /> : <PlayIcon size={22} weight="fill" aria-hidden />}
-          {label}
-          <kbd aria-hidden className="hidden size-6 items-center justify-center rounded border border-current font-sans text-sm opacity-70 pointer-fine:inline-flex">P</kbd>
+          {checked && playing ? <PauseIcon size={24} weight="fill" aria-hidden /> : playing ? <SpeakerHighIcon size={24} weight="fill" aria-hidden /> : <PlayIcon size={24} weight="fill" aria-hidden />}
         </button>
-        {/* One row of fixed height, so that nothing below moves while you listen. */}
-        <div className="flex min-h-11 w-full items-center sm:w-auto">
-          {checked ? (
-            <label className="flex min-h-11 items-center gap-2.5">
-              <input type="checkbox" checked={slow} onChange={(event) => setSlow(event.target.checked)} className="size-5" />
-              {t('listening.slow')}
-            </label>
-          ) : <p aria-live="polite" className="text-muted">{hint}</p>}
+        <div className="min-w-0 flex-1">
+          <p aria-hidden className="flex items-center gap-2 font-semibold">{label}<kbd className="key">P</kbd></p>
+          {/* One row of fixed height, so that nothing below moves while you listen. */}
+          <div className="flex min-h-8 items-center">
+            {checked ? (
+              <label className="flex min-h-8 items-center gap-2.5">
+                <input type="checkbox" checked={slow} onChange={(event) => setSlow(event.target.checked)} className="size-5" />
+                {t('listening.slow')}
+              </label>
+            ) : (
+              <p className="flex items-center gap-2.5 text-sm text-muted">
+                {/* A filled square is a play you still have. */}
+                <span aria-hidden className="flex gap-1">
+                  {Array.from({ length: allowed }, (_, i) => <span key={i} className={`size-2.5 ${i < allowed - plays ? 'bg-ink' : 'border-[1.5px] border-stone'}`} />)}
+                </span>
+                <span aria-live="polite">{hint}</span>
+              </p>
+            )}
+          </div>
         </div>
       </div>
-      <div aria-hidden className="mt-3 h-1 overflow-hidden rounded-full bg-line"><div className="h-full bg-ink" style={{ width: `${position * 100}%` }} /></div>
-      {state === 'failed' && <div className="mt-3"><Note tone="wrong">{t('listening.failed')}</Note></div>}
+      <div aria-hidden className="mt-3 h-1 bg-track"><div className="h-full bg-ink" style={{ width: `${position * 100}%` }} /></div>
+      {state === 'failed' && <div className="mt-3"><Note tone="error">{t('listening.failed')}</Note></div>}
     </div>
   );
 }
@@ -69,7 +80,7 @@ function Transcript({ exercise }: { exercise: Listening }) {
   const { t } = useTranslation();
   const dialogue = exercise.lines.length > 1;
   return (
-    <div className="mt-4 border-t border-line pt-4">
+    <div className="mt-6">
       <h3>{t('listening.transcript')}</h3>
       <dl lang="de" className="mt-2 grid gap-1.5">
         {exercise.lines.map((line, i) => (
@@ -143,7 +154,7 @@ export function AudioChoiceTrainer(props: TrainerProps<AudioChoice>) {
             {/* Seeing the German words before listening would give the answer away. */}
             <span className={checked ? 'mt-1.5 block text-center leading-snug' : 'sr-only'}>
               {checked && <German className="block font-semibold">{text}</German>}
-              <span className={checked ? 'block text-[0.95rem] text-muted' : ''}>{pick(meaning)}</span>
+              <span className={checked ? 'block text-sm text-muted' : ''}>{pick(meaning)}</span>
             </span>
           </>
         ) : <German>{text}</German>,

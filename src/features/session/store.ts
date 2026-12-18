@@ -3,6 +3,7 @@ import { exerciseById, practiceItems } from '@/content/loader';
 import type { ExamPart, Exercise } from '@/content/schema';
 import { switchRound } from '@/core/rounds';
 import { levelCheck } from '@/core/suggest';
+import { stateOf, type Answer, type TileState } from '@/core/tiles';
 import { createStore } from '@/db/local';
 import { newId } from '@/db/id';
 import type { Progress } from '@/db/progress';
@@ -16,6 +17,13 @@ const nextOf = (session: Session) => exerciseById(session.items[session.results.
 /** Something was answered or written, and there is more to do. An exercise that no longer exists ends its round. */
 const isBegun = (session: Session | null): session is Session => isOpen(session) && nextOf(session) !== undefined && (session.results.length > 0 || session.draft !== null);
 
+/** The results of a round as answers. Messages and words are rated by the learner, so they follow the softer rule. */
+export const answersOf = (session: Session): Answer[] =>
+  session.results.map((result) => {
+    const type = exerciseById(result.exerciseId)?.type;
+    return { ...result, selfRated: type === 'message' || type === 'vocab' };
+  });
+
 export type OpenRound = {
   key: string;
   /** The part of the next exercise. */
@@ -23,6 +31,8 @@ export type OpenRound = {
   check: boolean;
   done: number;
   total: number;
+  /** One tile for every finished exercise. */
+  marks: TileState[];
 };
 
 /** All rounds that were begun and not finished, the latest first. */
@@ -30,7 +40,7 @@ export function useOpenRounds(): OpenRound[] {
   const session = sessionStore.use();
   const waiting = waitingStore.use();
   return [session, ...waiting].filter(isBegun).map((round) => ({
-    key: keyOf(round), part: nextOf(round)!.examPart, check: round.mode === 'check', done: round.results.length, total: round.items.length,
+    key: keyOf(round), part: nextOf(round)!.examPart, check: round.mode === 'check', done: round.results.length, total: round.items.length, marks: answersOf(round).map(stateOf),
   }));
 }
 

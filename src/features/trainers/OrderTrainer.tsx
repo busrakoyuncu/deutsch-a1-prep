@@ -10,7 +10,7 @@ import { useKeys } from '@/ui/useKeys';
 import { Explanation, Frame } from './Frame';
 import type { TrainerProps } from './types';
 
-const tileLook = 'inline-flex min-h-12 items-center gap-2 rounded-lg border px-3.5 py-2 text-lg';
+const tileLook = 'inline-flex min-h-12 items-center gap-2 border-[1.5px] px-3.5 py-2 text-lg';
 
 export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }: TrainerProps<DrillOrder>) {
   const { t } = useTranslation();
@@ -57,14 +57,14 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
       <h2 className="text-muted">{t('drill.build')}</h2>
       <p className="mt-2 text-xl font-semibold">{pick(exercise.meaning)}</p>
 
-      <div role="group" aria-label={t('drill.sentence')} lang="de" className="mt-8 flex min-h-20 flex-wrap items-center gap-2 border-y border-line py-4">
+      <div role="group" aria-label={t('drill.sentence')} lang="de" className="mt-8 flex min-h-20 flex-wrap items-center gap-2 border-y-[1.5px] border-ink py-4">
         {placed.map((tile, i) => {
           const text = i === 0 ? (labels[tile] ?? '').charAt(0).toLocaleUpperCase('de') + (labels[tile] ?? '').slice(1) : labels[tile];
           const fixed = exercise.fixedStart && i === 0;
           return fixed || checked ? (
-            <span key={tile} className={`${tileLook} border-transparent ${fixed && !checked ? 'text-muted' : ''}`}>{text}</span>
+            <span key={tile} className={`${tileLook} border-transparent font-semibold ${fixed && !checked ? 'text-muted' : ''}`}>{text}</span>
           ) : (
-            <button key={tile} type="button" onClick={() => remove(tile)} aria-label={t('drill.remove', { word: text })} className={`${tileLook} press border-ink bg-accent-soft`}>{text}</button>
+            <button key={tile} type="button" onClick={() => remove(tile)} aria-label={t('drill.remove', { word: text })} className={`${tileLook} press border-ink font-semibold hover:bg-track`}>{text}</button>
           );
         })}
         {complete ? <span className="text-xl">{exercise.end}</span> : placed.length === 0 && <span className="text-muted">{t('drill.emptySentence')}</span>}
@@ -75,8 +75,8 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
           {pool.map((tile, i) => {
             const used = placed.includes(tile);
             return (
-              <button key={tile} type="button" disabled={used} onClick={() => place(tile)} className={`${tileLook} press ${used ? 'border-dashed border-line text-transparent select-none' : 'border-edge bg-surface hover:border-ink'}`}>
-                <kbd aria-hidden className={`hidden size-6 items-center justify-center rounded border font-sans text-sm pointer-fine:inline-flex ${used ? 'border-transparent' : 'border-line text-muted'}`}>{i + 1}</kbd>
+              <button key={tile} type="button" disabled={used} onClick={() => place(tile)} className={`${tileLook} press ${used ? 'border-dashed border-stone text-transparent select-none' : 'border-stone hover:border-ink'}`}>
+                <kbd aria-hidden className={`key ${used ? 'invisible' : ''}`}>{i + 1}</kbd>
                 <span lang="de">{labels[tile]}</span>
               </button>
             );

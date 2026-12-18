@@ -1,29 +1,36 @@
 import { useEffect, type ReactNode } from 'react';
-import { Link } from 'react-router';
-import { useBarColor, type Hue } from './hue';
-import { usePageTitle } from './Page';
+import type { Hue } from './hue';
+import { Dot } from './Line';
+import { Marker } from './Marker';
+import { Sheet, usePageTitle } from './Page';
 
-const narrow = 'mx-auto max-w-[44rem] px-4 sm:px-8';
-
-/** The way out, below the buttons. */
-export const BackLink = ({ to, children }: { to: string; children: ReactNode }) => (
-  <p className="basis-full"><Link to={to} className="inline-flex min-h-11 items-center font-medium underline decoration-edge hover:decoration-ink">{children}</Link></p>
-);
-
-/** The end of a round or test: the result in the colour of the round, then what to do next. */
-export function RoundEnd({ page, title, result, hue, children }: { page: string; title: string; result: ReactNode; hue?: Hue; children: ReactNode }) {
+/** The end of a round or test: where it was, how it went, then what to do next. */
+export function RoundEnd({ page, station, title, result, hue, complete = false, children }: {
+  page: string;
+  /** The station the round belonged to. */
+  station?: ReactNode;
+  title: string;
+  result?: ReactNode;
+  hue?: Hue;
+  /** The station is complete: its dot arrives once. */
+  complete?: boolean;
+  children: ReactNode;
+}) {
   usePageTitle(page);
-  useBarColor(hue);
   useEffect(() => { window.scrollTo(0, 0); }, []);
   return (
-    <main data-hue={hue}>
-      <div className="bg-hue pt-[env(safe-area-inset-top)]">
-        <div className={`${narrow} pt-10 pb-8 sm:pt-14`}>
-          <h1 className="sm:text-[2.25rem]">{title}</h1>
-          <div className="mt-2 text-xl tabular-nums">{result}</div>
-        </div>
-      </div>
-      <div className={`${narrow} pt-8 pb-20`}>{children}</div>
+    <main data-hue={hue} className="pt-[env(safe-area-inset-top)] pb-24">
+      <Sheet className="pt-10 md:pt-16">
+        {station && (
+          <p className="flex items-center gap-2 font-semibold">
+            {complete ? <span aria-hidden className="dot-arrive flex"><Dot kind="complete" /></span> : <Marker hue={hue} />}
+            <span>{station}</span>
+          </p>
+        )}
+        <h1 className="mt-2 font-display">{title}</h1>
+        {result && <div className="mt-2 text-muted tabular-nums">{result}</div>}
+        {children}
+      </Sheet>
     </main>
   );
 }

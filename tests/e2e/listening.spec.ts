@@ -88,7 +88,7 @@ test('pressing play right after the end counts as the second play', async ({ pag
   await expect(page.getByText('You can play it once more.')).toBeVisible();
   await page.evaluate(() => {
     // Presses the button in the same moment in which it becomes active again.
-    const button = document.querySelector('kbd')!.closest('button')!;
+    const button = document.querySelector<HTMLButtonElement>('button[aria-label="Playing"]')!;
     new MutationObserver((_, observer) => {
       if (button.disabled) return;
       observer.disconnect();
@@ -125,12 +125,13 @@ test('the level check leads to a first estimate', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Level check finished');
   await expect(page.getByText(/\d of 3 right/)).toHaveCount(2);
   await page.getByRole('link', { name: 'See my estimate' }).click();
-  await expect(page.getByText(/^Right now you would probably get .* of the 10 points you have practised\.$/)).toBeVisible();
+  await expect(page.getByText(/^Estimate today: .* of the 10 points you have practised\. The exam has 60 points, and you pass with 36\.$/)).toBeVisible();
   await expect(page.getByText('36 to pass')).toBeVisible();
-  await expect(page.getByRole('button', { name: /^Read signs/ })).toContainText('probably');
+  await expect(page.getByRole('link', { name: /^Read signs/ }).getByRole('img')).toHaveAccessibleName(/^\d right, \d tried, 22 open$/);
+  await expect(page.getByRole('button', { name: 'Start the level check' })).toBeHidden();
 });
 
-test('the level check starts from the map and covers almost every part', async ({ page }) => {
+test('the level check starts from the line and covers almost every part', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Start the level check' }).click();
   await expect(page.getByText('Exercise 1 of 16')).toBeAttached();

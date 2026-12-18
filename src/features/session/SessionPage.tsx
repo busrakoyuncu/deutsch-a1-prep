@@ -12,7 +12,8 @@ import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
 import type { Session } from './session';
 import { SessionFrame } from './SessionFrame';
-import { keyOf, sessionStore } from './store';
+import { stateOf } from '@/core/tiles';
+import { answersOf, keyOf, sessionStore } from './store';
 import { Summary } from './Summary';
 
 function Runner({ session, progress }: { session: Session; progress: Progress }) {
@@ -50,8 +51,8 @@ function Runner({ session, progress }: { session: Session; progress: Progress })
   const tip = index > 0 || session.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
 
   return (
-    <SessionFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/" index={index} total={total}>
-      {saveFailed && <div className="mx-auto mt-4 max-w-[44rem] px-4"><Note tone="wrong" boxed>{t('common.saveFailed')}</Note></div>}
+    <SessionFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/" index={index} total={total} marks={answersOf(session).map(stateOf)}>
+      {saveFailed && <div className="px-5 md:px-8"><div className="mx-auto mt-4 max-w-[40rem]"><Note tone="error" boxed>{t('common.saveFailed')}</Note></div></div>}
       <Tip value={tip}>
         <Trainer
           key={`${index}-${exercise.id}`}

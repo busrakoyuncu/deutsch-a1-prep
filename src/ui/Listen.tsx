@@ -11,7 +11,7 @@ export function Listen({ text }: { text: string }) {
       onClick={() => speak(text)}
       aria-label={`${t('common.listen')}: ${text}`}
       title={t('common.listen')}
-      className="inline-flex size-11 shrink-0 items-center justify-center press rounded-lg text-focus hover:bg-info-soft"
+      className="inline-flex size-11 shrink-0 items-center justify-center press text-ink hover:bg-track"
     >
       <SpeakerHighIcon size={22} />
     </button>

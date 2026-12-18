@@ -26,7 +26,7 @@ function FieldFeedback({ form, field, result }: { form: FormExercise; field: For
         'form.wrong-info': t('form.wrongInfo', { answer }),
       }[result.tag ?? 'form.wrong-info'];
   return (
-    <div id={`${field.id}-feedback`} className="reveal mt-1.5 text-[0.95rem]">
+    <div id={`${field.id}-feedback`} className="reveal mt-1.5 text-sm">
       <Note tone={result.correct ? 'right' : 'wrong'}>
         {text}
         {!result.correct && <span className="block text-muted"><German>{field.label}</German> = {pick(field.meaning)}</span>}
@@ -81,31 +81,32 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
       action={<Button look="primary" onClick={act} disabled={!results && open.every((field) => !answers[field.id]?.trim())}>{results ? next.label : t('common.check')}</Button>}
     >
       <p className="mb-5 text-muted">{t('form.instruction')}</p>
-      <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
-        <div className="lg:sticky lg:top-24">
+      <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">
+        <div className="desk:sticky desk:top-20">
           <p lang="de" className="text-lg leading-relaxed">
             <Highlighted text={exercise.situation} passages={results ? open.flatMap((field) => field.evidence ?? []) : []} />
           </p>
           {results && <Explanation><p>{pick(exercise.explanation)}</p></Explanation>}
         </div>
 
-        <form ref={form} autoComplete="off" onSubmit={(event) => event.preventDefault()} className="rounded-md border border-edge bg-surface">
-          <h2 lang="de" className="border-b border-edge px-4 py-3">{exercise.formTitle}</h2>
-          <div className="divide-y divide-line">
+        <form ref={form} autoComplete="off" onSubmit={(event) => event.preventDefault()} className="paper">
+          <h2 lang="de" className="border-b-[1.5px] border-ink px-4 py-3">{exercise.formTitle}</h2>
+          <div className="divide-y divide-track">
             {exercise.fields.map((field) => {
               const result = results?.find((item) => item.fieldId === field.id);
               const id = `${exercise.id}-${field.id}`;
-              const line = result ? (result.correct ? 'border-good' : 'border-bad') : 'border-edge';
+              // Right is green, not right is ink. Red is kept for things that fail.
+              const line = result ? (result.correct ? 'border-2 border-good' : 'border-2 border-ink') : '';
               if (!field.accepted) {
                 return (
-                  <div key={field.id} lang="de" className="grid gap-x-4 px-4 py-2.5 sm:grid-cols-[11rem_1fr]">
+                  <div key={field.id} lang="de" className="grid gap-x-4 px-4 py-2.5 md:grid-cols-[11rem_1fr]">
                     <span className="text-muted">{field.label}</span>
                     <span>{field.given}</span>
                   </div>
                 );
               }
               return (
-                <div key={field.id} className="grid gap-x-4 gap-y-1 px-4 py-2.5 sm:grid-cols-[11rem_1fr] sm:items-baseline">
+                <div key={field.id} className="grid gap-x-4 gap-y-1 px-4 py-2.5 md:grid-cols-[11rem_1fr] md:items-baseline">
                   {field.kind === 'choice' ? (
                     <>
                       <span id={id} lang="de" className="font-semibold">{field.label}</span>
@@ -133,13 +134,12 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
                           onChange={(event) => change(field.id, event.target.value)}
                           onKeyDown={onEnter}
                           disabled={Boolean(results)}
-                          aria-invalid={result ? !result.correct : undefined}
                           aria-describedby={result && `${field.id}-feedback`}
                           enterKeyHint="next"
                           autoCapitalize="off"
                           autoCorrect="off"
                           spellCheck={false}
-                          className={`min-h-11 w-full rounded-t-sm border-b-2 bg-bg px-2.5 py-1.5 disabled:text-ink disabled:opacity-100 ${line}`}
+                          className={`field w-full ${line}`}
                         />
                         {result && <FieldFeedback form={exercise} field={field} result={result} />}
                       </div>

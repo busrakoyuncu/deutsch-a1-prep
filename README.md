@@ -21,9 +21,10 @@ Then open http://localhost:5173.
 
 ## Where things are
 
-- `content/a1/`: exercises as JSON. `content/exams/`: format and scoring of telc and Goethe.
+- `DESIGN.md`: the design contract (colours, type, tiles, the line, every screen). The interface follows it.
+- `content/a1/`: exercises as JSON. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every station page.
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
-- `src/core/`: scoring, German checks, suggestion and spaced repetition. Plain functions with tests.
+- `src/core/`: scoring, German checks, tiles (what counts as tried and as right) and spaced repetition. Plain functions with tests.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/features/`: one folder per screen or trainer.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.

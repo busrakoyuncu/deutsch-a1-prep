@@ -51,5 +51,6 @@ describe('introduction', () => {
 
   it('spells a name', () => {
     expect(spelled('Elif')).toBe('E – L – I – F');
+    expect(spelled(' Weiß ')).toBe('W – E – I – ß');
   });
 });

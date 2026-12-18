@@ -21,7 +21,7 @@ function Clock({ time }: { time: string }) {
     return <line x1={24} y1={24} x2={24 + Math.sin(angle) * length} y2={24 - Math.cos(angle) * length} strokeWidth={width} strokeLinecap="round" />;
   };
   return (
-    <svg viewBox="0 0 48 48" className="size-14 sm:size-16" fill="none" stroke="currentColor">
+    <svg viewBox="0 0 48 48" className="size-14 md:size-16" fill="none" stroke="currentColor">
       <circle cx={24} cy={24} r={21} strokeWidth={2.5} />
       {Array.from({ length: 12 }, (_, i) => <line key={i} x1={24} y1={5.5} x2={24} y2={i % 3 === 0 ? 10 : 8} strokeWidth={i % 3 === 0 ? 2 : 1.25} transform={`rotate(${i * 30} 24 24)`} />)}
       {hand(((hour % 12) + minute / 60) / 12, 10, 3.25)}
@@ -36,18 +36,18 @@ export function Picture({ picture }: { picture: PictureData }) {
     switch (picture.kind) {
       case 'icon': {
         const Icon = icons[picture.name];
-        return <Icon className="size-14 sm:size-16" weight="light" />;
+        return <Icon className="size-14 md:size-16" weight="light" />;
       }
       case 'clock': return <Clock time={picture.time} />;
-      case 'price': return <span className="rounded-md border-2 border-current px-2 py-1.5 text-lg font-bold whitespace-nowrap tabular-nums sm:px-3 sm:text-xl">{picture.amount}</span>;
+      case 'price': return <span className="border-2 border-current px-2 py-1.5 text-lg font-semibold whitespace-nowrap tabular-nums md:px-3 md:text-xl">{picture.amount}</span>;
       case 'date': return (
-        <span className="w-16 overflow-hidden rounded-md border-2 border-current text-center sm:w-20">
-          <span className="block h-4.5 bg-ink text-[0.8rem] leading-4.5 font-semibold text-bg sm:h-5 sm:text-sm sm:leading-5">{picture.top}</span>
-          <span className="block py-0.5 text-xl font-bold tabular-nums sm:py-1 sm:text-2xl">{picture.main}</span>
+        <span className="w-16 border-2 border-current text-center md:w-20">
+          <span className="block h-5 bg-ink text-[0.8125rem] leading-5 font-semibold text-paper">{picture.top}</span>
+          <span className="block py-0.5 text-xl font-semibold tabular-nums md:py-1 md:text-2xl">{picture.main}</span>
         </span>
       );
-      case 'sign': return <span className="text-center text-lg leading-tight font-bold tabular-nums sm:text-xl">{picture.text}</span>;
+      case 'sign': return <span className="text-center text-lg leading-tight font-semibold tabular-nums md:text-xl">{picture.text}</span>;
     }
   })();
-  return <span aria-hidden className="flex h-16 items-center justify-center sm:h-20">{drawn}</span>;
+  return <span aria-hidden className="flex h-16 items-center justify-center md:h-20">{drawn}</span>;
 }

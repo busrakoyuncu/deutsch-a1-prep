@@ -15,7 +15,10 @@ const ruleTags: Record<DrillOrder['rule'], string> = {
 };
 export const drillTag = (drill: DrillOrder | DrillChoice): string => ruleTags[drill.rule];
 
-/** Tiles as shown on screen. A capital letter would give away the first word of a question. */
+/**
+ * Tiles as shown on screen. A capital letter would give away the first word of a question, so that tile gets a small one.
+ * The content check makes sure this only ever happens to a verb, a question word or a preposition: a noun or "Sie" keeps its capital.
+ */
 export const tileLabels = (drill: DrillOrder): string[] => drill.tiles.map((tile, i) => (i === 0 && !drill.fixedStart ? small(tile) : tile));
 
 export const sentenceFrom = (drill: DrillOrder, order: number[]): string => `${capital(order.map((i) => tileLabels(drill)[i]).join(' '))}${drill.end}`;

@@ -7,5 +7,5 @@ const half = (value: number) => Math.round(value * 2) / 2;
 export function useRange() {
   const { t } = useTranslation();
   const { number } = useLanguage();
-  return (low: number, high: number) => (half(low) === half(high) ? number(half(low)) : t('start.range', { low: number(half(low)), high: number(half(high)) }));
+  return (low: number, high: number) => (half(low) === half(high) ? number(half(low)) : t('common.range', { low: number(half(low)), high: number(half(high)) }));
 }

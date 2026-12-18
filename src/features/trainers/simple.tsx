@@ -22,7 +22,7 @@ export function AdTrainer(props: TrainerProps<AdChoice>) {
         label: (
           <span lang="de" className="block">
             <span className="block text-sm break-all text-muted">{i === 0 ? 'a' : 'b'} · {ad.site}</span>
-            <span className="mt-2 block text-lg leading-snug font-bold">{ad.heading}</span>
+            <span className="mt-2 block text-lg leading-snug font-semibold">{ad.heading}</span>
             {ad.lines.map((line) => <span key={line} className="mt-1 block">{line}</span>)}
           </span>
         ),
@@ -51,8 +51,8 @@ export function SignTrainer(props: TrainerProps<SignTrueFalse>) {
       stimulus={
         <>
           <p lang="de" className="text-muted">{exercise.place}</p>
-          <div lang="de" className="mt-3 grid gap-1 rounded-md border-2 border-ink bg-surface px-6 py-7 text-center text-lg">
-            {exercise.sign.map((line, i) => <p key={line} className={i === 0 ? 'text-xl font-bold' : ''}>{line}</p>)}
+          <div lang="de" className="mt-3 grid gap-1 border-2 border-ink px-6 py-7 text-center text-lg">
+            {exercise.sign.map((line, i) => <p key={line} className={i === 0 ? 'text-xl font-semibold' : ''}>{line}</p>)}
           </div>
           <p lang="de" className="mt-6 text-lg">{exercise.statement}</p>
         </>

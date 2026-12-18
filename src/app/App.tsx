@@ -1,9 +1,8 @@
 import { lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
-import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router';
+import { BrowserRouter, Link, Navigate, Route, Routes, useParams } from 'react-router';
 import { GuidePage } from '@/features/guide/GuidePage';
-import { ChoosePage } from '@/features/practice/ChoosePage';
-import { IntroductionPage } from '@/features/practice/IntroductionPage';
+import { StationPage } from '@/features/line/StationPage';
 import { SessionPage } from '@/features/session/SessionPage';
 import { SettingsPage } from '@/features/settings/SettingsPage';
 import { StartPage } from '@/features/start/StartPage';
@@ -19,10 +18,16 @@ const LidTest = lazy(() => import('@/features/lid').then((lid) => ({ default: li
 function NotFound() {
   const { t } = useTranslation();
   return (
-    <Page title={t('notFound.title')}>
+    <Page title={t('notFound.title')} back={false}>
       <Link to="/" className={buttonClass('primary')}>{t('notFound.home')}</Link>
     </Page>
   );
+}
+
+/** Addresses from before the line. */
+function OldPractice() {
+  const { part } = useParams();
+  return <Navigate to={`/station/${part}`} replace />;
 }
 
 export function App() {
@@ -35,11 +40,11 @@ export function App() {
         <Route element={<Shell />}>
           <Route index element={<StartPage />} />
           <Route path="/lid" element={<Suspense fallback={null}><LidPage /></Suspense>} />
-          <Route path="/practice/P1" element={<IntroductionPage />} />
-          <Route path="/practice/:part" element={<ChoosePage />} />
+          <Route path="/station/:part" element={<StationPage />} />
+          <Route path="/practice/:part" element={<OldPractice />} />
           <Route path="/guide" element={<GuidePage />} />
           <Route path="/settings" element={<SettingsPage />} />
-          {/* Screens from before the map. Everything on them is on the start screen now. */}
+          {/* Screens from earlier versions. Everything on them is on the line now. */}
           {['/practice', '/progress', '/welcome'].map((path) => <Route key={path} path={path} element={<Navigate to="/" replace />} />)}
           <Route path="*" element={<NotFound />} />
         </Route>

@@ -10,8 +10,8 @@ import { Note, type Tone } from '@/ui/Note';
 import { Page } from '@/ui/Page';
 
 const Section = ({ title, children }: { title: string; children: ReactNode }) => (
-  <section className="border-t border-line py-6 first:border-0 first:pt-0">
-    <h2 className="mb-3">{title}</h2>
+  <section className="mt-10 first:mt-0">
+    <h2 className="mb-3 border-t-[1.5px] border-ink pt-3">{title}</h2>
     {children}
   </section>
 );
@@ -33,7 +33,7 @@ export function SettingsPage() {
       const count = await mergeBackup(db, await chosen.text());
       setMessage({ tone: 'right', text: count === 0 ? t('settings.importedNone') : t('settings.imported', { count }) });
     } catch {
-      setMessage({ tone: 'wrong', text: t('settings.importFailed') });
+      setMessage({ tone: 'error', text: t('settings.importFailed') });
     }
   };
 
@@ -51,7 +51,7 @@ export function SettingsPage() {
         <p className="mt-3 text-muted">{t('settings.providerHelp')}</p>
       </Section>
       <Section title={t('settings.move')}>
-        <p className="max-w-[60ch]">{t('settings.moveText')}</p>
+        <p>{t('settings.moveText')}</p>
         <div className="mt-4 flex flex-wrap gap-3">
           <Button onClick={() => void save()}><DownloadSimpleIcon size={20} aria-hidden />{t('settings.export')}</Button>
           <Button onClick={() => file.current?.click()}><UploadSimpleIcon size={20} aria-hidden />{t('settings.import')}</Button>
@@ -71,7 +71,7 @@ export function SettingsPage() {
         <div aria-live="polite" className="mt-4">{message && <Note tone={message.tone} boxed>{message.text}</Note>}</div>
       </Section>
       <Section title={t('settings.voices')}>
-        <p className="max-w-[60ch] text-muted">{t('settings.voicesText')} <a href="https://www.openslr.org/94/" className="underline">openslr.org/94</a></p>
+        <p className="text-muted">{t('settings.voicesText')} <a href="https://www.openslr.org/94/" className="underline">openslr.org/94</a></p>
       </Section>
     </Page>
   );

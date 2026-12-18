@@ -18,7 +18,7 @@ export function TranslationToggle() {
       type="button"
       aria-pressed={on}
       onClick={() => translationStore.set(!on)}
-      className="inline-flex min-h-11 shrink-0 items-center gap-2 press rounded-lg border border-edge bg-surface px-3 hover:border-ink aria-pressed:border-ink aria-pressed:bg-accent-soft aria-pressed:ring-1 aria-pressed:ring-ink"
+      className="inline-flex min-h-11 shrink-0 items-center gap-2 press border-[1.5px] border-stone px-3 hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper"
     >
       <TranslateIcon size={20} aria-hidden />{t('lid.translation')}
     </button>
@@ -36,7 +36,7 @@ export function Picture({ question, small = false }: { question: CivicsQuestion;
         width={picture.width}
         height={picture.height}
         alt={pick(picture.alt)}
-        className={`h-auto w-auto max-w-full rounded-md ${small ? 'max-h-40' : 'max-h-[24rem]'}`}
+        className={`h-auto w-auto max-w-full ${small ? 'max-h-40' : 'max-h-[24rem]'}`}
       />
       {picture.credit && <figcaption lang="de" className="mt-1.5 text-sm text-muted">{picture.credit}</figcaption>}
     </figure>
@@ -71,7 +71,7 @@ export function Question({ question, seed, value, onChange, checked = false, tra
 
   return (
     <>
-      <h2 ref={heading} tabIndex={-1} lang="de" className="text-xl outline-none">{question.question}</h2>
+      <h2 ref={heading} tabIndex={-1} lang="de" className="outline-none">{question.question}</h2>
       {translation && <p className="mt-1.5 text-muted">{translation.question}</p>}
       {question.picture && <div className="mt-4"><Picture question={question} /></div>}
       <div ref={options} className="mt-5">
@@ -83,7 +83,7 @@ export function Question({ question, seed, value, onChange, checked = false, tra
             label: (
               <>
                 <German className="block">{question.options[option]}</German>
-                {translation?.options && <span className="block text-[0.95rem] text-muted">{translation.options[option]}</span>}
+                {translation?.options && <span className="block text-sm text-muted">{translation.options[option]}</span>}
               </>
             ),
           }))}

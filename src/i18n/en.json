@@ -2,7 +2,7 @@
   "app": "Deutsch A1",
   "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "lidShort": "Leben in D.", "guide": "Exam guide", "settings": "Settings" },
   "common": {
-    "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen",
+    "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen", "continue": "Continue", "start": "Start", "range": "{{low}} to {{high}}",
     "minutes": "about {{count}} min", "points": "{{points}} points", "pointsOf": "{{points}} of {{max}} points", "right": "Right", "wrong": "Not right", "partly": "{{points}} of {{max}} right",
     "saveFailed": "Your answer could not be saved in this browser. Private windows often block storage.", "keys": "Extra letters", "yourAnswer": "Your answer", "rightAnswer": "Right answer", "itemOf": "Exercise {{current}} of {{total}}"
   },
@@ -52,21 +52,23 @@
     "result": "Your sentences", "empty": "Your sentences appear here.", "spell": "Then the examiner asks you to spell a word, often your name. Practise it:", "private": "Stored only on this device.",
     "practise": "Say the sentences aloud until you no longer need to read them."
   },
-  "start": {
-    "title": "{{total}} points. You pass with {{pass}}.", "standing": "Right now you would probably get <0>{{range}}</0> of the {{outOf}} points you have practised.", "empty": "Every block below is one part of the exam. The bigger it is, the more points it is worth.",
-    "passMark": "{{pass}} to pass", "range": "{{low}} to {{high}}", "minutes": "{{count}} min", "begin": "Start, {{count}} min", "continue": "Continue", "resume": "{{done}} of {{total}} done", "begun": "not finished yet",
-    "first": "This part is worth the most points.", "most": "You can win the most points here right now.",
-    "support": { "grammar": "Right word order makes your messages easier to understand.", "vocab": "Useful words first. Words you found hard come back." },
-    "map": "The exam, part by part", "skills": { "hoeren": "Listening", "lesen": "Reading", "schreiben": "Writing", "sprechen": "Speaking" }, "shared": "{{count}} min with {{other}}",
-    "status": { "open": "{{progress}}. Continue", "known": "probably {{range}}", "few": "too few answers for an estimate", "new": "not practised yet", "unscored": "write and practise your sentences", "later": "comes with the speaking coach" },
-    "choose": "Choose", "chooseS1": "Choose from {{count}} forms", "chooseS2": "Choose from {{count}} messages",
-    "each": "Each skill is worth {{count}} points.", "yours": "probably yours", "possible": "possible", "left": "still to win", "estimate": "This is an estimate from your answers, not a promise.",
-    "goethe": "On the Goethe certificate, {{total}} points become 100 and {{pass}} points become 60.",
-    "weak": "This happens often", "times": "{{count}} times", "practise": "Practise",
-    "words": "Ten words at a time, {{count}} min. Pick a topic:", "usefulWords": "Most useful words", "rules": "Eight sentences at a time, {{count}} min. Pick a rule:", "mixed": "A bit of everything",
-    "mock": "Mock exam", "mockText": "The whole exam with the real times, about {{count}} min. It comes later."
+  "tiles": { "count": "{{whole}} right, {{half}} tried, {{open}} open", "whole": "right", "half": "tried", "open": "open", "written": "written" },
+  "line": {
+    "title": "The line", "laid_one": "tile laid", "laid_other": "tiles laid", "whole": "{{count}} on the whole line",
+    "here": "You are here", "startHere": "Start here", "before": "Before that:", "alsoOpen": "Also open:", "roundOpen": "round open", "done": "{{done}} of {{total}} done",
+    "estimate": "Estimate today: {{range}} of {{total}} points. You pass with {{pass}}.",
+    "estimatePart": "Estimate today: {{range}} of the {{outOf}} points you have practised. The exam has {{total}} points, and you pass with {{pass}}.",
+    "noEstimate": "Too few answers for an estimate. The exam has {{total}} points, and you pass with {{pass}}.",
+    "skills": { "hoeren": "Listening", "lesen": "Reading", "schreiben": "Writing", "sprechen": "Speaking" }, "bySkill": "Tiles by skill", "share": "{{whole}} of {{total}} tiles",
+    "trainers": "Trainers", "trainersText": "No exam points of their own. They carry writing and speaking.",
+    "exam": "Exam", "examText": "{{total}} points, {{pass}} to pass. How the exam works."
   },
-  "choose": { "S1": "Choose a form", "S2": "Choose a message", "last": "Last time: {{points}} of {{max}}", "tip": "Good to know" },
+  "station": {
+    "start": "Start a round", "continue": "Continue the round", "round_one": "{{count}} exercise, about {{minutes}} min", "round_other": "{{count}} exercises, about {{minutes}} min",
+    "weight": "{{points}} of the {{total}} exam points.", "noWeight": "No exam points of its own.", "notes": "Notes",
+    "all": { "S1": "All forms", "S2": "All messages" }, "topics": "By topic", "rules": "By rule", "last": "last time {{points}} of {{max}}", "begun": "not finished yet",
+    "weak": "This happens often", "times": "{{count}} times"
+  },
   "form": {
     "instruction": "Read the text and fill in the five empty fields.", "spelling": "Right. Exact spelling: {{answer}}. The exam accepts yours, too.", "empty": "Left empty. Right: {{answer}}",
     "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right: {{answer}}"
@@ -96,16 +98,18 @@
   },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
   "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With der, die or das", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
-  "summary": { "title": "Round finished", "allRight": "Everything was right.", "mistakes": "Look at these again", "retry": "Practise the mistakes", "again": "Another round", "more": "Next: {{part}}", "home": "Back to start" },
+  "summary": { "title": "Round done", "complete": "Station complete", "allRight": "Everything was right.", "mistakes": "To repeat", "retry": "Practise the mistakes", "again": "Another round", "next": "Next station: {{part}}", "home": "The line" },
   "check": {
-    "title": "Level check", "text": "{{items}} exercises from almost every part, {{count}} min. Then the map fills up. Writing a message and speaking are not included.", "start": "Start the level check",
+    "title": "Level check", "text": "{{items}} exercises from almost every part, about {{count}} min.", "start": "Start the level check",
     "done": "Level check finished", "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toMap": "See my estimate"
   },
   "lid": {
-    "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.", "lead": "The real test picks {{total}} of them. You pass with {{pass}} right answers, for citizenship you need {{citizenship}}.",
-    "known": "{{known}} of {{total}} questions known", "knownHelp": "A question counts as known when your last answer was right.",
-    "practise": "Practise {{count}} questions", "practiseText": "New questions, mixed with some you got wrong.", "openRound": "Your open round", "start": "Start", "roundOpen": "round open", "onlyMistakes": "My mistakes ({{total}})", "backToPage": "Back to the overview",
-    "topicsTitle": "By topic", "topicKnown": "{{known}} of {{total}}",
+    "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.",
+    "laid_one": "question answered right", "laid_other": "questions answered right", "whole": "{{count}} in the catalogue",
+    "estimate": "Estimate today: about {{right}} of {{total}} right in a test. You pass with {{pass}}, and citizenship needs {{citizenship}}.",
+    "noEstimate": "Too few answers for an estimate. A test has {{total}} questions. You pass with {{pass}} right, and citizenship needs {{citizenship}}.",
+    "mixed": "Mixed round", "onlyMistakes": "My mistakes ({{total}})", "mistakesRound": "My mistakes", "other": "Other rounds:", "backToPage": "The line",
+    "topicsTitle": "The nine topics",
     "topics": { "grundrechte": "Basic rights", "staat": "State and government", "wahlen": "Elections and parties", "recht": "Law, courts and offices", "alltag": "Family, school and everyday life", "verantwortung": "Nazi era and responsibility", "teilung": "Divided and united Germany", "europa": "Europe", "berlin": "Berlin" },
     "translation": "Translation", "noAnswer": "No answer",
     "testTitle": "Test simulation", "testText": "33 questions in German only, like the real test: 30 about Germany and 3 about Berlin. You see the answers at the end.",
@@ -135,5 +139,5 @@
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.",
     "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."
   },
-  "notFound": { "title": "This page does not exist", "home": "Back to start" }
+  "notFound": { "title": "This station does not exist", "home": "The line" }
 }

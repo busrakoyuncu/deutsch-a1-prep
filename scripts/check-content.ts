@@ -2,7 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { blueprint, civicsAnswer, civicsTopics, exercise, type CivicsQuestion, type Exercise } from '../src/content/schema';
+import { blueprint, civicsAnswer, civicsTopics, exercise, notes, type CivicsQuestion, type Exercise } from '../src/content/schema';
 import { joinCivics } from '../src/core/civics';
 import { checkForm } from '../src/core/form';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
@@ -29,6 +29,9 @@ for (const file of readdirSync(join(root, 'exams'))) {
     if (sum !== result.data.rawTotal) fail(file, `parts add up to ${sum}, expected ${result.data.rawTotal}`);
   }
 }
+
+/** Question words and prepositions: besides verbs, the only words a free word-order sentence may begin with. */
+const smallStarts = new Set('wer was wo woher wohin wann wie warum welche welcher welches um in an am im mit für von bei nach zu'.split(' '));
 
 const audioIndexPath = join(root, 'a1', 'audio', 'index.json');
 const audioIndex = existsSync(audioIndexPath) ? z.record(z.string(), z.string()).parse(readJson(audioIndexPath)) : {};
@@ -95,6 +98,9 @@ for (const item of all) {
         if (checkWordOrder(sentence).status === 'error') fail(item.id, `word-order check rejects "${sentence}"`);
       }
       if (item.fixedStart && item.alternatives.some((a) => a[0] !== 0)) fail(item.id, 'an alternative moves the fixed first tile');
+      // The first tile is shown with a small letter. That is only correct German for words that are small inside a sentence.
+      const first = (item.tiles[0] ?? '').split(' ')[0]?.toLowerCase() ?? '';
+      if (!item.fixedStart && !finiteForms.has(first) && !smallStarts.has(first)) fail(item.id, `the first tile "${item.tiles[0]}" would lose its capital letter on screen. Set fixedStart, or begin with a verb or a question word`);
       break;
     }
     default:
@@ -124,12 +130,24 @@ const germanOf = (item: Exercise): string[] => {
   }
 };
 const unknown = new Map<string, string>();
-for (const item of all) {
-  for (const text of germanOf(item)) {
-    for (const clause of splitClauses(text)) if (checkWordOrder(clause).status === 'error') fail(item.id, `word-order check rejects "${clause}"`);
-    for (const w of words(text)) {
-      const key = w.toLowerCase();
-      if (!taught.has(key) && !approved.has(key) && !approved.has(w)) unknown.set(key, item.id);
+const checkGerman = (id: string, text: string) => {
+  for (const clause of splitClauses(text)) if (checkWordOrder(clause).status === 'error') fail(id, `word-order check rejects "${clause}"`);
+  for (const w of words(text)) {
+    const key = w.toLowerCase();
+    if (!taught.has(key) && !approved.has(key) && !approved.has(w)) unknown.set(key, id);
+  }
+};
+for (const item of all) for (const text of germanOf(item)) checkGerman(item.id, text);
+
+// ---- Notes: every station that has exercises has notes, and their German examples are held to the same level.
+const stationNotes = notes.safeParse(readJson(join(root, 'notes.json')));
+if (!stationNotes.success) fail('notes.json', z.prettifyError(stationNotes.error));
+else {
+  for (const part of new Set(all.map((item) => item.examPart))) if (!stationNotes.data[part]) fail('notes.json', `has no notes for ${part}`);
+  for (const [part, list] of Object.entries(stationNotes.data)) {
+    for (const [i, entry] of list.entries()) {
+      if ((entry.more?.en.match(/[.?!](\s|$)/g)?.length ?? 0) > 3) fail('notes.json', `${part} note ${i + 1} is too long`);
+      for (const example of entry.examples ?? []) checkGerman(`notes ${part}`, example.de);
     }
   }
 }

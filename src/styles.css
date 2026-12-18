@@ -1,111 +1,100 @@
 @import 'tailwindcss';
 
 /*
- * Light blue, green, orange and yellow, as on the signs of the 1972 games in Munich.
- * Each skill has three steps: `hue` is probably yours, `mid` is possible, `soft` is still to win. Ink is readable on all of them.
+ * The Tiled Line: cream paper, ink, and one colour per skill. DESIGN.md is the contract for every value in this file.
+ * Flat: no gradients, no shadows, no rounded corners. Circles are for stations only.
  */
+
+/* How far a tile is filled. Registered, so that it can move. */
+@property --cut {
+  syntax: '<length-percentage>';
+  inherits: true;
+  initial-value: 0%;
+}
+
 :root {
   color-scheme: light dark;
-  --bg: #ffffff;
-  --surface: #ffffff;
-  --ink: #10283b;
-  --muted: #4b6172;
-  --line: #dce6ed;
-  --edge: #7a90a0;
-  --accent: #0b5fa5;
-  --accent-hover: #084d87;
-  --accent-soft: #d9effc;
-  --on-accent: #ffffff;
-  --focus: #0b5fa5;
-  --good: #14713f;
-  --good-soft: #e1f4de;
-  --bad: #b3261e;
-  --bad-soft: #fdeceb;
-  --info: #0b5fa5;
-  --info-soft: #e6f4fd;
-  --sky: #a5d9f7;
-  --hoeren: #6dbdf0; --hoeren-mid: #a9d9f7; --hoeren-soft: #e1f2fd;
-  --lesen: #82cf7c; --lesen-mid: #b7e4b3; --lesen-soft: #e6f6e4;
-  --schreiben: #ffab4a; --schreiben-mid: #ffcf97; --schreiben-soft: #ffefdc;
-  --sprechen: #ffdd55; --sprechen-mid: #ffec9c; --sprechen-soft: #fff8db;
-  --civics: #6fcfc4; --civics-mid: #a9e3dc; --civics-soft: #e0f5f2;
-  --paper-edge: rgb(16 40 59 / 0.1);
-  --paper-shade: rgb(16 40 59 / 0.1);
+  --paper: #f4ede0;
+  --paper-raised: #fbf7ee;
+  --ink: #1b1a17;
+  --ink-hover: #3a372f;
+  --muted: #5e584d;
+  --track: #e3d8c3;
+  --stone: #7a705e;
+  --hoeren: #2b58a8;
+  --lesen: #c7331f;
+  --schreiben: #f0b323;
+  --civics: #c4581a;
+  --good: #1e6f45;
+  --good-soft: #dcebd6;
+  --bad: #a3261b;
+  --bad-soft: #f6ddd6;
+  /* Marks on yellow are ink, on every other skill colour they are paper. */
+  --on-schreiben: #1b1a17;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0e1a24;
-    --surface: #172734;
-    --ink: #e8f1f8;
-    --muted: #a5b8c7;
-    --line: #2a3d4c;
-    --edge: #728a9c;
-    --accent: #7cc4f2;
-    --accent-hover: #9bd3f7;
-    --accent-soft: #17405a;
-    --on-accent: #0c1f2e;
-    --focus: #7cc4f2;
-    --good: #79d69a;
-    --good-soft: #143526;
+    --paper: #1a1815;
+    --paper-raised: #24211c;
+    --ink: #f1e9da;
+    --ink-hover: #ddd4c3;
+    --muted: #b5ac9b;
+    --track: #3a342b;
+    --stone: #756f62;
+    --hoeren: #7ea6f0;
+    --lesen: #f0705f;
+    --schreiben: #f2be3a;
+    --civics: #f09a4a;
+    --good: #7fd19b;
+    --good-soft: #1f3a2a;
     --bad: #ff9d94;
-    --bad-soft: #3f1d1b;
-    --info: #7cc4f2;
-    --info-soft: #14334a;
-    --sky: #14394f;
-    --hoeren: #1d6a9e; --hoeren-mid: #174b6d; --hoeren-soft: #142f43;
-    --lesen: #2c7a36; --lesen-mid: #215529; --lesen-soft: #18351f;
-    --schreiben: #a0560a; --schreiben-mid: #6e410f; --schreiben-soft: #3b2a17;
-    --sprechen: #836800; --sprechen-mid: #5b4b0c; --sprechen-soft: #322d14;
-    --civics: #157468; --civics-mid: #14524b; --civics-soft: #133431;
-    --paper-edge: rgb(232 241 248 / 0.1);
-    --paper-shade: rgb(0 0 0 / 0.4);
+    --bad-soft: #45201c;
+    --on-schreiben: #1a1815;
   }
 }
 
-/* Everything that belongs to a skill takes its colour. Without one it is light blue. */
-:root { --hue: var(--sky); --mid: var(--sky); --soft: var(--accent-soft); }
-[data-hue='hoeren'] { --hue: var(--hoeren); --mid: var(--hoeren-mid); --soft: var(--hoeren-soft); }
-[data-hue='lesen'] { --hue: var(--lesen); --mid: var(--lesen-mid); --soft: var(--lesen-soft); }
-[data-hue='schreiben'] { --hue: var(--schreiben); --mid: var(--schreiben-mid); --soft: var(--schreiben-soft); }
-[data-hue='sprechen'] { --hue: var(--sprechen); --mid: var(--sprechen-mid); --soft: var(--sprechen-soft); }
-[data-hue='civics'] { --hue: var(--civics); --mid: var(--civics-mid); --soft: var(--civics-soft); }
+/* Everything that belongs to a skill takes its colour. Sprechen is ink. Vocabulary and word order are stone. */
+:root, [data-hue='sprechen'] { --hue: var(--ink); --on-hue: var(--paper); }
+[data-hue='hoeren'] { --hue: var(--hoeren); --on-hue: var(--paper); }
+[data-hue='lesen'] { --hue: var(--lesen); --on-hue: var(--paper); }
+[data-hue='schreiben'] { --hue: var(--schreiben); --on-hue: var(--on-schreiben); }
+[data-hue='civics'] { --hue: var(--civics); --on-hue: var(--paper); }
+[data-hue='stone'] { --hue: var(--stone); --on-hue: var(--paper); }
 
 @theme inline {
-  --color-bg: var(--bg);
-  --color-surface: var(--surface);
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
   --color-ink: var(--ink);
+  --color-ink-hover: var(--ink-hover);
   --color-muted: var(--muted);
-  --color-line: var(--line);
-  --color-edge: var(--edge);
-  --color-accent: var(--accent);
-  --color-accent-hover: var(--accent-hover);
-  --color-accent-soft: var(--accent-soft);
-  --color-on-accent: var(--on-accent);
-  --color-focus: var(--focus);
+  --color-track: var(--track);
+  --color-stone: var(--stone);
   --color-good: var(--good);
   --color-good-soft: var(--good-soft);
   --color-bad: var(--bad);
   --color-bad-soft: var(--bad-soft);
-  --color-info: var(--info);
-  --color-info-soft: var(--info-soft);
-  --color-sky: var(--sky);
   --color-hue: var(--hue);
-  --color-mid: var(--mid);
-  --color-soft: var(--soft);
+  --color-on-hue: var(--on-hue);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --default-transition-duration: 150ms;
   --default-transition-timing-function: ease;
-  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  /* Jost and Atkinson Hyperlegible Next are not installed yet. Until then the next names in each list are used. */
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Jost Variable', Futura, 'Century Gothic', sans-serif;
+  /* Desktop: from here the line runs across the page. */
+  --breakpoint-desk: 68.75rem;
 }
 
 @layer base {
   html {
-    background: var(--bg);
+    background: var(--paper);
     color: var(--ink);
     font-size: 106.25%;
-    caret-color: var(--focus);
-    accent-color: var(--focus);
+    caret-color: var(--ink);
+    accent-color: var(--ink);
+    scrollbar-color: var(--stone) var(--paper);
     /* Every control has its own pressed state, so the browser's grey flash is not needed. */
     -webkit-tap-highlight-color: transparent;
     -webkit-text-size-adjust: 100%;
@@ -118,35 +107,46 @@
     min-height: 100dvh;
     line-height: 1.5;
   }
+  /* Headings are set in the reading face unless a screen asks for the display face. German is never in the display face. */
   h1, h2, h3 {
     text-wrap: balance;
-    font-weight: 700;
-    letter-spacing: -0.015em;
+    font-weight: 600;
   }
-  h1 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.02em; }
-  h2 { font-size: 1.1875rem; line-height: 1.3; }
+  h1 { font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.1; }
+  h2 { font-size: 1.25rem; line-height: 1.2; }
   h3 { font-size: 1rem; line-height: 1.4; }
+  b, strong { font-weight: 600; }
   p { text-wrap: pretty; }
+  :lang(de) { font-family: var(--font-sans); }
   button, label, summary { cursor: pointer; }
   button, a, label, summary { touch-action: manipulation; }
   /* Labels of controls are not content: a long press must not select them. */
   button, summary, nav a { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
   button:disabled { cursor: not-allowed; }
   :focus-visible {
-    outline: 3px solid var(--focus);
+    outline: 3px solid var(--ink);
     outline-offset: 2px;
   }
   ::selection {
-    background: var(--accent);
-    color: var(--on-accent);
+    background: var(--ink);
+    color: var(--paper);
   }
   a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
-  mark { background: var(--accent-soft); color: inherit; border-radius: 2px; box-shadow: 0 0 0 2px var(--accent-soft); }
+  /* The words that prove an answer: a darker strip of paper and an ink line, so it is never colour alone. */
+  mark {
+    background: var(--track);
+    color: inherit;
+    padding: 0 0.1em;
+    text-decoration: underline 2px var(--ink);
+    text-underline-offset: 0.22em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
 }
 
 /* Answers as soon as the finger lands. Colours fade, only the press moves. */
 @utility press {
-  transition: transform 140ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  transition: transform 120ms var(--ease), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
   &:active:not(:disabled, :has(:disabled)) {
     transform: scale(0.97);
   }
@@ -155,66 +155,186 @@
 /* For full-width rows, where shrinking would look like the list is breaking apart. */
 @utility press-row {
   transition: background-color 150ms ease;
-  &:active { background-color: var(--line); }
+  @media (hover: hover) {
+    &:hover { background-color: color-mix(in srgb, var(--track) 55%, transparent); }
+  }
+  &:active { background-color: var(--track); }
 }
 
 /* Feedback that appears after an answer. A transition, so it can be interrupted. */
 @utility reveal {
-  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+  transition: opacity 180ms var(--ease), transform 180ms var(--ease);
   @starting-style {
     opacity: 0;
     transform: translateY(6px);
   }
 }
 
-/* Still things printed on paper: letters, notes, sample texts. Interactive boxes keep a solid border. */
+/* Still things printed on paper: letters, notes, sample texts. An ink frame and nothing else. */
 @utility paper {
-  background-color: var(--surface);
-  box-shadow: 0 0 0 1px var(--paper-edge), 0 1px 2px var(--paper-shade), 0 4px 12px -6px var(--paper-shade);
+  border: 1.5px solid var(--ink);
+}
+
+/* A band or button in ink: inside it, paper and ink swap places. */
+@utility inverse {
+  --paper: #1b1a17;
+  --ink: #f4ede0;
+  --ink-hover: #ddd4c3;
+  --muted: #b5ac9b;
+  --track: #3a342b;
+  --stone: #756f62;
+  background-color: var(--paper);
+  color: var(--ink);
+  @media (prefers-color-scheme: dark) {
+    --paper: #f1e9da;
+    --ink: #1a1815;
+    --ink-hover: #3a372f;
+    --muted: #5e584d;
+    --track: #e3d8c3;
+    --stone: #7a705e;
+  }
+}
+
+/* A text field: raised paper, a stone edge, square. */
+@utility field {
+  min-height: 48px;
+  border: 1.5px solid var(--stone);
+  background-color: var(--paper-raised);
+  padding: 0.5rem 0.75rem;
+  &::placeholder { color: var(--muted); }
+  &:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  &[aria-invalid='true'] { outline: 2px solid var(--bad); outline-offset: -2px; }
+  &:disabled { color: var(--ink); opacity: 1; }
+}
+
+/* One choice among several. The edge grows from 1.5px to 2px when chosen, without moving the text. */
+@utility option {
+  --edge: 1.5px;
+  border: var(--edge) solid var(--stone);
+  padding: calc(0.625rem - var(--edge)) calc(1rem - var(--edge));
+  transition: transform 120ms var(--ease), border-color 150ms ease, background-color 150ms ease;
+  &:active:not(:has(:disabled)) { transform: scale(0.985); }
+  @media (hover: hover) {
+    &:hover:not(:has(:disabled)) { border-color: var(--ink); }
+  }
+  &:has(:checked), &[aria-pressed='true'] { --edge: 2px; border-color: var(--ink); }
+  &:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 2px; }
+}
+
+/* The number on a key, in a square. */
+@utility key {
+  display: none;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--stone);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1;
+  color: var(--muted);
+  @media (pointer: fine) { display: inline-flex; }
 }
 
 /* Keyboard users repeat the same keys many times in a row. Nothing moves for them. */
 [data-input='keyboard'] .reveal { transition: none; }
 
-@media (prefers-reduced-motion: reduce) {
-  .press:active:not(:disabled, :has(:disabled)) { transform: none; }
-  .reveal { @starting-style { transform: none; } }
-}
-
-/* A row of the map. On a phone the height of a block shows what it is worth, on a laptop its width does. */
-.map-row {
-  --unit: 15px;
-  display: grid;
-  gap: 4px;
-}
-.map-block {
+/*
+ * Tiles. One tile is one exercise. Open: track with a stone foot. Half: the top-left triangle. Whole: solid.
+ * The fill is always a triangle that grows out of the top-left corner, so half to whole is the same movement going on.
+ */
+.tile {
+  --cut: 0%;
   position: relative;
-  display: grid;
-  min-height: max(44px, calc(var(--worth) * var(--unit)));
-  border-radius: 6px;
-  background: linear-gradient(to right, var(--hue) 0 var(--low), var(--mid) var(--low) var(--high), var(--soft) var(--high) 100%);
+  display: block;
+  border-bottom: 1px solid var(--stone);
+  background: var(--track);
+  transition: --cut 280ms var(--ease);
 }
-.map-block::after {
+.tile[data-state='half'] { --cut: 100%; }
+.tile[data-state='whole'] { --cut: 210%; }
+.tile::after {
   content: '';
   position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  box-shadow: inset 0 0 0 2px transparent;
-  transition: box-shadow 150ms ease;
-  pointer-events: none;
+  inset: 0 0 -1px;
+  background: var(--hue);
+  clip-path: polygon(0 0, var(--cut) 0, 0 var(--cut));
 }
-@media (hover: hover) {
-  .map-block:has(> .map-go:hover)::after { box-shadow: inset 0 0 0 2px var(--ink); }
-}
-.map-block { transition: transform 140ms var(--ease-out); }
-.map-block:has(> .map-go:active) { transform: scale(0.99); }
-.map-go:focus-visible { outline-offset: -4px; }
-.map-later { background: repeating-linear-gradient(-45deg, var(--soft) 0 6px, transparent 6px 12px); }
 
-@media (min-width: 1024px) {
-  .map-row { grid-template-columns: var(--columns); }
-  .map-block { min-height: var(--tall, 7.25rem); }
+/* At the end of a round the new tiles fill one after another. */
+@keyframes tile-fill {
+  from { --cut: var(--from, 0%); }
 }
+.tile[data-new] {
+  animation: tile-fill 280ms var(--ease) both;
+  animation-delay: calc(var(--i, 0) * 60ms + 200ms);
+}
+
+.tile-row {
+  display: flex;
+  gap: 2px;
+}
+.tile-row > .tile {
+  flex: 1 1 0;
+  min-width: 5px;
+  max-width: 8px;
+  height: 14px;
+}
+.tile-wall {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+}
+.tile-wall > .tile { height: 28px; }
+@media (min-width: 48rem) {
+  .tile-wall { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+}
+
+/* The line: 8px of track. The travelled part lies on top of it in the skill colour. */
+.rail {
+  position: relative;
+  flex: 1 1 0;
+  background: var(--track);
+}
+.rail-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--hue);
+  transition: transform 300ms var(--ease);
+}
+
+/* A station complete: the dot arrives once. */
+@keyframes dot-arrive {
+  from { transform: scale(0.9); }
+}
+.dot-arrive { animation: dot-arrive 200ms var(--ease) both; }
+
+/*
+ * The Yellow Keyline Rule. Yellow is too light to stand alone on cream, so in light mode every yellow fill
+ * carries a 1px ink line along its own outline. Dark mode needs none.
+ */
+@media not (prefers-color-scheme: dark) {
+  [data-hue='schreiben'] .tile::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 -1px;
+    background: var(--ink);
+    clip-path: polygon(0 0, var(--cut) 0, 0 var(--cut));
+  }
+  [data-hue='schreiben'] .tile::after {
+    inset: 1px 1px 0;
+    clip-path: polygon(0 0, calc(var(--cut) - 2.5px) 0, 0 calc(var(--cut) - 2.5px));
+  }
+  /* Every piece of rail names its own colour, because a piece can run into the next skill's section. */
+  .rail[data-hue='schreiben'] .rail-fill { border: 0 solid var(--ink); border-inline-width: 1px; }
+  .rail[data-hue='schreiben'] .rail-fill.across { border-inline-width: 0; border-block-width: 1px; }
+  [data-hue='schreiben'] .keyline, [data-hue='schreiben'].keyline { outline: 1px solid var(--ink); outline-offset: -1px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .map-block:has(> .map-go:active) { transform: none; }
+  .press:active:not(:disabled, :has(:disabled)), .option:active { transform: none; }
+  .reveal { @starting-style { transform: none; } }
+  .tile, .rail-fill { transition: none; }
+  .tile[data-new], .dot-arrive { animation: none; }
 }

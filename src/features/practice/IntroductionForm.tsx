@@ -29,12 +29,12 @@ export function IntroductionForm() {
             placeholder={hint && t(`intro.${hint}`)}
             autoComplete="off"
             spellCheck={false}
-            className="mt-1 block min-h-11 w-full rounded-lg border border-edge bg-surface px-3 py-2 placeholder:text-muted"
+            className="field mt-1 block w-full"
           />
         </div>
       ))}
       <ExtraKeys />
-      <p className="text-[0.95rem] text-muted">{t('intro.private')}</p>
+      <p className="text-sm text-muted">{t('intro.private')}</p>
     </form>
   );
 }
@@ -45,14 +45,14 @@ export function IntroductionSentences() {
   const sentences = introductionSentences(introduction);
   return (
     <section aria-live="polite">
-      <h2>{t('intro.result')}</h2>
+      <h2 className="border-t-[1.5px] border-ink pt-3">{t('intro.result')}</h2>
       {sentences.length === 0 ? (
         <p className="mt-2 text-muted">{t('intro.empty')}</p>
       ) : (
         <>
-          <ul className="mt-2 divide-y divide-line border-y border-line">
+          <ul className="mt-2 divide-y divide-track">
             {sentences.map((sentence) => (
-              <li key={sentence} className="flex min-h-12 items-center justify-between gap-2 py-1 text-lg"><German>{sentence}</German><Listen text={sentence} /></li>
+              <li key={sentence} className="flex min-h-12 items-center justify-between gap-2 py-1 text-lg leading-[1.4] font-semibold"><German>{sentence}</German><Listen text={sentence} /></li>
             ))}
           </ul>
           <p className="mt-4 text-muted">{t('intro.practise')}</p>
@@ -61,7 +61,7 @@ export function IntroductionSentences() {
       {introduction.name.trim() !== '' && (
         <>
           <p className="mt-6">{t('intro.spell')}</p>
-          <p lang="de" className="mt-2 text-xl font-bold">{spelled(introduction.name)}</p>
+          <p lang="de" className="mt-2 text-xl font-semibold">{spelled(introduction.name)}</p>
         </>
       )}
     </section>

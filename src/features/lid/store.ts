@@ -4,6 +4,7 @@ import { drawTest, mistakesOf, pickQuestions, standings } from '@/core/civics';
 import { switchRound } from '@/core/rounds';
 import type { CivicsAttempt } from '@/core/types';
 import { newId } from '@/db/id';
+import type { TileState } from '@/core/tiles';
 import { createStore } from '@/db/local';
 
 /** Questions in one round of practice. */
@@ -46,11 +47,14 @@ const isBegun = (round: PracticeRound | null): round is PracticeRound =>
   round !== null && civicsById(round.items[round.answers.length] ?? '') !== undefined && (round.answers.length > 0 || round.draft !== undefined);
 
 /** All rounds that were begun and not finished, the latest first. */
-export function useOpenCivics(): { key: string; done: number; total: number }[] {
+export function useOpenCivics(): { key: string; done: number; total: number; marks: TileState[] }[] {
   const round = practiceStore.use();
   const waiting = waitingStore.use();
-  return [round, ...waiting].filter(isBegun).map((open) => ({ key: civicsKey(open), done: open.answers.length, total: open.items.length }));
+  return [round, ...waiting].filter(isBegun).map((open) => ({ key: civicsKey(open), done: open.answers.length, total: open.items.length, marks: marksOf(open) }));
 }
+
+/** One tile for every finished question of a round. */
+export const marksOf = (round: PracticeRound): TileState[] => round.answers.map((answer, i) => (civicsById(round.items[i] ?? '')?.correct === answer ? 'whole' : 'half'));
 
 const poolFor = (key: string, attempts: CivicsAttempt[]) =>
   key === 'all' ? civicsQuestions : key === 'mistakes' ? mistakesOf(civicsQuestions, standings(attempts)) : civicsQuestions.filter((question) => question.topic === key);

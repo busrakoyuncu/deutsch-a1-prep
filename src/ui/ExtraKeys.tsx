@@ -28,7 +28,7 @@ export function ExtraKeys() {
           onPointerDown={(event) => event.preventDefault()}
           onMouseDown={(event) => event.preventDefault()}
           onClick={() => insert(letter)}
-          className="inline-flex size-11 items-center justify-center rounded-lg border border-edge bg-surface press text-lg hover:border-ink"
+          className="inline-flex size-11 items-center justify-center border-[1.5px] border-ink bg-paper press text-lg font-semibold hover:bg-track"
         >
           <span lang="de">{letter}</span>
         </button>
