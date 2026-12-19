@@ -2,12 +2,14 @@ import { lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
 import { BrowserRouter, Link, Navigate, Route, Routes, useParams } from 'react-router';
 import { GuidePage } from '@/features/guide/GuidePage';
-import { StationPage } from '@/features/line/StationPage';
-import { SessionPage } from '@/features/session/SessionPage';
+import { GroupPage } from '@/features/part/GroupPage';
+import { PartPage } from '@/features/part/PartPage';
+import { RoundPage } from '@/features/round/RoundPage';
 import { SettingsPage } from '@/features/settings/SettingsPage';
 import { StartPage } from '@/features/start/StartPage';
 import { buttonClass } from '@/ui/Button';
 import { Page } from '@/ui/Page';
+import { ErrorBoundary } from './ErrorBoundary';
 import { Shell } from './Shell';
 
 /** The civics questions are large, so this part is only loaded when someone opens it. */
@@ -19,36 +21,41 @@ function NotFound() {
   const { t } = useTranslation();
   return (
     <Page title={t('notFound.title')} back={false}>
-      <Link to="/" className={buttonClass('primary')}>{t('notFound.home')}</Link>
+      <Link to="/" className={buttonClass('primary')}>{t('common.overview')}</Link>
     </Page>
   );
 }
 
-/** Addresses from before the line. */
-function OldPractice() {
+/** Addresses from earlier versions of the app: both lead to `/part/S1` now. */
+function OldPart() {
   const { part } = useParams();
-  return <Navigate to={`/station/${part}`} replace />;
+  return <Navigate to={`/part/${part}`} replace />;
 }
 
 export function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/session" element={<SessionPage />} />
-        <Route path="/lid/practice" element={<Suspense fallback={null}><LidPractice /></Suspense>} />
-        <Route path="/lid/test" element={<Suspense fallback={null}><LidTest /></Suspense>} />
-        <Route element={<Shell />}>
-          <Route index element={<StartPage />} />
-          <Route path="/lid" element={<Suspense fallback={null}><LidPage /></Suspense>} />
-          <Route path="/station/:part" element={<StationPage />} />
-          <Route path="/practice/:part" element={<OldPractice />} />
-          <Route path="/guide" element={<GuidePage />} />
-          <Route path="/settings" element={<SettingsPage />} />
-          {/* Screens from earlier versions. Everything on them is on the line now. */}
-          {['/practice', '/progress', '/welcome'].map((path) => <Route key={path} path={path} element={<Navigate to="/" replace />} />)}
-          <Route path="*" element={<NotFound />} />
-        </Route>
-      </Routes>
+      <ErrorBoundary>
+        <Routes>
+          <Route path="/round" element={<RoundPage />} />
+          {/* The address of a round in earlier versions. */}
+          <Route path="/session" element={<Navigate to="/round" replace />} />
+          <Route path="/lid/practice" element={<Suspense fallback={null}><LidPractice /></Suspense>} />
+          <Route path="/lid/test" element={<Suspense fallback={null}><LidTest /></Suspense>} />
+          <Route element={<Shell />}>
+            <Route index element={<StartPage />} />
+            <Route path="/lid" element={<Suspense fallback={null}><LidPage /></Suspense>} />
+            <Route path="/part/:part" element={<PartPage />} />
+            <Route path="/part/:part/:group" element={<GroupPage />} />
+            {['/practice/:part', '/station/:part'].map((path) => <Route key={path} path={path} element={<OldPart />} />)}
+            <Route path="/guide" element={<GuidePage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+            {/* Screens from earlier versions. Everything on them is on the home page now. */}
+            {['/practice', '/progress', '/welcome'].map((path) => <Route key={path} path={path} element={<Navigate to="/" replace />} />)}
+            <Route path="*" element={<NotFound />} />
+          </Route>
+        </Routes>
+      </ErrorBoundary>
     </BrowserRouter>
   );
 }

@@ -30,6 +30,18 @@ describe('estimate', () => {
     expect(masteryOf(improved, 'L1').estimate).toBeGreaterThan(0.7);
   });
 
+  it('stays a number when a damaged file holds points outside 0 to the maximum', () => {
+    const damaged = [...many(6, () => attempt('L1', -40, 1)), ...many(6, () => attempt('L2', 99, 1))];
+    for (const part of ['L1', 'L2'] as const) {
+      const { estimate, low, high } = masteryOf(damaged, part);
+      for (const value of [estimate, low, high]) expect(value >= 0 && value <= 1).toBe(true);
+    }
+    expect(masteryOf(damaged, 'L1').estimate).toBeLessThan(0.2);
+    expect(masteryOf(damaged, 'L2').estimate).toBeGreaterThan(0.8);
+    const score = estimateScore(telc, damaged);
+    expect(Number.isFinite(score.low) && Number.isFinite(score.high)).toBe(true);
+  });
+
   it('only counts parts that were practised', () => {
     const score = estimateScore(telc, many(3, () => attempt('S1', 5, 5)));
     expect(score.outOf).toBe(5);

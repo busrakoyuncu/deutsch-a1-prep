@@ -1,90 +1,118 @@
 @import 'tailwindcss';
 
 /*
- * The Tiled Line: cream paper, ink, and one colour per skill. DESIGN.md is the contract for every value in this file.
- * Flat: no gradients, no shadows, no rounded corners. Circles are for stations only.
+ * Fields: a near-white page, and every group of things on its own flat, rounded field.
+ * A skill has a strong colour for what fills and a soft tint for the field it lives on.
+ * No rules between things, no frames around them. DESIGN.md is the contract for every value in this file.
  */
-
-/* How far a tile is filled. Registered, so that it can move. */
-@property --cut {
-  syntax: '<length-percentage>';
-  inherits: true;
-  initial-value: 0%;
-}
 
 :root {
   color-scheme: light dark;
-  --paper: #f4ede0;
-  --paper-raised: #fbf7ee;
-  --ink: #1b1a17;
-  --ink-hover: #3a372f;
-  --muted: #5e584d;
-  --track: #e3d8c3;
-  --stone: #7a705e;
-  --hoeren: #2b58a8;
-  --lesen: #c7331f;
-  --schreiben: #f0b323;
-  --civics: #c4581a;
-  --good: #1e6f45;
-  --good-soft: #dcebd6;
-  --bad: #a3261b;
-  --bad-soft: #f6ddd6;
-  /* Marks on yellow are ink, on every other skill colour they are paper. */
-  --on-schreiben: #1b1a17;
+  --paper: #fbfaf7;
+  --surface: #f1f0ea;
+  --paper-raised: #ffffff;
+  --ink: #141417;
+  --ink-hover: #2e2e33;
+  --muted: #5d5d58;
+  --track: #e2e1da;
+  --line: #dddcd4;
+  --stone: #85847d;
+  /* A row or a chip that lies on a field: a lighter patch of whatever is below it. */
+  --inset: rgb(255 255 255 / 0.72);
+  --inset-hover: #ffffff;
+  --hoeren: #2f5bea;
+  --hoeren-tint: #e3e9ff;
+  --lesen: #dd4426;
+  --lesen-tint: #ffe5dc;
+  --schreiben: #a87200;
+  --schreiben-tint: #ffeeb8;
+  --sprechen: #0b7f61;
+  --sprechen-tint: #d9f2e7;
+  --civics: #c85510;
+  --civics-tint: #ffe7d2;
+  --good: #17794a;
+  --good-soft: #dcf2e3;
+  --bad: #b3261e;
+  --bad-soft: #fde3df;
+  --on-hue: #ffffff;
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #1a1815;
-    --paper-raised: #24211c;
-    --ink: #f1e9da;
-    --ink-hover: #ddd4c3;
-    --muted: #b5ac9b;
-    --track: #3a342b;
-    --stone: #756f62;
-    --hoeren: #7ea6f0;
-    --lesen: #f0705f;
-    --schreiben: #f2be3a;
-    --civics: #f09a4a;
-    --good: #7fd19b;
-    --good-soft: #1f3a2a;
+    --paper: #0f0f11;
+    --surface: #1a1a1d;
+    --paper-raised: #242428;
+    --ink: #f3f2ee;
+    --ink-hover: #dad9d3;
+    --muted: #a9a8a1;
+    --track: #2f2f34;
+    --line: #2c2c31;
+    --stone: #807f78;
+    --inset: rgb(255 255 255 / 0.06);
+    --inset-hover: rgb(255 255 255 / 0.11);
+    --hoeren: #8fabff;
+    --hoeren-tint: #172142;
+    --lesen: #ff8d73;
+    --lesen-tint: #3a1b13;
+    --schreiben: #f0bf3a;
+    --schreiben-tint: #33290b;
+    --sprechen: #58d3ac;
+    --sprechen-tint: #0f2c24;
+    --civics: #ff9c5a;
+    --civics-tint: #39200f;
+    --good: #72d49c;
+    --good-soft: #173524;
     --bad: #ff9d94;
     --bad-soft: #45201c;
-    --on-schreiben: #1a1815;
+    --on-hue: #0f0f11;
   }
 }
 
-/* Everything that belongs to a skill takes its colour. Sprechen is ink. Vocabulary and word order are stone. */
-:root, [data-hue='sprechen'] { --hue: var(--ink); --on-hue: var(--paper); }
-[data-hue='hoeren'] { --hue: var(--hoeren); --on-hue: var(--paper); }
-[data-hue='lesen'] { --hue: var(--lesen); --on-hue: var(--paper); }
-[data-hue='schreiben'] { --hue: var(--schreiben); --on-hue: var(--on-schreiben); }
-[data-hue='civics'] { --hue: var(--civics); --on-hue: var(--paper); }
-[data-hue='stone'] { --hue: var(--stone); --on-hue: var(--paper); }
+/* Everything that belongs to a skill takes its colour and its tint. Vocabulary and word order are neutral. */
+:root, [data-hue='stone'] { --hue: var(--stone); --tint: var(--surface); }
+[data-hue='hoeren'] { --hue: var(--hoeren); --tint: var(--hoeren-tint); }
+[data-hue='lesen'] { --hue: var(--lesen); --tint: var(--lesen-tint); }
+[data-hue='schreiben'] { --hue: var(--schreiben); --tint: var(--schreiben-tint); }
+[data-hue='sprechen'] { --hue: var(--sprechen); --tint: var(--sprechen-tint); }
+[data-hue='civics'] { --hue: var(--civics); --tint: var(--civics-tint); }
 
 @theme inline {
   --color-paper: var(--paper);
+  --color-surface: var(--surface);
   --color-raised: var(--paper-raised);
   --color-ink: var(--ink);
   --color-ink-hover: var(--ink-hover);
   --color-muted: var(--muted);
   --color-track: var(--track);
+  --color-line: var(--line);
   --color-stone: var(--stone);
+  --color-inset: var(--inset);
   --color-good: var(--good);
   --color-good-soft: var(--good-soft);
   --color-bad: var(--bad);
   --color-bad-soft: var(--bad-soft);
   --color-hue: var(--hue);
   --color-on-hue: var(--on-hue);
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  /* What a small control is made of: a wash of ink over whatever it lies on, stronger under the pointer. */
+  --color-wash: color-mix(in oklab, var(--ink) 8%, transparent);
+  --color-wash-hover: color-mix(in oklab, var(--ink) 15%, transparent);
+  /* The quiet edge of an answer that is not chosen. */
+  --color-edge: color-mix(in oklab, var(--ink) 16%, transparent);
   --default-transition-duration: 150ms;
   --default-transition-timing-function: ease;
-  /* Jost and Atkinson Hyperlegible Next are not installed yet. Until then the next names in each list are used. */
-  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-display: 'Jost Variable', Futura, 'Century Gothic', sans-serif;
-  /* Desktop: from here the line runs across the page. */
+  --font-sans: 'Hanken Grotesk Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Hanken Grotesk Variable', 'Helvetica Neue', sans-serif;
+  /* Second lines and small controls: between the body and the small print. */
+  --text-aside: 0.9375rem;
+  --radius-card: 1.75rem;
+  --radius-row: 1rem;
+  /* Wide: from here a home page lays its fields side by side. */
+  --breakpoint-wide: 56rem;
+  /* Desktop: more room at the sides. */
   --breakpoint-desk: 68.75rem;
+  /* Two: from here the two home pages have two columns. */
+  --breakpoint-two: 80rem;
 }
 
 @layer base {
@@ -98,6 +126,7 @@
     /* Every control has its own pressed state, so the browser's grey flash is not needed. */
     -webkit-tap-highlight-color: transparent;
     -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
     /* Typed text can contain words of any length. */
     overflow-wrap: anywhere;
     text-size-adjust: 100%;
@@ -107,17 +136,19 @@
     min-height: 100dvh;
     line-height: 1.5;
   }
-  /* Headings are set in the reading face unless a screen asks for the display face. German is never in the display face. */
-  h1, h2, h3 {
-    text-wrap: balance;
-    font-weight: 600;
+  h1, h2, h3 { text-wrap: balance; }
+  /* One title per page, in the display face. */
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
   }
-  h1 { font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.1; }
-  h2 { font-size: 1.25rem; line-height: 1.2; }
-  h3 { font-size: 1rem; line-height: 1.4; }
-  b, strong { font-weight: 600; }
+  h2 { font-size: 1.1875rem; font-weight: 650; line-height: 1.25; letter-spacing: -0.01em; }
+  h3 { font-size: 1rem; font-weight: 650; line-height: 1.4; }
+  b, strong { font-weight: 650; }
   p { text-wrap: pretty; }
-  :lang(de) { font-family: var(--font-sans); }
   button, label, summary { cursor: pointer; }
   button, a, label, summary { touch-action: manipulation; }
   /* Labels of controls are not content: a long press must not select them. */
@@ -127,16 +158,20 @@
     outline: 3px solid var(--ink);
     outline-offset: 2px;
   }
+  /* Only the app itself puts the focus here: on a heading or the start of a new screen. That needs no ring. */
+  [tabindex='-1']:focus { outline: none; }
   ::selection {
     background: var(--ink);
     color: var(--paper);
   }
-  a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
-  /* The words that prove an answer: a darker strip of paper and an ink line, so it is never colour alone. */
+  a { text-underline-offset: 0.22em; text-decoration-thickness: 1.5px; text-decoration-color: color-mix(in oklab, currentColor 35%, transparent); }
+  a:hover { text-decoration-color: currentColor; }
+  /* The words that prove an answer: a soft patch and an ink line, so it is never colour alone. */
   mark {
+    border-radius: 0.25rem;
     background: var(--track);
     color: inherit;
-    padding: 0 0.1em;
+    padding: 0 0.15em;
     text-decoration: underline 2px var(--ink);
     text-underline-offset: 0.22em;
     -webkit-box-decoration-break: clone;
@@ -152,13 +187,79 @@
   }
 }
 
-/* For full-width rows, where shrinking would look like the list is breaking apart. */
-@utility press-row {
-  transition: background-color 150ms ease;
-  @media (hover: hover) {
-    &:hover { background-color: color-mix(in srgb, var(--track) 55%, transparent); }
+/* A field: one group of things on its own rounded patch. Neutral unless it is tinted. */
+@utility card {
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  padding: 1.25rem;
+  @media (min-width: 48rem) {
+    padding: 1.75rem;
   }
-  &:active { background-color: var(--track); }
+}
+
+/* A field in the soft tint of its skill. Bars on it use a darker tone of the tint as their track. */
+@utility card-tint {
+  background: var(--tint);
+  --bar-track: color-mix(in oklab, var(--hue) 20%, transparent);
+}
+
+/* What a field is about: small and quiet, so the content is the loud part. */
+@utility label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+/* One thing in a list on a field: a lighter patch that reacts as a whole. */
+@utility row {
+  display: flex;
+  width: 100%;
+  min-height: 3.5rem;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: var(--radius-row);
+  background: var(--inset);
+  padding: 0.625rem 1rem;
+  text-align: left;
+  transition: background-color 150ms ease, transform 120ms var(--ease);
+  @media (hover: hover) {
+    &:hover { background: var(--inset-hover); }
+  }
+  &:active { transform: scale(0.99); }
+}
+
+/*
+ * The left column of a home page stays in view while the longer one beside it scrolls.
+ * `--rail` is its height, set by the page: a column taller than the window stops with its end in view instead of its start.
+ */
+@utility rail {
+  @variant two {
+    position: sticky;
+    top: min(1.25rem, calc(100dvh - var(--rail, 0px) - 1.25rem));
+  }
+}
+
+/* A small way on: a pill a shade darker than whatever it lies on. */
+@utility chip {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 9999px;
+  @apply bg-wash;
+  padding: 0 0.9375rem;
+  font-size: var(--text-aside);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color 150ms ease, transform 120ms var(--ease);
+  @media (hover: hover) {
+    &:hover { @apply bg-wash-hover; }
+  }
+  &:active { transform: scale(0.97); }
 }
 
 /* Feedback that appears after an answer. A transition, so it can be interrupted. */
@@ -170,48 +271,75 @@
   }
 }
 
-/* Still things printed on paper: letters, notes, sample texts. An ink frame and nothing else. */
+/* Still things printed on paper: letters, notes, sample texts. A white sheet with a hairline. */
 @utility paper {
-  border: 1.5px solid var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--paper-raised);
 }
 
-/* A band or button in ink: inside it, paper and ink swap places. */
+/* A field or button in ink: inside it, paper and ink swap places, and the skill colours take their bright tones. */
 @utility inverse {
-  --paper: #1b1a17;
-  --ink: #f4ede0;
-  --ink-hover: #ddd4c3;
-  --muted: #b5ac9b;
-  --track: #3a342b;
-  --stone: #756f62;
+  --paper: #141417;
+  --surface: #232327;
+  --paper-raised: #2b2b30;
+  --ink: #fbfaf7;
+  --ink-hover: #dedcd6;
+  --muted: #b4b3ac;
+  --track: #37373d;
+  --line: #34343a;
+  --stone: #8b8a83;
+  --inset: rgb(255 255 255 / 0.09);
+  --inset-hover: rgb(255 255 255 / 0.16);
+  --hoeren: #8fabff;
+  --lesen: #ff8d73;
+  --schreiben: #f0bf3a;
+  --sprechen: #58d3ac;
+  --civics: #ff9c5a;
+  --on-hue: #141417;
   background-color: var(--paper);
   color: var(--ink);
   @media (prefers-color-scheme: dark) {
-    --paper: #f1e9da;
-    --ink: #1a1815;
-    --ink-hover: #3a372f;
-    --muted: #5e584d;
-    --track: #e3d8c3;
-    --stone: #7a705e;
+    --paper: #f3f2ee;
+    --surface: #e6e5df;
+    --paper-raised: #ffffff;
+    --ink: #0f0f11;
+    --ink-hover: #2e2e33;
+    --muted: #55554f;
+    --track: #d6d5ce;
+    --line: #d3d2cb;
+    --stone: #85847d;
+    --inset: rgb(0 0 0 / 0.06);
+    --inset-hover: rgb(0 0 0 / 0.11);
+    --hoeren: #2f5bea;
+    --lesen: #dd4426;
+    --schreiben: #a87200;
+    --sprechen: #0b7f61;
+    --civics: #c85510;
+    --on-hue: #ffffff;
   }
 }
 
-/* A text field: raised paper, a stone edge, square. */
+/* A text field: a white, rounded box with a quiet edge. */
 @utility field {
-  min-height: 48px;
+  min-height: 3rem;
   border: 1.5px solid var(--stone);
+  border-radius: 0.875rem;
   background-color: var(--paper-raised);
-  padding: 0.5rem 0.75rem;
+  padding: 0.5rem 0.875rem;
   &::placeholder { color: var(--muted); }
   &:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
-  &[aria-invalid='true'] { outline: 2px solid var(--bad); outline-offset: -2px; }
   &:disabled { color: var(--ink); opacity: 1; }
 }
 
 /* One choice among several. The edge grows from 1.5px to 2px when chosen, without moving the text. */
 @utility option {
   --edge: 1.5px;
-  border: var(--edge) solid var(--stone);
-  padding: calc(0.625rem - var(--edge)) calc(1rem - var(--edge));
+  border: var(--edge) solid;
+  @apply border-edge;
+  border-radius: var(--radius-row);
+  background-color: var(--paper-raised);
+  padding: calc(0.75rem - var(--edge)) calc(1rem - var(--edge));
   transition: transform 120ms var(--ease), border-color 150ms ease, background-color 150ms ease;
   &:active:not(:has(:disabled)) { transform: scale(0.985); }
   @media (hover: hover) {
@@ -221,17 +349,19 @@
   &:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 2px; }
 }
 
-/* The number on a key, in a square. */
+/* The number on a key. */
 @utility key {
   display: none;
-  width: 24px;
-  height: 24px;
+  width: 26px;
+  height: 26px;
   flex: none;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--stone);
+  border-radius: 0.5rem;
+  background: var(--surface);
   font-family: var(--font-sans);
   font-size: 0.8125rem;
+  font-weight: 600;
   line-height: 1;
   color: var(--muted);
   @media (pointer: fine) { display: inline-flex; }
@@ -241,100 +371,54 @@
 [data-input='keyboard'] .reveal { transition: none; }
 
 /*
- * Tiles. One tile is one exercise. Open: track with a stone foot. Half: the top-left triangle. Whole: solid.
- * The fill is always a triangle that grows out of the top-left corner, so half to whole is the same movement going on.
+ * Progress is always one solid shape that fills: a rounded bar.
+ * The skill colour is what was answered right. A pale tone of it below is what was tried.
  */
-.tile {
-  --cut: 0%;
+.bar {
   position: relative;
   display: block;
-  border-bottom: 1px solid var(--stone);
-  background: var(--track);
-  transition: --cut 280ms var(--ease);
+  overflow: hidden;
+  border-radius: 9999px;
+  background: var(--bar-track, var(--track));
 }
-.tile[data-state='half'] { --cut: 100%; }
-.tile[data-state='whole'] { --cut: 210%; }
-.tile::after {
-  content: '';
-  position: absolute;
-  inset: 0 0 -1px;
-  background: var(--hue);
-  clip-path: polygon(0 0, var(--cut) 0, 0 var(--cut));
-}
-
-/* At the end of a round the new tiles fill one after another. */
-@keyframes tile-fill {
-  from { --cut: var(--from, 0%); }
-}
-.tile[data-new] {
-  animation: tile-fill 280ms var(--ease) both;
-  animation-delay: calc(var(--i, 0) * 60ms + 200ms);
-}
-
-.tile-row {
-  display: flex;
-  gap: 2px;
-}
-.tile-row > .tile {
-  flex: 1 1 0;
-  min-width: 5px;
-  max-width: 8px;
-  height: 14px;
-}
-.tile-wall {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 4px;
-}
-.tile-wall > .tile { height: 28px; }
-@media (min-width: 48rem) {
-  .tile-wall { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-}
-
-/* The line: 8px of track. The travelled part lies on top of it in the skill colour. */
-.rail {
-  position: relative;
-  flex: 1 1 0;
-  background: var(--track);
-}
-.rail-fill {
+.bar-fill {
   position: absolute;
   inset: 0;
+  border-radius: 9999px;
   background: var(--hue);
-  transition: transform 300ms var(--ease);
+  clip-path: inset(0 calc(100% - var(--to, 0) * 100%) 0 0 round 9999px);
+  transition: clip-path 300ms var(--ease);
 }
+.bar-tried { background: color-mix(in oklab, var(--hue) 38%, transparent); }
 
-/* A station complete: the dot arrives once. */
+/* At the end of a round the bar grows from where it stood before. */
+@keyframes bar-grow {
+  from { clip-path: inset(0 calc(100% - var(--from, 0) * 100%) 0 0 round 9999px); }
+}
+.bar-fill[data-grow] { animation: bar-grow 700ms var(--ease) 250ms both; }
+
+/* What became of one exercise: a ring while open, pale once tried, solid once right. */
+.mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid color-mix(in oklab, var(--ink) 30%, transparent);
+  border-radius: 9999px;
+  color: var(--on-hue);
+}
+.mark[data-state='tried'] { border-color: var(--hue); background: color-mix(in oklab, var(--hue) 38%, transparent); }
+.mark[data-state='right'] { border-color: var(--hue); background: var(--hue); }
+
+/* A part complete: its mark arrives once. */
 @keyframes dot-arrive {
-  from { transform: scale(0.9); }
+  from { transform: scale(0.85); opacity: 0; }
 }
-.dot-arrive { animation: dot-arrive 200ms var(--ease) both; }
-
-/*
- * The Yellow Keyline Rule. Yellow is too light to stand alone on cream, so in light mode every yellow fill
- * carries a 1px ink line along its own outline. Dark mode needs none.
- */
-@media not (prefers-color-scheme: dark) {
-  [data-hue='schreiben'] .tile::before {
-    content: '';
-    position: absolute;
-    inset: 0 0 -1px;
-    background: var(--ink);
-    clip-path: polygon(0 0, var(--cut) 0, 0 var(--cut));
-  }
-  [data-hue='schreiben'] .tile::after {
-    inset: 1px 1px 0;
-    clip-path: polygon(0 0, calc(var(--cut) - 2.5px) 0, 0 calc(var(--cut) - 2.5px));
-  }
-  /* Every piece of rail names its own colour, because a piece can run into the next skill's section. */
-  .rail[data-hue='schreiben'] .rail-fill { border: 0 solid var(--ink); border-inline-width: 1px; }
-  .rail[data-hue='schreiben'] .rail-fill.across { border-inline-width: 0; border-block-width: 1px; }
-  [data-hue='schreiben'] .keyline, [data-hue='schreiben'].keyline { outline: 1px solid var(--ink); outline-offset: -1px; }
-}
+.dot-arrive { animation: dot-arrive 260ms var(--ease) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .press:active:not(:disabled, :has(:disabled)), .option:active { transform: none; }
+  .press:active:not(:disabled, :has(:disabled)), .option:active, .row:active, .chip:active { transform: none; }
   .reveal { @starting-style { transform: none; } }
-  .tile, .rail-fill { transition: none; }
-  .tile[data-new], .dot-arrive { animation: none; }
+  .bar-fill { transition: none; }
+  .bar-fill[data-grow], .dot-arrive { animation: none; }
 }

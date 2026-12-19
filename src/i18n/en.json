@@ -1,24 +1,24 @@
 {
   "app": "Deutsch A1",
-  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "lidShort": "Leben in D.", "guide": "Exam guide", "settings": "Settings" },
+  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "guide": "Exam guide", "settings": "Settings" },
   "common": {
     "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen", "continue": "Continue", "start": "Start", "range": "{{low}} to {{high}}",
     "minutes": "about {{count}} min", "points": "{{points}} points", "pointsOf": "{{points}} of {{max}} points", "right": "Right", "wrong": "Not right", "partly": "{{points}} of {{max}} right",
-    "saveFailed": "Your answer could not be saved in this browser. Private windows often block storage.", "keys": "Extra letters", "yourAnswer": "Your answer", "rightAnswer": "Right answer", "itemOf": "Exercise {{current}} of {{total}}"
+    "saveFailed": "Your answer could not be saved in this browser. Private windows often block storage.", "keys": "Extra letters", "yourAnswer": "Your answer", "rightAnswer": "Right answer", "itemOf": "Exercise {{current}} of {{total}}", "overview": "Overview", "roundOpen": "round open", "done": "{{done}} of {{total}} done"
   },
   "parts": {
     "H1": { "name": "Everyday conversations", "de": "Hören Teil 1", "what": "6 short conversations, each played twice. Choose picture a, b or c." },
-    "H2": { "name": "Announcements", "de": "Hören Teil 2", "what": "4 announcements, for example at a station, each played only once. Right or wrong?" },
+    "H2": { "name": "Announcements", "de": "Hören Teil 2", "what": "4 announcements, for example at a station, each played only once. True or false?" },
     "H3": { "name": "Phone messages", "de": "Hören Teil 3", "what": "5 messages, each played twice. Choose answer a, b or c." },
-    "L1": { "name": "Read emails and notes", "de": "Lesen Teil 1", "what": "Short messages. Is each sentence right or wrong?" },
+    "L1": { "name": "Read emails and notes", "de": "Lesen Teil 1", "what": "Short messages. Is each sentence true or false?" },
     "L2": { "name": "Choose the right website", "de": "Lesen Teil 2", "what": "A situation and two websites. Which one helps?" },
-    "L3": { "name": "Read signs", "de": "Lesen Teil 3", "what": "A sign and a sentence about it. Right or wrong?" },
+    "L3": { "name": "Read signs", "de": "Lesen Teil 3", "what": "A sign and a sentence about it. True or false?" },
     "S1": { "name": "Fill in a form", "de": "Schreiben Teil 1", "what": "Read about a person and fill in 5 missing fields." },
     "S2": { "name": "Write a short message", "de": "Schreiben Teil 2", "what": "About 30 words that answer 3 points." },
     "P1": { "name": "Introduce yourself", "de": "Sprechen Teil 1", "what": "Talk about yourself, then spell a word and say a number." },
     "P2": { "name": "Ask and answer", "de": "Sprechen Teil 2", "what": "Ask a question about a word on a card. Answer one, too." },
     "P3": { "name": "Make a request", "de": "Sprechen Teil 3", "what": "Ask for something on a picture card. React to a request, too." },
-    "grammar": { "name": "Word order", "de": "Wortstellung", "what": "Put sentences in the right order." },
+    "grammar": { "name": "Grammar", "de": "Grammatik", "what": "Word order, verb forms, articles and more, one rule at a time." },
     "vocab": { "name": "Vocabulary", "de": "Wortschatz", "what": "Ten words at a time, with example sentences." }
   },
   "tips": {
@@ -27,96 +27,105 @@
     "H3": "Most questions ask for a time, a place or a number.",
     "L1": "The answer is always in the text. Find the words that prove it.",
     "L2": "Both websites use similar words. Check what you can do there: buy, rent, repair or learn.",
-    "L3": "Check days and times first. One small word such as \"nur\" or \"ab\" often decides.",
+    "L3": "Check days and times first. One small word such as \"<de>nur</de>\" or \"<de>ab</de>\" often decides.",
     "S1": "Small spelling mistakes are forgiven. Numbers must be exactly right.",
     "S2": "Each of the 3 points is worth up to 3 points. Greeting and closing decide the last one. Keep every sentence short.",
     "P1": "Prepare 7 sentences: name, age, country, home, languages, job, hobby.",
     "P2": "Short questions are enough. What counts is that your partner understands you.",
-    "P3": "\"Können Sie mir bitte … geben?\" works for almost every card.",
+    "P3": "\"<de>Können Sie mir bitte … geben?</de>\" works for almost every card.",
     "grammar": "In a normal sentence the verb is always in position 2.",
-    "vocab": "Learn every noun together with der, die or das."
+    "vocab": "Learn every noun together with <de>der</de>, <de>die</de> or <de>das</de>."
   },
   "topics": { "person": "About you", "familie": "Family and friends", "wohnen": "Home", "einkaufen": "Shopping", "essen": "Food and drink", "arbeit": "Work", "freizeit": "Free time", "termine": "Appointments and time", "verkehr": "Travel", "gesundheit": "Health", "lernen": "Learning", "alltag": "Everyday life" },
   "rules": {
+    "verbs": { "name": "Verb forms: <de>ich wohne, du wohnst</de>", "why": "The ending shows who it is. <de>sein</de> and <de>haben</de> have their own forms." },
     "statement": { "name": "Normal sentences", "why": "The verb is in position 2." },
     "inversion": { "name": "Time or place first", "why": "The verb stays in position 2, so the person moves behind it." },
-    "w-question": { "name": "Questions with wo, wann, was …", "why": "First the question word, then the verb, then the person." },
+    "w-question": { "name": "Questions with <de>wo</de>, <de>wann</de>, <de>was</de> …", "why": "First the question word, then the verb, then the person." },
     "yes-no": { "name": "Yes/no questions", "why": "The verb comes first." },
-    "modal": { "name": "können, möchten, müssen", "why": "The second verb goes to the end and does not change." },
-    "separable": { "name": "Separable verbs", "why": "The small part of the verb goes to the end: Ich rufe … an." },
-    "request": { "name": "Polite requests", "why": "Können Sie … goes first, the second verb goes to the end." }
+    "articles": { "name": "<de>der, die, das</de> and the plural", "why": "Learn every noun with its article and its plural." },
+    "accusative": { "name": "The object: <de>einen, den, mich</de>", "why": "Only <de>der</de> words change: <de>einen Termin, den Bus</de>." },
+    "negation": { "name": "<de>nicht</de> and <de>kein</de>", "why": "<de>kein</de> goes with a noun, <de>nicht</de> with everything else." },
+    "possessive": { "name": "<de>mein, dein, Ihr</de>", "why": "<de>meine</de> for <de>die</de> words and for the plural." },
+    "modal": { "name": "<de>können, möchten, müssen</de>", "why": "The second verb goes to the end and does not change." },
+    "separable": { "name": "Separable verbs", "why": "The small part of the verb goes to the end: <de>Ich rufe … an.</de>" },
+    "request": { "name": "Polite requests", "why": "<de>Können Sie …</de> goes first, the second verb goes to the end." },
+    "prepositions": { "name": "Where and where to: <de>in, nach, zu</de>", "why": "<de>nach Hamburg</de>, but <de>zum Arzt</de> and <de>nach Hause</de>." },
+    "numbers": { "name": "Numbers, times and dates", "why": "The ones come before the tens: <de>fünfundzwanzig</de>." },
+    "past": { "name": "The past: <de>war, hatte, habe gemacht</de>", "why": "Going somewhere takes <de>sein</de>: <de>Ich bin gefahren.</de>" }
   },
   "intro": {
     "name": "First name", "age": "Age", "country": "Country, in German", "city": "City", "languages": "Languages, in German", "job": "Job, in German", "hobby": "Hobby, in German",
     "hintCountry": "der Türkei, Polen, Indien", "hintLanguages": "Türkisch und Englisch", "hintJob": "Koch, Lehrerin, Ingenieur", "hintHobby": "Kochen, Lesen, Fußball",
-    "result": "Your sentences", "empty": "Your sentences appear here.", "spell": "Then the examiner asks you to spell a word, often your name. Practise it:", "private": "Stored only on this device.",
+    "result": "Your sentences", "empty": "Your sentences appear here.", "spell": "Then the examiner asks you to spell a word, often your name. Practise it:", "private": "Stored only on this device.", "notKept": "Your sentences could not be stored in this browser. Private windows often block storage.",
     "practise": "Say the sentences aloud until you no longer need to read them."
   },
-  "tiles": { "count": "{{whole}} right, {{half}} tried, {{open}} open", "whole": "right", "half": "tried", "open": "open", "written": "written" },
-  "line": {
-    "title": "The line", "laid_one": "tile laid", "laid_other": "tiles laid", "whole": "{{count}} on the whole line",
-    "here": "You are here", "startHere": "Start here", "before": "Before that:", "alsoOpen": "Also open:", "roundOpen": "round open", "done": "{{done}} of {{total}} done",
+  "states": { "count": "{{right}} right, {{tried}} tried, {{open}} open", "right": "right", "tried": "tried", "open": "open", "written": "written" },
+  "home": {
+    "hereShort": "here", "right": "answered right", "total": "of {{count}} exercises",
+    "here": "You are here", "startHere": "Start here", "before": "Go back to:", "alsoOpen": "Also open:",
     "estimate": "Estimate today: {{range}} of {{total}} points. You pass with {{pass}}.",
     "estimatePart": "Estimate today: {{range}} of the {{outOf}} points you have practised. The exam has {{total}} points, and you pass with {{pass}}.",
     "noEstimate": "Too few answers for an estimate. The exam has {{total}} points, and you pass with {{pass}}.",
-    "skills": { "hoeren": "Listening", "lesen": "Reading", "schreiben": "Writing", "sprechen": "Speaking" }, "bySkill": "Tiles by skill", "share": "{{whole}} of {{total}} tiles",
-    "trainers": "Trainers", "trainersText": "No exam points of their own. They carry writing and speaking.",
-    "exam": "Exam", "examText": "{{total}} points, {{pass}} to pass. How the exam works."
+    "skills": { "hoeren": "Listening", "lesen": "Reading", "schreiben": "Writing", "sprechen": "Speaking" }, "overall": "Overall progress", "guide": "How the exam works",
+    "trainers": "Trainers", "trainersText": "No exam points of their own. They carry writing and speaking."
   },
-  "station": {
+  "partPage": {
     "start": "Start a round", "continue": "Continue the round", "round_one": "{{count}} exercise, about {{minutes}} min", "round_other": "{{count}} exercises, about {{minutes}} min",
     "weight": "{{points}} of the {{total}} exam points.", "noWeight": "No exam points of its own.", "notes": "Notes",
     "all": { "S1": "All forms", "S2": "All messages" }, "topics": "By topic", "rules": "By rule", "last": "last time {{points}} of {{max}}", "begun": "not finished yet",
     "weak": "This happens often", "times": "{{count}} times"
   },
   "form": {
-    "instruction": "Read the text and fill in the five empty fields.", "spelling": "Right. Exact spelling: {{answer}}. The exam accepts yours, too.", "empty": "Left empty. Right: {{answer}}",
-    "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right: {{answer}}"
+    "instruction": "Read the text and fill in the five empty fields.", "spelling": "Right. Exact spelling: {{answer}}. The exam accepts yours, too.", "empty": "Left empty. Right answer: {{answer}}",
+    "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right answer: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right answer: {{answer}}"
   },
   "message": {
-    "points": "Write about these 3 points", "label": "Your message", "words_one": "{{count}} word", "words_other": "{{count}} words", "goal": "about 30 words", "phrases": "Useful phrases", "check": "Check", "edit": "Change my text",
-    "findings": "What the app found", "limits": "The app checks with simple rules. It can miss mistakes.", "samples": "Compare with these messages", "score": "Give yourself points",
+    "points": "Write about these 3 points", "label": "Your message", "words_one": "{{count}} word", "words_other": "{{count}} words", "goal": "about 30 words", "phrases": "Useful phrases", "edit": "Change my text",
+    "findings": "What the app found", "limits": "The app checks with simple rules and can miss mistakes. For a closer look, copy the task, your text and the marking rules into any AI chat.", "samples": "Compare with these messages", "score": "Give yourself points",
     "scoreHelp": "These are the official levels. Give half if a German reader would understand only part of it.", "full": "clear", "half": "partly clear", "none": "missing or unclear",
-    "style": "Greeting and closing", "styleFull": "both fit", "styleHalf": "one is missing or does not fit", "styleNone": "both are missing", "saveScore": "Save points", "scoreFirst": "Choose a level in each row.",
-    "copy": "Copy for a chat assistant", "copied": "Copied", "copyHelp": "Copies the task, your text and the marking rules. Paste it into any AI chat to get more detailed feedback.", "copyFailed": "Copying did not work in this browser.",
+    "style": "Greeting and closing", "styleFull": "both fit", "styleHalf": "one fits", "styleNone": "neither fits", "saveScore": "Save points", "scoreFirst": "Choose a level in each row.",
+    "copy": "Copy for a chat assistant", "copied": "Copied", "copyFailed": "Copying did not work in this browser.",
     "find": {
       "pointGood": "Point {{n}} is there: {{point}}", "pointLook": "Is point {{n}} in your text? {{point}}",
-      "greetingGood": "The greeting fits.", "greetingMissing": "The greeting is missing. Start with {{example}}", "greetingTooFormal": "This greeting is very formal for a friend. Better: {{example}}", "greetingTooCasual": "This greeting is casual for a formal letter. Better: {{example}}",
-      "closingGood": "The closing fits.", "closingMissing": "The closing is missing. End with {{example}}", "closingNoName": "Your name is missing at the end.", "closingTooFormal": "This closing is very formal for a friend. Better: {{example}}", "closingTooCasual": "This closing is casual for a formal letter. Better: {{example}}",
-      "registerDu": "You are writing to a friend. Use du, dich and dein instead of: {{found}}", "registerSie": "This is a formal message. Use Sie, Ihnen and Ihr instead of: {{found}}",
+      "greetingGood": "The greeting fits.", "greetingMissing": "The greeting is missing. Start with {{example}}", "greetingUnclear": "Is your first line a greeting? A safe one: {{example}}", "greetingTooFormal": "This greeting is very formal for a friend. Better: {{example}}", "greetingTooCasual": "This greeting is casual for a formal letter. Better: {{example}}",
+      "closingGood": "The closing fits.", "closingMissing": "The closing is missing. End with {{example}}", "closingUnclear": "Is there a closing above your name? A safe one: {{example}}", "closingNoName": "Your name is missing at the end.", "closingTooFormal": "This closing is very formal for a friend. Better: {{example}}", "closingTooCasual": "This closing is casual for a formal letter. Better: {{example}}",
+      "registerDu": "You are writing to a friend. Use <de>du</de>, <de>dich</de> and <de>dein</de> instead of: {{found}}", "registerSie": "This is a formal message. Use <de>Sie</de>, <de>Ihnen</de> and <de>Ihr</de> instead of: {{found}}",
       "spelling": "{{word}} is probably {{suggestion}}", "questionMark": "Is this a question? Then end it with a question mark: {{sentence}}",
-      "lengthGood": "The length is good: {{count}} words.", "lengthShort": "{{count}} words is short. Aim for about 30.", "lengthLong": "{{count}} words is more than you need. About 30 are enough, and shorter texts have fewer mistakes."
+      "lengthGood": "The length is good: {{count}} words.", "lengthShort_one": "{{count}} word is short. Aim for about 30.", "lengthShort_other": "{{count}} words is short. Aim for about 30.", "lengthLong": "{{count}} words is more than you need. About 30 are enough, and shorter texts have fewer mistakes."
     },
     "order": {
-      "verb-second": "The verb must be in position 2.", "question-order": "In a question, the verb comes before the person.", "infinitive-end": "The second verb goes to the end.", "better": "Better: {{sentence}}"
+      "verb-second": "The verb must be in position 2.", "question-order": "In a question, the verb comes before the person.", "infinitive-end": "The second verb goes to the end."
     }
   },
-  "reading": { "true": "Right", "false": "Wrong", "instruction1": "Are the sentences right or wrong?", "instruction2": "Which website helps?", "instruction3": "Is the sentence right or wrong?" },
+  "reading": { "true": "true", "false": "false", "instruction1": "Are the sentences true or false?", "instruction2": "Which website helps?", "instruction3": "Is the sentence true or false?" },
   "listening": {
     "play": "Play", "playing": "Playing", "again": "Listen again", "pause": "Pause", "slow": "Slower", "limit_one": "You hear it once, as in the exam.", "limit_other": "You hear it up to {{count}} times, as in the exam.", "left_one": "You can play it once more.", "left_other": "You can play it {{count}} more times.",
     "used": "Choose an answer. After checking you can listen again.", "transcript": "What you heard", "failed": "The recording could not be played. Check your connection and try again."
   },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
-  "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With der, die or das", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
-  "summary": { "title": "Round done", "complete": "Station complete", "allRight": "Everything was right.", "mistakes": "To repeat", "retry": "Practise the mistakes", "again": "Another round", "next": "Next station: {{part}}", "home": "The line" },
+  "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With <de>der</de>, <de>die</de> or <de>das</de>", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
+  "summary": {
+    "title": "Round done", "complete": "This part is complete.", "allRight": "Everything was right.", "mistakes": "To repeat", "retry": "Practise the mistakes", "again": "Another round", "next": "Next: {{part}}",
+    "soFar": { "part": "This part so far", "topic": "This topic so far", "rule": "This rule so far", "check": "These exercises so far", "questions": "These questions so far" }
+  },
   "check": {
     "title": "Level check", "text": "{{items}} exercises from almost every part, about {{count}} min.", "start": "Start the level check",
-    "done": "Level check finished", "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toMap": "See my estimate"
+    "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toMap": "See my estimate"
   },
   "lid": {
     "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.",
-    "laid_one": "question answered right", "laid_other": "questions answered right", "whole": "{{count}} in the catalogue",
+    "total": "of {{count}} questions",
     "estimate": "Estimate today: about {{right}} of {{total}} right in a test. You pass with {{pass}}, and citizenship needs {{citizenship}}.",
     "noEstimate": "Too few answers for an estimate. A test has {{total}} questions. You pass with {{pass}} right, and citizenship needs {{citizenship}}.",
-    "mixed": "Mixed round", "onlyMistakes": "My mistakes ({{total}})", "mistakesRound": "My mistakes", "other": "Other rounds:", "backToPage": "The line",
+    "mixed": "Mixed round", "onlyMistakes": "My mistakes ({{total}})", "mistakesRound": "My mistakes", "other": "Other rounds:",
     "topicsTitle": "The nine topics",
     "topics": { "grundrechte": "Basic rights", "staat": "State and government", "wahlen": "Elections and parties", "recht": "Law, courts and offices", "alltag": "Family, school and everyday life", "verantwortung": "Nazi era and responsibility", "teilung": "Divided and united Germany", "europa": "Europe", "berlin": "Berlin" },
     "translation": "Translation", "noAnswer": "No answer",
     "testTitle": "Test simulation", "testText": "33 questions in German only, like the real test: 30 about Germany and 3 about Berlin. You see the answers at the end.",
     "testStart": "Start a test", "testContinue": "Continue the test", "testNew": "New test", "testDiscard": "Discard", "lastResult": "Last result", "results": "Your last tests",
-    "timer": "Timer", "timeOver": "The 60 minutes of the real test are over. You can finish calmly here.", "timeUsed": "Time: {{time}}",
-    "overview": "All questions", "answered": "{{done}} of {{total}} answered", "numberAnswered": "Question {{number}}, answered", "numberOpen": "Question {{number}}, open", "toEnd": "Go to the end",
-    "finishTitle": "Finish the test?", "allAnswered": "You have answered every question.", "stillOpen": "These questions are still open. They count as wrong, so a guess never hurts.", "showResult": "Show my result",
+    "answered": "{{done}} of {{total}} answered", "question": "Question {{number}}", "toEnd": "Go to the end",
+    "finishTitle": "Finish the test?", "allAnswered": "You have answered every question.", "stillOpen_one": "One question is still open. It counts as wrong, so a guess never hurts.", "stillOpen_other": "These questions are still open. They count as wrong, so a guess never hurts.", "manyOpen": "{{count}} questions are still open. They count as wrong, so a guess never hurts.", "firstOpen": "Go on at question {{number}}", "showResult": "Show my result",
     "verdict": { "citizenship": "In the real test this is a pass, and it is enough for citizenship, too.", "passed": "In the real test this is a pass. For citizenship you need 17.", "notYet": "You pass with 15 right answers. For citizenship you need 17." },
     "short": { "citizenship": "passed, enough for citizenship", "passed": "passed", "notYet": "not passed yet" },
     "missing": "The official questions are not part of this copy of the app. The README explains how to add them.",
@@ -126,18 +135,23 @@
   "tags": {
     "form": { "empty": "Form: field left empty", "wrong-field": "Form: right information, wrong field", "number": "Form: wrong digits", "date-order": "Form: day and month swapped", "wrong-info": "Form: wrong information" },
     "order": { "verb-second": "Verb not in position 2", "question-order": "Word order in questions", "infinitive-end": "Second verb not at the end" },
-    "message": { "greeting": "Message: greeting missing", "closing": "Message: closing or name missing", "register": "Message: du and Sie mixed", "point-missing": "Message: a point is missing" }
+    "grammar": {
+      "verb-form": "Verb endings", "article": "Articles and plural", "accusative": "The object: <de>einen, den</de>", "negation": "<de>nicht</de> or <de>kein</de>",
+      "possessive": "<de>mein</de> or <de>meine</de>", "preposition": "Prepositions", "numbers": "Numbers, times and dates", "past": "Past forms"
+    },
+    "message": { "greeting": "Message: greeting missing", "closing": "Message: closing or name missing", "register": "Message: <de>du</de> and <de>Sie</de> mixed", "point-missing": "Message: a point is missing" }
   },
   "guide": {
-    "title": "Exam guide", "scoring": "Points", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.",
-    "book": "When you book", "bookText": "Book \"Start Deutsch 1 / telc Deutsch A1\". \"telc Deutsch A1 für Zuwanderer\" is a different test with extra parts.", "paper": "Ask your test centre if the exam is on paper or on a computer.",
+    "title": "Exam guide", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.",
+    "book": "When you book", "bookText": "Book \"<de>Start Deutsch 1 / telc Deutsch A1</de>\". \"<de>telc Deutsch A1 für Zuwanderer</de>\" is a different test with extra parts.", "paper": "Ask your test centre if the exam is on paper or on a computer.",
     "shared": "Reading and writing share {{count}} minutes. You decide how to split them. Keep about 20 minutes for writing.", "source": "Checked against the official exam documents of telc and Goethe. Your test centre has the final word."
   },
   "settings": {
     "title": "Settings", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.",
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
-    "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.",
+    "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.", "importNotKept": "The file is fine, but this browser could not store what is in it. Private windows often block storage.", "exportFailed": "Your progress could not be read in this browser, so no file was made.", "exportPartial": "The database of this browser could not be read. The file holds the answers that were kept outside it.",
     "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."
   },
-  "notFound": { "title": "This station does not exist", "home": "The line" }
+  "notFound": { "title": "This page does not exist" },
+  "error": { "title": "Something went wrong here", "text": "Loading the page again usually helps. Your earlier answers are not touched by this.", "reload": "Load the page again" }
 }

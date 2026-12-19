@@ -18,7 +18,7 @@ export function TranslationToggle() {
       type="button"
       aria-pressed={on}
       onClick={() => translationStore.set(!on)}
-      className="inline-flex min-h-11 shrink-0 items-center gap-2 press border-[1.5px] border-stone px-3 hover:border-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper"
+      className="chip shrink-0 aria-pressed:bg-ink aria-pressed:text-paper"
     >
       <TranslateIcon size={20} aria-hidden />{t('lid.translation')}
     </button>
@@ -71,7 +71,7 @@ export function Question({ question, seed, value, onChange, checked = false, tra
 
   return (
     <>
-      <h2 ref={heading} tabIndex={-1} lang="de" className="outline-none">{question.question}</h2>
+      <h2 ref={heading} tabIndex={-1} lang="de">{question.question}</h2>
       {translation && <p className="mt-1.5 text-muted">{translation.question}</p>}
       {question.picture && <div className="mt-4"><Picture question={question} /></div>}
       <div ref={options} className="mt-5">

@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { introductionSentences, spelled, type IntroductionData } from '@/core/introduction';
 import { settingsStore, updateSettings } from '@/db/local';
 import { ExtraKeys } from '@/ui/ExtraKeys';
+import { Card } from '@/ui/Card';
 import { German } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
+import { Note } from '@/ui/Note';
 
 const fields: { key: keyof IntroductionData; hint?: 'hintCountry' | 'hintLanguages' | 'hintJob' | 'hintHobby'; german?: boolean }[] = [
   { key: 'name' }, { key: 'age' }, { key: 'country', hint: 'hintCountry', german: true }, { key: 'city' },
@@ -14,6 +17,8 @@ const fields: { key: keyof IntroductionData; hint?: 'hintCountry' | 'hintLanguag
 export function IntroductionForm() {
   const { t } = useTranslation();
   const { introduction } = settingsStore.use();
+  // False once the browser has refused to keep a sentence: the page then says so in place of "stored on this device".
+  const [kept, setKept] = useState(true);
   return (
     <form onSubmit={(event) => event.preventDefault()} className="grid gap-4">
       {fields.map(({ key, hint, german }) => (
@@ -25,7 +30,7 @@ export function IntroductionForm() {
             inputMode={key === 'age' ? 'numeric' : undefined}
             lang={german ? 'de' : undefined}
             value={introduction[key]}
-            onChange={(event) => updateSettings({ introduction: { ...introduction, [key]: event.target.value } })}
+            onChange={(event) => setKept(updateSettings({ introduction: { ...introduction, [key]: event.target.value } }))}
             placeholder={hint && t(`intro.${hint}`)}
             autoComplete="off"
             spellCheck={false}
@@ -34,7 +39,7 @@ export function IntroductionForm() {
         </div>
       ))}
       <ExtraKeys />
-      <p className="text-sm text-muted">{t('intro.private')}</p>
+      {kept ? <p className="text-sm text-muted">{t('intro.private')}</p> : <Note tone="error" boxed>{t('intro.notKept')}</Note>}
     </form>
   );
 }
@@ -44,15 +49,14 @@ export function IntroductionSentences() {
   const { introduction } = settingsStore.use();
   const sentences = introductionSentences(introduction);
   return (
-    <section aria-live="polite">
-      <h2 className="border-t-[1.5px] border-ink pt-3">{t('intro.result')}</h2>
+    <Card label={t('intro.result')}>
       {sentences.length === 0 ? (
-        <p className="mt-2 text-muted">{t('intro.empty')}</p>
+        <p className="text-muted">{t('intro.empty')}</p>
       ) : (
         <>
-          <ul className="mt-2 divide-y divide-track">
+          <ul className="grid gap-1.5">
             {sentences.map((sentence) => (
-              <li key={sentence} className="flex min-h-12 items-center justify-between gap-2 py-1 text-lg leading-[1.4] font-semibold"><German>{sentence}</German><Listen text={sentence} /></li>
+              <li key={sentence} className="flex min-h-12 items-center justify-between gap-2 rounded-row bg-inset py-1 pr-1 pl-4 text-lg leading-[1.4] font-semibold"><German>{sentence}</German><Listen text={sentence} /></li>
             ))}
           </ul>
           <p className="mt-4 text-muted">{t('intro.practise')}</p>
@@ -64,6 +68,6 @@ export function IntroductionSentences() {
           <p lang="de" className="mt-2 text-xl font-semibold">{spelled(introduction.name)}</p>
         </>
       )}
-    </section>
+    </Card>
   );
 }

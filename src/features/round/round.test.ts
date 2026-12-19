@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { exercises, practiceItems } from '@/content/loader';
-import { buildItems, isOpen, keyOf, mixKinds, type Session } from './session';
+import { buildItems, isOpen, keyOf, mixKinds, type Round } from './round';
 
 const build = (steps: Parameters<typeof buildItems>[0]['steps']) => buildItems({ steps, itemsOf: practiceItems, attempts: [], reviews: [], now: 0 });
 
-describe('building a session', () => {
+describe('building a round', () => {
   it('fills one round per step, in order', () => {
     const ids = build([{ part: 'S1' }, { part: 'L2' }]);
     expect(ids).toHaveLength(6);
@@ -32,7 +32,7 @@ describe('building a session', () => {
 
   it('knows what a round from an older version was about', () => {
     const partOf = (id: string) => exercises.find((item) => item.id === id)?.examPart;
-    const key = (session: Partial<Session>) => keyOf({ id: 's', items: [], results: [], draft: null, ...session }, partOf);
+    const key = (round: Partial<Round>) => keyOf({ id: 's', items: [], results: [], draft: null, ...round }, partOf);
     expect(key({ items: ['l3-baeckerei', 'l3-praxis'] })).toBe('L3');
     expect(key({ items: ['msg-geburtstag'] })).toBe('S2:msg-geburtstag');
     expect(key({ items: ['l3-baeckerei'], mode: 'check' })).toBe('check');

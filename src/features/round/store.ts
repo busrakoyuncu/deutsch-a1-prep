@@ -3,23 +3,25 @@ import { exerciseById, practiceItems } from '@/content/loader';
 import type { ExamPart, Exercise } from '@/content/schema';
 import { switchRound } from '@/core/rounds';
 import { levelCheck } from '@/core/suggest';
-import { stateOf, type Answer, type TileState } from '@/core/tiles';
-import { createStore } from '@/db/local';
+import type { Answer } from '@/core/states';
 import { newId } from '@/db/id';
+import { createStore } from '@/db/local';
 import type { Progress } from '@/db/progress';
-import { buildItems, isOpen, isSingle, keyOf as keyFrom, type Session } from './session';
+import { validOnly } from '@/db/records';
+import { buildItems, isOpen, isSingle, keyOf as keyFrom, roundShape, type Round } from './round';
 
-export const sessionStore = createStore<Session | null>('a1.session', null);
-const waitingStore = createStore<Session[]>('a1.sessions-waiting', []);
+// The names in storage are from an earlier version of the code. They stay, so that rounds begun then can still be continued.
+export const roundStore = createStore<Round | null>('a1.session', null, roundShape.nullable());
+const waitingStore = createStore<Round[]>('a1.sessions-waiting', [], validOnly(roundShape));
 
-export const keyOf = (session: Session) => keyFrom(session, (id) => exerciseById(id)?.examPart);
-const nextOf = (session: Session) => exerciseById(session.items[session.results.length] ?? '');
+export const keyOf = (round: Round) => keyFrom(round, (id) => exerciseById(id)?.examPart);
+const nextOf = (round: Round) => exerciseById(round.items[round.results.length] ?? '');
 /** Something was answered or written, and there is more to do. An exercise that no longer exists ends its round. */
-const isBegun = (session: Session | null): session is Session => isOpen(session) && nextOf(session) !== undefined && (session.results.length > 0 || session.draft !== null);
+const isBegun = (round: Round | null): round is Round => isOpen(round) && nextOf(round) !== undefined && (round.results.length > 0 || round.draft !== null);
 
 /** The results of a round as answers. Messages and words are rated by the learner, so they follow the softer rule. */
-export const answersOf = (session: Session): Answer[] =>
-  session.results.map((result) => {
+export const answersOf = (round: Round): Answer[] =>
+  round.results.map((result) => {
     const type = exerciseById(result.exerciseId)?.type;
     return { ...result, selfRated: type === 'message' || type === 'vocab' };
   });
@@ -31,16 +33,14 @@ export type OpenRound = {
   check: boolean;
   done: number;
   total: number;
-  /** One tile for every finished exercise. */
-  marks: TileState[];
 };
 
 /** All rounds that were begun and not finished, the latest first. */
 export function useOpenRounds(): OpenRound[] {
-  const session = sessionStore.use();
+  const round = roundStore.use();
   const waiting = waitingStore.use();
-  return [session, ...waiting].filter(isBegun).map((round) => ({
-    key: keyOf(round), part: nextOf(round)!.examPart, check: round.mode === 'check', done: round.results.length, total: round.items.length, marks: answersOf(round).map(stateOf),
+  return [round, ...waiting].filter(isBegun).map((round) => ({
+    key: keyOf(round), part: nextOf(round)!.examPart, check: round.mode === 'check', done: round.results.length, total: round.items.length,
   }));
 }
 
@@ -65,11 +65,11 @@ export function useStartRound(progress: Progress | undefined) {
     if (!progress) return;
     let key = wanted;
     if (isSingle(wanted as ExamPart)) key = roundOf(rounds, wanted as ExamPart)?.key ?? `${wanted}:${itemsFor(wanted, progress)[0]}`;
-    const create = (): Session => ({ id: newId(), key, mode: key === 'check' && !again ? 'check' : 'practice', items: again?.items ?? itemsFor(key, progress), results: [], draft: null });
-    const desk = switchRound({ current: sessionStore.get(), waiting: waitingStore.get() }, key, create, { keyOf, worthKeeping: isBegun }, again !== undefined);
+    const create = (): Round => ({ id: newId(), key, mode: key === 'check' ? 'check' : 'practice', items: again?.items ?? itemsFor(key, progress), results: [], draft: null });
+    const desk = switchRound({ current: roundStore.get(), waiting: waitingStore.get() }, key, create, { keyOf, worthKeeping: isBegun }, again !== undefined);
     if (!desk.current?.items.length) return;
     waitingStore.set(desk.waiting);
-    sessionStore.set(desk.current);
-    void navigate('/session');
+    roundStore.set(desk.current);
+    void navigate('/round');
   };
 }

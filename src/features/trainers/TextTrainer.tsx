@@ -4,19 +4,19 @@ import type { TextTrueFalse } from '@/content/schema';
 import { useLanguage } from '@/i18n';
 import { Button } from '@/ui/Button';
 import { Choices } from '@/ui/Choice';
-import { German, Highlighted } from '@/ui/German';
+import { Highlighted } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { useKeys } from '@/ui/useKeys';
+import { textDraft } from './drafts';
 import { Frame } from './Frame';
+import { useTrueFalse } from './simple';
 import type { TrainerProps } from './types';
 
 export function TextTrainer({ exercise, draft, onDraft, onResult, next }: TrainerProps<TextTrueFalse>) {
   const { t } = useTranslation();
   const { pick, number } = useLanguage();
   const { statements } = exercise;
-  const [answers, setAnswers] = useState<(string | null)[]>(() =>
-    Array.isArray(draft) && draft.length === statements.length ? (draft as (string | null)[]) : statements.map(() => null),
-  );
+  const [answers, setAnswers] = useState(() => textDraft(draft, statements.length));
   const [checked, setChecked] = useState(false);
   const isRight = (i: number) => answers[i] === String(statements[i]?.correct);
   const points = statements.filter((_, i) => isRight(i)).length;
@@ -35,6 +35,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
   };
   const act = checked ? next.go : check;
   const firstOpen = answers.indexOf(null);
+  const trueFalse = useTrueFalse();
   useKeys({ Enter: act, ...(checked ? {} : { 1: () => answer(firstOpen, 'true'), 2: () => answer(firstOpen, 'false') }) });
 
   return (
@@ -57,7 +58,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
                   name={`${exercise.id}-${i}`}
                   label={statement.text}
                   direction="row"
-                  options={[{ value: 'true', label: <German>richtig</German> }, { value: 'false', label: <German>falsch</German> }]}
+                  options={trueFalse}
                   value={answers[i] ?? undefined}
                   onChange={(value) => answer(i, value)}
                   solution={checked ? String(statement.correct) : undefined}

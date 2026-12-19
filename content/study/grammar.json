@@ -1,0 +1,2613 @@
+{
+  "verbs": {
+    "de": "Verben im Präsens",
+    "summary": {
+      "en": "The ending of the verb shows who does something. Learn the six forms once, and every regular verb works the same way."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Regular verbs"
+        },
+        "text": {
+          "en": "Take the infinitive, drop <de>-en</de>, add the ending. After a <de>t</de> or <de>d</de> an <de>e</de> comes in between: <de>du arbeitest</de>."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Person"
+            },
+            "wohnen",
+            "arbeiten"
+          ],
+          "rows": [
+            [
+              "ich",
+              "wohne",
+              "arbeite"
+            ],
+            [
+              "du",
+              "wohnst",
+              "arbeitest"
+            ],
+            [
+              "er, sie, es",
+              "wohnt",
+              "arbeitet"
+            ],
+            [
+              "wir",
+              "wohnen",
+              "arbeiten"
+            ],
+            [
+              "ihr",
+              "wohnt",
+              "arbeitet"
+            ],
+            [
+              "sie, Sie",
+              "wohnen",
+              "arbeiten"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "<de>sein</de> and <de>haben</de>"
+        },
+        "text": {
+          "en": "The two most important verbs have their own forms. You need them in almost every sentence about yourself."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Person"
+            },
+            "sein",
+            "haben"
+          ],
+          "rows": [
+            [
+              "ich",
+              "bin",
+              "habe"
+            ],
+            [
+              "du",
+              "bist",
+              "hast"
+            ],
+            [
+              "er, sie, es",
+              "ist",
+              "hat"
+            ],
+            [
+              "wir",
+              "sind",
+              "haben"
+            ],
+            [
+              "ihr",
+              "seid",
+              "habt"
+            ],
+            [
+              "sie, Sie",
+              "sind",
+              "haben"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Verbs that change their vowel"
+        },
+        "text": {
+          "en": "Some verbs change the vowel, but only with <de>du</de> and <de>er, sie, es</de>. All other forms stay regular."
+        },
+        "lines": [
+          {
+            "de": "fahren: du fährst, er fährt",
+            "meaning": {
+              "en": "to go, to drive"
+            }
+          },
+          {
+            "de": "schlafen: du schläfst, er schläft",
+            "meaning": {
+              "en": "to sleep"
+            }
+          },
+          {
+            "de": "essen: du isst, er isst",
+            "meaning": {
+              "en": "to eat"
+            }
+          },
+          {
+            "de": "sprechen: du sprichst, er spricht",
+            "meaning": {
+              "en": "to speak"
+            }
+          },
+          {
+            "de": "helfen: du hilfst, er hilft",
+            "meaning": {
+              "en": "to help"
+            }
+          },
+          {
+            "de": "nehmen: du nimmst, er nimmt",
+            "meaning": {
+              "en": "to take"
+            }
+          },
+          {
+            "de": "geben: du gibst, er gibt",
+            "meaning": {
+              "en": "to give"
+            }
+          },
+          {
+            "de": "lesen: du liest, er liest",
+            "meaning": {
+              "en": "to read"
+            }
+          },
+          {
+            "de": "sehen: du siehst, er sieht",
+            "meaning": {
+              "en": "to see"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Who is <de>er</de>, <de>sie</de> or <de>es</de>?"
+        },
+        "text": {
+          "en": "One person or thing takes the <de>er, sie, es</de> form. Two or more take the <de>sie</de> form, like <de>wir</de>."
+        },
+        "lines": [
+          {
+            "de": "Meine Schwester wohnt in Köln.",
+            "meaning": {
+              "en": "My sister lives in Cologne. One person: <de>sie wohnt</de>."
+            }
+          },
+          {
+            "de": "Meine Eltern wohnen in Izmir.",
+            "meaning": {
+              "en": "My parents live in Izmir. Two people: <de>sie wohnen</de>."
+            }
+          },
+          {
+            "de": "Der Kurs beginnt um acht Uhr.",
+            "meaning": {
+              "en": "The course starts at eight. One thing: <de>er beginnt</de>."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Er wohnen in Berlin.",
+            "right": "Er wohnt in Berlin.",
+            "why": {
+              "en": "<de>er</de> takes <de>-t</de>."
+            }
+          },
+          {
+            "wrong": "Du fahrst nach Hause.",
+            "right": "Du fährst nach Hause.",
+            "why": {
+              "en": "<de>fahren</de> changes its vowel with <de>du</de>."
+            }
+          },
+          {
+            "wrong": "Er haben keine Zeit.",
+            "right": "Er hat keine Zeit.",
+            "why": {
+              "en": "<de>haben</de> has its own form: <de>er hat</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "statement": {
+    "de": "Aussagesätze",
+    "summary": {
+      "en": "In a German statement the verb always stands in position 2. That is the most important rule of German word order."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Person, verb, the rest"
+        },
+        "text": {
+          "en": "Position 1 can be one word or a group of words. It counts as one position."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Position 1"
+            },
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "The rest"
+            }
+          ],
+          "rows": [
+            [
+              "Ich",
+              "wohne",
+              "in Berlin."
+            ],
+            [
+              "Meine Schwester",
+              "arbeitet",
+              "in einem Café."
+            ],
+            [
+              "Herr und Frau Kaya",
+              "kommen",
+              "aus Izmir."
+            ],
+            [
+              "Der Kurs",
+              "beginnt",
+              "um acht Uhr."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "<de>und, aber, oder, denn</de>"
+        },
+        "text": {
+          "en": "These four words join two sentences. They do not count as a position, so the verb is still in position 2 after them."
+        },
+        "lines": [
+          {
+            "de": "Ich trinke Kaffee und meine Frau trinkt Tee.",
+            "meaning": {
+              "en": "I drink coffee and my wife drinks tea."
+            }
+          },
+          {
+            "de": "Ich komme gern, aber ich habe nur eine Stunde Zeit.",
+            "meaning": {
+              "en": "I'd like to come, but I only have an hour."
+            }
+          },
+          {
+            "de": "Ich bleibe zu Hause, denn ich bin krank.",
+            "meaning": {
+              "en": "I am staying at home, because I am ill."
+            }
+          },
+          {
+            "de": "Wir gehen ins Kino oder wir kochen zusammen.",
+            "meaning": {
+              "en": "We go to the cinema or we cook together."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Where the small words go"
+        },
+        "text": {
+          "en": "Words like <de>gern</de>, <de>auch</de>, <de>heute</de> and <de>nicht</de> come after the verb, never between the person and the verb."
+        },
+        "lines": [
+          {
+            "de": "Ich spiele gern Fußball.",
+            "meaning": {
+              "en": "I like playing football."
+            }
+          },
+          {
+            "de": "Ich komme auch.",
+            "meaning": {
+              "en": "I am coming, too."
+            }
+          },
+          {
+            "de": "Ich arbeite heute nicht.",
+            "meaning": {
+              "en": "I am not working today."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich gern spiele Fußball.",
+            "right": "Ich spiele gern Fußball.",
+            "why": {
+              "en": "The verb comes straight after the person."
+            }
+          },
+          {
+            "wrong": "Ich bleibe zu Hause, denn bin ich krank.",
+            "right": "Ich bleibe zu Hause, denn ich bin krank.",
+            "why": {
+              "en": "<de>denn</de> is not a position: person, then verb."
+            }
+          },
+          {
+            "wrong": "Meine Eltern auch wohnen hier.",
+            "right": "Meine Eltern wohnen auch hier.",
+            "why": {
+              "en": "<de>auch</de> comes after the verb."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inversion": {
+    "de": "Zeit oder Ort vorne",
+    "summary": {
+      "en": "A sentence can start with a time, a place or a word like <de>leider</de>. The verb stays in position 2, so the person moves behind the verb."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The verb does not move"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Position 1"
+            },
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "The rest"
+            }
+          ],
+          "rows": [
+            [
+              "Heute",
+              "habe",
+              "ich keine Zeit."
+            ],
+            [
+              "Am Samstag",
+              "gehen",
+              "wir ins Kino."
+            ],
+            [
+              "In Berlin",
+              "wohne",
+              "ich seit zwei Jahren."
+            ],
+            [
+              "Leider",
+              "kann",
+              "ich nicht kommen."
+            ],
+            [
+              "Um sieben Uhr",
+              "stehe",
+              "ich auf."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Words that often come first"
+        },
+        "text": {
+          "en": "They make a message sound natural. Start one or two sentences with them."
+        },
+        "lines": [
+          {
+            "de": "Heute, morgen, gestern",
+            "meaning": {
+              "en": "today, tomorrow, yesterday"
+            }
+          },
+          {
+            "de": "Am Montag, am Wochenende",
+            "meaning": {
+              "en": "on Monday, at the weekend"
+            }
+          },
+          {
+            "de": "Um acht Uhr, am Abend",
+            "meaning": {
+              "en": "at eight, in the evening"
+            }
+          },
+          {
+            "de": "Zuerst, dann, danach",
+            "meaning": {
+              "en": "first, then, after that"
+            }
+          },
+          {
+            "de": "Leider, vielleicht",
+            "meaning": {
+              "en": "unfortunately, maybe"
+            }
+          },
+          {
+            "de": "Hier, dort, in Berlin",
+            "meaning": {
+              "en": "here, there, in Berlin"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Telling a day in order"
+        },
+        "lines": [
+          {
+            "de": "Zuerst frühstücke ich.",
+            "meaning": {
+              "en": "First I have breakfast."
+            }
+          },
+          {
+            "de": "Dann fahre ich zur Arbeit.",
+            "meaning": {
+              "en": "Then I go to work."
+            }
+          },
+          {
+            "de": "Am Abend koche ich mit meiner Familie.",
+            "meaning": {
+              "en": "In the evening I cook with my family."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Morgen ich komme.",
+            "right": "Morgen komme ich.",
+            "why": {
+              "en": "<de>Morgen</de> is position 1, so the verb comes next."
+            }
+          },
+          {
+            "wrong": "Dann ich gehe nach Hause.",
+            "right": "Dann gehe ich nach Hause.",
+            "why": {
+              "en": "<de>dann</de> counts as a position, unlike <de>und</de>."
+            }
+          },
+          {
+            "wrong": "Am Wochenende wir fahren nach Köln.",
+            "right": "Am Wochenende fahren wir nach Köln.",
+            "why": {
+              "en": "A group of words in front is one position."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "w-question": {
+    "de": "W-Fragen",
+    "summary": {
+      "en": "A question with a question word asks for information. The question word comes first, then the verb, then the person."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Question words"
+        },
+        "lines": [
+          {
+            "de": "Wer?",
+            "meaning": {
+              "en": "Who?"
+            }
+          },
+          {
+            "de": "Was?",
+            "meaning": {
+              "en": "What?"
+            }
+          },
+          {
+            "de": "Wo?",
+            "meaning": {
+              "en": "Where?"
+            }
+          },
+          {
+            "de": "Woher?",
+            "meaning": {
+              "en": "Where from?"
+            }
+          },
+          {
+            "de": "Wohin?",
+            "meaning": {
+              "en": "Where to?"
+            }
+          },
+          {
+            "de": "Wann?",
+            "meaning": {
+              "en": "When?"
+            }
+          },
+          {
+            "de": "Um wie viel Uhr?",
+            "meaning": {
+              "en": "At what time?"
+            }
+          },
+          {
+            "de": "Wie?",
+            "meaning": {
+              "en": "How?"
+            }
+          },
+          {
+            "de": "Wie viel? Wie viele?",
+            "meaning": {
+              "en": "How much? How many?"
+            }
+          },
+          {
+            "de": "Wie lange?",
+            "meaning": {
+              "en": "How long?"
+            }
+          },
+          {
+            "de": "Warum?",
+            "meaning": {
+              "en": "Why?"
+            }
+          },
+          {
+            "de": "Welcher? Welche? Welches?",
+            "meaning": {
+              "en": "Which?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Question word, verb, person"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Question word"
+            },
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "The rest"
+            }
+          ],
+          "rows": [
+            [
+              "Wo",
+              "wohnen",
+              "Sie?"
+            ],
+            [
+              "Was",
+              "machst",
+              "du am Wochenende?"
+            ],
+            [
+              "Wann",
+              "beginnt",
+              "der Kurs?"
+            ],
+            [
+              "Wie viel",
+              "kostet",
+              "das Brot?"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Short answers are enough"
+        },
+        "lines": [
+          {
+            "de": "Woher kommen Sie? – Aus Polen.",
+            "meaning": {
+              "en": "Where are you from? From Poland."
+            }
+          },
+          {
+            "de": "Wohin fährst du? – Nach Köln.",
+            "meaning": {
+              "en": "Where are you going? To Cologne."
+            }
+          },
+          {
+            "de": "Wann kommst du? – Um acht.",
+            "meaning": {
+              "en": "When are you coming? At eight."
+            }
+          },
+          {
+            "de": "Wie lange dauert der Kurs? – Drei Monate.",
+            "meaning": {
+              "en": "How long is the course? Three months."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Wo du wohnst?",
+            "right": "Wo wohnst du?",
+            "why": {
+              "en": "The verb comes straight after the question word."
+            }
+          },
+          {
+            "wrong": "Was kostet die Schuhe?",
+            "right": "Was kosten die Schuhe?",
+            "why": {
+              "en": "<de>die Schuhe</de> is plural, so the verb is plural."
+            }
+          },
+          {
+            "wrong": "Wo kommen Sie? – Aus Polen.",
+            "right": "Woher kommen Sie? – Aus Polen.",
+            "why": {
+              "en": "For the place someone comes from, ask <de>woher</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "yes-no": {
+    "de": "Ja/Nein-Fragen",
+    "summary": {
+      "en": "A question that can be answered with yes or no starts with the verb. The person comes second."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Verb first"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "Person"
+            },
+            {
+              "en": "The rest"
+            }
+          ],
+          "rows": [
+            [
+              "Kommst",
+              "du",
+              "morgen?"
+            ],
+            [
+              "Haben",
+              "Sie",
+              "Kinder?"
+            ],
+            [
+              "Ist",
+              "der Platz",
+              "hier frei?"
+            ],
+            [
+              "Kannst",
+              "du",
+              "mir helfen?"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Answering: <de>ja, nein, doch</de>"
+        },
+        "text": {
+          "en": "After a question with <de>nicht</de> or <de>kein</de>, yes is <de>doch</de>."
+        },
+        "lines": [
+          {
+            "de": "Kommst du mit? – Ja, gern.",
+            "meaning": {
+              "en": "Are you coming along? Yes, gladly."
+            }
+          },
+          {
+            "de": "Hast du Zeit? – Nein, leider nicht.",
+            "meaning": {
+              "en": "Do you have time? No, sadly not."
+            }
+          },
+          {
+            "de": "Kommst du nicht? – Doch, ich komme.",
+            "meaning": {
+              "en": "Aren't you coming? Yes, I am."
+            }
+          },
+          {
+            "de": "Hast du keinen Hunger? – Doch!",
+            "meaning": {
+              "en": "Aren't you hungry? Yes, I am!"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Useful questions"
+        },
+        "lines": [
+          {
+            "de": "Sprechen Sie Englisch?",
+            "meaning": {
+              "en": "Do you speak English?"
+            }
+          },
+          {
+            "de": "Haben Sie am Freitag Zeit?",
+            "meaning": {
+              "en": "Are you free on Friday?"
+            }
+          },
+          {
+            "de": "Ist das richtig?",
+            "meaning": {
+              "en": "Is that right?"
+            }
+          },
+          {
+            "de": "Gibt es hier eine Apotheke?",
+            "meaning": {
+              "en": "Is there a pharmacy here?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Du kommst morgen?",
+            "right": "Kommst du morgen?",
+            "why": {
+              "en": "In a written question the verb comes first."
+            }
+          },
+          {
+            "wrong": "Kommst du nicht? – Ja, ich komme.",
+            "right": "Kommst du nicht? – Doch, ich komme.",
+            "why": {
+              "en": "<de>doch</de> says yes to a question with <de>nicht</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "articles": {
+    "de": "Artikel und Plural",
+    "summary": {
+      "en": "Every German noun has an article: <de>der</de>, <de>die</de> or <de>das</de>. There is no safe rule, so learn each noun with its article and its plural."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "<de>der, die, das</de> and <de>ein, kein</de>"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Article"
+            },
+            {
+              "en": "A, an"
+            },
+            {
+              "en": "No, not a"
+            }
+          ],
+          "rows": [
+            [
+              "der Tisch",
+              "ein Tisch",
+              "kein Tisch"
+            ],
+            [
+              "die Lampe",
+              "eine Lampe",
+              "keine Lampe"
+            ],
+            [
+              "das Bett",
+              "ein Bett",
+              "kein Bett"
+            ],
+            [
+              "die Tische",
+              {
+                "en": "no word: <de>Tische</de>"
+              },
+              "keine Tische"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Helpful patterns"
+        },
+        "text": {
+          "en": "These patterns hold for most words. Learn the others one by one."
+        },
+        "lines": [
+          {
+            "de": "die Wohnung, die Zeitung",
+            "meaning": {
+              "en": "Words ending in <de>-ung</de> take <de>die</de>."
+            }
+          },
+          {
+            "de": "die Lampe, die Tasche",
+            "meaning": {
+              "en": "Most words ending in <de>-e</de> take <de>die</de>."
+            }
+          },
+          {
+            "de": "der Montag, der Mai, der Winter",
+            "meaning": {
+              "en": "Days, months and seasons take <de>der</de>."
+            }
+          },
+          {
+            "de": "das Brötchen, das Mädchen",
+            "meaning": {
+              "en": "Words ending in <de>-chen</de> take <de>das</de>."
+            }
+          },
+          {
+            "de": "das Schlafzimmer, die Haustür",
+            "meaning": {
+              "en": "In a word made of two, the last one decides."
+            }
+          },
+          {
+            "de": "der Lehrer, die Lehrerin",
+            "meaning": {
+              "en": "Women's job names end in <de>-in</de> and take <de>die</de>."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Plural forms"
+        },
+        "text": {
+          "en": "In the plural the article is always <de>die</de>. The ending changes from word to word."
+        },
+        "lines": [
+          {
+            "de": "der Tisch – die Tische",
+            "meaning": {
+              "en": "-e"
+            }
+          },
+          {
+            "de": "die Lampe – die Lampen",
+            "meaning": {
+              "en": "-n"
+            }
+          },
+          {
+            "de": "das Kind – die Kinder",
+            "meaning": {
+              "en": "-er"
+            }
+          },
+          {
+            "de": "das Buch – die Bücher",
+            "meaning": {
+              "en": "-er with an umlaut"
+            }
+          },
+          {
+            "de": "der Apfel – die Äpfel",
+            "meaning": {
+              "en": "only an umlaut"
+            }
+          },
+          {
+            "de": "der Lehrer – die Lehrer",
+            "meaning": {
+              "en": "no change"
+            }
+          },
+          {
+            "de": "das Auto – die Autos",
+            "meaning": {
+              "en": "<de>-s</de>, mostly for new or foreign words"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Das ist ein Lampe.",
+            "right": "Das ist eine Lampe.",
+            "why": {
+              "en": "<de>die</de> words take <de>eine</de>."
+            }
+          },
+          {
+            "wrong": "Ich habe zwei Kinds.",
+            "right": "Ich habe zwei Kinder.",
+            "why": {
+              "en": "Most plurals do not end in <de>-s</de>."
+            }
+          },
+          {
+            "wrong": "Die Kinder ist laut.",
+            "right": "Die Kinder sind laut.",
+            "why": {
+              "en": "A plural takes the plural verb."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "accusative": {
+    "de": "Akkusativ",
+    "summary": {
+      "en": "The thing or person you have, buy, need or see is the object. Only <de>der</de> words change: <de>der</de> becomes <de>den</de>, <de>ein</de> becomes <de>einen</de>."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Only <de>der</de> words change"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Word"
+            },
+            {
+              "en": "As the subject"
+            },
+            {
+              "en": "As the object"
+            }
+          ],
+          "rows": [
+            [
+              "der",
+              "Der Bus kommt.",
+              "Ich nehme den Bus."
+            ],
+            [
+              "ein",
+              "Ein Termin ist frei.",
+              "Ich brauche einen Termin."
+            ],
+            [
+              "kein",
+              "Kein Tisch ist frei.",
+              "Wir haben keinen Tisch."
+            ],
+            [
+              "mein",
+              "Mein Bruder kommt.",
+              "Ich besuche meinen Bruder."
+            ],
+            [
+              "die, das",
+              "Die Lampe ist neu.",
+              "Ich kaufe die Lampe."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Verbs with an object"
+        },
+        "text": {
+          "en": "After these verbs, a <de>der</de> word takes <de>den</de> or <de>einen</de>."
+        },
+        "lines": [
+          {
+            "de": "Ich habe einen Bruder.",
+            "meaning": {
+              "en": "<de>haben</de>: I have a brother."
+            }
+          },
+          {
+            "de": "Ich brauche einen Termin.",
+            "meaning": {
+              "en": "<de>brauchen</de>: I need an appointment."
+            }
+          },
+          {
+            "de": "Ich suche einen Job.",
+            "meaning": {
+              "en": "<de>suchen</de>: I am looking for a job."
+            }
+          },
+          {
+            "de": "Ich kaufe einen Pullover.",
+            "meaning": {
+              "en": "<de>kaufen</de>: I am buying a jumper."
+            }
+          },
+          {
+            "de": "Ich hätte gern einen Tee.",
+            "meaning": {
+              "en": "<de>hätte gern</de>: I would like a tea."
+            }
+          },
+          {
+            "de": "Hier gibt es einen Park.",
+            "meaning": {
+              "en": "<de>es gibt</de>: there is a park here."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Persons as the object"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Subject"
+            },
+            {
+              "en": "Object"
+            },
+            {
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              "ich",
+              "mich",
+              "Kannst du mich anrufen?"
+            ],
+            [
+              "du",
+              "dich",
+              "Ich besuche dich morgen."
+            ],
+            [
+              "er",
+              "ihn",
+              "Ich kenne ihn gut."
+            ],
+            [
+              "sie",
+              "sie",
+              "Ich frage sie."
+            ],
+            [
+              "wir",
+              "uns",
+              "Besuchst du uns?"
+            ],
+            [
+              "Sie",
+              "Sie",
+              "Ich rufe Sie morgen an."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich habe ein Bruder.",
+            "right": "Ich habe einen Bruder.",
+            "why": {
+              "en": "<de>der Bruder</de> is the object: <de>einen</de>."
+            }
+          },
+          {
+            "wrong": "Ich nehme der Bus.",
+            "right": "Ich nehme den Bus.",
+            "why": {
+              "en": "<de>der</de> becomes <de>den</de>."
+            }
+          },
+          {
+            "wrong": "Kannst du ich anrufen?",
+            "right": "Kannst du mich anrufen?",
+            "why": {
+              "en": "The person you call is <de>mich</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "negation": {
+    "de": "nicht und kein",
+    "summary": {
+      "en": "German has two words for not. <de>kein</de> goes with a noun that would have <de>ein</de> or no article. <de>nicht</de> goes with everything else."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "<de>kein</de> with a noun"
+        },
+        "text": {
+          "en": "<de>kein</de> takes the same endings as <de>ein</de>: <de>keinen</de> for a <de>der</de> word as the object, <de>keine</de> for <de>die</de> and the plural."
+        },
+        "lines": [
+          {
+            "de": "Ich habe ein Auto. → Ich habe kein Auto.",
+            "meaning": {
+              "en": "I have no car."
+            }
+          },
+          {
+            "de": "Ich habe Zeit. → Ich habe keine Zeit.",
+            "meaning": {
+              "en": "I have no time."
+            }
+          },
+          {
+            "de": "Ich trinke Kaffee. → Ich trinke keinen Kaffee.",
+            "meaning": {
+              "en": "I don't drink coffee."
+            }
+          },
+          {
+            "de": "Ich habe Kinder. → Ich habe keine Kinder.",
+            "meaning": {
+              "en": "I have no children."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "<de>nicht</de> with everything else"
+        },
+        "text": {
+          "en": "<de>nicht</de> goes to the end, but before an adjective, a place or a second verb."
+        },
+        "lines": [
+          {
+            "de": "Ich komme heute nicht.",
+            "meaning": {
+              "en": "I'm not coming today. At the end."
+            }
+          },
+          {
+            "de": "Die Wohnung ist nicht teuer.",
+            "meaning": {
+              "en": "The flat is not expensive. Before an adjective."
+            }
+          },
+          {
+            "de": "Ich wohne nicht in Köln.",
+            "meaning": {
+              "en": "I don't live in Cologne. Before a place."
+            }
+          },
+          {
+            "de": "Ich kann nicht kommen.",
+            "meaning": {
+              "en": "I can't come. Before the second verb."
+            }
+          },
+          {
+            "de": "Das ist nicht mein Handy.",
+            "meaning": {
+              "en": "That isn't my phone. Before <de>mein</de>, <de>dein</de>, <de>der</de>."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Saying no politely"
+        },
+        "lines": [
+          {
+            "de": "Nein, danke.",
+            "meaning": {
+              "en": "No, thank you."
+            }
+          },
+          {
+            "de": "Nein, leider nicht.",
+            "meaning": {
+              "en": "No, sadly not."
+            }
+          },
+          {
+            "de": "Das geht leider nicht.",
+            "meaning": {
+              "en": "Sorry, that doesn't work."
+            }
+          },
+          {
+            "de": "Ich habe leider keine Zeit.",
+            "meaning": {
+              "en": "Sorry, I have no time."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich habe nicht Zeit.",
+            "right": "Ich habe keine Zeit.",
+            "why": {
+              "en": "<de>Zeit</de> is a noun without an article: <de>keine</de>."
+            }
+          },
+          {
+            "wrong": "Ich nicht komme.",
+            "right": "Ich komme nicht.",
+            "why": {
+              "en": "The verb stays in position 2, <de>nicht</de> goes behind it."
+            }
+          },
+          {
+            "wrong": "Ich habe kein Bruder.",
+            "right": "Ich habe keinen Bruder.",
+            "why": {
+              "en": "<de>der Bruder</de> as the object: <de>keinen</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "possessive": {
+    "de": "mein, dein, Ihr",
+    "summary": {
+      "en": "These words say whose something is. They take the same endings as <de>ein</de>: an <de>-e</de> for <de>die</de> words and for the plural."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The forms"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Person"
+            },
+            {
+              "en": "<de>der</de> and <de>das</de> words"
+            },
+            {
+              "en": "<de>die</de> words and plural"
+            }
+          ],
+          "rows": [
+            [
+              "ich",
+              "mein Bruder",
+              "meine Schwester"
+            ],
+            [
+              "du",
+              "dein Name",
+              "deine Adresse"
+            ],
+            [
+              "er",
+              "sein Sohn",
+              "seine Frau"
+            ],
+            [
+              "sie",
+              "ihr Mann",
+              "ihre Kinder"
+            ],
+            [
+              "wir",
+              "unser Haus",
+              "unsere Wohnung"
+            ],
+            [
+              "Sie",
+              "Ihr Name",
+              "Ihre Telefonnummer"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "<de>Ihr</de>, <de>ihr</de>, <de>ihr</de>"
+        },
+        "text": {
+          "en": "With a capital letter, <de>Ihr</de> means your, to someone you say <de>Sie</de> to. With a small letter, <de>ihr</de> means her or their."
+        },
+        "lines": [
+          {
+            "de": "Wie ist Ihr Name?",
+            "meaning": {
+              "en": "What is your name? (formal)"
+            }
+          },
+          {
+            "de": "Elif und ihr Mann kommen auch.",
+            "meaning": {
+              "en": "Elif and her husband are coming, too."
+            }
+          },
+          {
+            "de": "Die Kinder spielen mit ihrem Hund.",
+            "meaning": {
+              "en": "The children are playing with their dog."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "As the object"
+        },
+        "text": {
+          "en": "A <de>der</de> word as the object takes <de>-en</de>, like <de>einen</de>."
+        },
+        "lines": [
+          {
+            "de": "Ich besuche meinen Bruder.",
+            "meaning": {
+              "en": "I'm visiting my brother."
+            }
+          },
+          {
+            "de": "Hast du deinen Ausweis?",
+            "meaning": {
+              "en": "Do you have your ID card?"
+            }
+          },
+          {
+            "de": "Ich suche meine Tasche.",
+            "meaning": {
+              "en": "I'm looking for my bag. <de>die</de> words do not change."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Mein Schwester heißt Elif.",
+            "right": "Meine Schwester heißt Elif.",
+            "why": {
+              "en": "<de>die Schwester</de>: <de>meine</de>."
+            }
+          },
+          {
+            "wrong": "Wie ist Ihre Name?",
+            "right": "Wie ist Ihr Name?",
+            "why": {
+              "en": "<de>der Name</de>: <de>Ihr</de>, without <de>-e</de>."
+            }
+          },
+          {
+            "wrong": "Ich besuche mein Bruder.",
+            "right": "Ich besuche meinen Bruder.",
+            "why": {
+              "en": "<de>der Bruder</de> as the object: <de>meinen</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "modal": {
+    "de": "Modalverben",
+    "summary": {
+      "en": "<de>können</de>, <de>müssen</de>, <de>möchten</de> and their friends add a meaning to another verb. That second verb goes to the end and keeps its infinitive form."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Two verbs, two places"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Position 1"
+            },
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "Middle"
+            },
+            {
+              "en": "End"
+            }
+          ],
+          "rows": [
+            [
+              "Ich",
+              "kann",
+              "heute nicht",
+              "kommen."
+            ],
+            [
+              "Wir",
+              "müssen",
+              "jetzt",
+              "gehen."
+            ],
+            [
+              "Ich",
+              "möchte",
+              "einen Termin",
+              "machen."
+            ],
+            [
+              "Hier",
+              "darf",
+              "man nicht",
+              "rauchen."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "The forms"
+        },
+        "text": {
+          "en": "<de>ich</de> and <de>er, sie, es</de> have the same form, with no ending."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Person"
+            },
+            "können",
+            "müssen",
+            "möchten"
+          ],
+          "rows": [
+            [
+              "ich",
+              "kann",
+              "muss",
+              "möchte"
+            ],
+            [
+              "du",
+              "kannst",
+              "musst",
+              "möchtest"
+            ],
+            [
+              "er, sie, es",
+              "kann",
+              "muss",
+              "möchte"
+            ],
+            [
+              "wir",
+              "können",
+              "müssen",
+              "möchten"
+            ],
+            [
+              "ihr",
+              "könnt",
+              "müsst",
+              "möchtet"
+            ],
+            [
+              "sie, Sie",
+              "können",
+              "müssen",
+              "möchten"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "What each one means"
+        },
+        "lines": [
+          {
+            "de": "Ich kann gut schwimmen.",
+            "meaning": {
+              "en": "<de>können</de>: can, be able to"
+            }
+          },
+          {
+            "de": "Ich muss heute arbeiten.",
+            "meaning": {
+              "en": "<de>müssen</de>: must, have to"
+            }
+          },
+          {
+            "de": "Ich möchte einen Kaffee trinken.",
+            "meaning": {
+              "en": "<de>möchten</de>: would like to"
+            }
+          },
+          {
+            "de": "Ich will Deutsch lernen.",
+            "meaning": {
+              "en": "<de>wollen</de>: want to. <de>ich will, du willst, er will</de>"
+            }
+          },
+          {
+            "de": "Hier darf man nicht parken.",
+            "meaning": {
+              "en": "<de>dürfen</de>: may, be allowed to. <de>ich darf, du darfst</de>"
+            }
+          },
+          {
+            "de": "Soll ich das Fenster öffnen?",
+            "meaning": {
+              "en": "<de>sollen</de>: shall, should"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich möchte kaufen ein Auto.",
+            "right": "Ich möchte ein Auto kaufen.",
+            "why": {
+              "en": "The second verb goes to the very end."
+            }
+          },
+          {
+            "wrong": "Er kann kommt morgen.",
+            "right": "Er kann morgen kommen.",
+            "why": {
+              "en": "The second verb keeps its infinitive form."
+            }
+          },
+          {
+            "wrong": "Er kannt gut kochen.",
+            "right": "Er kann gut kochen.",
+            "why": {
+              "en": "<de>er</de> has no ending with a modal verb."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "separable": {
+    "de": "Trennbare Verben",
+    "summary": {
+      "en": "Many verbs have a small front part, like <de>an</de>, <de>auf</de> or <de>mit</de>. In a sentence that part goes to the end."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The small part goes to the end"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Position 1"
+            },
+            {
+              "en": "Verb"
+            },
+            {
+              "en": "Middle"
+            },
+            {
+              "en": "End"
+            }
+          ],
+          "rows": [
+            [
+              "Ich",
+              "rufe",
+              "dich morgen",
+              "an."
+            ],
+            [
+              "Ich",
+              "stehe",
+              "um sieben Uhr",
+              "auf."
+            ],
+            [
+              "Wann",
+              "kommt",
+              "der Zug",
+              "an?"
+            ],
+            [
+              "Am Samstag",
+              "kaufe",
+              "ich",
+              "ein."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Verbs you need at A1"
+        },
+        "lines": [
+          {
+            "de": "anrufen: Ich rufe Sie an.",
+            "meaning": {
+              "en": "to call"
+            }
+          },
+          {
+            "de": "aufstehen: Ich stehe früh auf.",
+            "meaning": {
+              "en": "to get up"
+            }
+          },
+          {
+            "de": "einkaufen: Ich kaufe am Samstag ein.",
+            "meaning": {
+              "en": "to go shopping"
+            }
+          },
+          {
+            "de": "mitbringen: Ich bringe Saft mit.",
+            "meaning": {
+              "en": "to bring along"
+            }
+          },
+          {
+            "de": "mitkommen: Kommst du mit?",
+            "meaning": {
+              "en": "to come along"
+            }
+          },
+          {
+            "de": "einladen: Ich lade dich ein.",
+            "meaning": {
+              "en": "to invite"
+            }
+          },
+          {
+            "de": "ankommen: Der Zug kommt um acht an.",
+            "meaning": {
+              "en": "to arrive"
+            }
+          },
+          {
+            "de": "abfahren: Der Bus fährt gleich ab.",
+            "meaning": {
+              "en": "to leave"
+            }
+          },
+          {
+            "de": "umsteigen: Sie steigen in Köln um.",
+            "meaning": {
+              "en": "to change trains"
+            }
+          },
+          {
+            "de": "ausfüllen: Füllen Sie das Formular aus.",
+            "meaning": {
+              "en": "to fill in"
+            }
+          },
+          {
+            "de": "fernsehen: Am Abend sehe ich fern.",
+            "meaning": {
+              "en": "to watch TV"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "With a modal verb it stays together"
+        },
+        "lines": [
+          {
+            "de": "Ich möchte dich morgen anrufen.",
+            "meaning": {
+              "en": "I would like to call you tomorrow."
+            }
+          },
+          {
+            "de": "Ich muss um sechs Uhr aufstehen.",
+            "meaning": {
+              "en": "I have to get up at six."
+            }
+          },
+          {
+            "de": "Kannst du einen Salat mitbringen?",
+            "meaning": {
+              "en": "Can you bring a salad?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich anrufe dich morgen.",
+            "right": "Ich rufe dich morgen an.",
+            "why": {
+              "en": "The small part goes to the end."
+            }
+          },
+          {
+            "wrong": "Ich muss um sechs Uhr stehe auf.",
+            "right": "Ich muss um sechs Uhr aufstehen.",
+            "why": {
+              "en": "After a modal verb, the whole verb stands together at the end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "request": {
+    "de": "Höfliche Bitten",
+    "summary": {
+      "en": "In speaking part 3 and in many messages you ask someone to do something. A question with <de>können</de> and <de>bitte</de> is always polite."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Asking politely"
+        },
+        "lines": [
+          {
+            "de": "Können Sie mir bitte helfen?",
+            "meaning": {
+              "en": "Could you help me, please?"
+            }
+          },
+          {
+            "de": "Kannst du bitte das Fenster öffnen?",
+            "meaning": {
+              "en": "Can you open the window, please?"
+            }
+          },
+          {
+            "de": "Können Sie mir bitte einen Stift geben?",
+            "meaning": {
+              "en": "Could you give me a pen, please?"
+            }
+          },
+          {
+            "de": "Ich hätte gern ein Brötchen.",
+            "meaning": {
+              "en": "I would like a bread roll. In a shop or a café."
+            }
+          },
+          {
+            "de": "Ich möchte bitte bezahlen.",
+            "meaning": {
+              "en": "I would like to pay, please."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Requests as instructions"
+        },
+        "text": {
+          "en": "To someone you say <de>Sie</de> to: verb first, then <de>Sie</de>. To a friend: the verb without <de>du</de> and without <de>-st</de>."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Infinitive"
+            },
+            {
+              "en": "With <de>Sie</de>"
+            },
+            {
+              "en": "With <de>du</de>"
+            }
+          ],
+          "rows": [
+            [
+              "kommen",
+              "Kommen Sie bitte!",
+              "Komm bitte!"
+            ],
+            [
+              "anrufen",
+              "Rufen Sie mich an!",
+              "Ruf mich an!"
+            ],
+            [
+              "helfen",
+              "Helfen Sie mir bitte!",
+              "Hilf mir bitte!"
+            ],
+            [
+              "warten",
+              "Warten Sie bitte!",
+              "Warte bitte!"
+            ],
+            [
+              "sein",
+              "Seien Sie bitte leise!",
+              "Sei bitte leise!"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Answering a request"
+        },
+        "lines": [
+          {
+            "de": "Ja, gern.",
+            "meaning": {
+              "en": "Yes, gladly."
+            }
+          },
+          {
+            "de": "Natürlich. Hier, bitte.",
+            "meaning": {
+              "en": "Of course. Here you are."
+            }
+          },
+          {
+            "de": "Kein Problem.",
+            "meaning": {
+              "en": "No problem."
+            }
+          },
+          {
+            "de": "Tut mir leid, das geht nicht.",
+            "meaning": {
+              "en": "Sorry, that is not possible."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Geben mir bitte Wasser.",
+            "right": "Geben Sie mir bitte Wasser.",
+            "why": {
+              "en": "The <de>Sie</de> form needs <de>Sie</de> after the verb."
+            }
+          },
+          {
+            "wrong": "Kommst bitte!",
+            "right": "Komm bitte!",
+            "why": {
+              "en": "To a friend, the verb loses <de>-st</de>."
+            }
+          },
+          {
+            "wrong": "Können Sie helfen mir?",
+            "right": "Können Sie mir helfen?",
+            "why": {
+              "en": "The second verb goes to the end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "prepositions": {
+    "de": "Präpositionen: wo und wohin",
+    "summary": {
+      "en": "Small words like <de>in</de>, <de>nach</de>, <de>zu</de> and <de>mit</de> say where someone is or goes. Most of them come with a short form of the article."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Where to?"
+        },
+        "lines": [
+          {
+            "de": "Ich fahre nach Hamburg.",
+            "meaning": {
+              "en": "<de>nach</de>: to towns and most countries"
+            }
+          },
+          {
+            "de": "Ich gehe nach Hause.",
+            "meaning": {
+              "en": "<de>nach Hause</de>: home"
+            }
+          },
+          {
+            "de": "Ich gehe zum Arzt.",
+            "meaning": {
+              "en": "<de>zu</de>: to a person or a building"
+            }
+          },
+          {
+            "de": "Ich fahre zur Arbeit.",
+            "meaning": {
+              "en": "<de>zur</de>: <de>zu der</de>, for <de>die</de> words"
+            }
+          },
+          {
+            "de": "Wir gehen ins Kino.",
+            "meaning": {
+              "en": "<de>ins</de>: <de>in das</de>, into"
+            }
+          },
+          {
+            "de": "Ich fahre in die Türkei.",
+            "meaning": {
+              "en": "Countries with an article take <de>in</de>."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Where?"
+        },
+        "lines": [
+          {
+            "de": "Ich wohne in Berlin.",
+            "meaning": {
+              "en": "<de>in</de>: in a town or a country"
+            }
+          },
+          {
+            "de": "Ich bin im Büro.",
+            "meaning": {
+              "en": "<de>im</de>: <de>in dem</de>, in a room or building"
+            }
+          },
+          {
+            "de": "Ich bin zu Hause.",
+            "meaning": {
+              "en": "<de>zu Hause</de>: at home"
+            }
+          },
+          {
+            "de": "Ich bin beim Arzt.",
+            "meaning": {
+              "en": "<de>bei</de>: at a person's place"
+            }
+          },
+          {
+            "de": "Ich arbeite bei einer Bank.",
+            "meaning": {
+              "en": "<de>bei</de>: for a company"
+            }
+          },
+          {
+            "de": "Wir treffen uns am Bahnhof.",
+            "meaning": {
+              "en": "<de>am</de>: at the station"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "From, with, since"
+        },
+        "lines": [
+          {
+            "de": "Ich komme aus der Türkei.",
+            "meaning": {
+              "en": "<de>aus</de>: where you come from"
+            }
+          },
+          {
+            "de": "Ich fahre mit dem Bus.",
+            "meaning": {
+              "en": "<de>mit</de>: how you travel, and with whom"
+            }
+          },
+          {
+            "de": "Ich wohne seit zwei Jahren hier.",
+            "meaning": {
+              "en": "<de>seit</de>: since, for a time that still goes on"
+            }
+          },
+          {
+            "de": "Der Kurs ist von Montag bis Freitag.",
+            "meaning": {
+              "en": "<de>von … bis</de>: from … to"
+            }
+          },
+          {
+            "de": "Ab Montag habe ich Urlaub.",
+            "meaning": {
+              "en": "<de>ab</de>: from … on"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Short forms"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Short"
+            },
+            {
+              "en": "Long"
+            },
+            {
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              "im",
+              "in dem",
+              "im Supermarkt"
+            ],
+            [
+              "ins",
+              "in das",
+              "ins Kino"
+            ],
+            [
+              "am",
+              "an dem",
+              "am Bahnhof"
+            ],
+            [
+              "zum",
+              "zu dem",
+              "zum Arzt"
+            ],
+            [
+              "zur",
+              "zu der",
+              "zur Post"
+            ],
+            [
+              "beim",
+              "bei dem",
+              "beim Arzt"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich gehe nach Arzt.",
+            "right": "Ich gehe zum Arzt.",
+            "why": {
+              "en": "To a person or a building: <de>zu</de>."
+            }
+          },
+          {
+            "wrong": "Ich gehe zu Hause.",
+            "right": "Ich gehe nach Hause.",
+            "why": {
+              "en": "Going home is <de>nach Hause</de>, being at home is <de>zu Hause</de>."
+            }
+          },
+          {
+            "wrong": "Ich fahre mit Bus.",
+            "right": "Ich fahre mit dem Bus.",
+            "why": {
+              "en": "<de>mit</de> needs the article: <de>mit dem Bus</de>, <de>mit der U-Bahn</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "numbers": {
+    "de": "Zahlen, Uhrzeit, Datum",
+    "summary": {
+      "en": "Numbers, prices, times and dates come up in every listening part and on every form. German says the ones before the tens."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Numbers"
+        },
+        "lines": [
+          {
+            "de": "null, eins, zwei, drei, vier, fünf",
+            "meaning": {
+              "en": "0 to 5"
+            }
+          },
+          {
+            "de": "sechs, sieben, acht, neun, zehn",
+            "meaning": {
+              "en": "6 to 10"
+            }
+          },
+          {
+            "de": "elf, zwölf, dreizehn, sechzehn, siebzehn",
+            "meaning": {
+              "en": "11, 12, 13, 16, 17: <de>sechzehn</de> and <de>siebzehn</de> lose letters"
+            }
+          },
+          {
+            "de": "zwanzig, dreißig, vierzig, fünfzig",
+            "meaning": {
+              "en": "20, 30, 40, 50: <de>dreißig</de> is written with ß"
+            }
+          },
+          {
+            "de": "einundzwanzig, fünfundvierzig",
+            "meaning": {
+              "en": "21, 45: the ones come first"
+            }
+          },
+          {
+            "de": "hundert, zweihundertfünfzig, tausend",
+            "meaning": {
+              "en": "100, 250, 1000"
+            }
+          },
+          {
+            "de": "neunzehnhundertneunzig",
+            "meaning": {
+              "en": "1990: years before 2000 are said in hundreds"
+            }
+          },
+          {
+            "de": "zweitausendzwanzig",
+            "meaning": {
+              "en": "2020"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Prices and phone numbers"
+        },
+        "lines": [
+          {
+            "de": "3,50 € – drei Euro fünfzig",
+            "meaning": {
+              "en": "Euros, then cents. The comma is the decimal point."
+            }
+          },
+          {
+            "de": "0,99 € – neunundneunzig Cent",
+            "meaning": {
+              "en": "Under one euro: only the cents."
+            }
+          },
+          {
+            "de": "12,00 € – zwölf Euro",
+            "meaning": {
+              "en": "Whole euros"
+            }
+          },
+          {
+            "de": "0176 23 45 – null eins sieben sechs, dreiundzwanzig, fünfundvierzig",
+            "meaning": {
+              "en": "Phone numbers: digit by digit or in pairs"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Clock times"
+        },
+        "text": {
+          "en": "Announcements and timetables use the 24-hour clock. People talking use the 12-hour clock with <de>Viertel</de> and <de>halb</de>."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Time"
+            },
+            {
+              "en": "Official"
+            },
+            {
+              "en": "Everyday"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "8:00"
+              },
+              "acht Uhr",
+              "acht"
+            ],
+            [
+              {
+                "en": "8:10"
+              },
+              "acht Uhr zehn",
+              "zehn nach acht"
+            ],
+            [
+              {
+                "en": "8:15"
+              },
+              "acht Uhr fünfzehn",
+              "Viertel nach acht"
+            ],
+            [
+              {
+                "en": "8:30"
+              },
+              "acht Uhr dreißig",
+              "halb neun"
+            ],
+            [
+              {
+                "en": "8:45"
+              },
+              "acht Uhr fünfundvierzig",
+              "Viertel vor neun"
+            ],
+            [
+              {
+                "en": "20:50"
+              },
+              "zwanzig Uhr fünfzig",
+              "zehn vor neun"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Dates"
+        },
+        "text": {
+          "en": "For dates German uses ordinals: <de>erste</de>, <de>zweite</de>, <de>dritte</de>, then the number with <de>-te</de> up to 19 and <de>-ste</de> from 20. Written, a point follows the number."
+        },
+        "lines": [
+          {
+            "de": "Heute ist der 3. Mai.",
+            "meaning": {
+              "en": "<de>der dritte Mai</de>: today is the 3rd of May."
+            }
+          },
+          {
+            "de": "Am 1. Juli habe ich Geburtstag.",
+            "meaning": {
+              "en": "<de>am ersten Juli</de>: my birthday is on the 1st of July."
+            }
+          },
+          {
+            "de": "Ich bin am 12.03.1990 geboren.",
+            "meaning": {
+              "en": "<de>am zwölften dritten</de>: day, then month"
+            }
+          },
+          {
+            "de": "der siebte, der zwanzigste",
+            "meaning": {
+              "en": "the 7th, the 20th"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "halb acht = 8:30",
+            "right": "halb acht = 7:30",
+            "why": {
+              "en": "<de>halb acht</de> is half an hour before eight."
+            }
+          },
+          {
+            "wrong": "fünfzwanzig",
+            "right": "fünfundzwanzig",
+            "why": {
+              "en": "The ones, <de>und</de>, then the tens."
+            }
+          },
+          {
+            "wrong": "Am drei Mai habe ich Zeit.",
+            "right": "Am dritten Mai habe ich Zeit.",
+            "why": {
+              "en": "Dates take the ordinal."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "past": {
+    "de": "Vergangenheit",
+    "summary": {
+      "en": "At A1 you need to understand the past in emails and talks, and to say a few things about yesterday. Use <de>war</de> and <de>hatte</de>, and <de>haben</de> or <de>sein</de> with a past form for everything else."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "<de>war</de> and <de>hatte</de>"
+        },
+        "text": {
+          "en": "For <de>sein</de> and <de>haben</de>, people use these short past forms."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Person"
+            },
+            "sein",
+            "haben"
+          ],
+          "rows": [
+            [
+              "ich",
+              "war",
+              "hatte"
+            ],
+            [
+              "du",
+              "warst",
+              "hattest"
+            ],
+            [
+              "er, sie, es",
+              "war",
+              "hatte"
+            ],
+            [
+              "wir",
+              "waren",
+              "hatten"
+            ],
+            [
+              "ihr",
+              "wart",
+              "hattet"
+            ],
+            [
+              "sie, Sie",
+              "waren",
+              "hatten"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "<de>haben</de> or <de>sein</de>, then the past form"
+        },
+        "text": {
+          "en": "<de>haben</de> or <de>sein</de> is in position 2, the past form goes to the end. Most verbs take <de>haben</de>. Going somewhere and staying take <de>sein</de>."
+        },
+        "lines": [
+          {
+            "de": "Ich habe gestern Pizza gegessen.",
+            "meaning": {
+              "en": "I ate pizza yesterday."
+            }
+          },
+          {
+            "de": "Wir haben einen Film gesehen.",
+            "meaning": {
+              "en": "We watched a film."
+            }
+          },
+          {
+            "de": "Hast du die Hausaufgabe gemacht?",
+            "meaning": {
+              "en": "Did you do the homework?"
+            }
+          },
+          {
+            "de": "Ich bin nach Hamburg gefahren.",
+            "meaning": {
+              "en": "I went to Hamburg. Going somewhere: <de>sein</de>."
+            }
+          },
+          {
+            "de": "Er ist um sieben Uhr aufgestanden.",
+            "meaning": {
+              "en": "He got up at seven."
+            }
+          },
+          {
+            "de": "Wir sind zu Hause geblieben.",
+            "meaning": {
+              "en": "We stayed at home. Staying: <de>sein</de>."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Past forms to know"
+        },
+        "lines": [
+          {
+            "de": "machen – gemacht",
+            "meaning": {
+              "en": "Regular verbs: <de>ge-</de> … <de>-t</de>"
+            }
+          },
+          {
+            "de": "kaufen – gekauft",
+            "meaning": {
+              "en": "to buy"
+            }
+          },
+          {
+            "de": "arbeiten – gearbeitet",
+            "meaning": {
+              "en": "to work"
+            }
+          },
+          {
+            "de": "einkaufen – eingekauft",
+            "meaning": {
+              "en": "Separable verbs: <de>ge-</de> in the middle"
+            }
+          },
+          {
+            "de": "essen – gegessen",
+            "meaning": {
+              "en": "Many common verbs end in <de>-en</de>."
+            }
+          },
+          {
+            "de": "trinken – getrunken",
+            "meaning": {
+              "en": "to drink"
+            }
+          },
+          {
+            "de": "schreiben – geschrieben",
+            "meaning": {
+              "en": "to write"
+            }
+          },
+          {
+            "de": "fahren – ist gefahren",
+            "meaning": {
+              "en": "to go, to drive"
+            }
+          },
+          {
+            "de": "kommen – ist gekommen",
+            "meaning": {
+              "en": "to come"
+            }
+          },
+          {
+            "de": "gehen – ist gegangen",
+            "meaning": {
+              "en": "to go, to walk"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich habe nach Berlin gefahren.",
+            "right": "Ich bin nach Berlin gefahren.",
+            "why": {
+              "en": "Going somewhere takes <de>sein</de>."
+            }
+          },
+          {
+            "wrong": "Ich habe gegessen Pizza.",
+            "right": "Ich habe Pizza gegessen.",
+            "why": {
+              "en": "The past form goes to the very end."
+            }
+          },
+          {
+            "wrong": "Gestern ich bin krank.",
+            "right": "Gestern war ich krank.",
+            "why": {
+              "en": "Past time takes <de>war</de>, and the verb stays in position 2."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

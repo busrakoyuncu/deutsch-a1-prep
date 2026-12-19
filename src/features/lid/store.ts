@@ -1,11 +1,12 @@
 import { useNavigate } from 'react-router';
+import { z } from 'zod';
 import { civicsById, civicsQuestions } from '@/content/civics';
 import { drawTest, mistakesOf, pickQuestions, standings } from '@/core/civics';
 import { switchRound } from '@/core/rounds';
 import type { CivicsAttempt } from '@/core/types';
 import { newId } from '@/db/id';
-import type { TileState } from '@/core/tiles';
 import { createStore } from '@/db/local';
+import { validOnly } from '@/db/records';
 
 /** Questions in one round of practice. */
 export const ROUND = 10;
@@ -34,27 +35,39 @@ export interface TestRun {
   saveFailed?: boolean;
 }
 
-export const practiceStore = createStore<PracticeRound | null>('a1.lid-practice', null);
-export const testStore = createStore<TestRun | null>('a1.lid-test', null);
-export const translationStore = createStore('a1.lid-translation', false);
-/** Off until someone wants it. */
-export const timerStore = createStore('a1.lid-timer', false);
+const practiceRound: z.ZodType<PracticeRound> = z.object({
+  id: z.string(),
+  key: z.string().optional(),
+  items: z.array(z.string()),
+  answers: z.array(z.number()),
+  draft: z.number().optional(),
+});
+const testRun: z.ZodType<TestRun> = z.object({
+  id: z.string(),
+  items: z.array(z.string()),
+  answers: z.record(z.string(), z.number()),
+  position: z.number(),
+  seconds: z.number(),
+  finished: z.boolean(),
+  saveFailed: z.boolean().optional(),
+});
 
-const waitingStore = createStore<PracticeRound[]>('a1.lid-waiting', []);
+export const practiceStore = createStore<PracticeRound | null>('a1.lid-practice', null, practiceRound.nullable());
+export const testStore = createStore<TestRun | null>('a1.lid-test', null, testRun.nullable());
+export const translationStore = createStore('a1.lid-translation', false, z.boolean());
+
+const waitingStore = createStore<PracticeRound[]>('a1.lid-waiting', [], validOnly(practiceRound));
 
 export const civicsKey = (round: PracticeRound) => round.key ?? 'all';
 const isBegun = (round: PracticeRound | null): round is PracticeRound =>
   round !== null && civicsById(round.items[round.answers.length] ?? '') !== undefined && (round.answers.length > 0 || round.draft !== undefined);
 
 /** All rounds that were begun and not finished, the latest first. */
-export function useOpenCivics(): { key: string; done: number; total: number; marks: TileState[] }[] {
+export function useOpenCivics(): { key: string; done: number; total: number }[] {
   const round = practiceStore.use();
   const waiting = waitingStore.use();
-  return [round, ...waiting].filter(isBegun).map((open) => ({ key: civicsKey(open), done: open.answers.length, total: open.items.length, marks: marksOf(open) }));
+  return [round, ...waiting].filter(isBegun).map((open) => ({ key: civicsKey(open), done: open.answers.length, total: open.items.length }));
 }
-
-/** One tile for every finished question of a round. */
-export const marksOf = (round: PracticeRound): TileState[] => round.answers.map((answer, i) => (civicsById(round.items[i] ?? '')?.correct === answer ? 'whole' : 'half'));
 
 const poolFor = (key: string, attempts: CivicsAttempt[]) =>
   key === 'all' ? civicsQuestions : key === 'mistakes' ? mistakesOf(civicsQuestions, standings(attempts)) : civicsQuestions.filter((question) => question.topic === key);

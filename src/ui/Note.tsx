@@ -7,7 +7,7 @@ export type Tone = 'right' | 'wrong' | 'info' | 'error';
 const tones: Record<Tone, { Icon: Icon; text: string; box: string }> = {
   right: { Icon: CheckIcon, text: 'text-good', box: 'bg-good-soft' },
   wrong: { Icon: XIcon, text: 'text-ink', box: 'inverse' },
-  info: { Icon: InfoIcon, text: 'text-muted', box: 'border-[1.5px] border-stone' },
+  info: { Icon: InfoIcon, text: 'text-muted', box: 'bg-surface' },
   error: { Icon: WarningIcon, text: 'text-bad', box: 'bg-bad-soft' },
 };
 
@@ -15,7 +15,7 @@ const tones: Record<Tone, { Icon: Icon; text: string; box: string }> = {
 export function Note({ tone, children, boxed = false }: { tone: Tone; children: ReactNode; boxed?: boolean }) {
   const { Icon, text, box } = tones[tone];
   return (
-    <div className={`flex items-start gap-2 ${boxed ? `reveal p-3 ${box}` : ''}`}>
+    <div role={tone === 'error' ? 'alert' : undefined} className={`flex items-start gap-2 ${boxed ? `reveal rounded-row p-4 ${box}` : ''}`}>
       <Icon size={20} weight="bold" className={`mt-0.5 shrink-0 ${text}`} aria-hidden />
       <div className="min-w-0 flex-1">{children}</div>
     </div>

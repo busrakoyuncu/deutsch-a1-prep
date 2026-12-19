@@ -4,16 +4,19 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { civicsById, civicsQuestions } from '@/content/civics';
 import { civicsTopics, type CivicsTopic } from '@/content/schema';
-import { civicsTest, knownOf, mistakesOf, pastTests, standings, verdictOf } from '@/core/civics';
-import { countTiles, isComplete, tilesOf, tileStates, whereAmI } from '@/core/tiles';
+import { civicsTest, expectedRight, knownOf, mistakesOf, pastTests, standings, verdictOf } from '@/core/civics';
+import { countStates, isBegun, isComplete, statesFor, statesOf, whereAmI } from '@/core/states';
 import type { CivicsAttempt } from '@/core/types';
 import { useCivicsAttempts } from '@/db/progress';
 import { useLanguage } from '@/i18n';
+import { Bar, ShareBar, useCountText } from '@/ui/Bar';
 import { Button, buttonClass } from '@/ui/Button';
+import { Card } from '@/ui/Card';
 import { HereCard, hereLink, HereLinks } from '@/ui/HereCard';
-import { LineDown, type Stop } from '@/ui/Line';
 import { Note } from '@/ui/Note';
 import { Page, Sheet, usePageTitle } from '@/ui/Page';
+import { ProgressRow } from '@/ui/ProgressRow';
+import { useRail } from '@/ui/useRail';
 import { testStore, useOpenCivics, useStartCivics } from './store';
 
 const officialPage = 'https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html';
@@ -23,22 +26,24 @@ const ENOUGH_ANSWERS = 20;
 
 const isTopic = (key: string): key is CivicsTopic => (civicsTopics as readonly string[]).includes(key);
 
-/** The end of the line: a test like the real one, and how the last ones went. */
+/** A test like the real one. */
 function Test({ attempts }: { attempts: CivicsAttempt[] }) {
   const { t } = useTranslation();
   const { test } = useStartCivics(attempts);
   const run = testStore.use();
-  const finished = pastTests(attempts).slice(0, SHOWN_TESTS);
+  const done = run ? Object.keys(run.answers).length : 0;
   return (
-    <section aria-labelledby="test">
-      <h2 id="test" className="text-base">{t('lid.testTitle')}</h2>
-      <p className="text-sm text-muted">{t('lid.testText')}</p>
-      <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+    <Card label={t('lid.testTitle')}>
+      <p className="text-aside text-muted">{t('lid.testText')}</p>
+      <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
         {run && !run.finished ? (
           <>
             <Link to="/lid/test" className={buttonClass('secondary')}>{t('lid.testContinue')}</Link>
-            <span className="text-sm text-muted tabular-nums">{t('lid.answered', { done: Object.keys(run.answers).length, total: run.items.length })}</span>
             <button type="button" onClick={() => testStore.set(null)} className={hereLink}>{t('lid.testDiscard')}</button>
+            <span className="flex w-full items-center gap-3 text-sm text-muted tabular-nums">
+              {done > 0 && <ShareBar share={done / run.items.length} className="h-1.5 w-24" />}
+              {t('lid.answered', { done, total: run.items.length })}
+            </span>
           </>
         ) : (
           <>
@@ -47,32 +52,35 @@ function Test({ attempts }: { attempts: CivicsAttempt[] }) {
           </>
         )}
       </div>
-      {finished.length > 0 && (
-        <>
-          <h3 className="mt-5 text-sm font-normal text-muted">{t('lid.results')}</h3>
-          <ul>
-            {finished.map(({ at, right, total }) => (
-              <li key={at} className="flex flex-wrap justify-between gap-x-4 py-1">
-                <span className="font-semibold tabular-nums">{t('common.partly', { points: right, max: total })}</span>
-                <span className="text-muted">{t(`lid.short.${verdictOf(right)}`)}</span>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-    </section>
+    </Card>
   );
 }
 
-function Facts({ complete }: { complete: boolean }) {
+/** How the last tests went: a field of its own, so that each field keeps one label. */
+function Results({ tests }: { tests: ReturnType<typeof pastTests> }) {
   const { t } = useTranslation();
   return (
-    <section aria-labelledby="facts">
-      <h2 id="facts" className="border-t-[1.5px] border-ink pt-3">{t('lid.facts')}</h2>
-      <p className="mt-2 text-muted">{t('lid.factsText', civicsTest)}</p>
-      <p className="mt-1"><a href={officialPage} target="_blank" rel="noreferrer" className={hereLink}>{t('lid.link')}</a></p>
+    <Card label={t('lid.results')}>
+      <ul className="grid gap-1.5">
+        {tests.map(({ at, right, total }) => (
+          <li key={at} className="flex flex-wrap items-center justify-between gap-x-4 rounded-row bg-inset px-4 py-2.5">
+            <span className="font-semibold tabular-nums">{t('common.partly', { points: right, max: total })}</span>
+            <span className="text-sm text-muted">{t(`lid.short.${verdictOf(right)}`)}</span>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  );
+}
+
+function Facts({ complete, className }: { complete: boolean; className?: string }) {
+  const { t } = useTranslation();
+  return (
+    <Card label={t('lid.facts')} className={className}>
+      <p className="text-aside">{t('lid.factsText', civicsTest)}</p>
+      <p className="mt-4"><a href={officialPage} target="_blank" rel="noreferrer" className={hereLink}>{t('lid.link')}</a></p>
       {complete && <p className="mt-4 text-sm text-muted">{t('lid.source')}</p>}
-    </section>
+    </Card>
   );
 }
 
@@ -81,15 +89,18 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
   const { number } = useLanguage();
   const { practise } = useStartCivics(attempts);
   const open = useOpenCivics();
+  const text = useCountText();
+  const rail = useRail();
   usePageTitle(t('lid.title'));
 
-  const states = useMemo(() => tileStates(attempts), [attempts]);
+  const states = useMemo(() => statesOf(attempts), [attempts]);
   const idsOf = useMemo(() => {
     const topics = new Map<CivicsTopic, string[]>(civicsTopics.map((topic) => [topic, civicsQuestions.filter((question) => question.topic === topic).map((question) => question.id)]));
     return (topic: CivicsTopic) => topics.get(topic) ?? [];
   }, []);
-  const tiles = (topic: CivicsTopic) => tilesOf(idsOf(topic), states);
-  const count = countTiles(tilesOf(civicsQuestions.map((question) => question.id), states));
+  const statesIn = (topic: CivicsTopic) => statesFor(idsOf(topic), states);
+  const all = statesFor(civicsQuestions.map((question) => question.id), states);
+  const count = countStates(all);
 
   // The estimate looks at the latest answer to every question, because a test asks what you know now.
   const standing = standings(attempts);
@@ -97,27 +108,20 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
   const mistakes = mistakesOf(civicsQuestions, standing).length;
   const answered = known + mistakes;
 
-  const line = civicsTopics.filter((topic) => idsOf(topic).length > 0);
+  const topics = civicsTopics.filter((topic) => idsOf(topic).length > 0);
   const where = whereAmI({
-    line,
-    visits: attempts.flatMap(({ exerciseId, at }) => { const topic = civicsById(exerciseId)?.topic; return topic ? [{ station: topic, at }] : []; }),
+    places: topics,
+    // A practice test asks questions from every topic, so it does not say where you were working.
+    visits: attempts.filter(({ mode }) => mode !== 'mock').flatMap(({ exerciseId, at }) => { const topic = civicsById(exerciseId)?.topic; return topic ? [{ place: topic, at }] : []; }),
     open: open.map((round) => round.key).filter(isTopic),
-    complete: (topic) => isComplete(tiles(topic)),
+    complete: (topic) => isComplete(statesIn(topic)),
   });
   const [round, ...others] = open;
+  const tests = pastTests(attempts).slice(0, SHOWN_TESTS);
   const nameOf = (key: string) => (key === 'all' ? t('lid.mixed') : key === 'mistakes' ? t('lid.mistakesRound') : isTopic(key) ? t(`lid.topics.${key}`) : key);
-  const here = round?.key ?? where.station;
+  const here = round?.key ?? where.place;
   const first = where.first && !round;
   const before = where.before.filter((topic) => topic !== here);
-
-  const stops: Stop[] = line.map((topic) => ({
-    id: topic,
-    name: nameOf(topic),
-    tiles: tiles(topic),
-    here: topic === here,
-    go: () => practise(topic),
-    aside: open.some(({ key }) => key === topic) ? t('line.roundOpen') : undefined,
-  }));
   const more = [
     ...others.map(({ key }) => ({ key, label: nameOf(key) })),
     ...(open.some(({ key }) => key === 'all') ? [] : [{ key: 'all', label: t('lid.mixed') }]),
@@ -126,46 +130,68 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
 
   return (
     <div data-hue="civics">
-      <Sheet width="home" className="pt-2 pb-24 desk:pt-6">
-        <div className="grid gap-y-8 desk:grid-cols-[minmax(0,1fr)_26rem] desk:items-end desk:gap-x-16">
-          <div>
-            <h1 className="flex flex-wrap items-end gap-x-3 gap-y-1">
-              <span className="font-display text-[clamp(3.75rem,14vw,6rem)] leading-[0.85] tabular-nums">{number(count.whole)}</span>
-              <span className="pb-0.5 font-display text-xl leading-tight">{t('lid.laid', { count: count.whole })}</span>
-            </h1>
-            <p className="mt-3 text-sm text-muted tabular-nums">{t('lid.whole', { count: count.total })}</p>
-            <p className="mt-7 max-w-[34rem] text-muted">
-              {answered >= ENOUGH_ANSWERS ? t('lid.estimate', { ...civicsTest, right: Math.round((known / answered) * civicsTest.total) }) : t('lid.noEstimate', civicsTest)}
-            </p>
+      <Sheet width="home" className="pb-24">
+        <h1 lang="de" className="sr-only">{t('lid.title')}</h1>
+        {/* Two columns on a laptop, as on the A1 home page: where you are and how far, and beside it the topics and the test. */}
+        <div className="grid gap-4 wide:gap-5 two:grid-cols-[26rem_minmax(0,1fr)] two:items-start">
+          <div ref={rail} className="rail grid gap-4 wide:grid-cols-12 wide:gap-5 two:grid-cols-1">
+            <HereCard
+              className="wide:col-span-7 two:col-span-1"
+              label={t(first ? 'home.startHere' : 'home.here')}
+              title={here && nameOf(here)}
+              states={here && isTopic(here) ? statesIn(here) : undefined}
+              round={round}
+              hue="civics"
+              action={(
+                <Button look="primary" onClick={() => here && practise(here)}>
+                  {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
+                </Button>
+              )}
+            >
+              {before.length > 0 && (
+                <HereLinks label={t('home.before')}>
+                  {before.map((topic) => <button key={topic} type="button" onClick={() => practise(topic)} className={hereLink}>{nameOf(topic)}</button>)}
+                </HereLinks>
+              )}
+              {more.length > 0 && (
+                <HereLinks label={t('lid.other')}>
+                  {more.map(({ key, label }) => <button key={key} type="button" onClick={() => practise(key)} className={hereLink}>{label}</button>)}
+                </HereLinks>
+              )}
+            </HereCard>
+
+            <section aria-label={t('home.overall')} className="card flex flex-col wide:col-span-5 two:col-span-1">
+              <p className="flex flex-wrap items-end gap-x-3 gap-y-1">
+                <span className="font-display text-[clamp(5rem,21vw,7.5rem)] leading-[0.78] font-bold tracking-[-0.055em] tabular-nums">{number(count.right)}</span>
+                {' '}
+                <span className="pb-1 text-lg leading-tight font-semibold">{t('home.right')}</span>
+              </p>
+              <p className="mt-4 text-sm text-muted tabular-nums">{t('lid.total', { count: count.total })}</p>
+              {isBegun(all) && <div className="mt-5"><Bar states={all} label={text(all)} className="h-3" /></div>}
+              <p className="mt-auto pt-6 text-aside text-muted">
+                {answered >= ENOUGH_ANSWERS ? t('lid.estimate', { ...civicsTest, right: expectedRight(known, answered) }) : t('lid.noEstimate', civicsTest)}
+              </p>
+            </section>
           </div>
 
-          <HereCard
-            label={t(first ? 'line.startHere' : 'line.here')}
-            title={here && nameOf(here)}
-            round={round}
-            hue="civics"
-            action={(
-              <Button look="primary" onClick={() => here && practise(here)}>
-                {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
-              </Button>
-            )}
-          >
-            {before.length > 0 && (
-              <HereLinks label={t('line.before')}>
-                {before.map((topic) => <button key={topic} type="button" onClick={() => practise(topic)} className={hereLink}>{nameOf(topic)}</button>)}
-              </HereLinks>
-            )}
-            {more.length > 0 && (
-              <HereLinks label={t('lid.other')}>
-                {more.map(({ key, label }) => <button key={key} type="button" onClick={() => practise(key)} className={hereLink}>{label}</button>)}
-              </HereLinks>
-            )}
-          </HereCard>
-        </div>
+          <div className="grid gap-4 wide:grid-cols-12 wide:gap-5 two:grid-cols-1">
+            <Card label={t('lid.topicsTitle')} hue="civics" tint className="wide:col-span-7 two:col-span-1">
+              <ol className="grid gap-1.5">
+                {topics.map((topic) => (
+                  <li key={topic}>
+                    <ProgressRow name={nameOf(topic)} states={statesIn(topic)} here={topic === here} go={() => practise(topic)} aside={open.some(({ key }) => key === topic) ? t('common.roundOpen') : undefined} />
+                  </li>
+                ))}
+              </ol>
+            </Card>
 
-        <div className="mt-12 grid gap-y-12 desk:mt-16 desk:grid-cols-[minmax(0,1fr)_26rem] desk:gap-x-16">
-          <LineDown stretches={[{ id: 'topics', hue: 'civics', name: t('lid.topicsTitle'), stops }]} end={<Test attempts={attempts} />} />
-          <Facts complete />
+            {/* Beside the topics while the page has one column, side by side under them once it has two. */}
+            <div className="grid content-start gap-4 wide:col-span-5 wide:gap-5 two:col-span-1 two:grid-cols-2 two:content-stretch">
+              <Test attempts={attempts} />
+              {tests.length > 0 && <Results tests={tests} />}
+              <Facts complete className={tests.length > 0 ? 'two:col-span-2' : ''} />
+            </div>
+          </div>
         </div>
       </Sheet>
     </div>
@@ -179,7 +205,7 @@ export function LidPage() {
   if (civicsQuestions.length === 0) {
     return (
       <Page title={t('lid.title')} lead={t('lid.text')} back={false}>
-        <div className="grid gap-8"><Note tone="info" boxed>{t('lid.missing')}</Note><Facts complete={false} /></div>
+        <div className="grid gap-4"><Note tone="info" boxed>{t('lid.missing')}</Note><Facts complete={false} /></div>
       </Page>
     );
   }

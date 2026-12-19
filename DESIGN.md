@@ -1,345 +1,341 @@
 ---
 name: Deutsch A1
-description: A calm exam trainer for German A1 and "Leben in Deutschland", drawn as a Berlin U-Bahn line that you tile one exercise at a time.
+description: A calm exam trainer for German A1 and "Leben in Deutschland". A near-white page, and every group of things on its own flat, rounded field.
 colors:
-  paper: "#F4EDE0"
-  paper-raised: "#FBF7EE"
-  ink: "#1B1A17"
-  ink-hover: "#3A372F"
-  muted: "#5E584D"
-  track: "#E3D8C3"
-  stone: "#7A705E"
-  hoeren: "#2B58A8"
-  lesen: "#C7331F"
-  schreiben: "#F0B323"
-  civics: "#C4581A"
-  good: "#1E6F45"
-  good-soft: "#DCEBD6"
-  bad: "#A3261B"
-  bad-soft: "#F6DDD6"
-  paper-dark: "#1A1815"
-  paper-raised-dark: "#24211C"
-  ink-dark: "#F1E9DA"
-  ink-hover-dark: "#DDD4C3"
-  muted-dark: "#B5AC9B"
-  track-dark: "#3A342B"
-  stone-dark: "#756F62"
-  hoeren-dark: "#7EA6F0"
-  lesen-dark: "#F0705F"
-  schreiben-dark: "#F2BE3A"
-  civics-dark: "#F09A4A"
-  good-dark: "#7FD19B"
-  good-soft-dark: "#1F3A2A"
+  paper: "#FBFAF7"
+  surface: "#F1F0EA"
+  paper-raised: "#FFFFFF"
+  ink: "#141417"
+  ink-hover: "#2E2E33"
+  muted: "#5D5D58"
+  track: "#E2E1DA"
+  line: "#DDDCD4"
+  stone: "#85847D"
+  hoeren: "#2F5BEA"
+  hoeren-tint: "#E3E9FF"
+  lesen: "#DD4426"
+  lesen-tint: "#FFE5DC"
+  schreiben: "#A87200"
+  schreiben-tint: "#FFEEB8"
+  sprechen: "#0B7F61"
+  sprechen-tint: "#D9F2E7"
+  civics: "#C85510"
+  civics-tint: "#FFE7D2"
+  good: "#17794A"
+  good-soft: "#DCF2E3"
+  bad: "#B3261E"
+  bad-soft: "#FDE3DF"
+  paper-dark: "#0F0F11"
+  surface-dark: "#1A1A1D"
+  paper-raised-dark: "#242428"
+  ink-dark: "#F3F2EE"
+  ink-hover-dark: "#DAD9D3"
+  muted-dark: "#A9A8A1"
+  track-dark: "#2F2F34"
+  line-dark: "#2C2C31"
+  stone-dark: "#807F78"
+  hoeren-dark: "#8FABFF"
+  hoeren-tint-dark: "#172142"
+  lesen-dark: "#FF8D73"
+  lesen-tint-dark: "#3A1B13"
+  schreiben-dark: "#F0BF3A"
+  schreiben-tint-dark: "#33290B"
+  sprechen-dark: "#58D3AC"
+  sprechen-tint-dark: "#0F2C24"
+  civics-dark: "#FF9C5A"
+  civics-tint-dark: "#39200F"
+  good-dark: "#72D49C"
+  good-soft-dark: "#173524"
   bad-dark: "#FF9D94"
   bad-soft-dark: "#45201C"
 typography:
   display:
-    fontFamily: "'Jost Variable', Futura, 'Century Gothic', sans-serif"
-    fontSize: "clamp(3.75rem, 14vw, 6rem)"
-    fontWeight: 600
-    lineHeight: 0.85
+    fontFamily: "'Bricolage Grotesque Variable', 'Hanken Grotesk Variable', 'Helvetica Neue', sans-serif"
+    fontSize: "clamp(5rem, 21vw, 7.5rem)"
+    fontWeight: 700
+    lineHeight: 0.78
+    letterSpacing: "-0.055em"
   headline:
-    fontFamily: "'Jost Variable', Futura, 'Century Gothic', sans-serif"
-    fontSize: "clamp(1.75rem, 5vw, 2.25rem)"
-    fontWeight: 600
-    lineHeight: 1.1
+    fontFamily: "'Bricolage Grotesque Variable', 'Hanken Grotesk Variable', 'Helvetica Neue', sans-serif"
+    fontSize: "clamp(2rem, 7vw, 2.75rem)"
+    fontWeight: 700
+    lineHeight: 1.02
+    letterSpacing: "-0.035em"
   title:
-    fontFamily: "'Jost Variable', Futura, 'Century Gothic', sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 600
-    lineHeight: 1.2
+    fontFamily: "'Hanken Grotesk Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    fontSize: "1.1875rem"
+    fontWeight: 650
+    lineHeight: 1.25
   body:
-    fontFamily: "'Atkinson Hyperlegible Next Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    fontFamily: "'Hanken Grotesk Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
   german:
-    fontFamily: "'Atkinson Hyperlegible Next Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    fontFamily: "'Hanken Grotesk Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
     fontSize: "1.125rem"
     fontWeight: 600
     lineHeight: 1.4
   label:
-    fontFamily: "'Atkinson Hyperlegible Next Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
-    fontSize: "0.875rem"
-    fontWeight: 400
-    lineHeight: 1.35
+    fontFamily: "'Hanken Grotesk Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 600
+    lineHeight: 1.25rem
 rounded:
-  none: "0"
-  dot: "999px"
+  card: "1.75rem"
+  row: "1rem"
+  field: "0.875rem"
+  key: "0.5rem"
+  pill: "9999px"
 spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "24px"
-  xl: "32px"
-  2xl: "48px"
-  3xl: "64px"
-  4xl: "96px"
+  unit: "4px"
+  gap: "16px"
+  gap-wide: "20px"
+  card: "20px"
+  card-wide: "28px"
 components:
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.card}"
+    padding: "{spacing.card}"
+  card-tint:
+    backgroundColor: "{colors.hoeren-tint}"
+    rounded: "{rounded.card}"
+  here-card:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.card}"
+  row:
+    backgroundColor: "rgb(255 255 255 / 0.72)"
+    rounded: "{rounded.row}"
+    height: "56px"
   button-primary:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.paper}"
-    typography: "{typography.body}"
-    rounded: "{rounded.none}"
-    padding: "0 20px"
+    rounded: "{rounded.pill}"
     height: "48px"
-  button-primary-hover:
-    backgroundColor: "{colors.ink-hover}"
-  button-secondary:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "0 20px"
-    height: "48px"
-  input:
-    backgroundColor: "{colors.paper-raised}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "0 12px"
-    height: "48px"
-  tile-row:
+  chip:
+    backgroundColor: "color-mix(in oklab, {colors.ink} 8%, transparent)"
+    rounded: "{rounded.pill}"
+    height: "40px"
+  bar:
     backgroundColor: "{colors.track}"
-    rounded: "{rounded.none}"
-    width: "8px"
-    height: "14px"
-  tile-wall:
-    backgroundColor: "{colors.track}"
-    rounded: "{rounded.none}"
-    height: "28px"
-  feedback-right:
-    backgroundColor: "{colors.good-soft}"
-    textColor: "{colors.ink}"
-  feedback-wrong:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
+    rounded: "{rounded.pill}"
+    height: "12px"
 ---
 
-# Design System: Deutsch A1
+# Design contract: Fields
 
-## Overview
+**Creative North Star: "Fields"**
 
-**Creative North Star: "The Tiled Line"**
+A near-white page. Every group of things lies on its own flat, rounded field, and the space between fields is what separates them. Colour is used as area: each skill has a soft tint for the field it lives on and a strong tone for what fills. One field per page is in ink, and it holds the one main button.
 
-The exam is a Berlin U-Bahn line. Every exam part is a station, and every exercise is one tile on that station's wall. You do not read how far you are, you see it: tiles fill, stretches of line turn into colour, stations get a solid dot. The question the home page answers is "How much have I chipped away?", and the answer is a picture.
+**Status:** third direction, built on 2026-12-18 after the owner rejected the first two. What was rejected and why, in the owner's words: the rows of small progress tiles ("squares all over the web site … incredibly ugly"), then the U-Bahn line ("the train stops analogy failed, too disturbing"), the look as a whole ("does not feel modern or minimalistic") and the structure ("too many headers - texts without clear separation"). Where code and this file disagree, this file is right until it is changed on purpose.
 
-The page is warm cream paper with near-black ink, three bold colours and a lot of empty space. The Bauhaus influence is light: flat fills, squares and circles, a geometric face for numbers. Berlin shows in one strong detail, the line, and in a few small textures at the edges. Nothing decorates the German. The learner is still learning to read it, so every German word is crisp, large enough and spelled exactly as it is written.
-
-It stays a calm tool. One primary action per screen. No time-based planning of any kind: no streaks, dates, goals, countdowns or "missed" anything. Progress only ever grows.
-
-**Status:** agreed with the owner on 2026-12-18, before implementation. Where code and this file disagree, this file is right until it is changed on purpose. The two fonts are not installed yet (see Typography).
-
-**Key Characteristics:**
-- Progress is shown as tiles and a line, never as "8 of 20" text alone.
-- Cream paper, ink, and one colour per skill. Flat: no gradients, no shadows.
-- Square corners everywhere. Circles only where something is a station or a shape accent.
-- German is always in the reading face, in its real capital and small letters.
-- Left-aligned, asymmetric, spacious. No centred heroes, no grids of identical cards.
+**What follows from that feedback**
+- No metaphor. No line, stations, dots on a track, tiles or maps. Parts of the exam are rows on a field.
+- Separation comes from fields and space. No rules between things, no frames around groups.
+- One loud thing per field. A field has at most one small, quiet label; the content is the loud part.
+- Progress is always one solid, rounded bar that fills. Never rows or grids of small boxes, never "8 of 20" as the main display.
+- No schedule pressure anywhere: no streaks, dates, goals, countdowns, or "last practised".
+- German is always shown in its exact spelling and case, with `lang="de"`.
+- One word for a piece of the exam: "part". The interface, this file and the addresses (`/part/H2`) use it. The words of the rejected designs ("station", "line", "tile") never appear in the text, and not in the code either: there it is `part`, `round`, and the states `open`, `tried` and `right`.
 
 ## Colors
 
-Cream paper, near-black ink, and the Bauhaus triad doing a job: each colour is one skill's line.
-
-CSS variables carry the token names (`--paper`, `--ink`, `--hoeren` …). Dark values are the `-dark` tokens and follow the system setting. `--sprechen` is `--ink`.
-
-### Primary
-- **Ink** (`ink`): text, rules, the primary button, the "you are here" marker, and the Sprechen line. In dark mode ink is cream and paper is warm black.
-- **Cream Paper** (`paper`): the page. Never pure white.
-
-### Secondary: one colour per skill
-- **Signal Blue** (`hoeren`): Hören.
-- **Vermilion** (`lesen`): Lesen.
-- **Signal Yellow** (`schreiben`): Schreiben.
-- **Ink** (`ink`): Sprechen.
-- **Burnt Orange** (`civics`): the Leben in Deutschland tab, which shows no other skill colour.
-
-A skill colour appears only on things that belong to that skill: its stretch of line, its tiles, its square marker, its station dot when complete, and one shape accent on its station page.
-
-### Tertiary: answers and errors
-- **Right Green** (`good`, `good-soft`): a right answer. Green is not a skill colour.
-- **Ink** (`ink`): a wrong answer. A wrong answer is not an error, so it is not red, and red stays free to mean Lesen.
-- **Error Red** (`bad`, `bad-soft`): only for things that failed, such as an import or an invalid field. Never on tiles or lines.
-
 ### Neutral
-- **Muted** (`muted`): secondary text. 6:1 on paper.
-- **Track** (`track`): the untravelled line and the open tile.
-- **Stone** (`stone`): input borders, the foot of an open tile, and the trainer line (Vocabulary, Word order).
-- **Raised Paper** (`paper-raised`): input fields only.
+- **Paper** (`paper`): the page.
+- **Surface** (`surface`): a neutral field.
+- **Raised** (`paper-raised`): inputs, answer options, sheets of German text.
+- **Inset**: a row or patch on a field. White at 72% in light mode, white at 6% in dark mode, so it is always a lighter patch of whatever lies below.
+- **Ink** (`ink`): text, the primary button, the "here" field.
+- **Muted** (`muted`): secondary text. At least 4.5:1 on paper, surface and every tint.
+- **Track** (`track`): the empty part of a bar on a neutral field. On a tinted field the track is 20% of the skill colour.
+- **Line** (`line`): the hairline around a sheet of German text and between form rows. Nowhere else.
+- **Stone** (`stone`): input borders, and the bars of Vocabulary and Grammar.
 
-### Named Rules
-**The Yellow Keyline Rule.** Yellow is too light to stand alone on cream (1.6:1). In light mode every yellow fill carries a 1px ink line along its own outline: a rectangle around a whole tile, a triangle around a half tile, both edges of the line. Dark mode needs no keyline.
+### One colour per skill
+Each has a strong tone (bars, marks, the dot before a name) and a soft tint (its field).
 
-**The Marks Not Sentences Rule.** Skill colours carry marks, not text. The only things allowed on a skill colour are an icon or one large number. On blue, vermilion, orange and ink it is paper-coloured; on yellow it is ink.
+- **Blue** (`hoeren`): Hören.
+- **Vermilion** (`lesen`): Lesen.
+- **Ochre on yellow** (`schreiben`): Schreiben. The tint is yellow, the strong tone is a dark ochre, so it holds on the tint without an outline.
+- **Green** (`sprechen`): Sprechen.
+- **Orange** (`civics`): the Leben in Deutschland tab, which shows no other skill colour.
 
-**The Never Colour Alone Rule.** Every state is also a shape or a word: tiles are empty, half or whole; feedback has an icon and text.
+In dark mode the tints become deep tones of the same hue and the strong tones become light.
 
-Measured on paper: ink 15:1, muted 6:1, blue 5.9:1, vermilion 4.6:1, orange 3.8:1, stone 4.2:1, green 5.3:1. Dark values pass the same checks, and the skill colours stay apart for red-green and blue-yellow colour blindness.
+### Answers and errors
+- **Right** (`good`, `good-soft`): a right answer.
+- **Ink**: a wrong answer. A wrong answer is not an error, so it is never red.
+- **Error red** (`bad`, `bad-soft`): only for things that failed, such as an import.
+
+### Rules
+- **Colour is area.** A skill colour appears as the tint of a field, the fill of a bar, a mark, or the 10px dot before a name. Never as text colour.
+- **Never colour alone.** Every state is also a shape or a word: a mark is a ring, pale, or solid with a check; a bar comes with its counts in words; feedback has an icon and text.
+- **Inside ink, everything swaps.** In the "here" field and the bottom bar after a wrong answer, paper and ink change places and the skill colours take their light tones.
 
 ## Typography
 
-**Display Font:** Jost Variable (with Futura, Century Gothic)
-**Body Font:** Atkinson Hyperlegible Next Variable (with Helvetica Neue, Arial)
+Two families, both installed from npm (open licence, bundled with the app, no request to another server).
 
-**Character:** a geometric face for the few big things, and a face built for telling letters apart for everything that is read. Atkinson Hyperlegible keeps I, l and 1 distinct, which matters to someone learning the spelling.
-
-Both are open fonts (OFL) and are self-hosted from `@fontsource-variable/jost` and `@fontsource-variable/atkinson-hyperlegible-next`. **They are not installed yet and need the owner's OK.** Until then the fallbacks apply.
+- **Bricolage Grotesque** (display): the big number, page titles, the title of the "here" field, and the German names of the four skills. Weight 700, tight tracking (-0.035em to -0.045em, -0.055em on the big number).
+- **Hanken Grotesk** (everything else): body, German text, buttons, labels. It has a plain zero, which matters in an app full of points.
 
 ### Hierarchy
-- **Display** (600, clamp 3.75rem to 6rem, 0.85): the one big number on a home page.
-- **Headline** (600, clamp 1.75rem to 2.25rem, 1.1): page and station titles in English.
-- **Title** (600, 1.25rem, 1.2): section heads such as "Notes" and "To repeat", and the numbers of notes.
-- **Body** (400, 1rem, 1.5): everything read. Strong is 600. Lines stay under 70 characters.
-- **German** (600, 1.125rem, 1.4): German example sentences. Always marked `lang="de"`.
-- **Label** (400, 0.875rem, 1.35, muted): supporting lines. Nothing is smaller than 0.8125rem.
+- **Big number:** display, clamp(5rem, 21vw, 7.5rem). One per home page. Its label ("answered right") stands beside it and moves under it where the field is too narrow.
+- **Page title (h1):** display, clamp(2rem, 7vw, 2.75rem).
+- **Skill name:** display, 3.25rem (clamp(2.75rem, 14.5vw, 3.5rem) on a phone), line height 0.9, in the strong colour of the skill. All four have the same size; "Schreiben" sets it.
+- **Title of the "here" field:** display, clamp(1.875rem, 14.5% of the field's inner width, 3.25rem), so the longest single word of a title ("Announcements") stays on one line.
+- **Row name, button:** body, 600.
+- **German sentence:** body, 1.125rem, 600.
+- **Second line, chip, small control:** 0.9375rem (`text-aside`).
+- **Label of a field:** 0.8125rem, 600, muted. Never capitals.
+- **Body:** 1rem (17px), 1.5.
 
-### Named Rules
-**The Exact Spelling Rule.** German appears exactly as it is written: nouns with a capital letter, everything else small, ß stays ß. No `text-transform`, no small caps, no all-lowercase or all-capitals styling, anywhere, including headings, station names, badges and buttons. Code that changes the case of shown German needs a content check behind it.
-
-**The Reading Face Rule.** German is always set in the body face, at any size. The display face is for numerals and English headings only. A heading that contains German words (Hören, Leben in Deutschland, "können, möchten, müssen") uses the body face at the same size and weight 600.
-
-**The No Script Rule.** No handwriting, brush, stencil or decorative fonts, including inside texture accents.
+### Rules
+- **One title per page.** Everything else that names a group is a small label.
+- **Text is ink or muted.** The one exception is the four skill names on the A1 home page: display size only, where the strong colour passes 3 to 1 on its tint (3.6 to 1 at the lowest, Lesen and Schreiben).
+- **No capitals for emphasis, no letter-spaced small caps.** German keeps its exact case everywhere.
 
 ## Layout
 
-One column, left-aligned, generous. Space separates things; boxes do not.
-
-- **Spacing:** multiples of 4px. Inside a component 8 to 16px, between components 24 to 32px, between page sections 48 to 64px.
-- **Widths:** reading pages (station, exercise, round end, guide, settings) 40rem. Home pages 68rem.
-- **Side padding:** 20px on a phone, 32px from 768px, 48px from 1100px.
-- **Breakpoints:** phone below 768px, tablet from 768px, desktop from 1100px. Everything works at 320px.
-- **Touch targets:** at least 44px. Station rows are at least 56px high.
+- **Spacing:** multiples of 4px. 16px between fields (20px from 896px). Inside a field 20px (28px from 768px). 6px between rows.
+- **Widths:** home pages 70rem, pages that are read 42rem.
+- **Side padding:** 16px on a phone, 32px from 768px, 48px from 1100px.
+- **Breakpoints:** phone below 768px, wide from 896px (home pages lay fields side by side), desktop from 1100px, two columns on both home pages from 1280px. Everything works at 320px.
+- **Sizes are in rem,** and the root is 17px, so everything grows with the text. Where this file says 48px it means 3rem (51px on screen); 56px is 3.5rem, 40px is 2.5rem, a 12px bar is 0.75rem and a 6px bar 0.375rem.
+- **Touch targets:** rows 56px, buttons 48px, chips 40px.
 
 ### Header
-App name on the left, two text tabs (A1 exam, Leben in Deutschland), and Exam guide and Settings on the right as icon with label (icon only, with an accessible name, on a phone). The header is paper, 56px high, with no fill and no rule. On a phone the tabs move to a second row.
+The name of the app in the display face, the two tabs as one switch (a grey pill track, the current tab a white pill), and Exam guide and Settings on the right (icon only, with an accessible name, on a phone). On a phone the switch is a second row.
 
-### Home, A1 exam: phone and tablet
-In this order, and nothing else:
+### Home, A1 exam
+The four German skill names are the face of this page: large, each in its own colour, each with its parts beside it. Everything else is quieter than they are.
 
-1. **The number.** Whole tiles so far in the display face, with "tiles laid" beside it and the total in muted text below ("437 on the whole line").
-2. **The skill band.** Four equal bars, one per skill, because each skill is 15 of the 60 points. Each fills with that skill's share of whole tiles. The skill name sits under its bar.
-3. **The estimate.** One muted sentence: "Estimate today: 23 to 35.5 of 60 points. You pass with 36." With too few answers it says so. It never promises a pass.
-4. **The here card.** "You are here", the station name, the open round as small squares, and the page's one primary button, "Continue". Below it, one muted line with the last two other stations ("Before that: …") and any other open rounds as links. On a first visit it reads "Start here" with the first station and "Start".
-5. **The line.** It runs down the page in exam order: Hören (3 stations), Lesen (3), Schreiben (2), Sprechen (3), then the end station "Exam". Each skill starts with its square marker and German name. Each station row has the dot on the line, the English name, and a row of tiles. The whole row opens the station page.
-6. **The trainer line.** A shorter stone line with two stations: Vocabulary and Word order.
+Two columns from 1280px:
 
-The here card never mentions time: no "last practised", no days away.
+- **Left column** (26rem wide; it stays in view while the right one scrolls, and if it is taller than the window it stops with its end in view):
+  1. **Here**: the ink field. Small label ("You are here" or "Start here"), the name of the part in the display face as large as the field allows, its German name with a dot ("Hören Teil 2"), one bar across the field (the open round, or else the part), and the page's one primary button. Below it, as chips: the level check while there is no estimate, the parts practised before ("Go back to:"), other open rounds. It never mentions time.
+  2. **Overall**: the big number with "answered right", "of 444 exercises", one ink bar for everything, the estimate as one muted sentence, and a chip to the exam guide. It never promises a pass.
+- **Right column:**
+  3. **Four skill fields**, one under the other, each in its tint. On the left the German name in the display face and in the strong colour of the skill, the English name under it, and at the bottom one 12px bar for the skill. On the right its exam parts as rows.
+  4. **Trainers** (neutral), built the same way: label and one sentence on the left, Vocabulary and Grammar as rows on the right.
 
-### Home, A1 exam: desktop
-- Top row: the number and the estimate on the left, the here card on the right (at most 26rem wide).
-- The line runs across the full width with four equal stretches and the Exam station at the right end. The skill band is left out, because the line itself is in view.
-- Under each stretch, a column: the skill name, then its stations with name and tile row.
-- The trainer line sits below as two columns.
+Below 1280px there is one column. From 896px Here (7 of 12 columns) and Overall (5) share the first row. Below 768px the name and bar of a skill sit above its rows.
+
+There is no separate field for the exam guide: the chip on the Overall field and the link in the header lead to it.
 
 ### Home, Leben in Deutschland
-The same page in orange: the number (questions answered right), the estimate against the pass mark, the here card, and one line with the nine topics as stations and "Test simulation" as the end station. No skill band. This line runs down the page at every width: its end station holds the test button and the last results, which need room to the right, so on desktop the line stands on the left and the facts about the real test on the right.
+The same two columns as the A1 home page, in orange.
 
-### Station page
-Back link ("The line"), the German name of the part in the body face ("Hören Teil 2"), the English title, one line with its weight ("4 of the 60 exam points"), the wall of tiles with its legend, the primary button (Start a round, or Continue the round), then the notes. The button comes before the notes, so a round is always in reach without scrolling. Vocabulary and Word order list their topics and rules here, each with its own row of tiles. Forms and messages are listed one by one below the notes, each with its own tile, so a single one can be opened again.
+- **Left column** (26rem wide, stays in view): **Here** (the topic or round, its bar, the primary button, then as chips the topics practised before and the other rounds: mixed, my mistakes) and **Overall** (the big number with "answered right", "of 310 questions", one bar, the estimate against the pass mark).
+- **Right column:** the nine topics as rows on one tinted field, and under it neutral fields: the test simulation and the facts about the real test side by side. Once a test is finished, a third field with the last results stands beside the test simulation, and the facts go under both. An open test shows a short bar and "5 of 33 answered".
+
+Below 1280px there is one column. From 896px Here (7 of 12 columns) and Overall (5) share the first row, and the neutral fields stand one above the other beside the topics (7 and 5). Below 896px everything is one column in reading order: Here, Overall, topics, test simulation, last tests, real test.
+
+Both home pages have no title on screen: the tab in the header says where you are. For a screen reader the page still starts with its name as a hidden title, and the big number is plain text, not a heading.
+
+### Part page
+A chip back to the overview. Then one tinted field: the German name of the part with its dot, the title, one sentence on what it is and its weight, the bar with its legend, and the primary button. Below it, neutral fields in this order: topics or rules (Vocabulary, Grammar), what goes wrong often, the notes, all forms or messages, then the study fields of the part.
+
+### Topic and rule page
+A row of a topic (Vocabulary) or a rule (Grammar) opens its own page: a chip back to the part, one tinted field with the German name and its dot, the title, one sentence on what the topic or rule covers, the bar with its legend once something was tried, and the primary button for a round of only that. Below it, the study fields.
 
 ### Round end
-Title ("Round done" or "Station complete"), the wall with the new tiles filling in, the legend with counts, the actions, then "To repeat" with each mistake and the reason.
+One tinted field. A quiet line names the part (or topic, or test) with its dot. The headline is the result in numbers: "3 of 5 points", "20 of 33 right". Under it, only when it applies, one muted sentence: "Everything was right.", "This part is complete.", or the verdict of a civics test. Then the bar, growing by what the round added, and its legend, which starts with what it counts ("This part so far"), because the headline counts the round and the bar counts the whole part. Then the ways on: one primary button and at most two chips. While there are mistakes to repeat, the next part is not offered. Enter takes the primary button. Below the field a neutral field "To repeat", one row per mistake with the reason.
 
 ## Elevation & Depth
 
-Flat. There are no shadows, no blur and no gradients anywhere. Depth comes from two things only: 1.5px ink rules that close off a block, and flat shapes that overlap the edge of the page.
-
-**The Flat Paper Rule.** If something needs to stand out, give it space, an ink rule or the ink fill. Never a shadow or a tinted card.
+Flat. Fields are fills, not boxes: no borders around them and no shadows under them. The only shadow in the app is a 1px one under the current tab in the header switch. No gradients, no blur.
 
 ## Shapes
 
-Squares and circles.
-
-- **Corners:** 0 radius on buttons, inputs, tiles, options, feedback bands and focus outlines.
-- **Circles:** station dots, the here marker, the audio play button, and shape accents. Nothing else is round.
-- **Rules:** 1.5px ink above and below the here card and above a section head. 3px in the skill colour on the left of a German example.
-- **Shape accents:** one flat Bauhaus shape per screen at most (quarter circle, circle or bar) in the skill colour, cut by the edge of the page. Decorative, hidden from screen readers, never under text.
-- **Berlin textures:** small accents only, at most 160px, monochrome, cut to one of the shapes above. Allowed on the "Station complete" moment, empty states, the Exam station page and the not-found page. Never on the home line, in notes, or anywhere inside an exercise. The Fernsehturm is a flat drawn silhouette at the Exam station and nowhere else. Every new texture image is shown to the owner before it ships.
+- **Fields:** 28px radius.
+- **Rows, answer options:** 16px. **Inputs:** 14px. **Key hints:** 8px.
+- **Buttons, chips, bars, the tab switch:** full pills.
+- **Circles:** the dot before a skill name, marks, the close button, the play button.
 
 ## Components
 
-### Tiles (signature)
-One tile is one exercise.
+### Field
+`card`: surface fill, 28px radius. `card-tint` gives it the tint of its skill. At most one label, small and muted, as the field's heading.
 
-- **Open:** track fill with a 1px stone foot along the bottom.
-- **Half:** tried, not right yet. The skill colour fills the top-left triangle.
-- **Whole:** answered right at least once. Solid skill colour.
-- A tile never goes back. Half becomes whole; whole stays whole.
-- **What counts as whole:** for checked exercises, everything right in one attempt. For self-rated ones (message, speaking), at least 60% of the points once. A vocabulary card is whole when it was rated good once. All of this is read from the existing attempt log, so earlier practice shows up as tiles.
-- **Row tile:** 14px high, 5 to 8px wide, 2px gap, one row. Used on home pages.
-- **Wall tile:** 28px high, 4px gap, 5 columns on a phone and 10 from 768px. Used on station pages and at the end of a round.
-- **Group tile:** a home row shows at most 30 tiles. A station with more exercises shows one tile per group there, and the group is the smallest of 2, 5, 10, 20 or 50 exercises that fits the row (whole when the whole group is whole, half when any of it is started). Every tile stands alone on the station page.
-- **Motion:** a tile fills with a diagonal wipe from its top-left corner (280ms, `cubic-bezier(0.23, 1, 0.32, 1)`). At the end of a round the new tiles fill one after another, 60ms apart, at most eight animated. Nothing loops.
-- **For screen readers:** a row or wall is one image with a text alternative ("11 right, 1 tried, 8 open"). The legend on the station page shows the same counts as text.
+### Here field
+Ink fill, paper text, 28px radius. Label, title in the display face, the German name of the part with its dot, an 8px bar across the field, primary button (paper on ink here), chips below.
 
-### Line and stations (signature)
-- **Line:** 8px thick, track colour. From each station, the stretch to the next fills with that station's share of whole tiles, in the skill colour (300ms).
-- **Station dot:** 16px circle, paper fill, 2.5px ink ring.
-- **Complete station:** 20px circle in the skill colour with a check.
-- **Here marker:** 22px ink ring with a 6px ink centre. No colour, so it never clashes with a line.
-- **End station:** 24px double ink ring.
-- **Skill marker:** 10px square in the skill colour before the skill name.
-- Vertical below 1100px, horizontal from 1100px. The Leben in Deutschland line is vertical at every width (see its home page).
-- "round open" stands as one small muted line under the station name.
+### Row
+One exam part, topic or rule on a field: an inset patch, 56px high, 16px radius. Name on the left (600), then "here" as a small ink pill if you stopped there, then a short bar (48px, 80px where the row is wide enough for it, 32px on phones narrower than 360px, where the row marked "here" has no bar at all, so that no name is broken inside a word) or a solid mark with a check once everything is right, then a caret. The whole row is one link or button. Hover: the patch turns fully white. Press: scale 0.99.
 
-### Skill band
-Four bars, 12px high, 4px apart, track fill with the skill colour growing from the left. Phone and tablet only.
-
-### Here card
-No box and no fill: ink rules above and below, 16px padding. Label, station name (body face, 600, 1.25rem), open round as 10px squares in the skill colour, primary button on the right. Below it, as plain links: the stations visited before ("Before that:") and other open rounds ("Also open:"). A station appears in only one of the two.
+### Progress: bars and marks
+- **Every exercise has one of three states:** open, tried (not right yet), or right (answered right at least once). A state never goes back.
+- **What counts as right:** for checked exercises, everything right in one attempt. For self-rated ones (message, speaking), at least 60% of the points once. A vocabulary card is right when it was rated good once.
+- **Bar:** a pill track with two rounded fills from the left: the strong skill tone for the share answered right, a pale tone of it (38%) under it for everything tried. 12px on the overall field, on a skill field and on a part page, 6px in rows and under the exercise header. A bar that shows only one share (how far a round, a test or a recording is) is the same shape with one fill.
+- **No empty bars.** A bar is drawn once something was tried. An untouched part, skill, topic or page shows no track at all: a row of empty tracks looks like a page that is still loading. The count is still there for a screen reader, and on a part page as the legend. The two rails that belong to something running (the round in the header, a recording) are the exception.
+- **Legend:** under a part's bar, the counts in words with a small mark each: "12 right · 3 tried · 5 open". At the end of a round it starts with what is counted: "This part so far".
+- **Mark:** 16px circle for one form or message in a list. Open: a ring. Tried: pale fill with a ring in the skill tone. Right: solid with a check.
+- **Motion:** a fill changes over 300ms (`cubic-bezier(0.23, 1, 0.32, 1)`). At the end of a round the bar starts where it stood before and grows to where it stands now (700ms, after 250ms). Nothing loops.
+- **For screen readers:** a bar is one image with a text alternative ("11 right, 1 tried, 8 open"). In a row the bar is decoration and the same words follow the name as hidden text.
 
 ### Buttons
-- **Shape:** square, 48px high, 20px side padding, body face 600.
-- **Primary:** ink fill, paper text. One per screen.
-- **Secondary:** paper fill, 1.5px ink border.
-- **Text link:** underlined, ink.
-- **Hover:** the fill lightens to `ink-hover`. **Press:** scale 0.97 for 120ms. **Focus:** 3px ink outline, 2px away.
-- No disabled-looking buttons where a hint can explain what is missing.
+- **Primary:** ink pill, 48px high, 24px side padding, 600. One per screen.
+- **Secondary:** the same pill in 8% ink.
+- **Chip:** a 40px pill in 8% ink for small ways on (back, "Go back to", "Another round", "How the exam works").
+- **Hover:** primary lightens, the others go to 15% ink. **Press:** scale 0.97 for 120ms. **Focus:** 3px ink outline, 2px away.
 
-### Navigation
-Text tabs in the body face. The current tab has a 3px ink underline; the others are muted. No pills, no fills.
+### Study fields
+Study material as a language teacher would put it on the board, one neutral field per point, each with one quiet label. A field holds at most three short sentences of text and then one of:
+- **Lines:** German on an inset patch, bold, with the English below in muted text. Short lines sit two to a row where there is room.
+- **Table:** a small table whose rows are inset patches with rounded ends and no lines between cells. The first column is bold. On a phone the cells are narrower, words never break inside, and a table too wide for the screen scrolls inside its field, never the page. Three columns at most for anything but verb forms.
+- **Common mistakes:** a patch per mistake: the wrong form muted and struck through after a cross, the right one bold after a check, then why in one sentence. Screen readers hear "Not right" and "Right", so nothing depends on the icons.
+German words inside the muted English keep the ink colour, so the eye finds them. Strictly A1, original, never from exam material; `npm run content:check` holds every German line, table cell and right form to the word list and the word-order check.
 
 ### Notes
-Three to five per station, written like the working notes of a language teacher. Each has its number in the display face, one bold sentence that states the point, at most two plain sentences, and where it helps one or two German examples with a 3px rule on the left, the German in the German style and the English below in muted text. Strictly A1, original, never from exam material.
+Three to five per part on one neutral field, written like the working notes of a language teacher. Each has its number in a small ink circle, one bold sentence, at most two plain sentences, and where it helps one or two German examples, each on its own inset patch with the English below in muted text. Strictly A1, original, never from exam material.
 
 ### Exercise screen
-The existing structure stays: one task, a keyboard key for every choice, feedback at the bottom.
-
-- **Header:** close, station name with its skill marker, and the round as small squares that use the tile states. No colour band.
-- **Options:** full-width rows, at least 56px, 1.5px stone border, the key (1, 2, 3) in a 24px square. Selected: 2px ink border and an ink key square.
-- **Right:** soft green band, check icon, "Right".
-- **Wrong:** ink band, cross icon, "Not right", and the right answer with the reason.
-- **Audio:** a 56px ink circle to play. The plays that are left are shown as squares.
+- **Header:** a round close button, the name of the part with its dot, and one 6px bar across the width that fills as the round goes on. A long round and every test also shows "3 / 33".
+- **Options:** white rows, 16px radius, a quiet edge, the key (1, 2, 3) in a small grey square. Selected: 2px ink edge.
+- **Bottom bar:** a field of its own, as wide as the content, 28px radius. It floats above the lower edge (20px, on a phone 8px from the edge and the sides) and never runs to the edge of the screen. It holds the one action on the right, and the ä ö ü ß keys where text is typed. Neutral before checking. After checking it takes the colour of the verdict and says it on the left: soft green with a check for right, ink with a cross for not right.
+- **Explanation:** a neutral patch under the options.
+- **Focus:** a new exercise takes the keyboard focus, so a screen reader reads it and Tab starts in it. After "Check" the focus is on the main button, and the result of a round takes it at the end. A held key presses a button once.
+- **Civics test:** one question at a time, no clock and no overview of numbered boxes. Under each question a quiet "Go to the end". The last page names the questions that are still open as chips ("Question 12"), up to eight of them. With more open it says how many and offers one chip to go on at the first. The one button there is "Show my result".
+- **Writing a message:** the task, then the useful phrases, open on a neutral patch, then the writing field. Nothing is folded away.
+- **Audio:** a 56px ink circle to play. The plays that are left are shown as dots.
+- **German text to read:** a white sheet with a hairline, 20px radius.
+- **Message check:** after "Check", four neutral fields in reading order: your message, what the app found (with the chip that copies everything for a chat assistant), the points, and the two sample messages. Two columns from 1100px: text and findings left, points and samples right. A row of the marking scheme shows its three levels side by side; the chosen one is filled with ink.
 
 ### Inputs
-Raised paper fill, 1.5px stone border, square, 48px high. Focus: 2px ink border. A field that could not be read or saved: 2px error-red border and a message with an icon. A wrong answer in a form is not an error: 2px ink border and a cross with the reason, as everywhere else; a right one gets a 2px green border and a check. The ä ö ü ß keys are 44px square secondary buttons.
+White, 14px radius, 1.5px stone edge, 48px high. Focus: 2px ink. Something that failed, such as a file that could not be read, gets a message in error red with an icon. A wrong answer in a form is not an error: ink edge and a cross with the reason. The ä ö ü ß keys are 44px rounded squares in 8% ink. They can be reached with Tab, and after a key the cursor is in the text field again.
 
-### Round end
-- **Title:** "Round done", or "Station complete" when the last tile turned whole. The complete station dot scales from 0.9 to 1 once (200ms).
-- **Wall:** the whole station, or the topic or rule of the round. A station with more than 60 tiles shows the tiles of this round instead.
-- **Actions:** exactly one is primary. "Practise the mistakes" while the round had mistakes; otherwise "Next station: …" once the station is complete; otherwise "Another round". The others, and "The line", are links.
+### When something breaks
+One neutral field on the empty page: the title, one calm sentence, the primary button "Load the page again" and a chip to the overview. It never shows technical details and never blames the learner. A stored value the app cannot read counts as not there, so this page is the rare exception.
 
 ### Motion in general
 Only state changes move. No page transitions, nothing on keyboard shortcuts, nothing that repeats. With reduced motion set, every change is instant.
 
+### Words
+- **right** means answered right: the verdict ("Right", "Not right"), the counts ("12 right"), and the correction in a form ("Right answer: 10969").
+- **true / false** translate the exam's "richtig" and "falsch" on the answer options and in instructions ("True or false?"). Never "right / wrong" for these.
+- **part** is a piece of the exam (Hören Teil 2), **round** is one sitting of a few exercises, **points** are exam points.
+
 ## Do's and Don'ts
 
 ### Do:
-- **Do** show progress as tiles, a filling line and station dots. Keep exact counts as small text and for screen readers.
+- **Do** put every group on its own field and let space separate fields.
 - **Do** keep one primary button per screen, in ink.
-- **Do** keep German in the body face, with `lang="de"`, in its exact spelling.
-- **Do** give every state a shape or a word as well as a colour.
-- **Do** left-align and leave space. A screen with less on it is the better screen.
-- **Do** check new colour pairs: 4.5:1 for text, 3:1 for marks, or a keyline.
+- **Do** show progress as one rounded bar that fills, with exact counts as small text and for screen readers.
+- **Do** keep German in its exact spelling, with `lang="de"`.
+- **Do** check new colour pairs: 4.5:1 for text, 3:1 for marks.
 - **Do** respect reduced motion and keep everything usable by keyboard at 320px.
 
 ### Don't:
-- **Don't** use "N of M" text as the main way to show progress.
-- **Don't** show streaks, dates, goals, countdowns, reminders, overdue counts, time away or a backlog.
-- **Don't** use gradients of any kind, purple or blue least of all, or shadows, blur or glow.
-- **Don't** build a centred hero, or a grid of identical rounded cards.
-- **Don't** round corners. Circles are for stations and shape accents.
-- **Don't** use handwriting or decorative fonts, or change the case of German with styling.
-- **Don't** put texture, shapes or the display face inside exercise content or notes.
-- **Don't** put running text on a skill colour, or yellow on cream without its keyline.
-- **Don't** use red for a wrong answer, or a skill colour for anything that is not that skill.
-- **Don't** design placeholder states for parts that are not built. A part appears when it exists.
-- **Don't** promise a pass, in any wording.
+- **Don't** bring back a metaphor: no line, stations, tiles or maps.
+- **Don't** draw progress as rows, walls or grids of small boxes, or as "N of M" text alone.
+- **Don't** draw a bar with nothing in it.
+- **Don't** stack headings. One title per page, one quiet label per field.
+- **Don't** separate things with rules or frames.
+- **Don't** use gradients, glows, glass, shadows under fields, or capitals for emphasis.
+- **Don't** show streaks, countdowns, dates, missed days, goals or reminders. That includes a clock in a practice test.
+- **Don't** fold information away. What helps is on the page; a click starts something.
+- **Don't** promise a pass.

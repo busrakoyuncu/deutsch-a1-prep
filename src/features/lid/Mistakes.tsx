@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next';
 import type { CivicsQuestion } from '@/content/schema';
 import { useLanguage } from '@/i18n';
-import { Mark } from '@/ui/Choice';
+import { Card } from '@/ui/Card';
+import { AnswerMark } from '@/ui/Choice';
 import { Picture, TranslationToggle } from './Question';
 import { translationStore } from './store';
 
@@ -13,12 +14,8 @@ export function Mistakes({ items }: { items: { question: CivicsQuestion; answer:
   if (items.length === 0) return null;
 
   return (
-    <section className="mt-12">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t-[1.5px] border-ink pt-3">
-        <h2>{t('summary.mistakes')}</h2>
-        <TranslationToggle />
-      </div>
-      <ul className="divide-y divide-track">
+    <Card label={t('summary.mistakes')} aside={<TranslationToggle />}>
+      <ul className="grid gap-1.5">
         {items.map(({ question, answer }) => {
           const translation = translate ? question.translation[language] : undefined;
           const option = (index: number) => (
@@ -28,17 +25,17 @@ export function Mistakes({ items }: { items: { question: CivicsQuestion; answer:
             </span>
           );
           return (
-            <li key={question.id} className="py-5">
+            <li key={question.id} className="rounded-row bg-inset p-4">
               <h3 lang="de">{question.question}</h3>
               {translation && <p className="text-muted">{translation.question}</p>}
               {question.picture && <div className="mt-3"><Picture question={question} small /></div>}
               <p className="mt-2.5 flex items-start gap-2">
-                <Mark right={false} />
+                <AnswerMark right={false} />
                 <span className="sr-only">{t('common.yourAnswer')}:</span>
                 {answer === undefined ? <span className="text-muted">{t('lid.noAnswer')}</span> : option(answer)}
               </p>
               <p className="mt-1 flex items-start gap-2 font-semibold">
-                <Mark right />
+                <AnswerMark right />
                 <span className="sr-only">{t('common.rightAnswer')}:</span>
                 {option(question.correct)}
               </p>
@@ -47,6 +44,6 @@ export function Mistakes({ items }: { items: { question: CivicsQuestion; answer:
           );
         })}
       </ul>
-    </section>
+    </Card>
   );
 }

@@ -1,5 +1,5 @@
 import type { MessageExercise } from '@/content/schema';
-import { normalize } from './german/text';
+import { normalize, normalizeLoose } from './german/text';
 import { checkWordOrder, splitClauses, type OrderIssue } from './german/word-order';
 
 export type Verdict = 'good' | 'fix' | 'look';
@@ -9,8 +9,8 @@ export type Verdict = 'good' | 'fix' | 'look';
  */
 export type MessageFinding =
   | { kind: 'point'; verdict: 'good' | 'look'; index: number }
-  | { kind: 'greeting'; verdict: Verdict; reason?: 'missing' | 'too-formal' | 'too-casual' }
-  | { kind: 'closing'; verdict: Verdict; reason?: 'missing' | 'no-name' | 'too-formal' | 'too-casual' }
+  | { kind: 'greeting'; verdict: Verdict; reason?: 'missing' | 'unclear' | 'too-formal' | 'too-casual' }
+  | { kind: 'closing'; verdict: Verdict; reason?: 'missing' | 'unclear' | 'no-name' | 'too-formal' | 'too-casual' }
   | { kind: 'register'; verdict: 'fix'; found: string[]; expected: 'du' | 'sie' }
   | { kind: 'order'; verdict: 'fix'; issue: OrderIssue; sentence: string; suggestion?: string; words: [string, string] }
   | { kind: 'spelling'; verdict: 'look'; word: string; suggestion: string }
@@ -27,11 +27,26 @@ export interface MessageFeedback {
 export const countWords = (text: string): number => (text.trim() === '' ? 0 : text.trim().split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length);
 
 const formalGreeting = /^sehr geehrte/;
-const casualGreeting = /^(liebe|lieber|hallo|hi|hey)\b/;
+const casualGreeting = /^(meine? )?(liebe[rs]?|hallo|hi|hey|servus|moin)\b/;
 const neutralGreeting = /^(guten tag|guten morgen|guten abend)\b/;
-const formalClosing = /\b(mit freundlichen gruessen|mit freundlichem gruss|freundliche gruesse|mfg)\b/;
-const casualClosing = /\b(liebe gruesse|lg|bis bald|bis dann|tschuess|bis morgen|alles liebe|dein|deine)\b/;
-const neutralClosing = /\b(viele gruesse|herzliche gruesse|schoene gruesse|beste gruesse)\b/;
+const isGreeting = (line: string) => formalGreeting.test(line) || casualGreeting.test(line) || neutralGreeting.test(line);
+/** A short first line that ends with a comma or "!" looks like a greeting, also one the rules do not know. */
+const greetingLine = /^[^.?]{1,40}[,!]$/;
+/** A greeting typed in front of the first sentence: "Liebe Lena, am Samstag …". The sentence starts after it. */
+const greetingInFront = /^(sehr geehrte[rs]?|liebe[rs]?|hallo|hi|hey|guten (tag|morgen|abend))\b[^,.!?]{0,40}[,!]\s*(?=\S)/i;
+/** Closings are compared without umlauts, so "Grusse", "Gruesse" and "Grüße" are one word, and so are "Tschus", "Tschues" and "Tschüs". */
+const plain = (text: string) => normalizeLoose(text).replace(/([aou])e/g, '$1');
+const days = 'montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag';
+const formalClosing = /\b(mit freundlichen gruss(e|en)?|mit freundlichem gruss|freundliche grusse|mfg|hochachtungsvoll)\b/;
+// "Bis Samstag" closes a message only where it starts the line or sentence. Inside one it is a time: "Ich arbeite bis Samstag."
+const casualClosing = new RegExp(`\\b(liebe grusse|lieben gruss|lg|tschuss?|ciao|alles (liebe|gute))\\b|(^|\\bund )bis (bald|dann|gleich|nachher|spater|morgen|${days})\\b`);
+/** Any other closing with "Gruß" in it: viele, herzliche, schöne, beste Grüße, mit herzlichen Grüßen, or the word alone. */
+const neutralClosing = /(?<!\bliebe[nr]? )\bgruss(e|en)?\b/;
+const anyClosing = new RegExp(`${formalClosing.source}|${neutralClosing.source}|${casualClosing.source}`, 'g');
+/** A name on a line of its own: one to three words, each with a capital. */
+const nameLine = /^\p{Lu}\p{L}*( \p{Lu}\p{L}*){0,2}[.!]?$/u;
+/** "Dein Deniz" signs a message off. "Danke für deine Hilfe" does not, so the word has to open a short last line or sentence. */
+const signOff = /^(dein|deine) [a-z]+( [a-z]+)?$/;
 
 /** Plain vowels are common when the keyboard has no umlauts. In the exam they are forgiven, but worth knowing. */
 const umlautSlips: Record<string, string> = {
@@ -45,7 +60,20 @@ const commonSlips: Record<string, string> = {
 };
 
 const duForms = /\b(du|dich|dir|dein|deine|deinen|deinem|deiner)\b/gi;
-const sieForms = /(?<!^|[.!?:]\s|\n)\b(Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)\b/gm;
+const sieForms = /\b(Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)\b/g;
+
+/**
+ * "Sie" and "Ihr" with a capital are the formal address only inside a sentence: straight after a word, a number or a comma,
+ * on the same line. Anywhere else they may start a sentence and mean "she", "they" or "you all".
+ */
+function formalAddress(text: string): string[] {
+  const found = [...text.matchAll(sieForms)].filter((match) => {
+    const before = text.slice(0, match.index);
+    const gap = /\s*$/.exec(before)?.[0] ?? '';
+    return !gap.includes('\n') && /[\p{L}\d,;]$/u.test(before.slice(0, before.length - gap.length));
+  });
+  return found.map((match) => match[0]);
+}
 
 export function checkMessage(exercise: MessageExercise, text: string): MessageFeedback {
   const words = countWords(text);
@@ -59,30 +87,47 @@ export function checkMessage(exercise: MessageExercise, text: string): MessageFe
     findings.push({ kind: 'point', verdict: covered ? 'good' : 'look', index });
   });
 
-  const opening = normalize(lines[0] ?? '');
+  // The greeting is the first line. A subject line may stand above it.
+  const [first, second] = [normalize(lines[0] ?? ''), normalize(lines[1] ?? '')];
+  const opening = !isGreeting(first) && isGreeting(second) ? second : first;
   if (formalGreeting.test(opening)) findings.push(register === 'sie' ? { kind: 'greeting', verdict: 'good' } : { kind: 'greeting', verdict: 'look', reason: 'too-formal' });
   else if (casualGreeting.test(opening)) {
     const named = /\b(frau|herr)\b/.test(opening);
     findings.push(register === 'du' || named ? { kind: 'greeting', verdict: 'good' } : { kind: 'greeting', verdict: 'look', reason: 'too-casual' });
-  } else findings.push(neutralGreeting.test(opening) ? { kind: 'greeting', verdict: 'good' } : { kind: 'greeting', verdict: 'fix', reason: 'missing' });
+  } else if (neutralGreeting.test(opening)) findings.push({ kind: 'greeting', verdict: 'good' });
+  // The rules do not know every greeting. Only a first line that does not look like one is surely none.
+  else findings.push(greetingLine.test(lines[0] ?? '') && countWords(lines[0] ?? '') <= 4 ? { kind: 'greeting', verdict: 'look', reason: 'unclear' } : { kind: 'greeting', verdict: 'fix', reason: 'missing' });
 
-  const tail = lines.slice(-2).join('\n');
-  const ending = normalize(tail);
-  const hasFormal = formalClosing.test(ending);
-  const hasAny = hasFormal || neutralClosing.test(ending) || casualClosing.test(ending);
-  if (!hasAny || lines.length < 2) findings.push({ kind: 'closing', verdict: 'fix', reason: 'missing' });
-  else if (hasFormal && register === 'du') findings.push({ kind: 'closing', verdict: 'look', reason: 'too-formal' });
-  else if (!hasFormal && !neutralClosing.test(ending) && register === 'sie') findings.push({ kind: 'closing', verdict: 'look', reason: 'too-casual' });
+  // The closing is looked for at the end: in the last lines, where a PS or a phone number may follow the name,
+  // or, when the message was typed as one paragraph, in its last two sentences.
+  const units = lines.length > 1 ? lines : (lines[0] ?? '').split(/(?<=[.!?])\s+/).filter(Boolean);
+  const endings = units.slice(lines.length > 1 ? -4 : -2).map(plain);
+  const has = (closing: RegExp) => endings.some((unit) => closing.test(unit));
+  const signed = units.slice(-2).some((unit) => signOff.test(normalize(unit)));
+  const hasFormal = has(formalClosing);
+  const hasNeutral = has(neutralClosing);
+  const hasClosing = hasFormal || hasNeutral || has(casualClosing);
+  if (!hasClosing && !signed) {
+    // A name alone at the end: something stands above it, and the rules do not know every closing.
+    const named = lines.length > 2 && nameLine.test(lines.at(-1) ?? '');
+    findings.push(named ? { kind: 'closing', verdict: 'look', reason: 'unclear' } : { kind: 'closing', verdict: 'fix', reason: 'missing' });
+  } else if (hasFormal && register === 'du') findings.push({ kind: 'closing', verdict: 'look', reason: 'too-formal' });
+  else if (!hasFormal && !hasNeutral && register === 'sie') findings.push({ kind: 'closing', verdict: 'look', reason: 'too-casual' });
   else {
-    const lastLine = normalize(lines.at(-1) ?? '');
-    const afterClosing = lastLine.replace(formalClosing, '').replace(neutralClosing, '').replace(casualClosing, '').trim();
-    findings.push(afterClosing === '' ? { kind: 'closing', verdict: 'fix', reason: 'no-name' } : { kind: 'closing', verdict: 'good' });
+    // The name is whatever follows the last closing words, on their line or on a later one.
+    const after = endings.reduce((rest, unit) => {
+      const last = [...unit.matchAll(anyClosing)].at(-1);
+      return last ? unit.slice(last.index + last[0].length) : `${rest} ${unit}`;
+    }, '');
+    const named = signed || (hasClosing && after.trim() !== '');
+    findings.push(named ? { kind: 'closing', verdict: 'good' } : { kind: 'closing', verdict: 'fix', reason: 'no-name' });
   }
 
-  const wrongForms = [...new Set([...text.matchAll(register === 'du' ? sieForms : duForms)].map((m) => m[0]))];
+  const wrongForms = [...new Set(register === 'du' ? formalAddress(text) : [...text.matchAll(duForms)].map((m) => m[0]))];
   if (wrongForms.length > 0) findings.push({ kind: 'register', verdict: 'fix', found: wrongForms, expected: register });
 
-  for (const clause of splitClauses(text)) {
+  for (const whole of splitClauses(text)) {
+    const clause = whole.replace(greetingInFront, '');
     const result = checkWordOrder(clause);
     if (result.status === 'error' && result.issue && result.words) {
       findings.push({ kind: 'order', verdict: 'fix', issue: result.issue, sentence: clause, suggestion: result.suggestion, words: result.words });

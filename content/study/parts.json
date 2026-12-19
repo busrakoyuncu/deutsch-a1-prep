@@ -1,0 +1,1738 @@
+{
+  "H1": {
+    "sections": [
+      {
+        "title": {
+          "en": "The question tells you what to listen for"
+        },
+        "text": {
+          "en": "Read the question before you listen. Its first word says what kind of answer you need."
+        },
+        "lines": [
+          {
+            "de": "Wann beginnt der Film?",
+            "meaning": {
+              "en": "Listen for a time or a day."
+            }
+          },
+          {
+            "de": "Wo ist der Schlüssel?",
+            "meaning": {
+              "en": "Listen for a place."
+            }
+          },
+          {
+            "de": "Wie viel kostet die Jacke?",
+            "meaning": {
+              "en": "Listen for a price."
+            }
+          },
+          {
+            "de": "Wie kommt Anna zur Arbeit?",
+            "meaning": {
+              "en": "Listen for a bus, a train, a bike or on foot."
+            }
+          },
+          {
+            "de": "Was kauft der Mann?",
+            "meaning": {
+              "en": "Listen for a thing."
+            }
+          },
+          {
+            "de": "Wer kommt am Samstag?",
+            "meaning": {
+              "en": "Listen for a person."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Words that change the answer"
+        },
+        "text": {
+          "en": "People often name two or three things before they decide. The answer is what is still true at the end."
+        },
+        "lines": [
+          {
+            "de": "Nicht um acht, um neun.",
+            "meaning": {
+              "en": "Not at eight, at nine."
+            }
+          },
+          {
+            "de": "Lieber Tee. Keinen Kaffee, danke.",
+            "meaning": {
+              "en": "Tea, please. No coffee, thanks."
+            }
+          },
+          {
+            "de": "Die Jacke ist zu teuer. Ich nehme den Pullover.",
+            "meaning": {
+              "en": "The jacket is too expensive. I'll take the jumper."
+            }
+          },
+          {
+            "de": "Heute geht es nicht. Morgen.",
+            "meaning": {
+              "en": "Today doesn't work. Tomorrow."
+            }
+          },
+          {
+            "de": "Ach nein, das ist falsch.",
+            "meaning": {
+              "en": "Oh no, that's wrong. What follows is the right answer."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Where something is"
+        },
+        "text": {
+          "en": "The pictures often show the same thing in three places."
+        },
+        "lines": [
+          {
+            "de": "auf dem Tisch",
+            "meaning": {
+              "en": "on the table"
+            }
+          },
+          {
+            "de": "unter dem Bett",
+            "meaning": {
+              "en": "under the bed"
+            }
+          },
+          {
+            "de": "neben dem Fenster",
+            "meaning": {
+              "en": "next to the window"
+            }
+          },
+          {
+            "de": "im Schrank",
+            "meaning": {
+              "en": "in the wardrobe"
+            }
+          },
+          {
+            "de": "in der Tasche",
+            "meaning": {
+              "en": "in the bag"
+            }
+          },
+          {
+            "de": "an der Tür",
+            "meaning": {
+              "en": "at the door"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "How people get there"
+        },
+        "lines": [
+          {
+            "de": "mit dem Bus",
+            "meaning": {
+              "en": "by bus"
+            }
+          },
+          {
+            "de": "mit der U-Bahn",
+            "meaning": {
+              "en": "by underground"
+            }
+          },
+          {
+            "de": "mit dem Zug",
+            "meaning": {
+              "en": "by train"
+            }
+          },
+          {
+            "de": "mit dem Fahrrad",
+            "meaning": {
+              "en": "by bike"
+            }
+          },
+          {
+            "de": "mit dem Auto",
+            "meaning": {
+              "en": "by car"
+            }
+          },
+          {
+            "de": "zu Fuß",
+            "meaning": {
+              "en": "on foot"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "H2": {
+    "sections": [
+      {
+        "title": {
+          "en": "Where you hear announcements"
+        },
+        "lines": [
+          {
+            "de": "Der Zug nach Hamburg fährt heute von Gleis 5.",
+            "meaning": {
+              "en": "At the station"
+            }
+          },
+          {
+            "de": "Der Flug nach Istanbul hat 30 Minuten Verspätung.",
+            "meaning": {
+              "en": "At the airport"
+            }
+          },
+          {
+            "de": "Heute sind Äpfel im Angebot.",
+            "meaning": {
+              "en": "In the supermarket"
+            }
+          },
+          {
+            "de": "Die Toiletten sind im zweiten Stock.",
+            "meaning": {
+              "en": "In a department store"
+            }
+          },
+          {
+            "de": "Morgen regnet es in ganz Deutschland.",
+            "meaning": {
+              "en": "On the radio"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Station and airport words"
+        },
+        "lines": [
+          {
+            "de": "das Gleis",
+            "meaning": {
+              "en": "platform"
+            }
+          },
+          {
+            "de": "die Abfahrt",
+            "meaning": {
+              "en": "departure"
+            }
+          },
+          {
+            "de": "die Ankunft",
+            "meaning": {
+              "en": "arrival"
+            }
+          },
+          {
+            "de": "die Verspätung",
+            "meaning": {
+              "en": "delay"
+            }
+          },
+          {
+            "de": "umsteigen",
+            "meaning": {
+              "en": "to change trains"
+            }
+          },
+          {
+            "de": "der Flug",
+            "meaning": {
+              "en": "flight"
+            }
+          },
+          {
+            "de": "der Ausgang",
+            "meaning": {
+              "en": "exit, gate"
+            }
+          },
+          {
+            "de": "Achtung, bitte!",
+            "meaning": {
+              "en": "Attention, please! An announcement begins."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Shop and office words"
+        },
+        "lines": [
+          {
+            "de": "das Angebot",
+            "meaning": {
+              "en": "special offer"
+            }
+          },
+          {
+            "de": "die Kasse",
+            "meaning": {
+              "en": "till"
+            }
+          },
+          {
+            "de": "geöffnet, geschlossen",
+            "meaning": {
+              "en": "open, closed"
+            }
+          },
+          {
+            "de": "im Erdgeschoss",
+            "meaning": {
+              "en": "on the ground floor"
+            }
+          },
+          {
+            "de": "im ersten Stock",
+            "meaning": {
+              "en": "on the first floor"
+            }
+          },
+          {
+            "de": "die Information",
+            "meaning": {
+              "en": "information desk"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "One detail makes it false"
+        },
+        "text": {
+          "en": "A statement is usually false because of one detail: the time, the platform, the day or the floor. Compare each number with what you hear."
+        },
+        "lines": [
+          {
+            "de": "Der Zug fährt heute von Gleis 7.",
+            "meaning": {
+              "en": "<de>heute</de>: today it is different from usual."
+            }
+          },
+          {
+            "de": "Der Kurs beginnt nicht heute. Er beginnt morgen.",
+            "meaning": {
+              "en": "<de>nicht</de> changes the meaning."
+            }
+          },
+          {
+            "de": "Nur heute: Kaffee für 1 Euro.",
+            "meaning": {
+              "en": "<de>nur</de>: only today, not every day."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "H3": {
+    "sections": [
+      {
+        "title": {
+          "en": "How a phone message is built"
+        },
+        "text": {
+          "en": "Callers say who they are, then why they call, then what you should do. The question is usually about the middle part."
+        },
+        "lines": [
+          {
+            "de": "Hallo Anna, hier ist Tom.",
+            "meaning": {
+              "en": "Hi Anna, it's Tom."
+            }
+          },
+          {
+            "de": "Guten Tag, hier ist die Praxis Dr. Weber.",
+            "meaning": {
+              "en": "Hello, this is Dr Weber's practice."
+            }
+          },
+          {
+            "de": "Ich habe eine Frage.",
+            "meaning": {
+              "en": "I have a question."
+            }
+          },
+          {
+            "de": "Bitte rufen Sie uns zurück.",
+            "meaning": {
+              "en": "Please call us back."
+            }
+          },
+          {
+            "de": "Meine Nummer ist 0176 23 45 67.",
+            "meaning": {
+              "en": "My number is …"
+            }
+          },
+          {
+            "de": "Bis dann! Tschüs!",
+            "meaning": {
+              "en": "See you then! Bye!"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Who calls"
+        },
+        "lines": [
+          {
+            "de": "die Praxis",
+            "meaning": {
+              "en": "the doctor's practice"
+            }
+          },
+          {
+            "de": "die Schule, der Kindergarten",
+            "meaning": {
+              "en": "school, nursery"
+            }
+          },
+          {
+            "de": "die Sprachschule",
+            "meaning": {
+              "en": "language school"
+            }
+          },
+          {
+            "de": "die Bank",
+            "meaning": {
+              "en": "bank"
+            }
+          },
+          {
+            "de": "das Reisebüro",
+            "meaning": {
+              "en": "travel agency"
+            }
+          },
+          {
+            "de": "der Vermieter",
+            "meaning": {
+              "en": "landlord"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Times and days on the phone"
+        },
+        "text": {
+          "en": "Offices give times on the 24-hour clock. Friends use <de>halb</de> and <de>Viertel</de>."
+        },
+        "lines": [
+          {
+            "de": "Ihr Termin ist am Dienstag um 14:30 Uhr.",
+            "meaning": {
+              "en": "<de>vierzehn Uhr dreißig</de>: 2.30 pm"
+            }
+          },
+          {
+            "de": "Die Praxis ist von 8 bis 12 Uhr geöffnet.",
+            "meaning": {
+              "en": "The practice is open from 8 to 12."
+            }
+          },
+          {
+            "de": "Am Montag haben wir geschlossen.",
+            "meaning": {
+              "en": "We are closed on Monday."
+            }
+          },
+          {
+            "de": "Wir treffen uns um halb sieben.",
+            "meaning": {
+              "en": "We'll meet at half past six."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "What callers ask you to do"
+        },
+        "lines": [
+          {
+            "de": "Sie können den Pass am Freitag abholen.",
+            "meaning": {
+              "en": "You can collect the passport on Friday."
+            }
+          },
+          {
+            "de": "Bitte bringen Sie Ihren Ausweis mit.",
+            "meaning": {
+              "en": "Please bring your ID card."
+            }
+          },
+          {
+            "de": "Der Termin geht leider nicht.",
+            "meaning": {
+              "en": "Sorry, the appointment doesn't work."
+            }
+          },
+          {
+            "de": "Kannst du heute Abend kommen?",
+            "meaning": {
+              "en": "Can you come tonight?"
+            }
+          },
+          {
+            "de": "Wir treffen uns vor dem Kino.",
+            "meaning": {
+              "en": "We'll meet in front of the cinema."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "L1": {
+    "sections": [
+      {
+        "title": {
+          "en": "The opening tells you who writes"
+        },
+        "lines": [
+          {
+            "de": "Liebe Anna, … Viele Grüße",
+            "meaning": {
+              "en": "A friend or someone in the family"
+            }
+          },
+          {
+            "de": "Hallo Tom, … Bis bald!",
+            "meaning": {
+              "en": "A friend, or a colleague who says <de>du</de>"
+            }
+          },
+          {
+            "de": "Liebe Kolleginnen und Kollegen, …",
+            "meaning": {
+              "en": "Someone writing to everyone at work"
+            }
+          },
+          {
+            "de": "Sehr geehrte Frau Kaya, … Mit freundlichen Grüßen",
+            "meaning": {
+              "en": "An office or a company"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "What the message wants"
+        },
+        "lines": [
+          {
+            "de": "Hast du am Samstag Zeit?",
+            "meaning": {
+              "en": "An invitation or a plan"
+            }
+          },
+          {
+            "de": "Kannst du mir bitte helfen?",
+            "meaning": {
+              "en": "A request for help"
+            }
+          },
+          {
+            "de": "Ich komme leider nicht.",
+            "meaning": {
+              "en": "Someone can't come."
+            }
+          },
+          {
+            "de": "Vielen Dank für das Geschenk!",
+            "meaning": {
+              "en": "A thank-you"
+            }
+          },
+          {
+            "de": "Wir treffen uns um sieben am Bahnhof.",
+            "meaning": {
+              "en": "A time and a place to meet"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Past forms you will read"
+        },
+        "text": {
+          "en": "Messages often tell what happened. You only need to recognise these forms."
+        },
+        "lines": [
+          {
+            "de": "Ich war am Wochenende in Köln.",
+            "meaning": {
+              "en": "I was in Cologne at the weekend."
+            }
+          },
+          {
+            "de": "Das Wetter war schön.",
+            "meaning": {
+              "en": "The weather was nice."
+            }
+          },
+          {
+            "de": "Wir haben viel gesehen.",
+            "meaning": {
+              "en": "We saw a lot."
+            }
+          },
+          {
+            "de": "Ich habe eine Wohnung gefunden.",
+            "meaning": {
+              "en": "I have found a flat."
+            }
+          },
+          {
+            "de": "Wir sind mit dem Zug gefahren.",
+            "meaning": {
+              "en": "We went by train."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Small words that decide"
+        },
+        "text": {
+          "en": "One small word can make a statement false. Look for these in the text and in the statement."
+        },
+        "lines": [
+          {
+            "de": "immer, oft, manchmal, nie",
+            "meaning": {
+              "en": "always, often, sometimes, never"
+            }
+          },
+          {
+            "de": "nur",
+            "meaning": {
+              "en": "only"
+            }
+          },
+          {
+            "de": "auch",
+            "meaning": {
+              "en": "too, also"
+            }
+          },
+          {
+            "de": "schon, noch nicht",
+            "meaning": {
+              "en": "already, not yet"
+            }
+          },
+          {
+            "de": "nicht, kein",
+            "meaning": {
+              "en": "not, no"
+            }
+          },
+          {
+            "de": "alle",
+            "meaning": {
+              "en": "all, everyone"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "L2": {
+    "sections": [
+      {
+        "title": {
+          "en": "Find the key word of the situation"
+        },
+        "text": {
+          "en": "Each situation has one key point: a day, a price, a place or a person. Find it, then look for it in both texts."
+        },
+        "lines": [
+          {
+            "de": "Sie möchten am Sonntag schwimmen.",
+            "meaning": {
+              "en": "Key point: Sunday"
+            }
+          },
+          {
+            "de": "Sie suchen einen Deutschkurs am Abend.",
+            "meaning": {
+              "en": "Key point: in the evening"
+            }
+          },
+          {
+            "de": "Sie möchten billig nach Berlin fahren.",
+            "meaning": {
+              "en": "Key point: cheap"
+            }
+          },
+          {
+            "de": "Ihr Sohn ist sieben und spielt gern Fußball.",
+            "meaning": {
+              "en": "Key point: a child of seven"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Website words"
+        },
+        "lines": [
+          {
+            "de": "Kontakt",
+            "meaning": {
+              "en": "contact"
+            }
+          },
+          {
+            "de": "Preise",
+            "meaning": {
+              "en": "prices"
+            }
+          },
+          {
+            "de": "Öffnungszeiten",
+            "meaning": {
+              "en": "opening hours"
+            }
+          },
+          {
+            "de": "Angebote",
+            "meaning": {
+              "en": "offers"
+            }
+          },
+          {
+            "de": "Anmeldung",
+            "meaning": {
+              "en": "registration"
+            }
+          },
+          {
+            "de": "Termine",
+            "meaning": {
+              "en": "dates, appointments"
+            }
+          },
+          {
+            "de": "Hilfe",
+            "meaning": {
+              "en": "help"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "What you can do there"
+        },
+        "lines": [
+          {
+            "de": "buchen: Sie können online buchen.",
+            "meaning": {
+              "en": "to book"
+            }
+          },
+          {
+            "de": "bestellen: Sie können das Essen bestellen.",
+            "meaning": {
+              "en": "to order"
+            }
+          },
+          {
+            "de": "mieten: Hier können Sie Fahrräder mieten.",
+            "meaning": {
+              "en": "to rent"
+            }
+          },
+          {
+            "de": "sich anmelden: Melden Sie sich bis Freitag an.",
+            "meaning": {
+              "en": "to register"
+            }
+          },
+          {
+            "de": "reservieren: Bitte reservieren Sie einen Tisch.",
+            "meaning": {
+              "en": "to reserve"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Prices and conditions"
+        },
+        "lines": [
+          {
+            "de": "kostenlos",
+            "meaning": {
+              "en": "free of charge"
+            }
+          },
+          {
+            "de": "ab 10 Euro",
+            "meaning": {
+              "en": "from 10 euros"
+            }
+          },
+          {
+            "de": "pro Person, pro Stunde",
+            "meaning": {
+              "en": "per person, per hour"
+            }
+          },
+          {
+            "de": "für Kinder bis 12 Jahre",
+            "meaning": {
+              "en": "for children up to 12"
+            }
+          },
+          {
+            "de": "nur am Wochenende",
+            "meaning": {
+              "en": "only at the weekend"
+            }
+          },
+          {
+            "de": "Anmeldung bis Freitag",
+            "meaning": {
+              "en": "register by Friday"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "L3": {
+    "sections": [
+      {
+        "title": {
+          "en": "Opening hours"
+        },
+        "lines": [
+          {
+            "de": "Mo–Fr 8–18 Uhr",
+            "meaning": {
+              "en": "Monday to Friday, 8 am to 6 pm"
+            }
+          },
+          {
+            "de": "Sa 9–13 Uhr",
+            "meaning": {
+              "en": "Saturday, 9 am to 1 pm"
+            }
+          },
+          {
+            "de": "So und feiertags geschlossen",
+            "meaning": {
+              "en": "closed on Sundays and public holidays"
+            }
+          },
+          {
+            "de": "Mittagspause 12–13 Uhr",
+            "meaning": {
+              "en": "lunch break 12 to 1"
+            }
+          },
+          {
+            "de": "Heute geschlossen",
+            "meaning": {
+              "en": "closed today"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Short forms on signs"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Short"
+            },
+            {
+              "en": "Long"
+            }
+          ],
+          "rows": [
+            [
+              "Mo, Di, Mi",
+              "Montag, Dienstag, Mittwoch"
+            ],
+            [
+              "Do, Fr, Sa, So",
+              "Donnerstag, Freitag, Samstag, Sonntag"
+            ],
+            [
+              "Str.",
+              "Straße"
+            ],
+            [
+              "Tel.",
+              "Telefon"
+            ],
+            [
+              "Nr.",
+              "Nummer"
+            ],
+            [
+              "Std.",
+              "Stunde"
+            ],
+            [
+              "Min.",
+              "Minute"
+            ],
+            [
+              "EG",
+              "Erdgeschoss"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Allowed and not allowed"
+        },
+        "lines": [
+          {
+            "de": "Rauchen verboten",
+            "meaning": {
+              "en": "no smoking"
+            }
+          },
+          {
+            "de": "Parken verboten",
+            "meaning": {
+              "en": "no parking"
+            }
+          },
+          {
+            "de": "Hunde bitte draußen lassen",
+            "meaning": {
+              "en": "no dogs inside"
+            }
+          },
+          {
+            "de": "Eintritt frei",
+            "meaning": {
+              "en": "free entry"
+            }
+          },
+          {
+            "de": "Bitte klingeln",
+            "meaning": {
+              "en": "please ring the bell"
+            }
+          },
+          {
+            "de": "Nur für Kunden",
+            "meaning": {
+              "en": "customers only"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Where to go"
+        },
+        "lines": [
+          {
+            "de": "Eingang, Ausgang",
+            "meaning": {
+              "en": "entrance, exit"
+            }
+          },
+          {
+            "de": "Anmeldung: Zimmer 12",
+            "meaning": {
+              "en": "registration in room 12"
+            }
+          },
+          {
+            "de": "Kasse im Erdgeschoss",
+            "meaning": {
+              "en": "till on the ground floor"
+            }
+          },
+          {
+            "de": "Toiletten im ersten Stock",
+            "meaning": {
+              "en": "toilets on the first floor"
+            }
+          },
+          {
+            "de": "Eingang um die Ecke",
+            "meaning": {
+              "en": "entrance around the corner"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Changes and offers"
+        },
+        "lines": [
+          {
+            "de": "Vom 1. bis 14. August geschlossen",
+            "meaning": {
+              "en": "closed from 1 to 14 August"
+            }
+          },
+          {
+            "de": "Ab Montag neue Öffnungszeiten",
+            "meaning": {
+              "en": "new opening hours from Monday"
+            }
+          },
+          {
+            "de": "Der Kurs ist heute in Raum 3.",
+            "meaning": {
+              "en": "Today the course is in room 3."
+            }
+          },
+          {
+            "de": "Sonderangebot: Äpfel nur 1,99 €",
+            "meaning": {
+              "en": "special offer: apples only €1.99"
+            }
+          },
+          {
+            "de": "Neu!",
+            "meaning": {
+              "en": "new"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "S1": {
+    "sections": [
+      {
+        "title": {
+          "en": "Field names"
+        },
+        "lines": [
+          {
+            "de": "Name, Familienname: Kaya",
+            "meaning": {
+              "en": "surname"
+            }
+          },
+          {
+            "de": "Vorname: Elif",
+            "meaning": {
+              "en": "first name"
+            }
+          },
+          {
+            "de": "Geburtsdatum: 12.03.1990",
+            "meaning": {
+              "en": "date of birth"
+            }
+          },
+          {
+            "de": "Geburtsort: Izmir",
+            "meaning": {
+              "en": "place of birth"
+            }
+          },
+          {
+            "de": "Straße, Hausnummer: Bahnhofstraße 12",
+            "meaning": {
+              "en": "street, house number"
+            }
+          },
+          {
+            "de": "PLZ, Wohnort: 10115 Berlin",
+            "meaning": {
+              "en": "postcode, town"
+            }
+          },
+          {
+            "de": "Staatsangehörigkeit: türkisch",
+            "meaning": {
+              "en": "nationality"
+            }
+          },
+          {
+            "de": "Familienstand: verheiratet",
+            "meaning": {
+              "en": "marital status"
+            }
+          },
+          {
+            "de": "Unterschrift",
+            "meaning": {
+              "en": "signature: your name, written by hand"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Words on booking forms"
+        },
+        "lines": [
+          {
+            "de": "Personen: 2",
+            "meaning": {
+              "en": "number of people"
+            }
+          },
+          {
+            "de": "Erwachsene, Kinder",
+            "meaning": {
+              "en": "adults, children"
+            }
+          },
+          {
+            "de": "Ankunft, Abreise",
+            "meaning": {
+              "en": "arrival, departure"
+            }
+          },
+          {
+            "de": "Einzelzimmer, Doppelzimmer",
+            "meaning": {
+              "en": "single room, double room"
+            }
+          },
+          {
+            "de": "bar oder mit Karte",
+            "meaning": {
+              "en": "in cash or by card"
+            }
+          },
+          {
+            "de": "Kurs: Anfänger",
+            "meaning": {
+              "en": "course level: beginner"
+            }
+          },
+          {
+            "de": "Bitte ankreuzen.",
+            "meaning": {
+              "en": "Please tick."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dates and numbers"
+        },
+        "text": {
+          "en": "Write the date with points: day, month, year. Copy every number digit by digit from the text, because one wrong digit costs the point."
+        },
+        "lines": [
+          {
+            "de": "am fünften Juli 1992 → 05.07.1992",
+            "meaning": {
+              "en": "date of birth"
+            }
+          },
+          {
+            "de": "zwei Erwachsene und ein Kind → 2, 1",
+            "meaning": {
+              "en": "numbers as digits"
+            }
+          },
+          {
+            "de": "vom 3. bis 6. Mai → drei Nächte",
+            "meaning": {
+              "en": "count the nights"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Geburtsdatum: 1990.03.12",
+            "right": "Geburtsdatum: 12.03.1990",
+            "why": {
+              "en": "Day first, then month, then year."
+            }
+          },
+          {
+            "wrong": "PLZ: Berlin",
+            "right": "PLZ: 10115",
+            "why": {
+              "en": "<de>PLZ</de> is the postcode, the town goes into <de>Wohnort</de>."
+            }
+          },
+          {
+            "wrong": "Familienstand: ja",
+            "right": "Familienstand: verheiratet",
+            "why": {
+              "en": "Answer with a word: <de>ledig</de>, <de>verheiratet</de>, <de>geschieden</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "S2": {
+    "sections": [
+      {
+        "title": {
+          "en": "Start and end"
+        },
+        "text": {
+          "en": "The line after the greeting starts with a small letter, unless it starts with a noun or <de>Sie</de>. There is no comma after the closing."
+        },
+        "lines": [
+          {
+            "de": "Liebe Anna, Lieber Tom,",
+            "meaning": {
+              "en": "To a friend: <de>Liebe</de> for a woman, <de>Lieber</de> for a man"
+            }
+          },
+          {
+            "de": "Hallo Anna,",
+            "meaning": {
+              "en": "To a friend, or a colleague you say <de>du</de> to"
+            }
+          },
+          {
+            "de": "Sehr geehrte Frau Kaya,",
+            "meaning": {
+              "en": "To an office or a company. For a man: <de>Sehr geehrter Herr Weber,</de>"
+            }
+          },
+          {
+            "de": "Sehr geehrte Damen und Herren,",
+            "meaning": {
+              "en": "To an office when you don't know a name"
+            }
+          },
+          {
+            "de": "Viele Grüße",
+            "meaning": {
+              "en": "Closing to a friend. Also <de>Liebe Grüße</de> or <de>Bis bald!</de>"
+            }
+          },
+          {
+            "de": "Mit freundlichen Grüßen",
+            "meaning": {
+              "en": "Closing to an office or a company"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "<de>du</de> or <de>Sie</de>: keep one"
+        },
+        "text": {
+          "en": "Choose once, from the task, and keep it to the end."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "To a friend"
+            },
+            {
+              "en": "To an office"
+            }
+          ],
+          "rows": [
+            [
+              "du kommst",
+              "Sie kommen"
+            ],
+            [
+              "Kannst du …?",
+              "Können Sie …?"
+            ],
+            [
+              "dich",
+              "Sie"
+            ],
+            [
+              "dir",
+              "Ihnen"
+            ],
+            [
+              "dein, deine",
+              "Ihr, Ihre"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Sentences for each purpose"
+        },
+        "lines": [
+          {
+            "de": "Ich möchte dich zu meinem Geburtstag einladen.",
+            "meaning": {
+              "en": "Invite"
+            }
+          },
+          {
+            "de": "Ich komme gern.",
+            "meaning": {
+              "en": "Accept"
+            }
+          },
+          {
+            "de": "Leider kann ich nicht kommen. Ich muss arbeiten.",
+            "meaning": {
+              "en": "Say no, with a reason"
+            }
+          },
+          {
+            "de": "Kannst du mir bitte helfen?",
+            "meaning": {
+              "en": "Ask a friend"
+            }
+          },
+          {
+            "de": "Können Sie mir bitte einen Termin geben?",
+            "meaning": {
+              "en": "Ask an office"
+            }
+          },
+          {
+            "de": "Wann hast du Zeit?",
+            "meaning": {
+              "en": "Ask for a time"
+            }
+          },
+          {
+            "de": "Vielen Dank für deine Hilfe!",
+            "meaning": {
+              "en": "Thank"
+            }
+          },
+          {
+            "de": "Entschuldigung, ich komme zehn Minuten später.",
+            "meaning": {
+              "en": "Say sorry"
+            }
+          },
+          {
+            "de": "Bring bitte Saft mit.",
+            "meaning": {
+              "en": "Ask someone to bring something"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Joining your sentences"
+        },
+        "text": {
+          "en": "Two short, correct sentences are better than one long one. <de>und</de>, <de>aber</de>, <de>denn</de> and <de>dann</de> join them."
+        },
+        "lines": [
+          {
+            "de": "Ich bringe einen Kuchen mit und Elif bringt Saft.",
+            "meaning": {
+              "en": "<de>und</de>: and"
+            }
+          },
+          {
+            "de": "Ich komme gern, aber ich komme etwas später.",
+            "meaning": {
+              "en": "<de>aber</de>: but"
+            }
+          },
+          {
+            "de": "Ich kann nicht kommen, denn ich bin krank.",
+            "meaning": {
+              "en": "<de>denn</de>: because"
+            }
+          },
+          {
+            "de": "Zuerst essen wir, dann gehen wir ins Kino.",
+            "meaning": {
+              "en": "<de>dann</de>: then. The verb comes straight after it."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Lieber Frau Kaya,",
+            "right": "Liebe Frau Kaya,",
+            "why": {
+              "en": "<de>Liebe</de> for a woman, <de>Lieber</de> for a man."
+            }
+          },
+          {
+            "wrong": "Sehr geehrte Herr Weber,",
+            "right": "Sehr geehrter Herr Weber,",
+            "why": {
+              "en": "For a man: <de>geehrter</de>."
+            }
+          },
+          {
+            "wrong": "Kannst Sie mir helfen?",
+            "right": "Können Sie mir helfen?",
+            "why": {
+              "en": "Keep one form: <de>Sie</de> with <de>können</de>, <de>du</de> with <de>kannst</de>."
+            }
+          },
+          {
+            "wrong": "Viele Grüße, Deniz",
+            "right": "Viele Grüße\nDeniz",
+            "why": {
+              "en": "No comma after the closing. Your name goes on the next line."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "P1": {
+    "sections": [
+      {
+        "title": {
+          "en": "The seven points"
+        },
+        "text": {
+          "en": "The card shows seven words. Say one or two sentences for each."
+        },
+        "lines": [
+          {
+            "de": "Ich heiße Elif Kaya.",
+            "meaning": {
+              "en": "Name"
+            }
+          },
+          {
+            "de": "Ich bin 34 Jahre alt.",
+            "meaning": {
+              "en": "<de>Alter</de>: age"
+            }
+          },
+          {
+            "de": "Ich komme aus der Türkei.",
+            "meaning": {
+              "en": "<de>Land</de>: country"
+            }
+          },
+          {
+            "de": "Ich wohne seit zwei Jahren in Berlin.",
+            "meaning": {
+              "en": "<de>Wohnort</de>: where you live"
+            }
+          },
+          {
+            "de": "Ich spreche Türkisch, Englisch und ein bisschen Deutsch.",
+            "meaning": {
+              "en": "<de>Sprachen</de>: languages"
+            }
+          },
+          {
+            "de": "Ich bin Ingenieurin. Ich arbeite bei einer Firma.",
+            "meaning": {
+              "en": "<de>Beruf</de>: job"
+            }
+          },
+          {
+            "de": "Ich lese gern und ich gehe gern schwimmen.",
+            "meaning": {
+              "en": "Hobby"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Countries with an article"
+        },
+        "text": {
+          "en": "Most countries have no article: <de>aus Polen</de>, <de>in Spanien</de>. A few have one, and you always say it."
+        },
+        "lines": [
+          {
+            "de": "aus der Türkei, in der Türkei",
+            "meaning": {
+              "en": "<de>die Türkei</de>"
+            }
+          },
+          {
+            "de": "aus der Ukraine",
+            "meaning": {
+              "en": "<de>die Ukraine</de>"
+            }
+          },
+          {
+            "de": "aus der Schweiz",
+            "meaning": {
+              "en": "<de>die Schweiz</de>"
+            }
+          },
+          {
+            "de": "aus dem Iran, aus dem Irak",
+            "meaning": {
+              "en": "<de>der Iran, der Irak</de>"
+            }
+          },
+          {
+            "de": "aus den USA",
+            "meaning": {
+              "en": "<de>die USA</de>, a plural"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Spelling your name"
+        },
+        "text": {
+          "en": "The examiner may ask you to spell your name. These letters sound different from English."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Letter"
+            },
+            {
+              "en": "Say"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "E"
+              },
+              {
+                "en": "like ay in day"
+              }
+            ],
+            [
+              {
+                "en": "I"
+              },
+              {
+                "en": "like ee in see"
+              }
+            ],
+            [
+              {
+                "en": "H"
+              },
+              {
+                "en": "hah"
+              }
+            ],
+            [
+              {
+                "en": "J"
+              },
+              {
+                "en": "yot"
+              }
+            ],
+            [
+              {
+                "en": "V"
+              },
+              {
+                "en": "fow"
+              }
+            ],
+            [
+              {
+                "en": "W"
+              },
+              {
+                "en": "vay"
+              }
+            ],
+            [
+              {
+                "en": "Y"
+              },
+              {
+                "en": "IP-see-lon"
+              }
+            ],
+            [
+              {
+                "en": "Z"
+              },
+              {
+                "en": "tset"
+              }
+            ],
+            [
+              {
+                "en": "ß"
+              },
+              {
+                "en": "ess-tset"
+              }
+            ],
+            [
+              {
+                "en": "Ä, Ö, Ü"
+              },
+              {
+                "en": "say the letter and <de>Umlaut</de>: <de>A-Umlaut</de>"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Questions the examiner may ask"
+        },
+        "lines": [
+          {
+            "de": "Wie heißen Sie?",
+            "meaning": {
+              "en": "What's your name?"
+            }
+          },
+          {
+            "de": "Buchstabieren Sie bitte Ihren Namen.",
+            "meaning": {
+              "en": "Please spell your name."
+            }
+          },
+          {
+            "de": "Wie ist Ihre Telefonnummer?",
+            "meaning": {
+              "en": "What's your phone number?"
+            }
+          },
+          {
+            "de": "Woher kommen Sie?",
+            "meaning": {
+              "en": "Where are you from?"
+            }
+          },
+          {
+            "de": "Was sind Sie von Beruf?",
+            "meaning": {
+              "en": "What do you do?"
+            }
+          },
+          {
+            "de": "Welche Sprachen sprechen Sie?",
+            "meaning": {
+              "en": "Which languages do you speak?"
+            }
+          },
+          {
+            "de": "Was machen Sie gern?",
+            "meaning": {
+              "en": "What do you like doing?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "When you don't understand"
+        },
+        "lines": [
+          {
+            "de": "Wie bitte?",
+            "meaning": {
+              "en": "Pardon?"
+            }
+          },
+          {
+            "de": "Können Sie das bitte wiederholen?",
+            "meaning": {
+              "en": "Could you repeat that, please?"
+            }
+          },
+          {
+            "de": "Langsam, bitte.",
+            "meaning": {
+              "en": "Slowly, please."
+            }
+          },
+          {
+            "de": "Ich verstehe die Frage nicht.",
+            "meaning": {
+              "en": "I don't understand the question."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich bin ein Ingenieur.",
+            "right": "Ich bin Ingenieur.",
+            "why": {
+              "en": "A job takes no article."
+            }
+          },
+          {
+            "wrong": "Ich wohne in Berlin seit zwei Jahren.",
+            "right": "Ich wohne seit zwei Jahren in Berlin.",
+            "why": {
+              "en": "The time comes before the place."
+            }
+          },
+          {
+            "wrong": "Mein Name heißt Elif.",
+            "right": "Mein Name ist Elif.",
+            "why": {
+              "en": "Say <de>Ich heiße …</de> or <de>Mein Name ist …</de>"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

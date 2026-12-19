@@ -1,9 +1,13 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import { useMemo } from 'react';
+import { z } from 'zod';
 import type { Exercise } from '@/content/schema';
-import type { Attempt, CivicsAttempt, Mode, Review, StoredAttempt, VocabRating } from '@/core/types';
+import type { Attempt, CivicsAttempt, Mode, Review, VocabRating } from '@/core/types';
+import { joined, readAll, toBackup, type Backup } from './backup';
 import { db, type AppDatabase } from './db';
 import { newId } from './id';
 import { createStore, deviceId } from './local';
+import { attempt, review, validOnly, type Entries } from './records';
 
 export interface Result {
   points: number;
@@ -15,39 +19,87 @@ export interface Result {
   rating?: VocabRating;
 }
 
-interface Entries {
-  attempts: StoredAttempt[];
-  reviews: Review[];
-}
-
 /**
  * Answers on their way into the database, which takes a moment. They are noted here at once, so closing the page
- * right after an answer does not lose it: what is left over is added before the database is used the next time.
+ * right after an answer does not lose it. As long as an answer is noted it counts like any other, and every later
+ * start and every later answer tries again to put it into the database.
+ * A list that is missing or damaged counts as empty on its own, so it never costs the answers in the other list.
  */
-const unsaved = createStore<Entries>('a1.unsaved', { attempts: [], reviews: [] });
+const unsaved = createStore<Entries>('a1.unsaved', { attempts: [], reviews: [] }, z.object({ attempts: validOnly(attempt).catch([]), reviews: validOnly(review).catch([]) }));
 
-async function write(database: AppDatabase, { attempts, reviews }: Entries): Promise<void> {
+/**
+ * A database that failed to open stays closed until it is opened again. Every reading and every answer tries once more,
+ * so one bad moment does not leave the page without its progress until it is loaded anew.
+ */
+async function reopened(database: AppDatabase): Promise<void> {
+  if (database.hasFailed()) await database.open();
+}
+
+/** Puts everything that is noted into the database and takes it off the note. */
+async function flush(database: AppDatabase): Promise<void> {
+  const { attempts, reviews } = unsaved.get();
+  if (attempts.length + reviews.length === 0) return;
+  await reopened(database);
   await database.transaction('rw', database.attempts, database.reviews, async () => {
     await database.attempts.bulkPut(attempts);
     await database.reviews.bulkPut(reviews);
   });
   const done = new Set([...attempts, ...reviews].map(({ id }) => id));
-  const left = unsaved.get();
-  unsaved.set({ attempts: left.attempts.filter(({ id }) => !done.has(id)), reviews: left.reviews.filter(({ id }) => !done.has(id)) });
+  unsaved.update((left) => ({ attempts: left.attempts.filter(({ id }) => !done.has(id)), reviews: left.reviews.filter(({ id }) => !done.has(id)) }));
 }
 
+/**
+ * The answers given since the page was opened. The note loses an answer the moment the database has it, and the
+ * database reports it a moment later. In between, this list keeps the answer on the screen, so a bar never steps back.
+ */
+let sinceOpened: Entries = { attempts: [], reviews: [] };
+
+/** Fails only when an answer could be kept nowhere: not in the database and not on the note. */
 async function save(entries: Entries): Promise<void> {
-  const { attempts, reviews } = unsaved.get();
-  unsaved.set({ attempts: [...attempts, ...entries.attempts], reviews: [...reviews, ...entries.reviews] });
-  await write(db, entries);
+  sinceOpened = { attempts: [...sinceOpened.attempts, ...entries.attempts], reviews: [...sinceOpened.reviews, ...entries.reviews] };
+  const noted = unsaved.update(({ attempts, reviews }) => ({ attempts: [...attempts, ...entries.attempts], reviews: [...reviews, ...entries.reviews] }));
+  try {
+    await flush(db);
+  } catch (error) {
+    if (!noted) throw error;
+  }
 }
 
-db.on('ready', async (database) => {
-  const left = unsaved.get();
-  if (left.attempts.length + left.reviews.length === 0) return;
-  // If this fails, the answers stay noted and the app works with what is in the database.
-  await write(database as AppDatabase, left).catch(() => undefined);
-}, true);
+// If this fails, the answers stay noted and still count.
+db.on('ready', (database) => flush(database as AppDatabase).catch(() => undefined), true);
+
+/** What the database holds. A browser that refuses the database gives nothing, and the app goes on with what is noted. */
+async function stored(): Promise<Entries & { readable: boolean }> {
+  try {
+    await reopened(db);
+    return { ...(await readAll(db)), readable: true };
+  } catch {
+    return { attempts: [], reviews: [], readable: false };
+  }
+}
+
+/** Every answer, once, wherever it is at this moment. */
+const everything = (kept: Entries, noted: Entries): Entries => ({
+  attempts: joined(joined(kept.attempts, noted.attempts), sinceOpened.attempts),
+  reviews: joined(joined(kept.reviews, noted.reviews), sinceOpened.reviews),
+});
+
+/** `undefined` only for the moment until the database has answered. */
+function useEntries(): Entries | undefined {
+  // Every new answer changes the note, so this is worked out again whenever `sinceOpened` has grown.
+  const noted = unsaved.use();
+  const kept = useLiveQuery(stored, []);
+  return useMemo(() => kept && everything(kept, noted), [kept, noted]);
+}
+
+/**
+ * The file for another device: everything in the database and everything that is not in it yet.
+ * `complete` is false when the database could not be read. The file then holds only what was kept outside it.
+ */
+export async function backupOf(): Promise<{ backup: Backup; complete: boolean }> {
+  const kept = await stored();
+  return { backup: toBackup(everything(kept, unsaved.get())), complete: kept.readable };
+}
 
 export async function recordResult(exercise: Exercise, result: Result, durationMs: number, mode: Mode = 'practice'): Promise<void> {
   const shared = { deviceId: deviceId(), at: Date.now(), exerciseId: exercise.id };
@@ -75,12 +127,11 @@ export interface Progress {
 
 /** `undefined` only for the moment until the database has answered. */
 export function useProgress(): Progress | undefined {
-  return useLiveQuery(async () => {
-    const [attempts, reviews] = await Promise.all([db.attempts.toArray(), db.reviews.toArray()]);
-    return { attempts: attempts.filter((attempt): attempt is Attempt => attempt.track === 'a1'), reviews };
-  }, []);
+  const entries = useEntries();
+  return useMemo(() => entries && { attempts: entries.attempts.filter((one): one is Attempt => one.track === 'a1'), reviews: entries.reviews }, [entries]);
 }
 
 export function useCivicsAttempts(): CivicsAttempt[] | undefined {
-  return useLiveQuery(async () => (await db.attempts.toArray()).filter((attempt): attempt is CivicsAttempt => attempt.track === 'lid'), []);
+  const entries = useEntries();
+  return useMemo(() => entries?.attempts.filter((one): one is CivicsAttempt => one.track === 'lid'), [entries]);
 }

@@ -14,6 +14,7 @@ Then open http://localhost:5173.
 
 | Command | What it does |
 |---|---|
+| `npm run check` | Type check, content check and unit tests: the quick check before a commit |
 | `npm test` | Content check and unit tests |
 | `npm run test:e2e` | Browser tests on laptop and phone size, with accessibility checks. Uses the installed Chrome. |
 | `npm run audio` | Makes the recordings for new and changed listening exercises, see below |
@@ -21,13 +22,35 @@ Then open http://localhost:5173.
 
 ## Where things are
 
-- `DESIGN.md`: the design contract (colours, type, tiles, the line, every screen). The interface follows it.
-- `content/a1/`: exercises as JSON. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every station page.
+- `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
+- `content/a1/`: exercises as JSON. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
-- `src/core/`: scoring, German checks, tiles (what counts as tried and as right) and spaced repetition. Plain functions with tests.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
-- `src/features/`: one folder per screen or trainer.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
+
+The code, from the logic up to the screens:
+
+| Folder | What is in it |
+|---|---|
+| `src/core/` | Scoring, German checks, progress (`states.ts`: what counts as tried and as right) and spaced repetition. Plain functions with tests, no React. |
+| `src/content/` | Loads the content files and checks them against the schema. |
+| `src/db/` | What the browser stores. `records.ts` holds the shape of every stored answer, `local.ts` the small values, `progress.ts` the answers, `backup.ts` the file for another device. |
+| `src/providers/` | Things that may come from outside later, such as feedback on a message. |
+| `src/ui/` | Building blocks without knowledge of the exam: bar, row, button, field. |
+| `src/features/` | One folder per screen: `start` (home), `part` (page of one exam part), `round` (a round of exercises and its end), `trainers` (one per kind of exercise), `lid`, `guide`, `settings`. |
+| `src/app/` | Addresses, the frame around the pages, and the page shown when something breaks. |
+
+## Rules the code keeps
+
+`src/rules.test.ts` runs with `npm test` and fails when one of these is broken:
+
+- Every interface text in `en.json` is used somewhere.
+- German is never restyled into another case.
+- The first four folders never use the screen (`ui`, `features`, `app`), `ui` never uses a single screen, and nothing uses `app`. `core` stays free of React.
+
+Words: a **part** is a piece of the exam, a **round** is one sitting of a few exercises, and every exercise is **open**, **tried** or **right**. The code uses the same words as the screen.
+
+Storage: everything read from the browser's storage is checked against its shape first. A value the app cannot read counts as not there. An answer is noted in `localStorage` before it goes into the database, counts from that moment, and is written to the database again on every later start until it is there. The names in storage (`a1.session` and others) never change, because rounds begun earlier live under them.
 
 ## Rules for content
 

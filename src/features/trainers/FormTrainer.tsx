@@ -5,22 +5,24 @@ import { checkForm, openFields, type FieldResult } from '@/core/form';
 import { useLanguage } from '@/i18n';
 import { Button } from '@/ui/Button';
 import { ExtraKeys } from '@/ui/ExtraKeys';
-import { German, Highlighted } from '@/ui/German';
+import { de, German, Highlighted, Mixed } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { useKeys } from '@/ui/useKeys';
+import { formDraft } from './drafts';
 import { Explanation, Frame } from './Frame';
 import type { TrainerProps } from './types';
 
 function FieldFeedback({ form, field, result }: { form: FormExercise; field: FormField; result: FieldResult }) {
   const { t } = useTranslation();
   const { pick } = useLanguage();
-  const answer = field.accepted?.[0] ?? '';
+  // The answer and the name of a field are German inside an English sentence.
+  const answer = de(field.accepted?.[0] ?? '');
   const owner = form.fields.find((other) => other.id === result.belongsTo);
   const text = result.correct
     ? result.spelling ? t('form.spelling', { answer }) : t('common.right')
     : {
         'form.empty': t('form.empty', { answer }),
-        'form.wrong-field': t('form.wrongField', { answer, label: owner?.label }),
+        'form.wrong-field': t('form.wrongField', { answer, label: de(owner?.label ?? '') }),
         'form.number': t('form.number', { answer }),
         'form.date-order': t('form.dateOrder', { answer }),
         'form.wrong-info': t('form.wrongInfo', { answer }),
@@ -28,7 +30,7 @@ function FieldFeedback({ form, field, result }: { form: FormExercise; field: For
   return (
     <div id={`${field.id}-feedback`} className="reveal mt-1.5 text-sm">
       <Note tone={result.correct ? 'right' : 'wrong'}>
-        {text}
+        <Mixed text={text} />
         {!result.correct && <span className="block text-muted"><German>{field.label}</German> = {pick(field.meaning)}</span>}
       </Note>
     </div>
@@ -39,7 +41,7 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
   const { t } = useTranslation();
   const { pick, number } = useLanguage();
   const form = useRef<HTMLFormElement>(null);
-  const [answers, setAnswers] = useState<Record<string, string>>(() => (draft && typeof draft === 'object' ? (draft as Record<string, string>) : {}));
+  const [answers, setAnswers] = useState(() => formDraft(draft));
   const [results, setResults] = useState<FieldResult[]>();
   const open = openFields(exercise);
   const points = results?.filter((result) => result.correct).length ?? 0;
@@ -61,16 +63,19 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
     });
   };
   const act = results ? next.go : check;
-  useKeys({ Enter: () => results && next.go() });
+  const filled = open.every((field) => answers[field.id]?.trim());
+  useKeys({ Enter: () => (results ? next.go() : filled && check()) });
 
-  /** Enter moves on to the next empty field, like Tab. It never hands in a half-filled form. */
+  /** Enter moves on to the next empty field, like Tab. After the last one it hands in the form, but never a half-filled one. */
   const onEnter = (event: KeyboardEvent<HTMLInputElement>) => {
     if (event.key !== 'Enter') return;
     event.preventDefault();
     const inputs = [...(form.current?.querySelectorAll<HTMLInputElement>('input[type=text]:enabled') ?? [])];
     const following = inputs.slice(inputs.indexOf(event.currentTarget) + 1).find((input) => input.value === '');
-    if (following) following.focus();
-    else event.currentTarget.blur();
+    if (following) return following.focus();
+    // Out of the field first, so that the next Enter goes on to the next exercise.
+    event.currentTarget.blur();
+    if (filled) check();
   };
 
   return (
@@ -89,9 +94,9 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
           {results && <Explanation><p>{pick(exercise.explanation)}</p></Explanation>}
         </div>
 
-        <form ref={form} autoComplete="off" onSubmit={(event) => event.preventDefault()} className="paper">
-          <h2 lang="de" className="border-b-[1.5px] border-ink px-4 py-3">{exercise.formTitle}</h2>
-          <div className="divide-y divide-track">
+        <form ref={form} autoComplete="off" onSubmit={(event) => event.preventDefault()} className="paper overflow-hidden">
+          <h2 lang="de" className="border-b border-line px-4 py-4">{exercise.formTitle}</h2>
+          <div className="divide-y divide-line">
             {exercise.fields.map((field) => {
               const result = results?.find((item) => item.fieldId === field.id);
               const id = `${exercise.id}-${field.id}`;

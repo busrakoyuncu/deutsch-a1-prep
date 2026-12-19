@@ -1,16 +1,17 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { DrillOrder } from '@/content/schema';
-import { checkOrder, drillTag, mixedTiles, sentenceFrom, solution, tileLabels } from '@/core/drill';
+import { capital, checkOrder, drillTag, mixedTiles, sentenceFrom, solution, tileLabels } from '@/core/drill';
 import { useLanguage } from '@/i18n';
 import { Button } from '@/ui/Button';
-import { Highlighted } from '@/ui/German';
+import { Highlighted, Mixed } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
 import { useKeys } from '@/ui/useKeys';
+import { orderDraft } from './drafts';
 import { Explanation, Frame } from './Frame';
 import type { TrainerProps } from './types';
 
-const tileLook = 'inline-flex min-h-12 items-center gap-2 border-[1.5px] px-3.5 py-2 text-lg';
+const tileLook = 'inline-flex min-h-12 items-center gap-2 rounded-xl border-[1.5px] px-3.5 py-2 text-lg';
 
 export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }: TrainerProps<DrillOrder>) {
   const { t } = useTranslation();
@@ -18,7 +19,7 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
   const start = exercise.fixedStart ? [0] : [];
   const pool = useMemo(() => mixedTiles(exercise, seed), [exercise, seed]);
   const labels = tileLabels(exercise);
-  const [placed, setPlaced] = useState<number[]>(() => (Array.isArray(draft) && draft.length >= start.length ? (draft as number[]) : start));
+  const [placed, setPlaced] = useState(() => orderDraft(draft, exercise.tiles.length, start));
   const [checked, setChecked] = useState(false);
   const complete = placed.length === exercise.tiles.length;
   const outcome = checkOrder(exercise, placed);
@@ -47,7 +48,7 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
 
   const correct = right && checked ? sentenceFrom(exercise, placed) : solution(exercise);
   const verb = exercise.tiles[exercise.verb] ?? '';
-  const shownVerb = exercise.verb === 0 ? verb.charAt(0).toLocaleUpperCase('de') + verb.slice(1) : verb;
+  const shownVerb = exercise.verb === 0 ? capital(verb) : verb;
 
   return (
     <Frame
@@ -57,17 +58,18 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
       <h2 className="text-muted">{t('drill.build')}</h2>
       <p className="mt-2 text-xl font-semibold">{pick(exercise.meaning)}</p>
 
-      <div role="group" aria-label={t('drill.sentence')} lang="de" className="mt-8 flex min-h-20 flex-wrap items-center gap-2 border-y-[1.5px] border-ink py-4">
+      {/* The group has an English name, so only the words in it are marked as German. */}
+      <div role="group" aria-label={t('drill.sentence')} className="mt-8 flex min-h-24 flex-wrap items-center gap-2 rounded-card bg-surface p-4 md:p-5">
         {placed.map((tile, i) => {
-          const text = i === 0 ? (labels[tile] ?? '').charAt(0).toLocaleUpperCase('de') + (labels[tile] ?? '').slice(1) : labels[tile];
+          const text = i === 0 ? capital(labels[tile] ?? '') : labels[tile];
           const fixed = exercise.fixedStart && i === 0;
           return fixed || checked ? (
-            <span key={tile} className={`${tileLook} border-transparent font-semibold ${fixed && !checked ? 'text-muted' : ''}`}>{text}</span>
+            <span key={tile} lang="de" className={`${tileLook} border-transparent font-semibold ${fixed && !checked ? 'text-muted' : ''}`}>{text}</span>
           ) : (
-            <button key={tile} type="button" onClick={() => remove(tile)} aria-label={t('drill.remove', { word: text })} className={`${tileLook} press border-ink font-semibold hover:bg-track`}>{text}</button>
+            <button key={tile} type="button" onClick={() => remove(tile)} aria-label={t('drill.remove', { word: text })} className={`${tileLook} press border-ink bg-raised font-semibold hover:bg-track`}><span lang="de">{text}</span></button>
           );
         })}
-        {complete ? <span className="text-xl">{exercise.end}</span> : placed.length === 0 && <span className="text-muted">{t('drill.emptySentence')}</span>}
+        {complete ? <span lang="de" className="text-xl">{exercise.end}</span> : placed.length === 0 && <span className="text-muted">{t('drill.emptySentence')}</span>}
       </div>
 
       {!checked && (
@@ -75,7 +77,7 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
           {pool.map((tile, i) => {
             const used = placed.includes(tile);
             return (
-              <button key={tile} type="button" disabled={used} onClick={() => place(tile)} className={`${tileLook} press ${used ? 'border-dashed border-stone text-transparent select-none' : 'border-stone hover:border-ink'}`}>
+              <button key={tile} type="button" disabled={used} onClick={() => place(tile)} className={`${tileLook} press ${used ? 'border-dashed border-stone text-transparent select-none' : 'border-edge bg-raised hover:border-ink'}`}>
                 <kbd aria-hidden className={`key ${used ? 'invisible' : ''}`}>{i + 1}</kbd>
                 <span lang="de">{labels[tile]}</span>
               </button>
@@ -92,7 +94,7 @@ export function OrderTrainer({ exercise, seed, draft, onDraft, onResult, next }:
             </p>
             <Listen text={correct} />
           </div>
-          <p className="mt-1">{t(`rules.${exercise.rule}.why`)}</p>
+          <p className="mt-1"><Mixed text={t(`rules.${exercise.rule}.why`)} /></p>
         </Explanation>
       )}
     </Frame>

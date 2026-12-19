@@ -12,7 +12,7 @@ const regular = [
 
 const irregular = `
 bin bist ist sind seid war warst waren wart
-habe hast hat haben habt hatte hattest hatten
+habe hast hat haben habt hatte hattest hatten hattet hätte hättest hätten hättet
 werde wirst wird werden werdet
 kann kannst können könnt könnte könnten könntest könntet
 muss musst müssen müsst

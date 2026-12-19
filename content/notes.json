@@ -6,7 +6,7 @@
     { "point": { "en": "Decide after the first playing. Use the second one to check." }, "more": { "en": "If you are still unsure, the second playing only has to settle between two answers." } }
   ],
   "H2": [
-    { "point": { "en": "You hear every announcement only once." }, "more": { "en": "Read the sentence first and decide what would make it right or wrong. Then listen only for that." } },
+    { "point": { "en": "You hear every announcement only once." }, "more": { "en": "Read the sentence first and decide what would make it true or false. Then listen only for that." } },
     { "point": { "en": "One detail decides: a time, a platform, a price or a day." }, "more": { "en": "The rest of the sentence is usually true. Compare exactly this one detail." }, "examples": [{ "de": "Der Zug nach Hamburg fährt heute von Gleis 8.", "meaning": { "en": "Today the train to Hamburg leaves from platform 8." } }] },
     { "point": { "en": "Announcements come from a few places: the station, the airport, a shop." }, "more": { "en": "The same words return every time, such as \"Gleis\", \"Abfahrt\", \"geöffnet\" and \"geschlossen\". Learn them once." } },
     { "point": { "en": "Do not stop at a word you do not know." }, "more": { "en": "You do not need every word. Keep listening for the detail from the sentence." } }
@@ -60,7 +60,7 @@
     { "point": { "en": "Nouns always begin with a capital letter." }, "more": { "en": "That is how you find them in every text, and examiners look for it in your message." }, "examples": [{ "de": "Ich kaufe Brot und Milch.", "meaning": { "en": "I am buying bread and milk." } }] },
     { "point": { "en": "Learn the plural with the word." }, "more": { "en": "German plurals follow no single rule, so each card shows its plural." }, "examples": [{ "de": "ein Kind, zwei Kinder", "meaning": { "en": "one child, two children" } }] },
     { "point": { "en": "A word stays longer when you know it in a sentence." }, "more": { "en": "Every card has an example. Say it aloud once." } },
-    { "point": { "en": "Be honest when you rate yourself." }, "more": { "en": "\"Almost\" keeps the tile half. The word returns in a later round until you know it." } }
+    { "point": { "en": "Be honest when you rate yourself." }, "more": { "en": "\"Almost\" counts as tried. The word returns in a later round until you know it." } }
   ],
   "grammar": [
     { "point": { "en": "In a normal sentence the verb is in position 2." }, "more": { "en": "Position 1 can be the person, a time or a place. The verb does not move." }, "examples": [{ "de": "Ich lerne heute Deutsch.", "meaning": { "en": "I am learning German today." } }, { "de": "Heute lerne ich Deutsch.", "meaning": { "en": "Today I am learning German." } }] },

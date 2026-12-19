@@ -17,6 +17,13 @@ export function joinCivics(text: unknown, answerFile: unknown): CivicsQuestion[]
 }
 
 export type Verdict = 'citizenship' | 'passed' | 'notYet';
+/** An answer is right only if it was given and its question still exists. A question that was left open is never right. */
+export const isRight = (answer: number | undefined, question: Pick<CivicsQuestion, 'correct'> | undefined): boolean =>
+  answer !== undefined && question !== undefined && answer === question.correct;
+
+/** How many of a test's questions would be right at this share, rounded down: an estimate must not be rounded up onto a pass mark. */
+export const expectedRight = (known: number, answered: number): number => (answered > 0 ? Math.floor((known / answered) * civicsTest.total) : 0);
+
 export const verdictOf = (right: number): Verdict => (right >= civicsTest.citizenship ? 'citizenship' : right >= civicsTest.pass ? 'passed' : 'notYet');
 
 export interface Standing {

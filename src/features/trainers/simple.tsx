@@ -51,7 +51,7 @@ export function SignTrainer(props: TrainerProps<SignTrueFalse>) {
       stimulus={
         <>
           <p lang="de" className="text-muted">{exercise.place}</p>
-          <div lang="de" className="mt-3 grid gap-1 border-2 border-ink px-6 py-7 text-center text-lg">
+          <div lang="de" className="mt-3 grid gap-1 rounded-row border-2 border-ink bg-raised px-6 py-7 text-center text-lg">
             {exercise.sign.map((line, i) => <p key={line} className={i === 0 ? 'text-xl font-semibold' : ''}>{line}</p>)}
           </div>
           <p lang="de" className="mt-6 text-lg">{exercise.statement}</p>

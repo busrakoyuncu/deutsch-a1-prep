@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { CivicsQuestion } from '@/content/schema';
-import { civicsTest, drawTest, joinCivics, optionOrder, pastTests, pickQuestions, standings, verdictOf } from './civics';
+import { civicsTest, drawTest, expectedRight, isRight, joinCivics, optionOrder, pastTests, pickQuestions, standings, verdictOf } from './civics';
 import type { CivicsAttempt } from './types';
 
 const text = { en: 'x' };
@@ -24,6 +24,29 @@ describe('joining the official text and our answers', () => {
   });
   it('refuses a question without an answer', () => {
     expect(() => joinCivics([official], {})).toThrow('lid-1 has no answer');
+  });
+});
+
+describe('one answer', () => {
+  it('is right only when it was given and is the right one', () => {
+    expect(isRight(0, question('lid-1'))).toBe(true);
+    expect(isRight(2, question('lid-1'))).toBe(false);
+    expect(isRight(undefined, question('lid-1'))).toBe(false);
+  });
+  it('is never right for a question that is no longer in the catalogue', () => {
+    expect(isRight(undefined, undefined)).toBe(false);
+    expect(isRight(0, undefined)).toBe(false);
+  });
+});
+
+describe('the estimate for a test', () => {
+  it('is rounded down, so it never lands on a pass mark by rounding', () => {
+    // 4 of 9 known is 14.67 of 33: not yet 15.
+    expect(expectedRight(4, 9)).toBe(14);
+    // 17 of 33 known is exactly 17.
+    expect(expectedRight(17, 33)).toBe(17);
+    expect(expectedRight(50, 100)).toBe(16);
+    expect(expectedRight(0, 0)).toBe(0);
   });
 });
 

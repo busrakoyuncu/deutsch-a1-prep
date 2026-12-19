@@ -2,9 +2,11 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { blueprint, civicsAnswer, civicsTopics, exercise, notes, type CivicsQuestion, type Exercise } from '../src/content/schema';
+import { blueprint, civicsAnswer, civicsTopics, drillRules, exercise, notes, studyFile, topics, type CivicsQuestion, type Exercise, type StudySheet } from '../src/content/schema';
 import { joinCivics } from '../src/core/civics';
+import { choiceSentence } from '../src/core/drill';
 import { checkForm } from '../src/core/form';
+import { numberOf } from '../src/core/german/numbers';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkMessage } from '../src/core/message';
@@ -58,6 +60,17 @@ for (const item of all) {
           if (!result?.correct) fail(item.id, `marking rejects "${answer}" in "${f.id}" (${result?.tag})`);
         }
       }
+      // And it must say no: to what belongs in another field, and to a number that is one off.
+      const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+      for (const f of open.filter((field) => field.kind !== 'choice')) {
+        const own = f.accepted ?? [];
+        const others = open.filter((other) => other !== f).flatMap((other) => other.accepted ?? []);
+        const oneOff = f.kind === 'number' ? own.filter((answer) => /^\d+$/.test(answer)).flatMap((answer) => [String(Number(answer) + 1), String(Number(answer) - 1)]) : [];
+        for (const wrong of [...others, ...oneOff].filter((answer) => !own.some((right) => same(right, answer)))) {
+          const result = checkForm(item, { [f.id]: wrong }).find((r) => r.fieldId === f.id);
+          if (result?.correct) fail(item.id, `marking accepts "${wrong}" in "${f.id}"`);
+        }
+      }
       break;
     }
     case 'message': {
@@ -91,6 +104,8 @@ for (const item of all) {
       if (new Set(item.options).size !== item.options.length) fail(item.id, 'duplicate options');
       break;
     case 'drill_order': {
+      if (item.verb >= item.tiles.length) fail(item.id, `the verb is tile ${item.verb}, but there are only ${item.tiles.length} tiles`);
+      else if (!finiteForms.has((item.tiles[item.verb] ?? '').toLowerCase())) fail(item.id, `tile ${item.verb} "${item.tiles[item.verb]}" is not a verb form the word-order check knows`);
       const orders = [item.tiles.map((_, i) => i), ...item.alternatives];
       for (const order of orders) {
         if ([...order].sort((a, b) => a - b).join() !== item.tiles.map((_, i) => i).join()) fail(item.id, `alternative ${order.join()} does not use every tile once`);
@@ -125,32 +140,91 @@ const germanOf = (item: Exercise): string[] => {
     case 'audio_choice': return [item.question, ...item.lines.map((l) => l.text), ...item.options.map((o) => o.text)];
     case 'audio_truefalse': return [item.statement, ...item.lines.map((l) => l.text)];
     case 'drill_order': return [item.tiles.join(' ')];
-    case 'drill_choice': return [item.options[item.correct] ?? ''];
+    case 'drill_choice': return [choiceSentence(item)];
     case 'vocab': return [item.example];
   }
 };
 const unknown = new Map<string, string>();
+/** Every German word must be taught as a card or approved in the lexicon. Number words up to 100 are known as they are. */
+const vocabulary = (id: string, text: string) => {
+  // Endings and beginnings such as "-ung" or "ge-" are parts of words, not words.
+  for (const w of words(text.replace(/(^|[\s(])-\p{L}+|\p{L}+-(?=[\s,.)]|$)/gu, ' '))) {
+    const key = w.toLowerCase();
+    if (w.length > 1 && !taught.has(key) && !approved.has(key) && !approved.has(w) && numberOf(w) === undefined) unknown.set(key, id);
+  }
+};
 const checkGerman = (id: string, text: string) => {
   for (const clause of splitClauses(text)) if (checkWordOrder(clause).status === 'error') fail(id, `word-order check rejects "${clause}"`);
-  for (const w of words(text)) {
-    const key = w.toLowerCase();
-    if (!taught.has(key) && !approved.has(key) && !approved.has(w)) unknown.set(key, id);
-  }
+  vocabulary(id, text);
 };
 for (const item of all) for (const text of germanOf(item)) checkGerman(item.id, text);
 
-// ---- Notes: every station that has exercises has notes, and their German examples are held to the same level.
-const stationNotes = notes.safeParse(readJson(join(root, 'notes.json')));
-if (!stationNotes.success) fail('notes.json', z.prettifyError(stationNotes.error));
+// ---- Notes: every part that has exercises has notes, and their German examples are held to the same level.
+const partNotes = notes.safeParse(readJson(join(root, 'notes.json')));
+if (!partNotes.success) fail('notes.json', z.prettifyError(partNotes.error));
 else {
-  for (const part of new Set(all.map((item) => item.examPart))) if (!stationNotes.data[part]) fail('notes.json', `has no notes for ${part}`);
-  for (const [part, list] of Object.entries(stationNotes.data)) {
+  for (const part of new Set(all.map((item) => item.examPart))) if (!partNotes.data[part]) fail('notes.json', `has no notes for ${part}`);
+  for (const [part, list] of Object.entries(partNotes.data)) {
     for (const [i, entry] of list.entries()) {
       if ((entry.more?.en.match(/[.?!](\s|$)/g)?.length ?? 0) > 3) fail('notes.json', `${part} note ${i + 1} is too long`);
       for (const example of entry.examples ?? []) checkGerman(`notes ${part}`, example.de);
     }
   }
 }
+// ---- Study material: every part with a page, every vocabulary topic and every grammar rule has it, at the same level.
+/** English with German words marked: the marks must be closed, and the German in them is held to the same level. */
+const english = (id: string, text: string) => {
+  if (text.split('<de>').length !== text.split('</de>').length || /<de>[^<]*<de>/.test(text)) fail(id, `unbalanced <de> in "${text}"`);
+  for (const [, german] of text.matchAll(/<de>(.*?)<\/de>/gs)) vocabulary(id, german!);
+};
+const checkSheet = (id: string, sheet: StudySheet, named: 'topic' | 'rule' | false) => {
+  if (named && (!sheet.de || !sheet.summary)) fail(id, 'a topic or rule needs a German name and a summary');
+  // A rule's German name is the term from the course books ("Modalverben"), so only a topic's name is held to the word list.
+  if (sheet.de && named !== 'rule') vocabulary(id, sheet.de);
+  if (sheet.summary) english(id, sheet.summary.en);
+  const titles = sheet.sections.map((section) => section.title.en);
+  if (new Set(titles).size !== titles.length) fail(id, 'two sections have the same title');
+  for (const section of sheet.sections) {
+    const where = `${id} "${section.title.en}"`;
+    if (section.text) english(where, section.text.en);
+    if (section.text && (section.text.en.match(/[.?!](\s|$)/g)?.length ?? 0) > 3) fail(where, 'the text is longer than three sentences');
+    for (const line of section.lines ?? []) { checkGerman(where, line.de); english(where, line.meaning.en); }
+    if (new Set(section.lines?.map((line) => line.de)).size !== (section.lines?.length ?? 0)) fail(where, 'a line is there twice');
+    for (const mistake of section.mistakes ?? []) {
+      // The wrong form is wrong on purpose, so only the right one is held to the rules.
+      checkGerman(where, mistake.right);
+      english(where, mistake.why.en);
+      if (mistake.wrong === mistake.right) fail(where, `"${mistake.right}" is both wrong and right`);
+    }
+    if (section.table) {
+      for (const [i, row] of section.table.rows.entries()) if (row.length !== section.table.head.length) fail(where, `row ${i + 1} has ${row.length} cells, the head has ${section.table.head.length}`);
+      for (const cell of [...section.table.head, ...section.table.rows.flat()]) typeof cell === 'string' ? vocabulary(where, cell) : english(where, cell.en);
+    }
+  }
+};
+const studyOfFile = (file: string): Record<string, StudySheet> => {
+  const result = studyFile.safeParse(readJson(join(root, 'study', file)));
+  if (result.success) return result.data;
+  fail(`study/${file}`, z.prettifyError(result.error));
+  return {};
+};
+const partSheets = studyOfFile('parts.json');
+const topicSheets = studyOfFile('vocab.json');
+const ruleSheets = studyOfFile('grammar.json');
+const pagedParts = new Set([...all.map((item) => item.examPart), 'P1'].filter((part) => part !== 'vocab' && part !== 'grammar'));
+for (const part of pagedParts) if (!partSheets[part]) fail('study/parts.json', `has no study material for ${part}`);
+for (const part of Object.keys(partSheets)) if (!pagedParts.has(part as Exercise['examPart'])) fail('study/parts.json', `${part} has no page to show its study material`);
+const practised = (key: string, of: (item: Exercise) => string | undefined) => all.some((item) => of(item) === key);
+const ofTopic = (item: Exercise) => (item.type === 'vocab' ? item.topic : undefined);
+const ofRule = (item: Exercise) => (item.type === 'drill_order' || item.type === 'drill_choice' ? item.rule : undefined);
+for (const topic of topics) if (practised(topic, ofTopic) && !topicSheets[topic]) fail('study/vocab.json', `has no study material for ${topic}`);
+for (const topic of Object.keys(topicSheets)) if (!practised(topic, ofTopic)) fail('study/vocab.json', `${topic} is not a topic with words`);
+for (const rule of drillRules) if (practised(rule, ofRule) && !ruleSheets[rule]) fail('study/grammar.json', `has no study material for ${rule}`);
+for (const rule of Object.keys(ruleSheets)) if (!practised(rule, ofRule)) fail('study/grammar.json', `${rule} is not a rule with exercises`);
+for (const [part, sheet] of Object.entries(partSheets)) checkSheet(`study ${part}`, sheet, false);
+for (const [topic, sheet] of Object.entries(topicSheets)) checkSheet(`study vocab:${topic}`, sheet, 'topic');
+for (const [rule, sheet] of Object.entries(ruleSheets)) checkSheet(`study grammar:${rule}`, sheet, 'rule');
+
 if (unknown.size > 0) {
   if (process.argv.includes('--list-unknown')) console.log([...unknown.keys()].sort((a, b) => a.localeCompare(b, 'de')).join(' '));
   fail('lexicon', `${unknown.size} words are not on the A1 list. Simplify them or add them to content/a1/lexicon.json: ${[...unknown].slice(0, 15).map(([w, id]) => `${w} (${id})`).join(', ')}`);

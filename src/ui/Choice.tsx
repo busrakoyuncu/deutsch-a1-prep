@@ -7,10 +7,10 @@ export interface ChoiceOption {
   label: ReactNode;
 }
 
-const mark = 'flex size-6 shrink-0 items-center justify-center';
+const mark = 'flex size-6 shrink-0 items-center justify-center rounded-full';
 
-/** The square that says right or not right, next to an answer. */
-export const Mark = ({ right, className = '' }: { right: boolean; className?: string }) => (
+/** The mark that says right or not right, next to an answer. */
+export const AnswerMark = ({ right, className = '' }: { right: boolean; className?: string }) => (
   <span aria-hidden className={`${mark} text-paper ${right ? 'bg-good' : 'bg-ink'} ${className}`}>{right ? <CheckIcon size={16} weight="bold" /> : <XIcon size={16} weight="bold" />}</span>
 );
 
@@ -45,7 +45,7 @@ export function Choices({ name, label, options, value, onChange, solution, direc
           <label key={option.value} className={`group flex option ${shape} ${isRight ? 'border-good bg-good-soft' : checked && !isWrong ? 'text-muted' : ''}`}>
             <input type="radio" name={name} value={option.value} checked={value === option.value} onChange={() => onChange(option.value)} className="sr-only" />
             {numbered && !checked && <kbd aria-hidden className={`key group-has-checked:border-ink group-has-checked:bg-ink group-has-checked:text-paper ${corner}`}>{index + 1}</kbd>}
-            {(isRight || isWrong) && <Mark right={isRight} className={corner} />}
+            {(isRight || isWrong) && <AnswerMark right={isRight} className={corner} />}
             <span className="min-w-0 flex-1">
               {(isRight || isWrong) && <span className="sr-only">{t(isRight ? 'common.rightAnswer' : 'common.yourAnswer')}: </span>}
               {option.label}

@@ -8,7 +8,7 @@ export const examPartIds = ['H1', 'H2', 'H3', 'L1', 'L2', 'L3', 'S1', 'S2', 'P1'
 export const examPart = z.enum(examPartIds);
 
 /**
- * Work notes for one station: what the part is, how it works and where people lose points.
+ * Work notes for one part: what it is, how it works and where people lose points.
  * One bold sentence, at most two plain ones, and German examples where they help.
  */
 export const note = z
@@ -20,6 +20,37 @@ export const note = z
   .strict();
 export const notes = z.partialRecord(examPart, z.array(note).min(3).max(5));
 export type Note = z.infer<typeof note>;
+
+/** A plain string is German. English is given as a translation and may mark German words as <de>…</de>. */
+const studyCell = z.union([z.string().min(1), translated]);
+
+/**
+ * One field of study material: what a language teacher would put on the board about one point.
+ * A short text, German lines with their meaning, a small table, or common mistakes with the right form.
+ */
+export const studySection = z
+  .object({
+    title: translated,
+    text: translated.optional(),
+    lines: z.array(z.object({ de: z.string().min(1), meaning: translated }).strict()).min(1).max(14).optional(),
+    table: z.object({ head: z.array(studyCell).min(2).max(4), rows: z.array(z.array(studyCell)).min(1).max(10) }).strict().optional(),
+    mistakes: z.array(z.object({ wrong: z.string().min(1), right: z.string().min(1), why: translated }).strict()).min(1).max(4).optional(),
+  })
+  .strict()
+  .refine((section) => section.lines ?? section.table ?? section.mistakes ?? section.text, 'a section needs a text, lines, a table or mistakes');
+
+/** The study material of a part, a vocabulary topic or a grammar rule. A topic or rule also has a German name and one sentence about it. */
+export const studySheet = z
+  .object({
+    de: z.string().min(1).optional(),
+    summary: translated.optional(),
+    sections: z.array(studySection).min(2).max(6),
+  })
+  .strict();
+export const studyFile = z.record(z.string(), studySheet);
+export type StudySheet = z.infer<typeof studySheet>;
+export type StudySection = z.infer<typeof studySection>;
+export type StudyCell = z.infer<typeof studyCell>;
 
 export const topics = [
   'person',
@@ -99,7 +130,7 @@ export const messageExercise = z
       .length(3),
     phrases: z.array(z.object({ de: z.string(), meaning: translated }).strict()).min(3),
     samples: z
-      .array(z.object({ points: z.number(), text: z.string(), note: translated }).strict())
+      .array(z.object({ points: z.number().min(0).max(10).multipleOf(0.5), text: z.string(), note: translated }).strict())
       .min(2),
     explanation: translated,
   })
@@ -203,7 +234,12 @@ export const audioTrueFalse = z
   })
   .strict();
 
-export const drillRules = ['statement', 'inversion', 'w-question', 'yes-no', 'modal', 'separable', 'request'] as const;
+/** Grammar rules in the order they are learnt. The first ones are about word order, the others about forms. */
+export const drillRules = [
+  'verbs', 'statement', 'inversion', 'w-question', 'yes-no', 'articles', 'accusative', 'negation', 'possessive',
+  'modal', 'separable', 'request', 'prepositions', 'numbers', 'past',
+] as const;
+export type DrillRule = (typeof drillRules)[number];
 
 export const drillOrder = z
   .object({

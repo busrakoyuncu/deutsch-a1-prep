@@ -7,6 +7,15 @@ export const German = ({ children, className }: { children: ReactNode; className
   </span>
 );
 
+/** Marks a word that is put into an English sentence as German. The sentence is then shown with `Mixed`. */
+export const de = (text: string): string => `<de>${text}</de>`;
+
+/**
+ * An English sentence with German words in it. What stands between <de> and </de> is marked as German,
+ * so a screen reader says it the German way.
+ */
+export const Mixed = ({ text }: { text: string }) => text.split(/<de>(.*?)<\/de>/s).map((part, i) => (i % 2 === 1 ? <German key={i}>{part}</German> : part));
+
 /** Text with some exact passages highlighted. */
 export function Highlighted({ text, passages }: { text: string; passages: string[] }) {
   const found = passages

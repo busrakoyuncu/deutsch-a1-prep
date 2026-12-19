@@ -1,5 +1,5 @@
 import { PauseIcon, PlayIcon, SpeakerHighIcon } from '@phosphor-icons/react';
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { recordingOf } from '@/content/audio';
 import { useBlueprint } from '@/content/exam';
@@ -7,21 +7,16 @@ import type { AudioChoice, AudioTrueFalse, Listening } from '@/content/schema';
 import { playsOf } from '@/core/scoring';
 import { useLanguage } from '@/i18n';
 import { useRecording, type Recording } from '@/providers/recording';
+import { ShareBar } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
 import { German, Highlighted } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { Picture } from '@/ui/Picture';
 import { useKeys } from '@/ui/useKeys';
 import { ChoiceTask } from './ChoiceTask';
+import { listeningDraft, type ListeningDraft } from './drafts';
 import { useTrueFalse } from './simple';
 import type { TrainerProps } from './types';
-
-interface Draft {
-  plays: number;
-  choice: string | null;
-}
-
-const isDraft = (draft: unknown): draft is Draft => typeof draft === 'object' && draft !== null && 'plays' in draft;
 
 /** Before the answer: as often as in the exam and without a pause. Afterwards: as often as you like. */
 function Player({ recording, plays, allowed, checked }: { recording: Recording; plays: number; allowed: number; checked: boolean }) {
@@ -60,9 +55,9 @@ function Player({ recording, plays, allowed, checked }: { recording: Recording; 
               </label>
             ) : (
               <p className="flex items-center gap-2.5 text-sm text-muted">
-                {/* A filled square is a play you still have. */}
+                {/* A filled dot is a play you still have. */}
                 <span aria-hidden className="flex gap-1">
-                  {Array.from({ length: allowed }, (_, i) => <span key={i} className={`size-2.5 ${i < allowed - plays ? 'bg-ink' : 'border-[1.5px] border-stone'}`} />)}
+                  {Array.from({ length: allowed }, (_, i) => <span key={i} className={`size-2.5 rounded-full ${i < allowed - plays ? 'bg-ink' : 'border-[1.5px] border-stone'}`} />)}
                 </span>
                 <span aria-live="polite">{hint}</span>
               </p>
@@ -70,7 +65,8 @@ function Player({ recording, plays, allowed, checked }: { recording: Recording; 
           </div>
         </div>
       </div>
-      <div aria-hidden className="mt-3 h-1 bg-track"><div className="h-full bg-ink" style={{ width: `${position * 100}%` }} /></div>
+      {/* How far the recording is, in ink like the button that plays it. */}
+      <div className="mt-3" style={{ '--hue': 'var(--ink)' } as CSSProperties}><ShareBar share={position} /></div>
       {state === 'failed' && <div className="mt-3"><Note tone="error">{t('listening.failed')}</Note></div>}
     </div>
   );
@@ -110,9 +106,9 @@ function Replay({ recording: { state, play, pause } }: { recording: Recording })
 function useListening<T extends Listening>(props: TrainerProps<T>) {
   const { exercise, draft, onDraft, onResult } = props;
   const allowed = playsOf(useBlueprint(), exercise.examPart);
-  const [answer, setAnswer] = useState<Draft>(() => (isDraft(draft) ? draft : { plays: 0, choice: null }));
+  const [answer, setAnswer] = useState(() => listeningDraft(draft));
   const [checked, setChecked] = useState(false);
-  const change = (next: Draft) => {
+  const change = (next: ListeningDraft) => {
     setAnswer(next);
     onDraft(next);
   };

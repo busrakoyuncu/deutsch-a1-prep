@@ -1,10 +1,19 @@
 import type { DrillChoice, DrillOrder } from '@/content/schema';
 import { shuffled } from './shuffle';
 
-const capital = (text: string) => text.charAt(0).toLocaleUpperCase('de') + text.slice(1);
+/** The first letter as a capital, by German rules. */
+export const capital = (text: string): string => text.charAt(0).toLocaleUpperCase('de') + text.slice(1);
 const small = (text: string) => text.charAt(0).toLocaleLowerCase('de') + text.slice(1);
 
 const ruleTags: Record<DrillOrder['rule'], string> = {
+  verbs: 'grammar.verb-form',
+  articles: 'grammar.article',
+  accusative: 'grammar.accusative',
+  negation: 'grammar.negation',
+  possessive: 'grammar.possessive',
+  prepositions: 'grammar.preposition',
+  numbers: 'grammar.numbers',
+  past: 'grammar.past',
   statement: 'order.verb-second',
   inversion: 'order.verb-second',
   'w-question': 'order.question-order',
@@ -14,6 +23,16 @@ const ruleTags: Record<DrillOrder['rule'], string> = {
   request: 'order.infinitive-end',
 };
 export const drillTag = (drill: DrillOrder | DrillChoice): string => ruleTags[drill.rule];
+
+/** The German sentence of a choice drill: its gap ("…" in the German line of the prompt) filled with the right option, or else the right option. */
+export function choiceSentence(drill: DrillChoice): string {
+  const right = drill.options[drill.correct] ?? '';
+  const [, ...german] = drill.prompt.en.split('\n');
+  const line = german.join('\n');
+  if (!line.includes('…')) return right;
+  const filled = line.replace('…', right);
+  return line.startsWith('…') ? capital(filled) : filled;
+}
 
 /**
  * Tiles as shown on screen. A capital letter would give away the first word of a question, so that tile gets a small one.

@@ -15,7 +15,8 @@ export function useKeys(handlers: Handlers): void {
       const target = event.target as HTMLElement;
       if (target.closest('textarea, select, [contenteditable], input:not([type=radio])')) return;
       if ((event.key === 'Enter' || event.key === ' ') && target.closest('button, a, summary')) return;
-      const handler = latest.current[event.key];
+      // A letter counts in either case, so Caps Lock changes nothing.
+      const handler = latest.current[event.key.length === 1 ? event.key.toLowerCase() : event.key];
       if (!handler) return;
       event.preventDefault();
       handler();

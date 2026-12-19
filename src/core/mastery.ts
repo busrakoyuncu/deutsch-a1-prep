@@ -24,7 +24,8 @@ export function masteryOf(attempts: Attempt[], ...parts: ExamPart[]): Mastery {
   let answered = 0;
   for (const attempt of relevant) {
     const weight = 0.5 ** (age / HALF_LIFE);
-    const share = attempt.points / attempt.maxPoints;
+    // A damaged progress file may hold points outside 0 to the maximum. They count as none or all.
+    const share = Math.min(1, Math.max(0, attempt.points / attempt.maxPoints));
     won += weight * attempt.maxPoints * share;
     lost += weight * attempt.maxPoints * (1 - share);
     age += attempt.maxPoints;

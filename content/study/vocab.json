@@ -1,0 +1,2602 @@
+{
+  "person": {
+    "de": "Zur Person",
+    "summary": {
+      "en": "Who you are, where you come from and how to reach you. You need these words for the form, for speaking part 1 and for every first conversation."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Countries and languages"
+        },
+        "text": {
+          "en": "A language is written with a capital letter: <de>Ich spreche Türkisch.</de> A few countries have an article, and it stays: <de>aus der Türkei</de>."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Where from"
+            },
+            {
+              "en": "Language"
+            }
+          ],
+          "rows": [
+            [
+              "aus Deutschland",
+              "Deutsch"
+            ],
+            [
+              "aus der Türkei",
+              "Türkisch"
+            ],
+            [
+              "aus Polen",
+              "Polnisch"
+            ],
+            [
+              "aus Syrien",
+              "Arabisch"
+            ],
+            [
+              "aus der Ukraine",
+              "Ukrainisch"
+            ],
+            [
+              "aus Spanien",
+              "Spanisch"
+            ],
+            [
+              "aus Italien",
+              "Italienisch"
+            ],
+            [
+              "aus England",
+              "Englisch"
+            ],
+            [
+              "aus dem Iran",
+              "Persisch"
+            ],
+            [
+              "aus den USA",
+              "Englisch"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Asking a stranger and asking a friend"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "With <de>Sie</de>"
+            },
+            {
+              "en": "With <de>du</de>"
+            }
+          ],
+          "rows": [
+            [
+              "Wie heißen Sie?",
+              "Wie heißt du?"
+            ],
+            [
+              "Woher kommen Sie?",
+              "Woher kommst du?"
+            ],
+            [
+              "Wo wohnen Sie?",
+              "Wo wohnst du?"
+            ],
+            [
+              "Wie alt sind Sie?",
+              "Wie alt bist du?"
+            ],
+            [
+              "Wie ist Ihre Telefonnummer?",
+              "Wie ist deine Telefonnummer?"
+            ],
+            [
+              "Wie geht es Ihnen?",
+              "Wie geht es dir?"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Your details"
+        },
+        "lines": [
+          {
+            "de": "die Adresse: Bahnhofstraße 12",
+            "meaning": {
+              "en": "address: street, then house number"
+            }
+          },
+          {
+            "de": "die Postleitzahl: 10115",
+            "meaning": {
+              "en": "postcode, short <de>PLZ</de>"
+            }
+          },
+          {
+            "de": "die Telefonnummer, die Handynummer",
+            "meaning": {
+              "en": "phone number, mobile number"
+            }
+          },
+          {
+            "de": "die E-Mail-Adresse",
+            "meaning": {
+              "en": "email address"
+            }
+          },
+          {
+            "de": "das Geburtsdatum: 12.03.1990",
+            "meaning": {
+              "en": "date of birth: day, month, year"
+            }
+          },
+          {
+            "de": "der Familienstand: ledig, verheiratet, geschieden",
+            "meaning": {
+              "en": "marital status: single, married, divorced"
+            }
+          },
+          {
+            "de": "die Muttersprache: Türkisch",
+            "meaning": {
+              "en": "first language"
+            }
+          },
+          {
+            "de": "die Staatsangehörigkeit: türkisch",
+            "meaning": {
+              "en": "nationality"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Hello and goodbye"
+        },
+        "lines": [
+          {
+            "de": "Guten Morgen! Guten Tag! Guten Abend!",
+            "meaning": {
+              "en": "Good morning, good day, good evening"
+            }
+          },
+          {
+            "de": "Hallo! Hi!",
+            "meaning": {
+              "en": "To friends, and to colleagues you say <de>du</de> to"
+            }
+          },
+          {
+            "de": "Wie geht es Ihnen? – Gut, danke. Und Ihnen?",
+            "meaning": {
+              "en": "How are you? Fine, thanks. And you?"
+            }
+          },
+          {
+            "de": "Freut mich!",
+            "meaning": {
+              "en": "Nice to meet you!"
+            }
+          },
+          {
+            "de": "Auf Wiedersehen! Tschüs!",
+            "meaning": {
+              "en": "Goodbye (formal), bye"
+            }
+          },
+          {
+            "de": "Bis morgen! Bis bald!",
+            "meaning": {
+              "en": "See you tomorrow, see you soon"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich komme aus Türkei.",
+            "right": "Ich komme aus der Türkei.",
+            "why": {
+              "en": "<de>die Türkei</de> keeps its article."
+            }
+          },
+          {
+            "wrong": "Ich bin 34 Jahre.",
+            "right": "Ich bin 34 Jahre alt.",
+            "why": {
+              "en": "Your age needs <de>alt</de> at the end, or just the number: <de>Ich bin 34.</de>"
+            }
+          },
+          {
+            "wrong": "Ich spreche türkisch.",
+            "right": "Ich spreche Türkisch.",
+            "why": {
+              "en": "A language is a noun, so it has a capital letter."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "familie": {
+    "de": "Familie und Freunde",
+    "summary": {
+      "en": "Your family and your friends: who they are, where they live and how to invite them. Most nouns here come in pairs for a man and a woman."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The family"
+        },
+        "lines": [
+          {
+            "de": "der Vater, die Mutter – die Eltern",
+            "meaning": {
+              "en": "father, mother – parents"
+            }
+          },
+          {
+            "de": "der Sohn, die Tochter – die Kinder",
+            "meaning": {
+              "en": "son, daughter – children"
+            }
+          },
+          {
+            "de": "der Bruder, die Schwester – die Geschwister",
+            "meaning": {
+              "en": "brother, sister – brothers and sisters"
+            }
+          },
+          {
+            "de": "der Opa, die Oma – die Großeltern",
+            "meaning": {
+              "en": "grandpa, grandma – grandparents"
+            }
+          },
+          {
+            "de": "der Onkel, die Tante",
+            "meaning": {
+              "en": "uncle, aunt"
+            }
+          },
+          {
+            "de": "der Mann, die Frau",
+            "meaning": {
+              "en": "husband, wife; also man, woman"
+            }
+          },
+          {
+            "de": "das Baby, die Babys",
+            "meaning": {
+              "en": "baby"
+            }
+          },
+          {
+            "de": "der Freund, die Freundin",
+            "meaning": {
+              "en": "friend; also boyfriend, girlfriend"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Talking about your family"
+        },
+        "lines": [
+          {
+            "de": "Ich habe einen Bruder und zwei Schwestern.",
+            "meaning": {
+              "en": "I have a brother and two sisters."
+            }
+          },
+          {
+            "de": "Ich habe keine Geschwister.",
+            "meaning": {
+              "en": "I have no brothers or sisters."
+            }
+          },
+          {
+            "de": "Ich bin verheiratet und habe ein Kind.",
+            "meaning": {
+              "en": "I am married and have a child."
+            }
+          },
+          {
+            "de": "Meine Eltern wohnen in Izmir.",
+            "meaning": {
+              "en": "My parents live in Izmir."
+            }
+          },
+          {
+            "de": "Mein Sohn ist fünf Jahre alt.",
+            "meaning": {
+              "en": "My son is five years old."
+            }
+          },
+          {
+            "de": "Meine Frau heißt Elif.",
+            "meaning": {
+              "en": "My wife's name is Elif."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Birthdays and invitations"
+        },
+        "lines": [
+          {
+            "de": "Herzlichen Glückwunsch zum Geburtstag!",
+            "meaning": {
+              "en": "Happy birthday!"
+            }
+          },
+          {
+            "de": "Alles Gute!",
+            "meaning": {
+              "en": "All the best!"
+            }
+          },
+          {
+            "de": "Ich habe am 3. Mai Geburtstag.",
+            "meaning": {
+              "en": "My birthday is on the 3rd of May."
+            }
+          },
+          {
+            "de": "Ich mache am Samstag eine Party.",
+            "meaning": {
+              "en": "I'm having a party on Saturday."
+            }
+          },
+          {
+            "de": "Ich lade dich ein.",
+            "meaning": {
+              "en": "I'm inviting you."
+            }
+          },
+          {
+            "de": "Danke für die Einladung! Ich komme gern.",
+            "meaning": {
+              "en": "Thanks for the invitation! I'd like to come."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich habe ein Bruder.",
+            "right": "Ich habe einen Bruder.",
+            "why": {
+              "en": "<de>der Bruder</de> is the object: <de>einen</de>."
+            }
+          },
+          {
+            "wrong": "Mein Eltern wohnen in Izmir.",
+            "right": "Meine Eltern wohnen in Izmir.",
+            "why": {
+              "en": "The plural takes <de>meine</de>."
+            }
+          },
+          {
+            "wrong": "Ich habe zwei Kind.",
+            "right": "Ich habe zwei Kinder.",
+            "why": {
+              "en": "After a number, use the plural."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "wohnen": {
+    "de": "Wohnen",
+    "summary": {
+      "en": "Your flat, its rooms and its furniture, and what to say when something is broken. Flat ads and messages to a landlord come up in reading and writing."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Rooms"
+        },
+        "lines": [
+          {
+            "de": "das Wohnzimmer",
+            "meaning": {
+              "en": "living room"
+            }
+          },
+          {
+            "de": "das Schlafzimmer",
+            "meaning": {
+              "en": "bedroom"
+            }
+          },
+          {
+            "de": "das Kinderzimmer",
+            "meaning": {
+              "en": "children's room"
+            }
+          },
+          {
+            "de": "die Küche",
+            "meaning": {
+              "en": "kitchen"
+            }
+          },
+          {
+            "de": "das Bad",
+            "meaning": {
+              "en": "bathroom"
+            }
+          },
+          {
+            "de": "die Toilette",
+            "meaning": {
+              "en": "toilet"
+            }
+          },
+          {
+            "de": "der Flur",
+            "meaning": {
+              "en": "hall"
+            }
+          },
+          {
+            "de": "der Balkon, der Garten",
+            "meaning": {
+              "en": "balcony, garden"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Furniture and things"
+        },
+        "lines": [
+          {
+            "de": "der Tisch, der Stuhl",
+            "meaning": {
+              "en": "table, chair"
+            }
+          },
+          {
+            "de": "das Bett, der Schrank",
+            "meaning": {
+              "en": "bed, wardrobe"
+            }
+          },
+          {
+            "de": "das Sofa, das Regal",
+            "meaning": {
+              "en": "sofa, shelf"
+            }
+          },
+          {
+            "de": "die Lampe, das Licht",
+            "meaning": {
+              "en": "lamp, light"
+            }
+          },
+          {
+            "de": "der Kühlschrank, der Herd",
+            "meaning": {
+              "en": "fridge, cooker"
+            }
+          },
+          {
+            "de": "die Waschmaschine",
+            "meaning": {
+              "en": "washing machine"
+            }
+          },
+          {
+            "de": "das Fenster, die Tür",
+            "meaning": {
+              "en": "window, door"
+            }
+          },
+          {
+            "de": "der Fernseher",
+            "meaning": {
+              "en": "TV set"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Describing a flat"
+        },
+        "lines": [
+          {
+            "de": "Die Wohnung hat drei Zimmer.",
+            "meaning": {
+              "en": "The flat has three rooms."
+            }
+          },
+          {
+            "de": "Sie ist 70 Quadratmeter groß.",
+            "meaning": {
+              "en": "It is 70 square metres."
+            }
+          },
+          {
+            "de": "Die Miete ist 800 Euro im Monat.",
+            "meaning": {
+              "en": "The rent is 800 euros a month."
+            }
+          },
+          {
+            "de": "Die Wohnung ist hell und ruhig.",
+            "meaning": {
+              "en": "The flat is bright and quiet."
+            }
+          },
+          {
+            "de": "Sie ist im dritten Stock.",
+            "meaning": {
+              "en": "It is on the third floor."
+            }
+          },
+          {
+            "de": "Es gibt einen Balkon.",
+            "meaning": {
+              "en": "There is a balcony."
+            }
+          },
+          {
+            "de": "Die Wohnung ist ab sofort frei.",
+            "meaning": {
+              "en": "The flat is free now. A common line in flat ads."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "When something is broken"
+        },
+        "lines": [
+          {
+            "de": "Die Heizung ist kaputt.",
+            "meaning": {
+              "en": "The heating is broken."
+            }
+          },
+          {
+            "de": "Das Licht im Bad geht nicht.",
+            "meaning": {
+              "en": "The light in the bathroom doesn't work."
+            }
+          },
+          {
+            "de": "Der Aufzug funktioniert nicht.",
+            "meaning": {
+              "en": "The lift doesn't work."
+            }
+          },
+          {
+            "de": "Können Sie bitte morgen kommen?",
+            "meaning": {
+              "en": "Could you come tomorrow, please?"
+            }
+          },
+          {
+            "de": "Die Nachbarn sind sehr laut.",
+            "meaning": {
+              "en": "The neighbours are very loud."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich wohne in dritten Stock.",
+            "right": "Ich wohne im dritten Stock.",
+            "why": {
+              "en": "<de>im</de> is <de>in dem</de>: <de>im dritten Stock</de>."
+            }
+          },
+          {
+            "wrong": "Die Wohnung hat ein Balkon.",
+            "right": "Die Wohnung hat einen Balkon.",
+            "why": {
+              "en": "<de>der Balkon</de> is the object: <de>einen</de>."
+            }
+          },
+          {
+            "wrong": "Die Heizung ist kaputt gehen.",
+            "right": "Die Heizung ist kaputt.",
+            "why": {
+              "en": "<de>kaputt</de> goes with <de>sein</de>, no second verb."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "einkaufen": {
+    "de": "Einkaufen",
+    "summary": {
+      "en": "Prices, amounts, clothes and colours. Shops come up in listening, in signs and in ads, so learn the numbers and the amounts together."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "In the shop"
+        },
+        "lines": [
+          {
+            "de": "Was kostet das? – Drei Euro.",
+            "meaning": {
+              "en": "How much is that? Three euros."
+            }
+          },
+          {
+            "de": "Wie viel kosten die Äpfel?",
+            "meaning": {
+              "en": "How much are the apples?"
+            }
+          },
+          {
+            "de": "Ich suche eine Jacke.",
+            "meaning": {
+              "en": "I'm looking for a jacket."
+            }
+          },
+          {
+            "de": "Haben Sie die Jacke auch in Schwarz?",
+            "meaning": {
+              "en": "Do you have the jacket in black, too?"
+            }
+          },
+          {
+            "de": "Kann ich mit Karte bezahlen?",
+            "meaning": {
+              "en": "Can I pay by card?"
+            }
+          },
+          {
+            "de": "Das ist zu teuer.",
+            "meaning": {
+              "en": "That's too expensive."
+            }
+          },
+          {
+            "de": "Ich nehme die Schuhe.",
+            "meaning": {
+              "en": "I'll take the shoes."
+            }
+          },
+          {
+            "de": "Brauchen Sie eine Tüte?",
+            "meaning": {
+              "en": "Do you need a bag?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Amounts"
+        },
+        "text": {
+          "en": "After an amount, the thing follows straight away, with no word in between."
+        },
+        "lines": [
+          {
+            "de": "ein Kilo Äpfel",
+            "meaning": {
+              "en": "a kilo of apples"
+            }
+          },
+          {
+            "de": "500 Gramm Käse",
+            "meaning": {
+              "en": "500 grams of cheese"
+            }
+          },
+          {
+            "de": "ein Liter Milch",
+            "meaning": {
+              "en": "a litre of milk"
+            }
+          },
+          {
+            "de": "eine Flasche Wasser",
+            "meaning": {
+              "en": "a bottle of water"
+            }
+          },
+          {
+            "de": "eine Packung Reis",
+            "meaning": {
+              "en": "a packet of rice"
+            }
+          },
+          {
+            "de": "eine Dose Tomaten",
+            "meaning": {
+              "en": "a tin of tomatoes"
+            }
+          },
+          {
+            "de": "ein Stück Kuchen",
+            "meaning": {
+              "en": "a piece of cake"
+            }
+          },
+          {
+            "de": "ein Glas Marmelade",
+            "meaning": {
+              "en": "a jar of jam"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Clothes"
+        },
+        "lines": [
+          {
+            "de": "die Hose, die Jeans",
+            "meaning": {
+              "en": "trousers, jeans"
+            }
+          },
+          {
+            "de": "das Hemd, die Bluse",
+            "meaning": {
+              "en": "shirt, blouse"
+            }
+          },
+          {
+            "de": "der Pullover, das T-Shirt",
+            "meaning": {
+              "en": "jumper, T-shirt"
+            }
+          },
+          {
+            "de": "die Jacke, der Mantel",
+            "meaning": {
+              "en": "jacket, coat"
+            }
+          },
+          {
+            "de": "der Rock, das Kleid",
+            "meaning": {
+              "en": "skirt, dress"
+            }
+          },
+          {
+            "de": "der Schuh, die Schuhe",
+            "meaning": {
+              "en": "shoe, shoes"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Colours"
+        },
+        "lines": [
+          {
+            "de": "rot, blau, grün, gelb",
+            "meaning": {
+              "en": "red, blue, green, yellow"
+            }
+          },
+          {
+            "de": "schwarz, weiß, grau, braun",
+            "meaning": {
+              "en": "black, white, grey, brown"
+            }
+          },
+          {
+            "de": "Die Jacke ist blau.",
+            "meaning": {
+              "en": "The jacket is blue."
+            }
+          },
+          {
+            "de": "Mein Auto ist weiß.",
+            "meaning": {
+              "en": "My car is white."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Wie viel kostet die Äpfel?",
+            "right": "Wie viel kosten die Äpfel?",
+            "why": {
+              "en": "<de>die Äpfel</de> is plural, so the verb is too."
+            }
+          },
+          {
+            "wrong": "Ich möchte ein Kilo von Äpfel.",
+            "right": "Ich möchte ein Kilo Äpfel.",
+            "why": {
+              "en": "No <de>von</de> after an amount."
+            }
+          },
+          {
+            "wrong": "Ich möchte bezahlen mit Karte.",
+            "right": "Ich möchte mit Karte bezahlen.",
+            "why": {
+              "en": "The second verb goes to the end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "essen": {
+    "de": "Essen und Trinken",
+    "summary": {
+      "en": "Food, meals and what to say in a café or restaurant. Ordering politely is a typical request in speaking part 3."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Meals"
+        },
+        "lines": [
+          {
+            "de": "das Frühstück – frühstücken",
+            "meaning": {
+              "en": "breakfast – to have breakfast"
+            }
+          },
+          {
+            "de": "das Mittagessen",
+            "meaning": {
+              "en": "lunch"
+            }
+          },
+          {
+            "de": "das Abendessen",
+            "meaning": {
+              "en": "dinner"
+            }
+          },
+          {
+            "de": "Zum Frühstück esse ich Brot mit Käse.",
+            "meaning": {
+              "en": "For breakfast I eat bread with cheese."
+            }
+          },
+          {
+            "de": "Am Abend kochen wir zusammen.",
+            "meaning": {
+              "en": "In the evening we cook together."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Food and drink"
+        },
+        "lines": [
+          {
+            "de": "das Brot, das Brötchen",
+            "meaning": {
+              "en": "bread, bread roll"
+            }
+          },
+          {
+            "de": "die Butter, der Käse, die Wurst",
+            "meaning": {
+              "en": "butter, cheese, sausage"
+            }
+          },
+          {
+            "de": "das Ei, die Eier",
+            "meaning": {
+              "en": "egg, eggs"
+            }
+          },
+          {
+            "de": "der Apfel, die Banane",
+            "meaning": {
+              "en": "apple, banana"
+            }
+          },
+          {
+            "de": "die Tomate, die Kartoffel",
+            "meaning": {
+              "en": "tomato, potato"
+            }
+          },
+          {
+            "de": "das Fleisch, der Fisch",
+            "meaning": {
+              "en": "meat, fish"
+            }
+          },
+          {
+            "de": "das Hähnchen",
+            "meaning": {
+              "en": "chicken"
+            }
+          },
+          {
+            "de": "der Reis, die Nudeln",
+            "meaning": {
+              "en": "rice, pasta"
+            }
+          },
+          {
+            "de": "die Suppe, der Salat",
+            "meaning": {
+              "en": "soup, salad"
+            }
+          },
+          {
+            "de": "der Saft, das Bier, der Wein",
+            "meaning": {
+              "en": "juice, beer, wine"
+            }
+          },
+          {
+            "de": "der Tee, der Kaffee, die Milch",
+            "meaning": {
+              "en": "tea, coffee, milk"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "In a café or restaurant"
+        },
+        "lines": [
+          {
+            "de": "Ich hätte gern einen Kaffee.",
+            "meaning": {
+              "en": "I'd like a coffee."
+            }
+          },
+          {
+            "de": "Ich nehme die Suppe, bitte.",
+            "meaning": {
+              "en": "I'll have the soup, please."
+            }
+          },
+          {
+            "de": "Was möchten Sie trinken?",
+            "meaning": {
+              "en": "What would you like to drink?"
+            }
+          },
+          {
+            "de": "Die Speisekarte, bitte.",
+            "meaning": {
+              "en": "The menu, please."
+            }
+          },
+          {
+            "de": "Das schmeckt sehr gut!",
+            "meaning": {
+              "en": "That tastes very good!"
+            }
+          },
+          {
+            "de": "Ich möchte bitte zahlen.",
+            "meaning": {
+              "en": "I'd like to pay, please."
+            }
+          },
+          {
+            "de": "Zusammen oder getrennt?",
+            "meaning": {
+              "en": "One bill or separate?"
+            }
+          },
+          {
+            "de": "Guten Appetit!",
+            "meaning": {
+              "en": "Enjoy your meal!"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "What you like"
+        },
+        "lines": [
+          {
+            "de": "Ich esse gern Fisch.",
+            "meaning": {
+              "en": "I like eating fish."
+            }
+          },
+          {
+            "de": "Ich trinke lieber Tee.",
+            "meaning": {
+              "en": "I prefer tea."
+            }
+          },
+          {
+            "de": "Am liebsten esse ich Pizza.",
+            "meaning": {
+              "en": "Pizza is my favourite."
+            }
+          },
+          {
+            "de": "Ich esse kein Fleisch.",
+            "meaning": {
+              "en": "I don't eat meat."
+            }
+          },
+          {
+            "de": "Ich habe Hunger. Ich habe Durst.",
+            "meaning": {
+              "en": "I'm hungry. I'm thirsty."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich bin Hunger.",
+            "right": "Ich habe Hunger.",
+            "why": {
+              "en": "In German you have hunger and thirst: <de>Ich habe Durst.</de>"
+            }
+          },
+          {
+            "wrong": "Ich esse nicht Fleisch.",
+            "right": "Ich esse kein Fleisch.",
+            "why": {
+              "en": "A noun without an article takes <de>kein</de>."
+            }
+          },
+          {
+            "wrong": "Ich möchte zahlen bitte.",
+            "right": "Ich möchte bitte zahlen.",
+            "why": {
+              "en": "The second verb goes to the very end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "arbeit": {
+    "de": "Arbeit und Beruf",
+    "summary": {
+      "en": "Jobs, workplaces and your working day. Your job is one of the seven points in speaking part 1."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Jobs"
+        },
+        "text": {
+          "en": "Most jobs have a form for a man and one for a woman. The woman's form ends in <de>-in</de>."
+        },
+        "lines": [
+          {
+            "de": "der Lehrer, die Lehrerin",
+            "meaning": {
+              "en": "teacher"
+            }
+          },
+          {
+            "de": "der Arzt, die Ärztin",
+            "meaning": {
+              "en": "doctor"
+            }
+          },
+          {
+            "de": "der Verkäufer, die Verkäuferin",
+            "meaning": {
+              "en": "shop assistant"
+            }
+          },
+          {
+            "de": "der Koch, die Köchin",
+            "meaning": {
+              "en": "cook"
+            }
+          },
+          {
+            "de": "der Kellner, die Kellnerin",
+            "meaning": {
+              "en": "waiter"
+            }
+          },
+          {
+            "de": "der Ingenieur, die Ingenieurin",
+            "meaning": {
+              "en": "engineer"
+            }
+          },
+          {
+            "de": "der Krankenpfleger, die Krankenpflegerin",
+            "meaning": {
+              "en": "nurse"
+            }
+          },
+          {
+            "de": "der Fahrer, die Fahrerin",
+            "meaning": {
+              "en": "driver"
+            }
+          },
+          {
+            "de": "der Programmierer, die Programmiererin",
+            "meaning": {
+              "en": "programmer"
+            }
+          },
+          {
+            "de": "der Student, die Studentin",
+            "meaning": {
+              "en": "student"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Talking about your work"
+        },
+        "lines": [
+          {
+            "de": "Was sind Sie von Beruf? – Ich bin Ingenieur.",
+            "meaning": {
+              "en": "What do you do? I'm an engineer."
+            }
+          },
+          {
+            "de": "Ich arbeite als Koch.",
+            "meaning": {
+              "en": "I work as a cook."
+            }
+          },
+          {
+            "de": "Ich arbeite bei einer Firma in Berlin.",
+            "meaning": {
+              "en": "I work for a company in Berlin."
+            }
+          },
+          {
+            "de": "Ich arbeite von 9 bis 17 Uhr.",
+            "meaning": {
+              "en": "I work from 9 to 5."
+            }
+          },
+          {
+            "de": "Ich arbeite Teilzeit.",
+            "meaning": {
+              "en": "I work part-time. Full-time is <de>Vollzeit</de>."
+            }
+          },
+          {
+            "de": "Ich suche eine Stelle.",
+            "meaning": {
+              "en": "I'm looking for a job."
+            }
+          },
+          {
+            "de": "Ich bin arbeitslos.",
+            "meaning": {
+              "en": "I'm out of work."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "At work"
+        },
+        "lines": [
+          {
+            "de": "Ich habe heute frei.",
+            "meaning": {
+              "en": "I'm off today."
+            }
+          },
+          {
+            "de": "Ich habe nächste Woche Urlaub.",
+            "meaning": {
+              "en": "I'm on holiday next week."
+            }
+          },
+          {
+            "de": "Wir machen um zwölf Pause.",
+            "meaning": {
+              "en": "We take a break at twelve."
+            }
+          },
+          {
+            "de": "Mein Chef heißt Herr Weber.",
+            "meaning": {
+              "en": "My boss is Mr Weber."
+            }
+          },
+          {
+            "de": "Meine Kollegen sind sehr nett.",
+            "meaning": {
+              "en": "My colleagues are very nice."
+            }
+          },
+          {
+            "de": "Ich schreibe viele E-Mails und telefoniere viel.",
+            "meaning": {
+              "en": "I write a lot of emails and make a lot of calls."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich bin ein Lehrer.",
+            "right": "Ich bin Lehrer.",
+            "why": {
+              "en": "A job takes no article."
+            }
+          },
+          {
+            "wrong": "Sie ist Arzt.",
+            "right": "Sie ist Ärztin.",
+            "why": {
+              "en": "For a woman, use the woman's form."
+            }
+          },
+          {
+            "wrong": "Ich arbeite als ein Koch.",
+            "right": "Ich arbeite als Koch.",
+            "why": {
+              "en": "No article after <de>als</de> either."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "freizeit": {
+    "de": "Freizeit",
+    "summary": {
+      "en": "Hobbies, sport and plans with friends. You say what you like with <de>gern</de>, and arrange to meet with a question and a time."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "What people do"
+        },
+        "lines": [
+          {
+            "de": "Fußball spielen",
+            "meaning": {
+              "en": "to play football"
+            }
+          },
+          {
+            "de": "schwimmen gehen",
+            "meaning": {
+              "en": "to go swimming"
+            }
+          },
+          {
+            "de": "Musik hören",
+            "meaning": {
+              "en": "to listen to music"
+            }
+          },
+          {
+            "de": "Bücher lesen",
+            "meaning": {
+              "en": "to read books"
+            }
+          },
+          {
+            "de": "ins Kino gehen",
+            "meaning": {
+              "en": "to go to the cinema"
+            }
+          },
+          {
+            "de": "Fahrrad fahren",
+            "meaning": {
+              "en": "to cycle"
+            }
+          },
+          {
+            "de": "spazieren gehen",
+            "meaning": {
+              "en": "to go for a walk"
+            }
+          },
+          {
+            "de": "Freunde treffen",
+            "meaning": {
+              "en": "to meet friends"
+            }
+          },
+          {
+            "de": "kochen, tanzen, wandern",
+            "meaning": {
+              "en": "to cook, to dance, to hike"
+            }
+          },
+          {
+            "de": "fernsehen",
+            "meaning": {
+              "en": "to watch TV"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "<de>gern</de>, <de>lieber</de>, <de>am liebsten</de>"
+        },
+        "text": {
+          "en": "These words come straight after the verb."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Word"
+            },
+            {
+              "en": "Meaning"
+            },
+            {
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              "gern",
+              {
+                "en": "like doing"
+              },
+              "Ich schwimme gern."
+            ],
+            [
+              "lieber",
+              {
+                "en": "prefer"
+              },
+              "Ich lese lieber."
+            ],
+            [
+              "am liebsten",
+              {
+                "en": "like most"
+              },
+              "Am liebsten koche ich."
+            ],
+            [
+              "nicht gern",
+              {
+                "en": "don't like"
+              },
+              "Ich tanze nicht gern."
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Making plans"
+        },
+        "lines": [
+          {
+            "de": "Hast du am Samstag Zeit?",
+            "meaning": {
+              "en": "Are you free on Saturday?"
+            }
+          },
+          {
+            "de": "Wollen wir ins Kino gehen?",
+            "meaning": {
+              "en": "Shall we go to the cinema?"
+            }
+          },
+          {
+            "de": "Gute Idee!",
+            "meaning": {
+              "en": "Good idea!"
+            }
+          },
+          {
+            "de": "Wann und wo treffen wir uns?",
+            "meaning": {
+              "en": "When and where shall we meet?"
+            }
+          },
+          {
+            "de": "Um acht vor dem Kino.",
+            "meaning": {
+              "en": "At eight in front of the cinema."
+            }
+          },
+          {
+            "de": "Am Samstag kann ich leider nicht. Geht es am Sonntag?",
+            "meaning": {
+              "en": "Sorry, I can't on Saturday. Does Sunday work?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "How often"
+        },
+        "lines": [
+          {
+            "de": "immer",
+            "meaning": {
+              "en": "always"
+            }
+          },
+          {
+            "de": "oft",
+            "meaning": {
+              "en": "often"
+            }
+          },
+          {
+            "de": "manchmal",
+            "meaning": {
+              "en": "sometimes"
+            }
+          },
+          {
+            "de": "nie",
+            "meaning": {
+              "en": "never"
+            }
+          },
+          {
+            "de": "jeden Tag",
+            "meaning": {
+              "en": "every day"
+            }
+          },
+          {
+            "de": "einmal pro Woche",
+            "meaning": {
+              "en": "once a week"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich gern schwimme.",
+            "right": "Ich schwimme gern.",
+            "why": {
+              "en": "<de>gern</de> comes after the verb."
+            }
+          },
+          {
+            "wrong": "Ich gehe gern Kino.",
+            "right": "Ich gehe gern ins Kino.",
+            "why": {
+              "en": "Going somewhere needs a preposition: <de>ins Kino</de>."
+            }
+          },
+          {
+            "wrong": "Ich habe Hobby Fußball.",
+            "right": "Mein Hobby ist Fußball.",
+            "why": {
+              "en": "Say <de>Mein Hobby ist …</de> or <de>Ich spiele gern …</de>"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "termine": {
+    "de": "Zeit und Termine",
+    "summary": {
+      "en": "Days, months, clock times and appointments. Almost every listening task asks for a day or a time, so these words win many points."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Days, months and seasons"
+        },
+        "lines": [
+          {
+            "de": "Montag, Dienstag, Mittwoch, Donnerstag",
+            "meaning": {
+              "en": "Monday to Thursday"
+            }
+          },
+          {
+            "de": "Freitag, Samstag, Sonntag",
+            "meaning": {
+              "en": "Friday to Sunday"
+            }
+          },
+          {
+            "de": "Januar, Februar, März, April",
+            "meaning": {
+              "en": "January to April"
+            }
+          },
+          {
+            "de": "Mai, Juni, Juli, August",
+            "meaning": {
+              "en": "May to August"
+            }
+          },
+          {
+            "de": "September, Oktober, November, Dezember",
+            "meaning": {
+              "en": "September to December"
+            }
+          },
+          {
+            "de": "der Frühling, der Sommer, der Herbst, der Winter",
+            "meaning": {
+              "en": "spring, summer, autumn, winter"
+            }
+          },
+          {
+            "de": "morgens, mittags, abends, nachts",
+            "meaning": {
+              "en": "in the morning, at noon, in the evening, at night"
+            }
+          },
+          {
+            "de": "das Wochenende",
+            "meaning": {
+              "en": "the weekend: Saturday and Sunday"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "<de>um</de>, <de>am</de>, <de>im</de>"
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Word"
+            },
+            {
+              "en": "For"
+            },
+            {
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              "um",
+              {
+                "en": "a clock time"
+              },
+              "um acht Uhr"
+            ],
+            [
+              "am",
+              {
+                "en": "a day, a date, a part of the day"
+              },
+              "am Montag, am 3. Mai, am Abend"
+            ],
+            [
+              "im",
+              {
+                "en": "a month, a season"
+              },
+              "im Juli, im Winter"
+            ],
+            [
+              "von … bis",
+              {
+                "en": "from … to"
+              },
+              "von 9 bis 12 Uhr"
+            ],
+            [
+              "ab",
+              {
+                "en": "from … on"
+              },
+              "ab Montag"
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Making an appointment"
+        },
+        "lines": [
+          {
+            "de": "Ich möchte einen Termin machen.",
+            "meaning": {
+              "en": "I'd like to make an appointment."
+            }
+          },
+          {
+            "de": "Haben Sie am Montag Zeit?",
+            "meaning": {
+              "en": "Are you free on Monday?"
+            }
+          },
+          {
+            "de": "Geht es am Dienstag um zehn?",
+            "meaning": {
+              "en": "Is Tuesday at ten all right?"
+            }
+          },
+          {
+            "de": "Ja, das passt.",
+            "meaning": {
+              "en": "Yes, that works."
+            }
+          },
+          {
+            "de": "Da kann ich leider nicht.",
+            "meaning": {
+              "en": "Sorry, I can't then."
+            }
+          },
+          {
+            "de": "Ich muss den Termin leider absagen.",
+            "meaning": {
+              "en": "Sorry, I have to cancel the appointment."
+            }
+          },
+          {
+            "de": "Ich komme zehn Minuten später.",
+            "meaning": {
+              "en": "I'll be ten minutes late."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Asking for the time"
+        },
+        "lines": [
+          {
+            "de": "Wie spät ist es? – Es ist drei Uhr.",
+            "meaning": {
+              "en": "What time is it? It's three o'clock."
+            }
+          },
+          {
+            "de": "Um wie viel Uhr beginnt der Kurs?",
+            "meaning": {
+              "en": "What time does the course start?"
+            }
+          },
+          {
+            "de": "Wie lange dauert das? – Eine Stunde.",
+            "meaning": {
+              "en": "How long does it take? An hour."
+            }
+          },
+          {
+            "de": "Ich habe keine Zeit.",
+            "meaning": {
+              "en": "I have no time."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Im Montag habe ich Zeit.",
+            "right": "Am Montag habe ich Zeit.",
+            "why": {
+              "en": "A day takes <de>am</de>."
+            }
+          },
+          {
+            "wrong": "Der Kurs beginnt am 8 Uhr.",
+            "right": "Der Kurs beginnt um 8 Uhr.",
+            "why": {
+              "en": "A clock time takes <de>um</de>."
+            }
+          },
+          {
+            "wrong": "In Mai fahre ich in die Türkei.",
+            "right": "Im Mai fahre ich in die Türkei.",
+            "why": {
+              "en": "A month takes <de>im</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "verkehr": {
+    "de": "Unterwegs",
+    "summary": {
+      "en": "Buses, trains, asking the way and staying in a hotel. Station announcements in listening part 2 use exactly these words."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Getting around"
+        },
+        "lines": [
+          {
+            "de": "mit dem Bus, mit der U-Bahn",
+            "meaning": {
+              "en": "by bus, by underground"
+            }
+          },
+          {
+            "de": "mit dem Zug, mit der S-Bahn",
+            "meaning": {
+              "en": "by train, by city train"
+            }
+          },
+          {
+            "de": "mit dem Auto, mit dem Fahrrad",
+            "meaning": {
+              "en": "by car, by bike"
+            }
+          },
+          {
+            "de": "zu Fuß",
+            "meaning": {
+              "en": "on foot"
+            }
+          },
+          {
+            "de": "die Haltestelle, der Bahnhof",
+            "meaning": {
+              "en": "stop, station"
+            }
+          },
+          {
+            "de": "einsteigen, aussteigen, umsteigen",
+            "meaning": {
+              "en": "get on, get off, change"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Asking the way"
+        },
+        "lines": [
+          {
+            "de": "Entschuldigung, wo ist der Bahnhof?",
+            "meaning": {
+              "en": "Excuse me, where is the station?"
+            }
+          },
+          {
+            "de": "Wie komme ich zum Rathaus?",
+            "meaning": {
+              "en": "How do I get to the town hall?"
+            }
+          },
+          {
+            "de": "Gehen Sie geradeaus.",
+            "meaning": {
+              "en": "Go straight on."
+            }
+          },
+          {
+            "de": "Dann die erste Straße links.",
+            "meaning": {
+              "en": "Then the first street on the left."
+            }
+          },
+          {
+            "de": "Die Post ist neben der Bank.",
+            "meaning": {
+              "en": "The post office is next to the bank."
+            }
+          },
+          {
+            "de": "Das ist nicht weit.",
+            "meaning": {
+              "en": "It isn't far."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "At the station"
+        },
+        "lines": [
+          {
+            "de": "Eine Fahrkarte nach Hamburg, bitte.",
+            "meaning": {
+              "en": "A ticket to Hamburg, please."
+            }
+          },
+          {
+            "de": "Einfach oder hin und zurück?",
+            "meaning": {
+              "en": "Single or return?"
+            }
+          },
+          {
+            "de": "Von welchem Gleis fährt der Zug?",
+            "meaning": {
+              "en": "Which platform does the train leave from?"
+            }
+          },
+          {
+            "de": "Muss ich umsteigen?",
+            "meaning": {
+              "en": "Do I have to change?"
+            }
+          },
+          {
+            "de": "Der Zug hat zehn Minuten Verspätung.",
+            "meaning": {
+              "en": "The train is ten minutes late."
+            }
+          },
+          {
+            "de": "Wann kommt der Zug in Köln an?",
+            "meaning": {
+              "en": "When does the train arrive in Cologne?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "At the hotel"
+        },
+        "lines": [
+          {
+            "de": "Ich habe ein Zimmer reserviert.",
+            "meaning": {
+              "en": "I have booked a room."
+            }
+          },
+          {
+            "de": "Ein Einzelzimmer für zwei Nächte, bitte.",
+            "meaning": {
+              "en": "A single room for two nights, please."
+            }
+          },
+          {
+            "de": "ein Doppelzimmer mit Frühstück",
+            "meaning": {
+              "en": "a double room with breakfast"
+            }
+          },
+          {
+            "de": "Wann gibt es Frühstück?",
+            "meaning": {
+              "en": "When is breakfast?"
+            }
+          },
+          {
+            "de": "Hier ist Ihr Schlüssel.",
+            "meaning": {
+              "en": "Here is your key."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich fahre mit Bus.",
+            "right": "Ich fahre mit dem Bus.",
+            "why": {
+              "en": "<de>mit</de> needs the article."
+            }
+          },
+          {
+            "wrong": "Ich gehe mit Fuß.",
+            "right": "Ich gehe zu Fuß.",
+            "why": {
+              "en": "On foot is always <de>zu Fuß</de>."
+            }
+          },
+          {
+            "wrong": "Ich fahre nach Bahnhof.",
+            "right": "Ich fahre zum Bahnhof.",
+            "why": {
+              "en": "To a building or a place in town: <de>zum</de>, <de>zur</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "gesundheit": {
+    "de": "Gesundheit",
+    "summary": {
+      "en": "The body, what hurts and what to say at the doctor's. Messages to the doctor's practice and calls from it are typical tasks."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The body"
+        },
+        "lines": [
+          {
+            "de": "der Kopf, die Haare",
+            "meaning": {
+              "en": "head, hair"
+            }
+          },
+          {
+            "de": "das Auge, die Augen",
+            "meaning": {
+              "en": "eye, eyes"
+            }
+          },
+          {
+            "de": "das Ohr, die Nase, der Mund",
+            "meaning": {
+              "en": "ear, nose, mouth"
+            }
+          },
+          {
+            "de": "der Zahn, die Zähne",
+            "meaning": {
+              "en": "tooth, teeth"
+            }
+          },
+          {
+            "de": "der Hals",
+            "meaning": {
+              "en": "throat, neck"
+            }
+          },
+          {
+            "de": "der Arm, die Hand",
+            "meaning": {
+              "en": "arm, hand"
+            }
+          },
+          {
+            "de": "der Bauch, der Rücken",
+            "meaning": {
+              "en": "stomach, back"
+            }
+          },
+          {
+            "de": "das Bein, der Fuß, die Füße",
+            "meaning": {
+              "en": "leg, foot, feet"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Saying what is wrong"
+        },
+        "lines": [
+          {
+            "de": "Ich habe Kopfschmerzen.",
+            "meaning": {
+              "en": "I have a headache."
+            }
+          },
+          {
+            "de": "Ich habe Bauchschmerzen.",
+            "meaning": {
+              "en": "I have a stomach ache."
+            }
+          },
+          {
+            "de": "Mein Rücken tut weh.",
+            "meaning": {
+              "en": "My back hurts."
+            }
+          },
+          {
+            "de": "Meine Füße tun weh.",
+            "meaning": {
+              "en": "My feet hurt."
+            }
+          },
+          {
+            "de": "Ich habe Fieber.",
+            "meaning": {
+              "en": "I have a temperature."
+            }
+          },
+          {
+            "de": "Ich habe Husten und Schnupfen.",
+            "meaning": {
+              "en": "I have a cough and a cold."
+            }
+          },
+          {
+            "de": "Ich bin erkältet.",
+            "meaning": {
+              "en": "I have a cold."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "At the doctor's"
+        },
+        "lines": [
+          {
+            "de": "Ich brauche einen Termin, bitte.",
+            "meaning": {
+              "en": "I need an appointment, please."
+            }
+          },
+          {
+            "de": "Was fehlt Ihnen?",
+            "meaning": {
+              "en": "What's the matter? The doctor asks this."
+            }
+          },
+          {
+            "de": "Seit wann haben Sie das? – Seit drei Tagen.",
+            "meaning": {
+              "en": "Since when have you had it? For three days."
+            }
+          },
+          {
+            "de": "Nehmen Sie die Tabletten dreimal am Tag.",
+            "meaning": {
+              "en": "Take the tablets three times a day."
+            }
+          },
+          {
+            "de": "Bleiben Sie zwei Tage zu Hause.",
+            "meaning": {
+              "en": "Stay at home for two days."
+            }
+          },
+          {
+            "de": "Gute Besserung!",
+            "meaning": {
+              "en": "Get well soon!"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "In an emergency"
+        },
+        "lines": [
+          {
+            "de": "Hilfe!",
+            "meaning": {
+              "en": "Help!"
+            }
+          },
+          {
+            "de": "Ich brauche einen Arzt!",
+            "meaning": {
+              "en": "I need a doctor!"
+            }
+          },
+          {
+            "de": "Rufen Sie bitte einen Krankenwagen!",
+            "meaning": {
+              "en": "Please call an ambulance!"
+            }
+          },
+          {
+            "de": "Notruf: 112",
+            "meaning": {
+              "en": "Emergency number for an ambulance and the fire service"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich habe Schmerzen in mein Kopf.",
+            "right": "Ich habe Kopfschmerzen.",
+            "why": {
+              "en": "Put the body part in front: <de>Kopfschmerzen</de>, <de>Bauchschmerzen</de>."
+            }
+          },
+          {
+            "wrong": "Meine Füße tut weh.",
+            "right": "Meine Füße tun weh.",
+            "why": {
+              "en": "Two feet, so the plural: <de>tun</de>."
+            }
+          },
+          {
+            "wrong": "Ich bin krank seit drei Tagen.",
+            "right": "Ich bin seit drei Tagen krank.",
+            "why": {
+              "en": "<de>krank</de> goes to the end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "lernen": {
+    "de": "Deutsch lernen",
+    "summary": {
+      "en": "The words of the classroom and of the test itself. Knowing the instructions means you spend the time on the task."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Instructions you will read"
+        },
+        "lines": [
+          {
+            "de": "Lesen Sie den Text.",
+            "meaning": {
+              "en": "Read the text."
+            }
+          },
+          {
+            "de": "Hören Sie den Text zweimal.",
+            "meaning": {
+              "en": "You hear the text twice."
+            }
+          },
+          {
+            "de": "Sie hören den Text nur einmal.",
+            "meaning": {
+              "en": "You hear the text only once."
+            }
+          },
+          {
+            "de": "Kreuzen Sie an: richtig oder falsch?",
+            "meaning": {
+              "en": "Tick: true or false?"
+            }
+          },
+          {
+            "de": "Füllen Sie das Formular aus.",
+            "meaning": {
+              "en": "Fill in the form."
+            }
+          },
+          {
+            "de": "Schreiben Sie eine kurze Nachricht.",
+            "meaning": {
+              "en": "Write a short message."
+            }
+          },
+          {
+            "de": "Fragen Sie und antworten Sie.",
+            "meaning": {
+              "en": "Ask and answer."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "When you don't understand"
+        },
+        "lines": [
+          {
+            "de": "Wie bitte?",
+            "meaning": {
+              "en": "Pardon?"
+            }
+          },
+          {
+            "de": "Können Sie das bitte wiederholen?",
+            "meaning": {
+              "en": "Could you repeat that, please?"
+            }
+          },
+          {
+            "de": "Langsam, bitte.",
+            "meaning": {
+              "en": "Slowly, please."
+            }
+          },
+          {
+            "de": "Was bedeutet das?",
+            "meaning": {
+              "en": "What does that mean?"
+            }
+          },
+          {
+            "de": "Wie schreibt man das?",
+            "meaning": {
+              "en": "How do you write that?"
+            }
+          },
+          {
+            "de": "Ich verstehe das nicht.",
+            "meaning": {
+              "en": "I don't understand that."
+            }
+          },
+          {
+            "de": "Ich habe eine Frage.",
+            "meaning": {
+              "en": "I have a question."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "In class"
+        },
+        "lines": [
+          {
+            "de": "das Buch, das Heft",
+            "meaning": {
+              "en": "book, exercise book"
+            }
+          },
+          {
+            "de": "der Stift, der Kuli",
+            "meaning": {
+              "en": "pen"
+            }
+          },
+          {
+            "de": "das Papier, die Seite",
+            "meaning": {
+              "en": "paper, page"
+            }
+          },
+          {
+            "de": "die Aufgabe, die Übung",
+            "meaning": {
+              "en": "task, exercise"
+            }
+          },
+          {
+            "de": "die Tafel",
+            "meaning": {
+              "en": "board"
+            }
+          },
+          {
+            "de": "der Test, die Prüfung",
+            "meaning": {
+              "en": "test, exam"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Booking a course"
+        },
+        "lines": [
+          {
+            "de": "Ich möchte einen Deutschkurs machen.",
+            "meaning": {
+              "en": "I'd like to take a German course."
+            }
+          },
+          {
+            "de": "Wann beginnt der nächste Kurs?",
+            "meaning": {
+              "en": "When does the next course start?"
+            }
+          },
+          {
+            "de": "Gibt es auch einen Kurs am Abend?",
+            "meaning": {
+              "en": "Is there an evening course, too?"
+            }
+          },
+          {
+            "de": "Wie viel kostet der Kurs?",
+            "meaning": {
+              "en": "How much is the course?"
+            }
+          },
+          {
+            "de": "Ich bin Anfänger.",
+            "meaning": {
+              "en": "I'm a beginner."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Ich verstehe nicht das.",
+            "right": "Ich verstehe das nicht.",
+            "why": {
+              "en": "<de>nicht</de> goes to the end."
+            }
+          },
+          {
+            "wrong": "Können Sie wiederholen das?",
+            "right": "Können Sie das bitte wiederholen?",
+            "why": {
+              "en": "The second verb goes to the end."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "alltag": {
+    "de": "Alltag",
+    "summary": {
+      "en": "Your day, the weather, offices and the small polite words that make German sound friendly."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "A normal day"
+        },
+        "lines": [
+          {
+            "de": "Ich stehe um sieben Uhr auf.",
+            "meaning": {
+              "en": "I get up at seven."
+            }
+          },
+          {
+            "de": "Ich frühstücke und trinke Kaffee.",
+            "meaning": {
+              "en": "I have breakfast and drink coffee."
+            }
+          },
+          {
+            "de": "Dann fahre ich zur Arbeit.",
+            "meaning": {
+              "en": "Then I go to work."
+            }
+          },
+          {
+            "de": "Nach der Arbeit kaufe ich ein.",
+            "meaning": {
+              "en": "After work I go shopping."
+            }
+          },
+          {
+            "de": "Am Abend koche ich und sehe fern.",
+            "meaning": {
+              "en": "In the evening I cook and watch TV."
+            }
+          },
+          {
+            "de": "Ich gehe um elf ins Bett.",
+            "meaning": {
+              "en": "I go to bed at eleven."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "The weather"
+        },
+        "lines": [
+          {
+            "de": "Wie ist das Wetter?",
+            "meaning": {
+              "en": "What's the weather like?"
+            }
+          },
+          {
+            "de": "Die Sonne scheint.",
+            "meaning": {
+              "en": "The sun is shining."
+            }
+          },
+          {
+            "de": "Es regnet.",
+            "meaning": {
+              "en": "It's raining."
+            }
+          },
+          {
+            "de": "Es schneit.",
+            "meaning": {
+              "en": "It's snowing."
+            }
+          },
+          {
+            "de": "Es ist warm. Es ist kalt.",
+            "meaning": {
+              "en": "It's warm. It's cold."
+            }
+          },
+          {
+            "de": "Es ist windig.",
+            "meaning": {
+              "en": "It's windy."
+            }
+          },
+          {
+            "de": "Es sind 20 Grad.",
+            "meaning": {
+              "en": "It's 20 degrees."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Offices and services"
+        },
+        "lines": [
+          {
+            "de": "Ich möchte einen Brief schicken.",
+            "meaning": {
+              "en": "At the post office: I'd like to send a letter."
+            }
+          },
+          {
+            "de": "Ich möchte ein Konto eröffnen.",
+            "meaning": {
+              "en": "At the bank: I'd like to open an account."
+            }
+          },
+          {
+            "de": "Ich möchte mich anmelden.",
+            "meaning": {
+              "en": "At the town office: I'd like to register my address."
+            }
+          },
+          {
+            "de": "Wo muss ich unterschreiben?",
+            "meaning": {
+              "en": "Where do I have to sign?"
+            }
+          },
+          {
+            "de": "Bitte ziehen Sie eine Nummer.",
+            "meaning": {
+              "en": "Please take a number."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Polite words"
+        },
+        "lines": [
+          {
+            "de": "Bitte. Danke.",
+            "meaning": {
+              "en": "Please. Thank you."
+            }
+          },
+          {
+            "de": "Vielen Dank! – Bitte schön.",
+            "meaning": {
+              "en": "Thanks a lot! You're welcome."
+            }
+          },
+          {
+            "de": "Entschuldigung!",
+            "meaning": {
+              "en": "Excuse me! Sorry!"
+            }
+          },
+          {
+            "de": "Es tut mir leid.",
+            "meaning": {
+              "en": "I'm sorry."
+            }
+          },
+          {
+            "de": "Kein Problem.",
+            "meaning": {
+              "en": "No problem."
+            }
+          },
+          {
+            "de": "Natürlich! Gern!",
+            "meaning": {
+              "en": "Of course! Gladly!"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Es ist regnen.",
+            "right": "Es regnet.",
+            "why": {
+              "en": "Weather verbs work with <de>es</de> alone: <de>es regnet</de>, <de>es schneit</de>."
+            }
+          },
+          {
+            "wrong": "Ich bin kalt.",
+            "right": "Mir ist kalt.",
+            "why": {
+              "en": "<de>Ich bin kalt</de> means you are a cold person."
+            }
+          },
+          {
+            "wrong": "Ich aufstehe um sieben.",
+            "right": "Ich stehe um sieben auf.",
+            "why": {
+              "en": "The small part of the verb goes to the end."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

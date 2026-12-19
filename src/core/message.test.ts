@@ -43,6 +43,68 @@ describe('message check', () => {
     expect(find('Hallo Anna,\nich bin krank.\nViele Gruesse, Deniz', 'closing')[0]?.verdict).toBe('good');
   });
 
+  it('finds the closing in a message typed as one paragraph', () => {
+    const paragraph = 'Liebe Anna, am Samstag habe ich Geburtstag. Die Party ist um 18 Uhr bei mir. Kannst du einen Salat mitbringen?';
+    expect(find(`${paragraph} Viele Grüße Deniz`, 'closing')[0]?.verdict).toBe('good');
+    expect(find(`${paragraph} Viele Grüße, Deniz`, 'closing')[0]?.verdict).toBe('good');
+    expect(find(`${paragraph} Bis bald! Deniz`, 'closing')[0]?.verdict).toBe('good');
+    expect(find(`${paragraph} Viele Grüße`, 'closing')[0]).toMatchObject({ verdict: 'fix', reason: 'no-name' });
+    expect(find(paragraph, 'closing')[0]).toMatchObject({ verdict: 'fix', reason: 'missing' });
+    expect(find(`${paragraph} Viele Grüße Deniz`, 'greeting')[0]?.verdict).toBe('good');
+  });
+
+  it.each([
+    'Viele Grusse\nDeniz', 'Tschüs\nDeniz', 'Tschuess, Deniz', 'Gruß\nDeniz', 'Mit herzlichen Grüßen\nDeniz',
+    'Bis Samstag!\nDeniz', 'Bis später\nDeniz', 'Danke und bis Samstag!\nDeniz', 'Herzliche Grüße\nDeniz\nPS: Ich bringe Saft mit.', 'Viele Grüße\nDeniz Kaya\nTel. 0151 2345678',
+  ])('knows the closing "%s"', (closing) => {
+    expect(find(`Liebe Anna,\nich komme am Samstag.\n${closing}`, 'closing')[0]?.verdict).toBe('good');
+  });
+
+  it('knows formal closings without umlauts in a formal message', () => {
+    const formal = { ...base, register: 'sie' as const };
+    for (const closing of ['Mit freundlichen Grussen\nDeniz Kaya', 'Mit freundlichem Gruß\nDeniz Kaya', 'Hochachtungsvoll\nDeniz Kaya']) {
+      expect(find(`Sehr geehrte Frau Weber,\nich bin krank.\n${closing}`, 'closing', formal)[0]?.verdict).toBe('good');
+    }
+    expect(find('Sehr geehrte Frau Weber,\nich bin krank.\nLiebe Grüße\nDeniz', 'closing', formal)[0]).toMatchObject({ verdict: 'look', reason: 'too-casual' });
+  });
+
+  it('asks instead of complaining when a name stands at the end without a closing it knows', () => {
+    expect(find('Liebe Anna,\nich komme am Samstag.\nIch freue mich auf dich!\nElif', 'closing')[0]).toMatchObject({ verdict: 'look', reason: 'unclear' });
+    expect(checkMessage(base, 'Liebe Anna,\nich komme am Samstag.\nIch freue mich auf dich!\nElif').errorTags).not.toContain('message.closing');
+  });
+
+  it('does not take a time for a closing', () => {
+    expect(find('Liebe Anna,\nich arbeite bis Samstag. Kommst du?', 'closing')[0]).toMatchObject({ verdict: 'fix', reason: 'missing' });
+  });
+
+  it.each(['Liebes Team,', 'Servus Anna,', 'Meine liebe Anna,', 'Moin Anna!', 'Betreff: Samstag\nLiebe Anna,'])('knows the greeting "%s"', (greeting) => {
+    expect(find(`${greeting}\nich komme am Samstag.\nViele Grüße\nDeniz`, 'greeting')[0]?.verdict).toBe('good');
+  });
+
+  it('asks instead of complaining about a first line that looks like a greeting', () => {
+    expect(find('Grüß dich, Anna!\nich komme am Samstag.\nViele Grüße\nDeniz', 'greeting')[0]).toMatchObject({ verdict: 'look', reason: 'unclear' });
+    expect(find('Na Anna,\nich komme am Samstag.\nViele Grüße\nDeniz', 'greeting')[0]).toMatchObject({ verdict: 'look', reason: 'unclear' });
+  });
+
+  it.each([
+    'Meine Schwester kommt auch… Sie bringt Saft mit.', 'Meine Schwester kommt auch 🙂 Sie bringt Saft mit.', 'Meine Schwester kommt auch – Sie bringt Saft mit.',
+    'Meine Schwester kommt auch.  Sie bringt Saft mit.', 'Meine Schwester sagt: „Ich komme.“ Sie bringt Saft mit.', 'Meine Eltern kommen auch. Ihr Auto ist neu.', 'Meine Schwester kommt auch.\n  Sie bringt Saft mit.',
+  ])('does not take "Sie" at the start of a sentence for the formal address: %s', (sentence) => {
+    expect(find(`Liebe Anna,\nich komme am Samstag.\n${sentence}\nViele Grüße\nDeniz`, 'register')).toEqual([]);
+  });
+
+  it('does not check a sentence that is broken over two lines as two sentences', () => {
+    expect(find('Liebe Anna,\nich komme am Samstag. Ich hoffe, dass\ndu auch kommst.\nViele Grüße\nDeniz', 'order')).toEqual([]);
+    expect(find('Liebe Anna,\nam Samstag ich\nkomme zu dir.\nViele Grüße\nDeniz', 'order')[0]).toMatchObject({ issue: 'verb-second', suggestion: 'am Samstag komme ich zu dir.' });
+  });
+
+  it('takes "Dein" as a closing only where it signs the message', () => {
+    expect(find('Liebe Anna,\nich bin krank.\nDein Deniz', 'closing')[0]?.verdict).toBe('good');
+    expect(find('Liebe Anna, ich bin krank. Deine Elif', 'closing')[0]?.verdict).toBe('good');
+    expect(find('Liebe Anna,\nwie ist deine Adresse?', 'closing')[0]).toMatchObject({ verdict: 'fix', reason: 'missing' });
+    expect(find('Liebe Anna, ich komme gern. Danke für deine Hilfe.', 'closing')[0]).toMatchObject({ verdict: 'fix', reason: 'missing' });
+  });
+
   it('notices du and Sie in one message', () => {
     expect(find(good.replace('Kannst du', 'Können Sie'), 'register')[0]).toMatchObject({ verdict: 'fix', found: ['Sie'], expected: 'du' });
     const formal = { ...base, register: 'sie' as const };
@@ -53,6 +115,13 @@ describe('message check', () => {
   it('reports word order with the repaired sentence', () => {
     const [finding] = find(good.replace('am Samstag habe ich', 'am Samstag ich habe'), 'order');
     expect(finding).toMatchObject({ issue: 'verb-second', suggestion: 'am Samstag habe ich Geburtstag.' });
+  });
+
+  it('checks the first sentence too when the greeting stands in front of it', () => {
+    const [finding] = find('Liebe Anna, am Samstag ich habe Geburtstag. Die Party ist um 18 Uhr bei mir. Viele Grüße Deniz', 'order');
+    expect(finding).toMatchObject({ issue: 'verb-second', suggestion: 'am Samstag habe ich Geburtstag.' });
+    expect(find('Hallo Anna, am Samstag habe ich Geburtstag. Die Party ist um 18 Uhr bei mir. Viele Grüße Deniz', 'order')).toEqual([]);
+    expect(find('Sehr geehrte Frau Klein, morgen ich kann nicht kommen. Mit freundlichen Grüßen Deniz Kaya', 'order', { ...base, register: 'sie' })[0]).toMatchObject({ issue: 'verb-second' });
   });
 
   it('hints at umlauts, small nouns and question marks without calling them errors', () => {
