@@ -4,6 +4,7 @@ import { AudioChoiceTrainer, AudioTrueFalseTrainer } from './ListeningTrainer';
 import { MessageTrainer } from './MessageTrainer';
 import { OrderTrainer } from './OrderTrainer';
 import { AdTrainer, DrillChoiceTrainer, SignTrainer } from './simple';
+import { SpeakingTrainer } from './SpeakingTrainer';
 import { TextTrainer } from './TextTrainer';
 import type { TrainerProps } from './types';
 import { VocabTrainer } from './VocabTrainer';
@@ -21,5 +22,7 @@ export function Trainer({ exercise, ...props }: TrainerProps<Exercise>) {
     case 'drill_order': return <OrderTrainer exercise={exercise} {...props} />;
     case 'drill_choice': return <DrillChoiceTrainer exercise={exercise} {...props} />;
     case 'vocab': return <VocabTrainer exercise={exercise} {...props} />;
+    case 'speak_question':
+    case 'speak_request': return <SpeakingTrainer exercise={exercise} {...props} />;
   }
 }

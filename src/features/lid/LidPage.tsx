@@ -5,14 +5,14 @@ import { Link } from 'react-router';
 import { civicsById, civicsQuestions } from '@/content/civics';
 import { civicsTopics, type CivicsTopic } from '@/content/schema';
 import { civicsTest, expectedRight, knownOf, mistakesOf, pastTests, standings, verdictOf } from '@/core/civics';
-import { countStates, isBegun, isComplete, statesFor, statesOf, whereAmI } from '@/core/states';
+import { countStates, isBegun, isComplete, statesFor, statesOf, whereLeftOff } from '@/core/states';
 import type { CivicsAttempt } from '@/core/types';
 import { useCivicsAttempts } from '@/db/progress';
 import { useLanguage } from '@/i18n';
 import { Bar, ShareBar, useCountText } from '@/ui/Bar';
 import { Button, buttonClass } from '@/ui/Button';
 import { Card } from '@/ui/Card';
-import { HereCard, hereLink, HereLinks } from '@/ui/HereCard';
+import { ContinueCard, MoreLinks } from '@/ui/ContinueCard';
 import { Note } from '@/ui/Note';
 import { Page, Sheet, usePageTitle } from '@/ui/Page';
 import { ProgressRow } from '@/ui/ProgressRow';
@@ -39,7 +39,7 @@ function Test({ attempts }: { attempts: CivicsAttempt[] }) {
         {run && !run.finished ? (
           <>
             <Link to="/lid/test" className={buttonClass('secondary')}>{t('lid.testContinue')}</Link>
-            <button type="button" onClick={() => testStore.set(null)} className={hereLink}>{t('lid.testDiscard')}</button>
+            <button type="button" onClick={() => testStore.set(null)} className="chip">{t('lid.testDiscard')}</button>
             <span className="flex w-full items-center gap-3 text-sm text-muted tabular-nums">
               {done > 0 && <ShareBar share={done / run.items.length} className="h-1.5 w-24" />}
               {t('lid.answered', { done, total: run.items.length })}
@@ -48,7 +48,7 @@ function Test({ attempts }: { attempts: CivicsAttempt[] }) {
         ) : (
           <>
             <Button onClick={test}>{t('lid.testStart')}</Button>
-            {run && <Link to="/lid/test" className={hereLink}>{t('lid.lastResult')}</Link>}
+            {run && <Link to="/lid/test" className="chip">{t('lid.lastResult')}</Link>}
           </>
         )}
       </div>
@@ -78,7 +78,7 @@ function Facts({ complete, className }: { complete: boolean; className?: string 
   return (
     <Card label={t('lid.facts')} className={className}>
       <p className="text-aside">{t('lid.factsText', civicsTest)}</p>
-      <p className="mt-4"><a href={officialPage} target="_blank" rel="noreferrer" className={hereLink}>{t('lid.link')}</a></p>
+      <p className="mt-4"><a href={officialPage} target="_blank" rel="noreferrer" className="chip">{t('lid.link')}</a></p>
       {complete && <p className="mt-4 text-sm text-muted">{t('lid.source')}</p>}
     </Card>
   );
@@ -109,7 +109,7 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
   const answered = known + mistakes;
 
   const topics = civicsTopics.filter((topic) => idsOf(topic).length > 0);
-  const where = whereAmI({
+  const where = whereLeftOff({
     places: topics,
     // A practice test asks questions from every topic, so it does not say where you were working.
     visits: attempts.filter(({ mode }) => mode !== 'mock').flatMap(({ exerciseId, at }) => { const topic = civicsById(exerciseId)?.topic; return topic ? [{ place: topic, at }] : []; }),
@@ -119,9 +119,9 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
   const [round, ...others] = open;
   const tests = pastTests(attempts).slice(0, SHOWN_TESTS);
   const nameOf = (key: string) => (key === 'all' ? t('lid.mixed') : key === 'mistakes' ? t('lid.mistakesRound') : isTopic(key) ? t(`lid.topics.${key}`) : key);
-  const here = round?.key ?? where.place;
+  const current = round?.key ?? where.place;
   const first = where.first && !round;
-  const before = where.before.filter((topic) => topic !== here);
+  const before = where.before.filter((topic) => topic !== current);
   const more = [
     ...others.map(({ key }) => ({ key, label: nameOf(key) })),
     ...(open.some(({ key }) => key === 'all') ? [] : [{ key: 'all', label: t('lid.mixed') }]),
@@ -135,30 +135,30 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
         {/* Two columns on a laptop, as on the A1 home page: where you are and how far, and beside it the topics and the test. */}
         <div className="grid gap-4 wide:gap-5 two:grid-cols-[26rem_minmax(0,1fr)] two:items-start">
           <div ref={rail} className="rail grid gap-4 wide:grid-cols-12 wide:gap-5 two:grid-cols-1">
-            <HereCard
+            <ContinueCard
               className="wide:col-span-7 two:col-span-1"
-              label={t(first ? 'home.startHere' : 'home.here')}
-              title={here && nameOf(here)}
-              states={here && isTopic(here) ? statesIn(here) : undefined}
+              label={t(first ? 'home.startHere' : 'home.leftOff')}
+              title={current && nameOf(current)}
+              states={current && isTopic(current) ? statesIn(current) : undefined}
               round={round}
               hue="civics"
               action={(
-                <Button look="primary" onClick={() => here && practise(here)}>
+                <Button look="primary" onClick={() => current && practise(current)}>
                   {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
                 </Button>
               )}
             >
               {before.length > 0 && (
-                <HereLinks label={t('home.before')}>
-                  {before.map((topic) => <button key={topic} type="button" onClick={() => practise(topic)} className={hereLink}>{nameOf(topic)}</button>)}
-                </HereLinks>
+                <MoreLinks label={t('home.before')}>
+                  {before.map((topic) => <button key={topic} type="button" onClick={() => practise(topic)} className="chip">{nameOf(topic)}</button>)}
+                </MoreLinks>
               )}
               {more.length > 0 && (
-                <HereLinks label={t('lid.other')}>
-                  {more.map(({ key, label }) => <button key={key} type="button" onClick={() => practise(key)} className={hereLink}>{label}</button>)}
-                </HereLinks>
+                <MoreLinks label={t('lid.other')}>
+                  {more.map(({ key, label }) => <button key={key} type="button" onClick={() => practise(key)} className="chip">{label}</button>)}
+                </MoreLinks>
               )}
-            </HereCard>
+            </ContinueCard>
 
             <section aria-label={t('home.overall')} className="card flex flex-col wide:col-span-5 two:col-span-1">
               <p className="flex flex-wrap items-end gap-x-3 gap-y-1">
@@ -179,7 +179,7 @@ function Home({ attempts }: { attempts: CivicsAttempt[] }) {
               <ol className="grid gap-1.5">
                 {topics.map((topic) => (
                   <li key={topic}>
-                    <ProgressRow name={nameOf(topic)} states={statesIn(topic)} here={topic === here} go={() => practise(topic)} aside={open.some(({ key }) => key === topic) ? t('common.roundOpen') : undefined} />
+                    <ProgressRow name={nameOf(topic)} states={statesIn(topic)} current={topic === current} go={() => practise(topic)} aside={open.some(({ key }) => key === topic) ? t('common.roundOpen') : undefined} />
                   </li>
                 ))}
               </ol>

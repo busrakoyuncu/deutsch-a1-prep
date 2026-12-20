@@ -25,3 +25,21 @@ export function orderDraft(draft: unknown, tiles: number, start: number[]): numb
   if (!placed || new Set(placed).size !== placed.length) return start;
   return start.every((tile, i) => placed[i] === tile) ? placed : start;
 }
+
+const turn = z.object({
+  text: z.string(),
+  /** How long it took to start, in milliseconds. Measured once, at the first try. */
+  ms: z.number().nonnegative().optional(),
+  /** True if any of it came through the microphone. */
+  spoken: z.boolean().catch(false),
+  /** The points the learner gave it. */
+  level: z.number().nonnegative().optional(),
+});
+const speaking = z.object({ stage: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]), turns: z.tuple([turn, turn]) });
+
+export type SpeakingTurn = z.infer<typeof turn>;
+export type SpeakingDraft = z.infer<typeof speaking>;
+
+/** A speaking card: where the little conversation stands, and what was said in each of its two turns. */
+export const speakingDraft = (draft: unknown): SpeakingDraft =>
+  speaking.safeParse(draft).data ?? { stage: 0, turns: [{ text: '', spoken: false }, { text: '', spoken: false }] };

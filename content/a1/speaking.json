@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "p2-fruehstueck",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "essen",
+    "voice": "w1",
+    "theme": "Essen und Trinken",
+    "word": "Frühstück",
+    "meaning": { "en": "breakfast" },
+    "stems": ["frühstück"],
+    "questions": [
+      { "de": "Was essen Sie zum Frühstück?", "meaning": { "en": "What do you eat for breakfast?" } },
+      { "de": "Wann frühstückst du?", "meaning": { "en": "When do you have breakfast?" } },
+      { "de": "Trinken Sie Kaffee zum Frühstück?", "meaning": { "en": "Do you drink coffee with breakfast?" } }
+    ],
+    "replies": [
+      { "on": ["was", "welche"], "de": "Zum Frühstück esse ich Brot mit Käse.", "meaning": { "en": "For breakfast I eat bread with cheese." } },
+      { "on": ["wann", "wie-oft", "wie-lange"], "de": "Ich frühstücke um sieben Uhr.", "meaning": { "en": "I have breakfast at seven o'clock." } },
+      { "on": ["ja-nein"], "de": "Ja. Ich esse Brot und trinke Kaffee.", "meaning": { "en": "Yes. I eat bread and drink coffee." } },
+      { "de": "Ich frühstücke um sieben Uhr. Ich esse Brot mit Käse.", "meaning": { "en": "I have breakfast at seven. I eat bread with cheese." } }
+    ],
+    "partner": {
+      "word": "Mittagessen",
+      "meaning": { "en": "lunch" },
+      "question": { "de": "Was essen Sie gern zum Mittagessen?", "meaning": { "en": "What do you like to eat for lunch?" } },
+      "answers": [
+        { "de": "Ich esse gern Suppe.", "meaning": { "en": "I like to eat soup." } },
+        { "de": "Zum Mittagessen esse ich oft Reis mit Gemüse.", "meaning": { "en": "For lunch I often eat rice with vegetables." } },
+        { "de": "Ich esse nur einen Salat.", "meaning": { "en": "I only eat a salad." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-restaurant",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "essen",
+    "voice": "m1",
+    "theme": "Essen und Trinken",
+    "word": "Restaurant",
+    "meaning": { "en": "restaurant" },
+    "stems": ["restaurant"],
+    "questions": [
+      { "de": "Gehen Sie oft ins Restaurant?", "meaning": { "en": "Do you often go to a restaurant?" } },
+      { "de": "Wie oft gehst du ins Restaurant?", "meaning": { "en": "How often do you go to a restaurant?" } },
+      { "de": "Wo ist hier ein gutes Restaurant?", "meaning": { "en": "Where is a good restaurant here?" } }
+    ],
+    "replies": [
+      { "on": ["ja-nein"], "de": "Nein, nicht oft. Ich koche lieber zu Hause.", "meaning": { "en": "No, not often. I prefer to cook at home." } },
+      { "on": ["wie-oft", "wann"], "de": "Ich gehe einmal im Monat ins Restaurant.", "meaning": { "en": "I go to a restaurant once a month." } },
+      { "on": ["wo", "welche", "was"], "de": "Das Restaurant am Bahnhof ist sehr gut.", "meaning": { "en": "The restaurant at the station is very good." } },
+      { "de": "Ich gehe nicht oft ins Restaurant. Ich koche gern zu Hause.", "meaning": { "en": "I don't often go to a restaurant. I like cooking at home." } }
+    ],
+    "partner": {
+      "word": "Lieblingsessen",
+      "meaning": { "en": "favourite food" },
+      "question": { "de": "Was ist Ihr Lieblingsessen?", "meaning": { "en": "What is your favourite food?" } },
+      "answers": [
+        { "de": "Mein Lieblingsessen ist Pizza.", "meaning": { "en": "My favourite food is pizza." } },
+        { "de": "Ich esse sehr gern Fisch.", "meaning": { "en": "I like eating fish very much." } },
+        { "de": "Nudeln mit Käse.", "meaning": { "en": "Pasta with cheese." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-supermarkt",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "einkaufen",
+    "voice": "w2",
+    "theme": "Einkaufen",
+    "word": "Supermarkt",
+    "meaning": { "en": "supermarket" },
+    "stems": ["supermarkt"],
+    "questions": [
+      { "de": "Wo ist hier ein Supermarkt?", "meaning": { "en": "Where is a supermarket here?" } },
+      { "de": "Wann gehen Sie in den Supermarkt?", "meaning": { "en": "When do you go to the supermarket?" } },
+      { "de": "Was kaufst du im Supermarkt?", "meaning": { "en": "What do you buy at the supermarket?" } }
+    ],
+    "replies": [
+      { "on": ["wo", "wohin"], "de": "Der Supermarkt ist neben der Post.", "meaning": { "en": "The supermarket is next to the post office." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich gehe am Samstag in den Supermarkt.", "meaning": { "en": "I go to the supermarket on Saturday." } },
+      { "on": ["was", "welche"], "de": "Ich kaufe Brot, Milch und Obst.", "meaning": { "en": "I buy bread, milk and fruit." } },
+      { "on": ["ja-nein"], "de": "Ja, ich kaufe oft im Supermarkt ein.", "meaning": { "en": "Yes, I often shop at the supermarket." } },
+      { "de": "Ich gehe am Samstag in den Supermarkt. Ich kaufe Brot und Obst.", "meaning": { "en": "I go to the supermarket on Saturday. I buy bread and fruit." } }
+    ],
+    "partner": {
+      "word": "Markt",
+      "meaning": { "en": "market" },
+      "question": { "de": "Kaufen Sie auch auf dem Markt ein?", "meaning": { "en": "Do you also shop at the market?" } },
+      "answers": [
+        { "de": "Ja, am Samstag. Ich kaufe dort Gemüse.", "meaning": { "en": "Yes, on Saturday. I buy vegetables there." } },
+        { "de": "Nein, der Markt ist zu teuer.", "meaning": { "en": "No, the market is too expensive." } },
+        { "de": "Ja, ich gehe gern auf den Markt.", "meaning": { "en": "Yes, I like going to the market." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-kleidung",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "einkaufen",
+    "voice": "m2",
+    "theme": "Einkaufen",
+    "word": "Kleidung",
+    "meaning": { "en": "clothes" },
+    "stems": ["kleidung", "kleider"],
+    "questions": [
+      { "de": "Wo kaufen Sie Kleidung?", "meaning": { "en": "Where do you buy clothes?" } },
+      { "de": "Kaufst du gern Kleidung?", "meaning": { "en": "Do you like buying clothes?" } },
+      { "de": "Welche Kleidung tragen Sie gern?", "meaning": { "en": "What clothes do you like to wear?" } }
+    ],
+    "replies": [
+      { "on": ["wo", "wohin"], "de": "Ich kaufe Kleidung in einem Geschäft im Zentrum.", "meaning": { "en": "I buy clothes in a shop in the centre." } },
+      { "on": ["ja-nein"], "de": "Nein, nicht so gern. Kleidung ist teuer.", "meaning": { "en": "No, not so much. Clothes are expensive." } },
+      { "on": ["welche", "was"], "de": "Ich trage gern Jeans und einen Pullover.", "meaning": { "en": "I like wearing jeans and a jumper." } },
+      { "de": "Ich kaufe nicht oft Kleidung. Sie ist teuer.", "meaning": { "en": "I don't often buy clothes. They are expensive." } }
+    ],
+    "partner": {
+      "word": "Schuhe",
+      "meaning": { "en": "shoes" },
+      "question": { "de": "Wo kaufen Sie Ihre Schuhe?", "meaning": { "en": "Where do you buy your shoes?" } },
+      "answers": [
+        { "de": "Ich kaufe Schuhe im Internet.", "meaning": { "en": "I buy shoes on the internet." } },
+        { "de": "In einem Geschäft in der Stadt.", "meaning": { "en": "In a shop in town." } },
+        { "de": "Im Zentrum. Dort sind sie billig.", "meaning": { "en": "In the centre. They are cheap there." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-wohnung",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "w1",
+    "theme": "Wohnen",
+    "word": "Wohnung",
+    "meaning": { "en": "flat" },
+    "stems": ["wohnung"],
+    "questions": [
+      { "de": "Wie groß ist Ihre Wohnung?", "meaning": { "en": "How big is your flat?" } },
+      { "de": "Wo ist deine Wohnung?", "meaning": { "en": "Where is your flat?" } },
+      { "de": "Haben Sie eine Wohnung oder ein Haus?", "meaning": { "en": "Do you have a flat or a house?" } }
+    ],
+    "replies": [
+      { "on": ["wie", "wie-viel"], "de": "Meine Wohnung ist klein. Sie hat zwei Zimmer.", "meaning": { "en": "My flat is small. It has two rooms." } },
+      { "on": ["wo", "wohin"], "de": "Meine Wohnung ist im Zentrum.", "meaning": { "en": "My flat is in the centre." } },
+      { "on": ["ja-nein"], "de": "Ich habe eine Wohnung. Sie ist klein, aber schön.", "meaning": { "en": "I have a flat. It is small but nice." } },
+      { "de": "Ich habe eine kleine Wohnung im Zentrum.", "meaning": { "en": "I have a small flat in the centre." } }
+    ],
+    "partner": {
+      "word": "Zimmer",
+      "meaning": { "en": "room" },
+      "question": { "de": "Wie viele Zimmer hat Ihre Wohnung?", "meaning": { "en": "How many rooms does your flat have?" } },
+      "answers": [
+        { "de": "Sie hat drei Zimmer.", "meaning": { "en": "It has three rooms." } },
+        { "de": "Zwei Zimmer, eine Küche und ein Bad.", "meaning": { "en": "Two rooms, a kitchen and a bathroom." } },
+        { "de": "Meine Wohnung hat nur ein Zimmer.", "meaning": { "en": "My flat has only one room." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-nachbarn",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "m1",
+    "theme": "Wohnen",
+    "word": "Nachbarn",
+    "meaning": { "en": "neighbours" },
+    "stems": ["nachbar"],
+    "questions": [
+      { "de": "Wie sind Ihre Nachbarn?", "meaning": { "en": "What are your neighbours like?" } },
+      { "de": "Kennen Sie Ihre Nachbarn?", "meaning": { "en": "Do you know your neighbours?" } },
+      { "de": "Sind deine Nachbarn nett?", "meaning": { "en": "Are your neighbours nice?" } }
+    ],
+    "replies": [
+      { "on": ["wie", "was", "wer"], "de": "Meine Nachbarn sind sehr nett.", "meaning": { "en": "My neighbours are very nice." } },
+      { "on": ["ja-nein"], "de": "Ja, meine Nachbarn sind nett. Wir sprechen oft.", "meaning": { "en": "Yes, my neighbours are nice. We often talk." } },
+      { "de": "Meine Nachbarn sind nett. Sie kommen aus Italien.", "meaning": { "en": "My neighbours are nice. They come from Italy." } }
+    ],
+    "partner": {
+      "word": "Garten",
+      "meaning": { "en": "garden" },
+      "question": { "de": "Haben Sie einen Garten?", "meaning": { "en": "Do you have a garden?" } },
+      "answers": [
+        { "de": "Nein, aber ich habe einen Balkon.", "meaning": { "en": "No, but I have a balcony." } },
+        { "de": "Ja, wir haben einen kleinen Garten.", "meaning": { "en": "Yes, we have a small garden." } },
+        { "de": "Nein, leider nicht.", "meaning": { "en": "No, unfortunately not." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-kinder",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "familie",
+    "voice": "w2",
+    "theme": "Familie",
+    "word": "Kinder",
+    "meaning": { "en": "children" },
+    "stems": ["kind"],
+    "questions": [
+      { "de": "Haben Sie Kinder?", "meaning": { "en": "Do you have children?" } },
+      { "de": "Wie alt sind Ihre Kinder?", "meaning": { "en": "How old are your children?" } },
+      { "de": "Wie viele Kinder hast du?", "meaning": { "en": "How many children do you have?" } }
+    ],
+    "replies": [
+      { "on": ["ja-nein"], "de": "Ja, ich habe zwei Kinder.", "meaning": { "en": "Yes, I have two children." } },
+      { "on": ["wie"], "de": "Meine Kinder sind vier und sieben Jahre alt.", "meaning": { "en": "My children are four and seven years old." } },
+      { "on": ["wie-viel"], "de": "Ich habe zwei Kinder, einen Sohn und eine Tochter.", "meaning": { "en": "I have two children, a son and a daughter." } },
+      { "de": "Ich habe einen Sohn und eine Tochter. Sie gehen in die Schule.", "meaning": { "en": "I have a son and a daughter. They go to school." } }
+    ],
+    "partner": {
+      "word": "Geschwister",
+      "meaning": { "en": "brothers and sisters" },
+      "question": { "de": "Haben Sie Geschwister?", "meaning": { "en": "Do you have brothers and sisters?" } },
+      "answers": [
+        { "de": "Ja, ich habe einen Bruder.", "meaning": { "en": "Yes, I have a brother." } },
+        { "de": "Ja, zwei Schwestern. Sie leben in der Türkei.", "meaning": { "en": "Yes, two sisters. They live in Turkey." } },
+        { "de": "Nein, ich habe keine Geschwister.", "meaning": { "en": "No, I have no brothers or sisters." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-eltern",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "familie",
+    "voice": "m2",
+    "theme": "Familie",
+    "word": "Eltern",
+    "meaning": { "en": "parents" },
+    "stems": ["eltern"],
+    "questions": [
+      { "de": "Wo wohnen Ihre Eltern?", "meaning": { "en": "Where do your parents live?" } },
+      { "de": "Wie heißen deine Eltern?", "meaning": { "en": "What are your parents called?" } },
+      { "de": "Besuchen Sie oft Ihre Eltern?", "meaning": { "en": "Do you often visit your parents?" } }
+    ],
+    "replies": [
+      { "on": ["wo", "wohin"], "de": "Meine Eltern wohnen in Polen.", "meaning": { "en": "My parents live in Poland." } },
+      { "on": ["wie", "wer"], "de": "Meine Eltern heißen Anna und Paul.", "meaning": { "en": "My parents are called Anna and Paul." } },
+      { "on": ["ja-nein", "wie-oft", "wann"], "de": "Ich besuche meine Eltern jeden Sommer.", "meaning": { "en": "I visit my parents every summer." } },
+      { "de": "Meine Eltern wohnen in Polen. Ich besuche sie jeden Sommer.", "meaning": { "en": "My parents live in Poland. I visit them every summer." } }
+    ],
+    "partner": {
+      "word": "verheiratet",
+      "meaning": { "en": "married" },
+      "question": { "de": "Sind Sie verheiratet?", "meaning": { "en": "Are you married?" } },
+      "answers": [
+        { "de": "Ja, ich bin verheiratet.", "meaning": { "en": "Yes, I am married." } },
+        { "de": "Nein, ich bin ledig.", "meaning": { "en": "No, I am single." } },
+        { "de": "Ja, seit zwei Jahren.", "meaning": { "en": "Yes, for two years." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-hobby",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "w1",
+    "theme": "Freizeit",
+    "word": "Hobby",
+    "meaning": { "en": "hobby" },
+    "stems": ["hobby", "hobbi"],
+    "questions": [
+      { "de": "Was ist Ihr Hobby?", "meaning": { "en": "What is your hobby?" } },
+      { "de": "Haben Sie ein Hobby?", "meaning": { "en": "Do you have a hobby?" } },
+      { "de": "Was sind deine Hobbys?", "meaning": { "en": "What are your hobbies?" } }
+    ],
+    "replies": [
+      { "on": ["was", "welche"], "de": "Mein Hobby ist Musik. Ich spiele Gitarre.", "meaning": { "en": "My hobby is music. I play the guitar." } },
+      { "on": ["ja-nein"], "de": "Ja, ich spiele gern Gitarre.", "meaning": { "en": "Yes, I like playing the guitar." } },
+      { "de": "Ich spiele gern Gitarre und ich lese gern.", "meaning": { "en": "I like playing the guitar and I like reading." } }
+    ],
+    "partner": {
+      "word": "Sport",
+      "meaning": { "en": "sport" },
+      "question": { "de": "Machen Sie gern Sport?", "meaning": { "en": "Do you like doing sport?" } },
+      "answers": [
+        { "de": "Ja, ich schwimme gern.", "meaning": { "en": "Yes, I like swimming." } },
+        { "de": "Ja, ich spiele jeden Samstag Fußball.", "meaning": { "en": "Yes, I play football every Saturday." } },
+        { "de": "Nein, ich mache nicht gern Sport.", "meaning": { "en": "No, I don't like doing sport." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-wochenende",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "m1",
+    "theme": "Freizeit",
+    "word": "Wochenende",
+    "meaning": { "en": "weekend" },
+    "stems": ["wochenende"],
+    "questions": [
+      { "de": "Was machen Sie am Wochenende?", "meaning": { "en": "What do you do at the weekend?" } },
+      { "de": "Arbeitest du am Wochenende?", "meaning": { "en": "Do you work at the weekend?" } },
+      { "de": "Wohin fahren Sie am Wochenende?", "meaning": { "en": "Where do you go at the weekend?" } }
+    ],
+    "replies": [
+      { "on": ["was"], "de": "Am Wochenende treffe ich Freunde.", "meaning": { "en": "At the weekend I meet friends." } },
+      { "on": ["ja-nein"], "de": "Nein, am Wochenende habe ich frei.", "meaning": { "en": "No, at the weekend I am off." } },
+      { "on": ["wohin", "wo"], "de": "Ich fahre oft zu meiner Schwester nach Hamburg.", "meaning": { "en": "I often go to my sister's in Hamburg." } },
+      { "de": "Am Wochenende schlafe ich lange. Dann treffe ich Freunde.", "meaning": { "en": "At the weekend I sleep late. Then I meet friends." } }
+    ],
+    "partner": {
+      "word": "Kino",
+      "meaning": { "en": "cinema" },
+      "question": { "de": "Gehen Sie gern ins Kino?", "meaning": { "en": "Do you like going to the cinema?" } },
+      "answers": [
+        { "de": "Ja, ich sehe gern Filme.", "meaning": { "en": "Yes, I like watching films." } },
+        { "de": "Nein, ich sehe lieber zu Hause fern.", "meaning": { "en": "No, I prefer to watch TV at home." } },
+        { "de": "Ja, aber das Kino ist teuer.", "meaning": { "en": "Yes, but the cinema is expensive." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-musik",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "w2",
+    "theme": "Freizeit",
+    "word": "Musik",
+    "meaning": { "en": "music" },
+    "stems": ["musik"],
+    "questions": [
+      { "de": "Welche Musik hören Sie gern?", "meaning": { "en": "What music do you like to listen to?" } },
+      { "de": "Hörst du gern Musik?", "meaning": { "en": "Do you like listening to music?" } },
+      { "de": "Wann hören Sie Musik?", "meaning": { "en": "When do you listen to music?" } }
+    ],
+    "replies": [
+      { "on": ["welche", "was"], "de": "Ich höre gern Musik aus Spanien.", "meaning": { "en": "I like listening to music from Spain." } },
+      { "on": ["ja-nein"], "de": "Ja, ich höre jeden Tag Musik.", "meaning": { "en": "Yes, I listen to music every day." } },
+      { "on": ["wann", "wo", "wie-oft"], "de": "Ich höre am Abend Musik.", "meaning": { "en": "I listen to music in the evening." } },
+      { "de": "Ich höre gern Musik, am Abend und am Wochenende.", "meaning": { "en": "I like listening to music, in the evening and at the weekend." } }
+    ],
+    "partner": {
+      "word": "Bücher",
+      "meaning": { "en": "books" },
+      "question": { "de": "Lesen Sie gern Bücher?", "meaning": { "en": "Do you like reading books?" } },
+      "answers": [
+        { "de": "Ja, ich lese jeden Abend.", "meaning": { "en": "Yes, I read every evening." } },
+        { "de": "Nein, ich habe keine Zeit.", "meaning": { "en": "No, I have no time." } },
+        { "de": "Ja, aber nur auf Englisch.", "meaning": { "en": "Yes, but only in English." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-beruf",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "arbeit",
+    "voice": "w1",
+    "theme": "Arbeit",
+    "word": "Beruf",
+    "meaning": { "en": "job" },
+    "stems": ["beruf"],
+    "questions": [
+      { "de": "Was sind Sie von Beruf?", "meaning": { "en": "What is your job?" } },
+      { "de": "Was ist dein Beruf?", "meaning": { "en": "What is your job?" } },
+      { "de": "Arbeiten Sie gern in Ihrem Beruf?", "meaning": { "en": "Do you like working in your job?" } }
+    ],
+    "replies": [
+      { "on": ["was", "welche"], "de": "Ich bin Verkäuferin von Beruf.", "meaning": { "en": "I am a shop assistant." } },
+      { "on": ["ja-nein"], "de": "Ja, ich arbeite gern. Ich bin Verkäuferin.", "meaning": { "en": "Yes, I like my work. I am a shop assistant." } },
+      { "de": "Ich bin Verkäuferin. Ich arbeite in einem Geschäft.", "meaning": { "en": "I am a shop assistant. I work in a shop." } }
+    ],
+    "partner": {
+      "word": "Kollegen",
+      "meaning": { "en": "colleagues" },
+      "question": { "de": "Sind Ihre Kollegen nett?", "meaning": { "en": "Are your colleagues nice?" } },
+      "answers": [
+        { "de": "Ja, meine Kollegen sind sehr nett.", "meaning": { "en": "Yes, my colleagues are very nice." } },
+        { "de": "Ja, wir essen oft zusammen.", "meaning": { "en": "Yes, we often eat together." } },
+        { "de": "Es geht. Ich arbeite oft allein.", "meaning": { "en": "So-so. I often work alone." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-buero",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "arbeit",
+    "voice": "m2",
+    "theme": "Arbeit",
+    "word": "Büro",
+    "meaning": { "en": "office" },
+    "stems": ["büro"],
+    "questions": [
+      { "de": "Arbeiten Sie in einem Büro?", "meaning": { "en": "Do you work in an office?" } },
+      { "de": "Wo ist Ihr Büro?", "meaning": { "en": "Where is your office?" } },
+      { "de": "Wann bist du im Büro?", "meaning": { "en": "When are you in the office?" } }
+    ],
+    "replies": [
+      { "on": ["ja-nein"], "de": "Ja, ich arbeite in einem Büro in der Stadt.", "meaning": { "en": "Yes, I work in an office in town." } },
+      { "on": ["wo", "wohin"], "de": "Mein Büro ist am Bahnhof.", "meaning": { "en": "My office is at the station." } },
+      { "on": ["wann", "wie-lange"], "de": "Ich bin von acht bis fünf Uhr im Büro.", "meaning": { "en": "I am in the office from eight to five." } },
+      { "de": "Ich arbeite in einem Büro. Es ist am Bahnhof.", "meaning": { "en": "I work in an office. It is at the station." } }
+    ],
+    "partner": {
+      "word": "Pause",
+      "meaning": { "en": "break" },
+      "question": { "de": "Wann machen Sie Pause?", "meaning": { "en": "When do you take a break?" } },
+      "answers": [
+        { "de": "Um zwölf Uhr. Dann esse ich.", "meaning": { "en": "At twelve o'clock. Then I eat." } },
+        { "de": "Ich mache um ein Uhr Pause.", "meaning": { "en": "I take a break at one o'clock." } },
+        { "de": "Von zwölf bis halb eins.", "meaning": { "en": "From twelve to half past twelve." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-sommer",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "m1",
+    "theme": "Urlaub",
+    "word": "Sommer",
+    "meaning": { "en": "summer" },
+    "stems": ["sommer"],
+    "questions": [
+      { "de": "Wohin fahren Sie im Sommer?", "meaning": { "en": "Where do you go in summer?" } },
+      { "de": "Was machst du im Sommer?", "meaning": { "en": "What do you do in summer?" } },
+      { "de": "Haben Sie im Sommer Urlaub?", "meaning": { "en": "Do you have holidays in summer?" } }
+    ],
+    "replies": [
+      { "on": ["wohin", "wo"], "de": "Im Sommer fahre ich nach Italien.", "meaning": { "en": "In summer I go to Italy." } },
+      { "on": ["was"], "de": "Im Sommer fahre ich ans Meer und schwimme viel.", "meaning": { "en": "In summer I go to the sea and swim a lot." } },
+      { "on": ["ja-nein"], "de": "Ja, im Sommer habe ich drei Wochen Urlaub.", "meaning": { "en": "Yes, in summer I have three weeks of holiday." } },
+      { "de": "Im Sommer fahre ich nach Italien. Ich schwimme gern im Meer.", "meaning": { "en": "In summer I go to Italy. I like swimming in the sea." } }
+    ],
+    "partner": {
+      "word": "Hotel",
+      "meaning": { "en": "hotel" },
+      "question": { "de": "Schlafen Sie im Urlaub im Hotel?", "meaning": { "en": "Do you sleep in a hotel on holiday?" } },
+      "answers": [
+        { "de": "Ja, wir nehmen immer ein Hotel.", "meaning": { "en": "Yes, we always take a hotel." } },
+        { "de": "Nein, ich wohne bei meiner Familie.", "meaning": { "en": "No, I stay with my family." } },
+        { "de": "Nein, ein Hotel ist zu teuer.", "meaning": { "en": "No, a hotel is too expensive." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-meer",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "w2",
+    "theme": "Urlaub",
+    "word": "Meer",
+    "meaning": { "en": "sea" },
+    "stems": ["meer"],
+    "questions": [
+      { "de": "Fahren Sie gern ans Meer?", "meaning": { "en": "Do you like going to the sea?" } },
+      { "de": "Wo ist das Meer schön?", "meaning": { "en": "Where is the sea nice?" } },
+      { "de": "Wann fährst du ans Meer?", "meaning": { "en": "When do you go to the sea?" } }
+    ],
+    "replies": [
+      { "on": ["ja-nein"], "de": "Ja, ich liebe das Meer.", "meaning": { "en": "Yes, I love the sea." } },
+      { "on": ["wo", "wohin"], "de": "In Spanien ist das Meer sehr schön.", "meaning": { "en": "In Spain the sea is very nice." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich fahre im August ans Meer.", "meaning": { "en": "I go to the sea in August." } },
+      { "de": "Ich fahre gern ans Meer. Ich schwimme viel.", "meaning": { "en": "I like going to the sea. I swim a lot." } }
+    ],
+    "partner": {
+      "word": "Koffer",
+      "meaning": { "en": "suitcase" },
+      "question": { "de": "Wie viele Koffer nehmen Sie mit?", "meaning": { "en": "How many suitcases do you take with you?" } },
+      "answers": [
+        { "de": "Nur einen Koffer.", "meaning": { "en": "Only one suitcase." } },
+        { "de": "Ich nehme einen Koffer und eine Tasche mit.", "meaning": { "en": "I take a suitcase and a bag." } },
+        { "de": "Zwei. Ich habe immer zu viel.", "meaning": { "en": "Two. I always have too much." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-arzt",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "gesundheit",
+    "voice": "w1",
+    "theme": "Gesundheit",
+    "word": "Arzt",
+    "meaning": { "en": "doctor" },
+    "stems": ["arzt"],
+    "questions": [
+      { "de": "Wo ist Ihr Arzt?", "meaning": { "en": "Where is your doctor?" } },
+      { "de": "Haben Sie einen guten Arzt?", "meaning": { "en": "Do you have a good doctor?" } },
+      { "de": "Wann gehst du zum Arzt?", "meaning": { "en": "When do you go to the doctor?" } }
+    ],
+    "replies": [
+      { "on": ["wo", "wohin"], "de": "Mein Arzt ist im Zentrum, neben der Apotheke.", "meaning": { "en": "My doctor is in the centre, next to the pharmacy." } },
+      { "on": ["ja-nein"], "de": "Ja, mein Arzt ist sehr gut.", "meaning": { "en": "Yes, my doctor is very good." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich gehe am Montag zum Arzt. Ich habe einen Termin.", "meaning": { "en": "I am going to the doctor on Monday. I have an appointment." } },
+      { "de": "Mein Arzt ist sehr gut. Die Praxis ist im Zentrum.", "meaning": { "en": "My doctor is very good. The practice is in the centre." } }
+    ],
+    "partner": {
+      "word": "Obst",
+      "meaning": { "en": "fruit" },
+      "question": { "de": "Essen Sie viel Obst?", "meaning": { "en": "Do you eat a lot of fruit?" } },
+      "answers": [
+        { "de": "Ja, jeden Tag einen Apfel.", "meaning": { "en": "Yes, an apple every day." } },
+        { "de": "Ja, ich esse gern Äpfel.", "meaning": { "en": "Yes, I like eating apples." } },
+        { "de": "Nein, ich esse lieber Gemüse.", "meaning": { "en": "No, I prefer vegetables." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-schlafen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "gesundheit",
+    "voice": "m1",
+    "theme": "Gesundheit",
+    "word": "schlafen",
+    "meaning": { "en": "to sleep" },
+    "stems": ["schlaf"],
+    "questions": [
+      { "de": "Wie lange schlafen Sie?", "meaning": { "en": "How long do you sleep?" } },
+      { "de": "Schläfst du gut?", "meaning": { "en": "Do you sleep well?" } },
+      { "de": "Wann gehen Sie schlafen?", "meaning": { "en": "When do you go to sleep?" } }
+    ],
+    "replies": [
+      { "on": ["wie-lange", "wie-viel", "wie"], "de": "Ich schlafe sieben Stunden.", "meaning": { "en": "I sleep seven hours." } },
+      { "on": ["ja-nein"], "de": "Ja, ich schlafe gut.", "meaning": { "en": "Yes, I sleep well." } },
+      { "on": ["wann"], "de": "Ich gehe um elf Uhr schlafen.", "meaning": { "en": "I go to sleep at eleven o'clock." } },
+      { "de": "Ich schlafe sieben Stunden. Um elf gehe ich ins Bett.", "meaning": { "en": "I sleep seven hours. At eleven I go to bed." } }
+    ],
+    "partner": {
+      "word": "müde",
+      "meaning": { "en": "tired" },
+      "question": { "de": "Sind Sie oft müde?", "meaning": { "en": "Are you often tired?" } },
+      "answers": [
+        { "de": "Ja, am Morgen bin ich immer müde.", "meaning": { "en": "Yes, in the morning I am always tired." } },
+        { "de": "Nein, ich schlafe genug.", "meaning": { "en": "No, I sleep enough." } },
+        { "de": "Ja, ich arbeite zu viel.", "meaning": { "en": "Yes, I work too much." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-deutschkurs",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "lernen",
+    "voice": "m2",
+    "theme": "Deutsch lernen",
+    "word": "Deutschkurs",
+    "meaning": { "en": "German course" },
+    "stems": ["deutschkurs", "kurs"],
+    "questions": [
+      { "de": "Wann ist Ihr Deutschkurs?", "meaning": { "en": "When is your German course?" } },
+      { "de": "Wo machst du den Deutschkurs?", "meaning": { "en": "Where do you do the German course?" } },
+      { "de": "Wie lange dauert der Deutschkurs?", "meaning": { "en": "How long does the German course take?" } }
+    ],
+    "replies": [
+      { "on": ["wann", "wie-oft"], "de": "Mein Deutschkurs ist am Montag und am Mittwoch.", "meaning": { "en": "My German course is on Monday and Wednesday." } },
+      { "on": ["wo", "wohin"], "de": "Ich mache den Deutschkurs in einer Sprachschule.", "meaning": { "en": "I do the German course at a language school." } },
+      { "on": ["wie-lange"], "de": "Der Deutschkurs dauert drei Monate.", "meaning": { "en": "The German course takes three months." } },
+      { "de": "Mein Deutschkurs ist am Montag und am Mittwoch. Er macht Spaß.", "meaning": { "en": "My German course is on Monday and Wednesday. It is fun." } }
+    ],
+    "partner": {
+      "word": "Hausaufgaben",
+      "meaning": { "en": "homework" },
+      "question": { "de": "Machen Sie jeden Tag Hausaufgaben?", "meaning": { "en": "Do you do homework every day?" } },
+      "answers": [
+        { "de": "Ja, jeden Abend eine Stunde.", "meaning": { "en": "Yes, one hour every evening." } },
+        { "de": "Nein, nur am Wochenende.", "meaning": { "en": "No, only at the weekend." } },
+        { "de": "Ja, aber nicht gern.", "meaning": { "en": "Yes, but I don't like it." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-sprachen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "lernen",
+    "voice": "w2",
+    "theme": "Deutsch lernen",
+    "word": "Sprachen",
+    "meaning": { "en": "languages" },
+    "stems": ["sprache"],
+    "questions": [
+      { "de": "Welche Sprachen sprechen Sie?", "meaning": { "en": "Which languages do you speak?" } },
+      { "de": "Wie viele Sprachen sprichst du?", "meaning": { "en": "How many languages do you speak?" } },
+      { "de": "Sprechen Sie viele Sprachen?", "meaning": { "en": "Do you speak many languages?" } }
+    ],
+    "replies": [
+      { "on": ["welche", "was"], "de": "Ich spreche Spanisch, Englisch und ein bisschen Deutsch.", "meaning": { "en": "I speak Spanish, English and a little German." } },
+      { "on": ["wie-viel"], "de": "Ich spreche drei Sprachen.", "meaning": { "en": "I speak three languages." } },
+      { "on": ["ja-nein"], "de": "Ja, ich spreche Spanisch, Englisch und Deutsch.", "meaning": { "en": "Yes, I speak Spanish, English and German." } },
+      { "de": "Ich spreche Spanisch und Englisch. Jetzt lerne ich Deutsch.", "meaning": { "en": "I speak Spanish and English. Now I am learning German." } }
+    ],
+    "partner": {
+      "word": "Lehrerin",
+      "meaning": { "en": "teacher (a woman)" },
+      "question": { "de": "Wie heißt Ihre Lehrerin?", "meaning": { "en": "What is your teacher called?" } },
+      "answers": [
+        { "de": "Sie heißt Frau Müller.", "meaning": { "en": "She is called Ms Müller." } },
+        { "de": "Meine Lehrerin heißt Frau Weber.", "meaning": { "en": "My teacher is called Ms Weber." } },
+        { "de": "Ich habe einen Lehrer. Er heißt Herr Klein.", "meaning": { "en": "I have a male teacher. He is called Mr Klein." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-auto",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "verkehr",
+    "voice": "m1",
+    "theme": "Unterwegs",
+    "word": "Auto",
+    "meaning": { "en": "car" },
+    "stems": ["auto"],
+    "questions": [
+      { "de": "Haben Sie ein Auto?", "meaning": { "en": "Do you have a car?" } },
+      { "de": "Fährst du gern Auto?", "meaning": { "en": "Do you like driving?" } },
+      { "de": "Fahren Sie mit dem Auto zur Arbeit?", "meaning": { "en": "Do you go to work by car?" } }
+    ],
+    "replies": [
+      { "on": ["ja-nein"], "de": "Nein, ich habe kein Auto. Ich fahre mit dem Bus.", "meaning": { "en": "No, I have no car. I go by bus." } },
+      { "de": "Ich habe kein Auto. In der Stadt fahre ich mit dem Bus.", "meaning": { "en": "I have no car. In town I go by bus." } }
+    ],
+    "partner": {
+      "word": "Fahrrad",
+      "meaning": { "en": "bicycle" },
+      "question": { "de": "Fahren Sie oft Fahrrad?", "meaning": { "en": "Do you often ride a bike?" } },
+      "answers": [
+        { "de": "Ja, jeden Tag zur Arbeit.", "meaning": { "en": "Yes, to work every day." } },
+        { "de": "Nein, ich habe kein Fahrrad.", "meaning": { "en": "No, I have no bike." } },
+        { "de": "Nur im Sommer.", "meaning": { "en": "Only in summer." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-bus",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "verkehr",
+    "voice": "w1",
+    "theme": "Unterwegs",
+    "word": "Bus",
+    "meaning": { "en": "bus" },
+    "stems": ["bus"],
+    "questions": [
+      { "de": "Wann fährt Ihr Bus?", "meaning": { "en": "When does your bus leave?" } },
+      { "de": "Fahren Sie mit dem Bus zur Arbeit?", "meaning": { "en": "Do you go to work by bus?" } },
+      { "de": "Wo fährt der Bus ab?", "meaning": { "en": "Where does the bus leave from?" } }
+    ],
+    "replies": [
+      { "on": ["wann", "wie-oft"], "de": "Mein Bus fährt um halb acht.", "meaning": { "en": "My bus leaves at half past seven." } },
+      { "on": ["ja-nein"], "de": "Ja, ich fahre jeden Tag mit dem Bus.", "meaning": { "en": "Yes, I go by bus every day." } },
+      { "on": ["wo", "wohin"], "de": "Der Bus fährt am Bahnhof ab.", "meaning": { "en": "The bus leaves from the station." } },
+      { "de": "Ich fahre jeden Tag mit dem Bus. Er fährt um halb acht.", "meaning": { "en": "I go by bus every day. It leaves at half past seven." } }
+    ],
+    "partner": {
+      "word": "Fahrkarte",
+      "meaning": { "en": "ticket" },
+      "question": { "de": "Was kostet Ihre Fahrkarte?", "meaning": { "en": "What does your ticket cost?" } },
+      "answers": [
+        { "de": "Sie kostet drei Euro.", "meaning": { "en": "It costs three euros." } },
+        { "de": "Meine Fahrkarte kostet 49 Euro im Monat.", "meaning": { "en": "My ticket costs 49 euros a month." } },
+        { "de": "Ich weiß es nicht genau.", "meaning": { "en": "I don't know exactly." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-aufstehen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "m2",
+    "theme": "Alltag",
+    "word": "aufstehen",
+    "meaning": { "en": "to get up" },
+    "stems": ["aufsteh", "stehe", "stehst", "steht", "aufgestanden"],
+    "questions": [
+      { "de": "Wann stehen Sie auf?", "meaning": { "en": "When do you get up?" } },
+      { "de": "Stehst du gern früh auf?", "meaning": { "en": "Do you like getting up early?" } },
+      { "de": "Um wie viel Uhr stehst du auf?", "meaning": { "en": "At what time do you get up?" } }
+    ],
+    "replies": [
+      { "on": ["wann", "wie"], "de": "Ich stehe um sechs Uhr auf.", "meaning": { "en": "I get up at six o'clock." } },
+      { "on": ["ja-nein"], "de": "Nein, ich schlafe gern lange.", "meaning": { "en": "No, I like to sleep late." } },
+      { "de": "Ich stehe um sechs Uhr auf. Dann frühstücke ich.", "meaning": { "en": "I get up at six o'clock. Then I have breakfast." } }
+    ],
+    "partner": {
+      "word": "Abend",
+      "meaning": { "en": "evening" },
+      "question": { "de": "Was machen Sie am Abend?", "meaning": { "en": "What do you do in the evening?" } },
+      "answers": [
+        { "de": "Ich koche und sehe fern.", "meaning": { "en": "I cook and watch TV." } },
+        { "de": "Am Abend lerne ich Deutsch.", "meaning": { "en": "In the evening I learn German." } },
+        { "de": "Ich gehe früh ins Bett.", "meaning": { "en": "I go to bed early." } }
+      ]
+    }
+  },
+  {
+    "id": "p2-geburtstag",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "termine",
+    "voice": "w2",
+    "theme": "Feiern",
+    "word": "Geburtstag",
+    "meaning": { "en": "birthday" },
+    "stems": ["geburtstag"],
+    "questions": [
+      { "de": "Wann haben Sie Geburtstag?", "meaning": { "en": "When is your birthday?" } },
+      { "de": "Wie feierst du deinen Geburtstag?", "meaning": { "en": "How do you celebrate your birthday?" } },
+      { "de": "Feiern Sie Ihren Geburtstag?", "meaning": { "en": "Do you celebrate your birthday?" } }
+    ],
+    "replies": [
+      { "on": ["wann"], "de": "Ich habe im Mai Geburtstag.", "meaning": { "en": "My birthday is in May." } },
+      { "on": ["wie", "was", "wo"], "de": "Ich feiere mit meiner Familie. Wir essen Kuchen.", "meaning": { "en": "I celebrate with my family. We eat cake." } },
+      { "on": ["ja-nein"], "de": "Ja, ich mache immer eine Party.", "meaning": { "en": "Yes, I always have a party." } },
+      { "de": "Ich habe im Mai Geburtstag. Ich feiere mit meiner Familie.", "meaning": { "en": "My birthday is in May. I celebrate with my family." } }
+    ],
+    "partner": {
+      "word": "Geschenk",
+      "meaning": { "en": "present" },
+      "question": { "de": "Was ist ein gutes Geschenk?", "meaning": { "en": "What is a good present?" } },
+      "answers": [
+        { "de": "Ein Buch ist immer gut.", "meaning": { "en": "A book is always good." } },
+        { "de": "Blumen sind immer schön.", "meaning": { "en": "Flowers are always nice." } },
+        { "de": "Ich kaufe gern Bücher.", "meaning": { "en": "I like buying books." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-stift",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "lernen",
+    "voice": "w1",
+    "picture": { "kind": "icon", "name": "pen" },
+    "word": "der Kugelschreiber",
+    "meaning": { "en": "a pen" },
+    "stems": ["kugelschreiber", "stift", "kuli"],
+    "requests": [
+      { "de": "Geben Sie mir bitte den Kugelschreiber.", "meaning": { "en": "Please give me the pen." } },
+      { "de": "Kann ich bitte deinen Stift haben?", "meaning": { "en": "Can I have your pen, please?" } },
+      { "de": "Ich brauche bitte einen Stift.", "meaning": { "en": "I need a pen, please." } }
+    ],
+    "reply": { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "book" },
+      "word": "das Buch",
+      "meaning": { "en": "a book" },
+      "request": { "de": "Geben Sie mir bitte das Buch.", "meaning": { "en": "Please give me the book." } },
+      "reactions": [
+        { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },
+        { "de": "Natürlich, bitte schön.", "meaning": { "en": "Of course, here you are." } },
+        { "de": "Einen Moment, bitte.", "meaning": { "en": "One moment, please." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-wasser",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "essen",
+    "voice": "m1",
+    "picture": { "kind": "icon", "name": "water" },
+    "word": "das Wasser",
+    "meaning": { "en": "a glass of water" },
+    "stems": ["wasser"],
+    "requests": [
+      { "de": "Ich möchte bitte ein Glas Wasser.", "meaning": { "en": "I would like a glass of water, please." } },
+      { "de": "Bringen Sie mir bitte ein Wasser.", "meaning": { "en": "Please bring me a water." } },
+      { "de": "Kann ich bitte ein Glas Wasser haben?", "meaning": { "en": "Can I have a glass of water, please?" } }
+    ],
+    "reply": { "de": "Ja, natürlich. Einen Moment, bitte.", "meaning": { "en": "Yes, of course. One moment, please." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "coffee" },
+      "word": "der Kaffee",
+      "meaning": { "en": "a coffee" },
+      "request": { "de": "Machen Sie mir bitte einen Kaffee.", "meaning": { "en": "Please make me a coffee." } },
+      "reactions": [
+        { "de": "Ja, gern. Mit Milch?", "meaning": { "en": "Yes, gladly. With milk?" } },
+        { "de": "Natürlich. Einen Moment, bitte.", "meaning": { "en": "Of course. One moment, please." } },
+        { "de": "Tut mir leid, ich habe keinen Kaffee.", "meaning": { "en": "Sorry, I have no coffee." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-tuer",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "wohnen",
+    "voice": "w2",
+    "picture": { "kind": "icon", "name": "door" },
+    "word": "die Tür",
+    "meaning": { "en": "the door" },
+    "stems": ["tür"],
+    "requests": [
+      { "de": "Machen Sie bitte die Tür zu.", "meaning": { "en": "Please close the door." } },
+      { "de": "Mach bitte die Tür auf.", "meaning": { "en": "Please open the door." } },
+      { "de": "Können Sie bitte die Tür schließen?", "meaning": { "en": "Can you close the door, please?" } }
+    ],
+    "reply": { "de": "Ja, sofort.", "meaning": { "en": "Yes, right away." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "light" },
+      "word": "das Licht",
+      "meaning": { "en": "the light" },
+      "request": { "de": "Machen Sie bitte das Licht an.", "meaning": { "en": "Please turn on the light." } },
+      "reactions": [
+        { "de": "Ja, sofort.", "meaning": { "en": "Yes, right away." } },
+        { "de": "Ja, kein Problem.", "meaning": { "en": "Yes, no problem." } },
+        { "de": "Ja, gern.", "meaning": { "en": "Yes, gladly." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-rauchen",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "alltag",
+    "voice": "m2",
+    "picture": { "kind": "icon", "name": "nosmoking" },
+    "word": "nicht rauchen",
+    "meaning": { "en": "no smoking" },
+    "stems": ["rauch"],
+    "requests": [
+      { "de": "Rauchen Sie hier bitte nicht.", "meaning": { "en": "Please do not smoke here." } },
+      { "de": "Bitte rauch nicht im Zimmer.", "meaning": { "en": "Please don't smoke in the room." } },
+      { "de": "Können Sie bitte draußen rauchen?", "meaning": { "en": "Can you smoke outside, please?" } }
+    ],
+    "reply": { "de": "Oh, Entschuldigung. Ich gehe nach draußen.", "meaning": { "en": "Oh, sorry. I will go outside." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "music" },
+      "word": "die Musik",
+      "meaning": { "en": "the music" },
+      "request": { "de": "Machen Sie bitte die Musik aus.", "meaning": { "en": "Please turn off the music." } },
+      "reactions": [
+        { "de": "Oh, Entschuldigung. Sofort.", "meaning": { "en": "Oh, sorry. Right away." } },
+        { "de": "Ja, kein Problem.", "meaning": { "en": "Yes, no problem." } },
+        { "de": "Tut mir leid. Ich mache sie aus.", "meaning": { "en": "Sorry. I will turn it off." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-taxi",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "verkehr",
+    "voice": "w1",
+    "picture": { "kind": "icon", "name": "taxi" },
+    "word": "das Taxi",
+    "meaning": { "en": "a taxi" },
+    "stems": ["taxi"],
+    "requests": [
+      { "de": "Rufen Sie bitte ein Taxi.", "meaning": { "en": "Please call a taxi." } },
+      { "de": "Können Sie mir bitte ein Taxi rufen?", "meaning": { "en": "Can you call me a taxi, please?" } },
+      { "de": "Ich brauche bitte ein Taxi.", "meaning": { "en": "I need a taxi, please." } }
+    ],
+    "reply": { "de": "Ja, gern. Das Taxi kommt in zehn Minuten.", "meaning": { "en": "Yes, gladly. The taxi will come in ten minutes." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "phone" },
+      "word": "das Telefon",
+      "meaning": { "en": "a phone" },
+      "request": { "de": "Rufen Sie mich bitte morgen an.", "meaning": { "en": "Please call me tomorrow." } },
+      "reactions": [
+        { "de": "Ja, das mache ich.", "meaning": { "en": "Yes, I will do that." } },
+        { "de": "Ja, gern. Wie ist Ihre Nummer?", "meaning": { "en": "Yes, gladly. What is your number?" } },
+        { "de": "Ja, natürlich.", "meaning": { "en": "Yes, of course." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-foto",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "freizeit",
+    "voice": "m1",
+    "picture": { "kind": "icon", "name": "camera" },
+    "word": "das Foto",
+    "meaning": { "en": "a photo" },
+    "stems": ["foto"],
+    "requests": [
+      { "de": "Machen Sie bitte ein Foto von uns.", "meaning": { "en": "Please take a photo of us." } },
+      { "de": "Kannst du bitte ein Foto machen?", "meaning": { "en": "Can you take a photo, please?" } },
+      { "de": "Können Sie bitte ein Foto machen?", "meaning": { "en": "Can you take a photo, please?" } }
+    ],
+    "reply": { "de": "Ja, gern. Einen Moment, bitte.", "meaning": { "en": "Yes, gladly. One moment, please." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "suitcase" },
+      "word": "der Koffer",
+      "meaning": { "en": "a suitcase" },
+      "request": { "de": "Helfen Sie mir bitte mit dem Koffer.", "meaning": { "en": "Please help me with the suitcase." } },
+      "reactions": [
+        { "de": "Ja, natürlich. Ich helfe Ihnen.", "meaning": { "en": "Yes, of course. I will help you." } },
+        { "de": "Ja, gern.", "meaning": { "en": "Yes, gladly." } },
+        { "de": "Tut mir leid, ich habe jetzt keine Zeit.", "meaning": { "en": "Sorry, I have no time now." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-rechnung",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "essen",
+    "voice": "w2",
+    "picture": { "kind": "icon", "name": "bill" },
+    "word": "die Rechnung",
+    "meaning": { "en": "the bill" },
+    "stems": ["rechnung", "bezahl", "zahl"],
+    "requests": [
+      { "de": "Die Rechnung, bitte.", "meaning": { "en": "The bill, please." } },
+      { "de": "Bringen Sie mir bitte die Rechnung.", "meaning": { "en": "Please bring me the bill." } },
+      { "de": "Ich möchte bitte bezahlen.", "meaning": { "en": "I would like to pay, please." } }
+    ],
+    "reply": { "de": "Ja, sofort. Das macht zwölf Euro.", "meaning": { "en": "Yes, right away. That is twelve euros." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "bread" },
+      "word": "das Brot",
+      "meaning": { "en": "the bread" },
+      "request": { "de": "Geben Sie mir bitte das Brot.", "meaning": { "en": "Please give me the bread." } },
+      "reactions": [
+        { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },
+        { "de": "Bitte schön.", "meaning": { "en": "Here you are." } },
+        { "de": "Natürlich.", "meaning": { "en": "Of course." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-schluessel",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "wohnen",
+    "voice": "m2",
+    "picture": { "kind": "icon", "name": "key" },
+    "word": "der Schlüssel",
+    "meaning": { "en": "a key" },
+    "stems": ["schlüssel"],
+    "requests": [
+      { "de": "Geben Sie mir bitte den Schlüssel.", "meaning": { "en": "Please give me the key." } },
+      { "de": "Kann ich bitte den Schlüssel haben?", "meaning": { "en": "Can I have the key, please?" } },
+      { "de": "Ich brauche bitte meinen Schlüssel.", "meaning": { "en": "I need my key, please." } }
+    ],
+    "reply": { "de": "Ja, natürlich. Hier ist Ihr Schlüssel.", "meaning": { "en": "Yes, of course. Here is your key." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "bag" },
+      "word": "die Tasche",
+      "meaning": { "en": "a bag" },
+      "request": { "de": "Nehmen Sie bitte meine Tasche.", "meaning": { "en": "Please take my bag." } },
+      "reactions": [
+        { "de": "Ja, gern.", "meaning": { "en": "Yes, gladly." } },
+        { "de": "Natürlich. Kein Problem.", "meaning": { "en": "Of course. No problem." } },
+        { "de": "Ja, einen Moment.", "meaning": { "en": "Yes, one moment." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-zeitung",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "alltag",
+    "voice": "w1",
+    "picture": { "kind": "icon", "name": "newspaper" },
+    "word": "die Zeitung",
+    "meaning": { "en": "a newspaper" },
+    "stems": ["zeitung"],
+    "requests": [
+      { "de": "Geben Sie mir bitte die Zeitung.", "meaning": { "en": "Please give me the newspaper." } },
+      { "de": "Kann ich bitte die Zeitung lesen?", "meaning": { "en": "Can I read the newspaper, please?" } },
+      { "de": "Bring mir bitte die Zeitung.", "meaning": { "en": "Please bring me the newspaper." } }
+    ],
+    "reply": { "de": "Ja, gern. Bitte schön.", "meaning": { "en": "Yes, gladly. Here you are." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "tv" },
+      "word": "der Fernseher",
+      "meaning": { "en": "the TV" },
+      "request": { "de": "Machen Sie bitte den Fernseher aus.", "meaning": { "en": "Please turn off the TV." } },
+      "reactions": [
+        { "de": "Ja, sofort.", "meaning": { "en": "Yes, right away." } },
+        { "de": "Ja, kein Problem.", "meaning": { "en": "Yes, no problem." } },
+        { "de": "Einen Moment, bitte. Der Film ist gleich zu Ende.", "meaning": { "en": "One moment, please. The film is almost over." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-fahrkarte",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "verkehr",
+    "voice": "m1",
+    "picture": { "kind": "icon", "name": "ticket" },
+    "word": "die Fahrkarte",
+    "meaning": { "en": "a ticket" },
+    "stems": ["fahrkarte", "ticket", "karte"],
+    "requests": [
+      { "de": "Eine Fahrkarte nach Hamburg, bitte.", "meaning": { "en": "A ticket to Hamburg, please." } },
+      { "de": "Ich möchte bitte eine Fahrkarte kaufen.", "meaning": { "en": "I would like to buy a ticket, please." } },
+      { "de": "Zeigen Sie mir bitte Ihre Fahrkarte.", "meaning": { "en": "Please show me your ticket." } }
+    ],
+    "reply": { "de": "Ja, gern. Einen Moment, bitte.", "meaning": { "en": "Yes, gladly. One moment, please." } },
+    "partner": {
+      "picture": { "kind": "clock", "time": "08:00" },
+      "word": "acht Uhr",
+      "meaning": { "en": "eight o'clock" },
+      "request": { "de": "Kommen Sie bitte um acht Uhr.", "meaning": { "en": "Please come at eight o'clock." } },
+      "reactions": [
+        { "de": "Ja, gern. Bis morgen.", "meaning": { "en": "Yes, gladly. See you tomorrow." } },
+        { "de": "In Ordnung. Um acht bin ich da.", "meaning": { "en": "All right. I will be there at eight." } },
+        { "de": "Tut mir leid, um acht kann ich nicht.", "meaning": { "en": "Sorry, I can't at eight." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-stuhl",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "wohnen",
+    "voice": "w2",
+    "picture": { "kind": "icon", "name": "chair" },
+    "word": "der Stuhl",
+    "meaning": { "en": "a chair" },
+    "stems": ["stuhl"],
+    "requests": [
+      { "de": "Bringen Sie mir bitte einen Stuhl.", "meaning": { "en": "Please bring me a chair." } },
+      { "de": "Kann ich bitte den Stuhl nehmen?", "meaning": { "en": "Can I take the chair, please?" } },
+      { "de": "Ich brauche bitte einen Stuhl.", "meaning": { "en": "I need a chair, please." } }
+    ],
+    "reply": { "de": "Ja, natürlich. Hier, bitte.", "meaning": { "en": "Yes, of course. Here you are." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "table" },
+      "word": "der Tisch",
+      "meaning": { "en": "a table" },
+      "request": { "de": "Ich möchte bitte einen Tisch für zwei Personen.", "meaning": { "en": "I would like a table for two, please." } },
+      "reactions": [
+        { "de": "Ja, gern. Der Tisch am Fenster ist frei.", "meaning": { "en": "Yes, gladly. The table by the window is free." } },
+        { "de": "Natürlich. Kommen Sie bitte.", "meaning": { "en": "Of course. Please come." } },
+        { "de": "Tut mir leid, heute ist kein Tisch frei.", "meaning": { "en": "Sorry, no table is free today." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-tee",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "essen",
+    "voice": "m2",
+    "picture": { "kind": "icon", "name": "tea" },
+    "word": "der Tee",
+    "meaning": { "en": "a tea" },
+    "stems": ["tee"],
+    "requests": [
+      { "de": "Ich möchte bitte einen Tee.", "meaning": { "en": "I would like a tea, please." } },
+      { "de": "Einen Tee mit Zucker, bitte.", "meaning": { "en": "A tea with sugar, please." } },
+      { "de": "Machst du mir bitte einen Tee?", "meaning": { "en": "Will you make me a tea, please?" } }
+    ],
+    "reply": { "de": "Ja, gern. Der Tee kommt sofort.", "meaning": { "en": "Yes, gladly. The tea is coming right away." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "cake" },
+      "word": "der Kuchen",
+      "meaning": { "en": "cake" },
+      "request": { "de": "Ich möchte bitte ein Stück Kuchen.", "meaning": { "en": "I would like a piece of cake, please." } },
+      "reactions": [
+        { "de": "Ja, gern. Bitte schön.", "meaning": { "en": "Yes, gladly. Here you are." } },
+        { "de": "Natürlich. Hier, bitte.", "meaning": { "en": "Of course. Here you are." } },
+        { "de": "Tut mir leid, wir haben keinen Kuchen mehr.", "meaning": { "en": "Sorry, we have no cake left." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-computer",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "arbeit",
+    "voice": "w1",
+    "picture": { "kind": "icon", "name": "computer" },
+    "word": "der Computer",
+    "meaning": { "en": "a computer" },
+    "stems": ["computer", "laptop"],
+    "requests": [
+      { "de": "Machen Sie bitte den Computer an.", "meaning": { "en": "Please turn on the computer." } },
+      { "de": "Kann ich bitte an deinem Computer arbeiten?", "meaning": { "en": "Can I work on your computer, please?" } },
+      { "de": "Helfen Sie mir bitte mit dem Computer.", "meaning": { "en": "Please help me with the computer." } }
+    ],
+    "reply": { "de": "Ja, kein Problem.", "meaning": { "en": "Yes, no problem." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "post" },
+      "word": "der Brief",
+      "meaning": { "en": "a letter" },
+      "request": { "de": "Bringen Sie bitte den Brief zur Post.", "meaning": { "en": "Please take the letter to the post office." } },
+      "reactions": [
+        { "de": "Ja, das mache ich.", "meaning": { "en": "Yes, I will do that." } },
+        { "de": "Ja, gern. Ich gehe heute zur Post.", "meaning": { "en": "Yes, gladly. I am going to the post office today." } },
+        { "de": "Ja, natürlich.", "meaning": { "en": "Yes, of course." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-fahrrad",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "verkehr",
+    "voice": "m1",
+    "picture": { "kind": "icon", "name": "bike" },
+    "word": "das Fahrrad",
+    "meaning": { "en": "a bicycle" },
+    "stems": ["fahrrad"],
+    "requests": [
+      { "de": "Kann ich bitte dein Fahrrad nehmen?", "meaning": { "en": "Can I take your bike, please?" } },
+      { "de": "Leihen Sie mir bitte Ihr Fahrrad.", "meaning": { "en": "Please lend me your bike." } },
+      { "de": "Ich brauche bitte ein Fahrrad.", "meaning": { "en": "I need a bike, please." } }
+    ],
+    "reply": { "de": "Ja, gern. Hier ist der Schlüssel.", "meaning": { "en": "Yes, gladly. Here is the key." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "car" },
+      "word": "das Auto",
+      "meaning": { "en": "a car" },
+      "request": { "de": "Fahren Sie bitte langsam.", "meaning": { "en": "Please drive slowly." } },
+      "reactions": [
+        { "de": "Ja, natürlich.", "meaning": { "en": "Yes, of course." } },
+        { "de": "Oh, Entschuldigung.", "meaning": { "en": "Oh, sorry." } },
+        { "de": "In Ordnung.", "meaning": { "en": "All right." } }
+      ]
+    }
+  },
+  {
+    "id": "p3-pizza",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "essen",
+    "voice": "w2",
+    "picture": { "kind": "icon", "name": "pizza" },
+    "word": "die Pizza",
+    "meaning": { "en": "a pizza" },
+    "stems": ["pizza"],
+    "requests": [
+      { "de": "Ich möchte bitte eine Pizza.", "meaning": { "en": "I would like a pizza, please." } },
+      { "de": "Eine Pizza mit Käse, bitte.", "meaning": { "en": "A pizza with cheese, please." } },
+      { "de": "Bringen Sie mir bitte eine Pizza.", "meaning": { "en": "Please bring me a pizza." } }
+    ],
+    "reply": { "de": "Ja, gern. Die Pizza kommt in zehn Minuten.", "meaning": { "en": "Yes, gladly. The pizza will come in ten minutes." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "drinks" },
+      "word": "die Flasche",
+      "meaning": { "en": "a bottle" },
+      "request": { "de": "Geben Sie mir bitte die Flasche.", "meaning": { "en": "Please give me the bottle." } },
+      "reactions": [
+        { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },
+        { "de": "Bitte schön.", "meaning": { "en": "Here you are." } },
+        { "de": "Einen Moment, bitte.", "meaning": { "en": "One moment, please." } }
+      ]
+    }
+  }
+]

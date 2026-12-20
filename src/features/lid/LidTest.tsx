@@ -11,7 +11,6 @@ import { Frame } from '@/features/trainers/Frame';
 import { ShareBar } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
 import { takeFocus } from '@/ui/focus';
-import { hereLink } from '@/ui/HereCard';
 import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
 import { RoundEnd } from '@/ui/RoundEnd';
@@ -143,8 +142,8 @@ function Result({ run }: { run: TestRun }) {
         : <Button look="primary" onClick={test}>{t('lid.testNew')}{arrow}</Button>}
       more={(
         <>
-          {mistakes.length > 0 && <button type="button" onClick={test} className={hereLink}>{t('lid.testNew')}</button>}
-          <Link to="/lid" className={hereLink}>{t('common.overview')}</Link>
+          {mistakes.length > 0 && <button type="button" onClick={test} className="chip">{t('lid.testNew')}</button>}
+          <Link to="/lid" className="chip">{t('common.overview')}</Link>
         </>
       )}
       below={<Mistakes items={mistakes} />}

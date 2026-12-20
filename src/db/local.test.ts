@@ -69,6 +69,6 @@ describe('a small stored value', () => {
   });
 
   it('keeps the good fields of settings when others are missing or damaged', () => {
-    expect(settingsStore.get()).toEqual({ provider: 'goethe', introduction: { ...emptyIntroduction, name: 'Elif' } });
+    expect(settingsStore.get()).toEqual({ provider: 'goethe', introduction: { ...emptyIntroduction, name: 'Elif' }, micUsed: false });
   });
 });

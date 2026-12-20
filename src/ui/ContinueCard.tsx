@@ -5,10 +5,10 @@ import type { Hue } from './hue';
 import { Marker } from './Marker';
 
 /**
- * Where you stopped, and the one button that goes on from there: the one field in ink on the page.
- * It never says when you were here last.
+ * Where you left off, and the one button that goes on from there: the one field in ink on the page.
+ * It never says when that was.
  */
-export function HereCard({ label, title, tag, states, round, hue, action, className = '', children }: {
+export function ContinueCard({ label, title, tag, states, round, hue, action, className = '', children }: {
   label: string;
   title: ReactNode;
   /** What the part belongs to, such as "Lesen". */
@@ -42,10 +42,7 @@ export function HereCard({ label, title, tag, states, round, hue, action, classN
   );
 }
 
-/** One line of small ways on: "Go back to: Read signs, Vocabulary". */
-export const HereLinks = ({ label, children }: { label: string; children: ReactNode }) => (
+/** One line of small ways on, each a chip: "Go back to: Read signs, Vocabulary". */
+export const MoreLinks = ({ label, children }: { label: string; children: ReactNode }) => (
   <p className="flex flex-wrap items-center gap-2 text-sm text-muted"><span className="mr-1">{label}</span>{children}</p>
 );
-
-/** A small way on that is not the main one. */
-export const hereLink = 'chip';

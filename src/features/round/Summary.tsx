@@ -4,14 +4,14 @@ import { Link, useNavigate } from 'react-router';
 import { useBlueprint } from '@/content/exam';
 import { exerciseById } from '@/content/loader';
 import type { ExamPart } from '@/content/schema';
-import { isComplete, statesFor, statesOf, withoutRound, withResults } from '@/core/states';
+import { isSpeaking } from '@/core/speaking';
+import { isComplete, stateOf, statesFor, statesOf, withoutRound, withResults } from '@/core/states';
 import type { Progress } from '@/db/progress';
 import { exerciseIds, partsOf, usePartStates } from '@/features/part/parts';
 import { useLanguage } from '@/i18n';
 import { Bar, Legend, useCountText } from '@/ui/Bar';
 import { Button, buttonClass } from '@/ui/Button';
 import { Card } from '@/ui/Card';
-import { hereLink } from '@/ui/HereCard';
 import { hueOf } from '@/ui/hue';
 import { Marker } from '@/ui/Marker';
 import { RoundEnd } from '@/ui/RoundEnd';
@@ -60,11 +60,14 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
   const points = round.results.reduce((sum, result) => sum + result.points, 0);
   const max = round.results.reduce((sum, result) => sum + result.maxPoints, 0);
 
-  const mistakes = round.results
-    .filter((result) => result.points < result.maxPoints)
-    .flatMap((result) => exerciseById(result.exerciseId) ?? [])
+  const mistakes = round.results.flatMap((result) => {
+    const exercise = exerciseById(result.exerciseId);
     // A message is rarely worth full points. Writing the same one again at once teaches little.
-    .filter((exercise) => exercise.type !== 'message');
+    if (!exercise || exercise.type === 'message') return [];
+    // A spoken card is rated by the learner in half points. It comes back when it did not count as right.
+    const missed = isSpeaking(exercise) ? stateOf({ ...result, selfRated: true }) !== 'right' : result.points < result.maxPoints;
+    return missed ? [exercise] : [];
+  });
   // One more of the same kind: another form, five other signs, ten more words about the same topic.
   const again = check ? undefined : part && isSingle(part) ? part : key;
 
@@ -101,10 +104,10 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
     : <Link to="/" className={buttonClass('primary')}>{t(check ? 'check.toMap' : 'common.overview')}{arrow}</Link>;
   const more = (
     <>
-      {check && retry && <button type="button" onClick={retry} className={hereLink}>{t('summary.retry')}</button>}
-      {primary !== 'again' && again && <button type="button" onClick={() => start(again)} className={hereLink}>{t('summary.again')}</button>}
-      {primary === 'again' && goNext && <button type="button" onClick={goNext} className={hereLink}>{nextName}</button>}
-      {primary !== 'overview' && <Link to="/" className={hereLink}>{t('common.overview')}</Link>}
+      {check && retry && <button type="button" onClick={retry} className="chip">{t('summary.retry')}</button>}
+      {primary !== 'again' && again && <button type="button" onClick={() => start(again)} className="chip">{t('summary.again')}</button>}
+      {primary === 'again' && goNext && <button type="button" onClick={goNext} className="chip">{nextName}</button>}
+      {primary !== 'overview' && <Link to="/" className="chip">{t('common.overview')}</Link>}
     </>
   );
 

@@ -6,14 +6,14 @@ import { useBlueprint } from '@/content/exam';
 import type { ExamPart } from '@/content/schema';
 import { estimateScore } from '@/core/mastery';
 import { levelCheck } from '@/core/suggest';
-import { countStates, isBegun, isComplete, whereAmI } from '@/core/states';
+import { countStates, isBegun, isComplete, whereLeftOff } from '@/core/states';
 import { useProgress, type Progress } from '@/db/progress';
 import { partsOf, skillsOf, trainers, usePartStates } from '@/features/part/parts';
 import { roundOf, useOpenRounds, useStartRound } from '@/features/round/store';
 import { useLanguage } from '@/i18n';
 import { Bar, useCountText } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
-import { HereCard, hereLink, HereLinks } from '@/ui/HereCard';
+import { ContinueCard, MoreLinks } from '@/ui/ContinueCard';
 import { hueOf } from '@/ui/hue';
 import { Sheet, usePageTitle } from '@/ui/Page';
 import { ProgressRow } from '@/ui/ProgressRow';
@@ -37,7 +37,7 @@ function Home({ progress }: { progress: Progress }) {
   const parts = partsOf(blueprint);
   const all = parts.flatMap(statesIn);
   const count = countStates(all);
-  const where = whereAmI({
+  const where = whereLeftOff({
     places: parts,
     // A level check belongs to no part: neither its answers nor its open round say where you were working.
     visits: progress.attempts.filter(({ mode }) => mode !== 'check').map(({ examPart, at }) => ({ place: examPart, at })),
@@ -58,10 +58,10 @@ function Home({ progress }: { progress: Progress }) {
   const offerCheck = outOf === 0 && !open.some(({ check }) => check);
 
   const first = where.first && !round;
-  const here = round && !round.check ? round.part : round ? undefined : where.place;
+  const current = round && !round.check ? round.part : round ? undefined : where.place;
   const row = (part: ExamPart) => (
     <li key={part}>
-      <ProgressRow name={nameOf(part)} states={statesIn(part)} here={part === here} to={`/part/${part}`} aside={roundOf(open, part) ? t('common.roundOpen') : undefined} barClass="w-8 min-[22.5rem]:w-12 md:w-20 two:w-12" />
+      <ProgressRow name={nameOf(part)} states={statesIn(part)} current={part === current} to={`/part/${part}`} aside={roundOf(open, part) ? t('common.roundOpen') : undefined} barClass="w-8 min-[22.5rem]:w-12 md:w-20 two:w-12" />
     </li>
   );
 
@@ -72,14 +72,14 @@ function Home({ progress }: { progress: Progress }) {
       {/* Two columns on a laptop: where you are and how far, and beside it the exam, skill by skill. */}
       <div className="grid gap-4 wide:gap-5 two:grid-cols-[26rem_minmax(0,1fr)] two:items-start">
         <div ref={rail} className="rail grid gap-4 wide:grid-cols-12 wide:gap-5 two:grid-cols-1">
-          <HereCard
+          <ContinueCard
             className="wide:col-span-7 two:col-span-1"
-            label={t(first ? 'home.startHere' : 'home.here')}
+            label={t(first ? 'home.startHere' : 'home.leftOff')}
             title={round?.check ? t('check.title') : where.place && nameOf(round?.part ?? where.place)}
-            tag={here && hueOf(here) !== 'stone' ? <span lang="de">{t(`parts.${here}.de`)}</span> : undefined}
-            states={here && statesIn(here)}
+            tag={current && hueOf(current) !== 'stone' ? <span lang="de">{t(`parts.${current}.de`)}</span> : undefined}
+            states={current && statesIn(current)}
             round={round}
-            hue={here ? hueOf(here) : undefined}
+            hue={current ? hueOf(current) : undefined}
             action={(
               <Button look="primary" onClick={() => (round ? start(round.key) : where.place && go(where.place))}>
                 {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
@@ -88,21 +88,21 @@ function Home({ progress }: { progress: Progress }) {
           >
             {offerCheck && (
               <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
-                <button type="button" onClick={() => start('check')} className={hereLink}>{t('check.start')}</button>
+                <button type="button" onClick={() => start('check')} className="chip">{t('check.start')}</button>
                 <span>{t('check.text', { items: checkItems, count: levelCheck.minutes })}</span>
               </p>
             )}
             {before.length > 0 && (
-              <HereLinks label={t('home.before')}>
-                {before.map((part) => <Link key={part} to={`/part/${part}`} className={hereLink}>{nameOf(part)}</Link>)}
-              </HereLinks>
+              <MoreLinks label={t('home.before')}>
+                {before.map((part) => <Link key={part} to={`/part/${part}`} className="chip">{nameOf(part)}</Link>)}
+              </MoreLinks>
             )}
             {others.length > 0 && (
-              <HereLinks label={t('home.alsoOpen')}>
-                {others.map((other) => <button key={other.key} type="button" onClick={() => start(other.key)} className={hereLink}>{other.check ? t('check.title') : nameOf(other.part)}</button>)}
-              </HereLinks>
+              <MoreLinks label={t('home.alsoOpen')}>
+                {others.map((other) => <button key={other.key} type="button" onClick={() => start(other.key)} className="chip">{other.check ? t('check.title') : nameOf(other.part)}</button>)}
+              </MoreLinks>
             )}
-          </HereCard>
+          </ContinueCard>
 
           <section aria-label={t('home.overall')} className="card flex flex-col wide:col-span-5 two:col-span-1">
             <p className="flex flex-wrap items-end gap-x-3 gap-y-1">
@@ -115,7 +115,7 @@ function Home({ progress }: { progress: Progress }) {
             <p className="mt-auto pt-6 text-aside text-muted">
               {outOf === 0 ? t('home.noEstimate', { total, pass }) : t(outOf === total ? 'home.estimate' : 'home.estimatePart', { range: range(low, high), outOf, total, pass })}
             </p>
-            <p className="mt-4"><Link to="/guide" className={hereLink}>{t('home.guide')}<CaretRightIcon size={14} weight="bold" aria-hidden /></Link></p>
+            <p className="mt-4"><Link to="/guide" className="chip">{t('home.guide')}<CaretRightIcon size={14} weight="bold" aria-hidden /></Link></p>
           </section>
         </div>
 

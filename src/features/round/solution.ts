@@ -14,5 +14,8 @@ export function solutionOf(exercise: Exercise): { german: string; note?: Transla
     case 'drill_order': return { german: solution(exercise), note: exercise.meaning };
     case 'drill_choice': return { german: choiceSentence(exercise), note: exercise.explanation };
     case 'vocab': return { german: exercise.article ? `${exercise.article} ${exercise.de}` : exercise.de, note: exercise.meaning };
+    // The first sample: one good sentence for the card.
+    case 'speak_question': return { german: exercise.questions[0]!.de, note: exercise.questions[0]!.meaning };
+    case 'speak_request': return { german: exercise.requests[0]!.de, note: exercise.requests[0]!.meaning };
   }
 }

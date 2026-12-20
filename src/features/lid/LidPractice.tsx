@@ -13,7 +13,6 @@ import { Bar, Legend, useCountText } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
 import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
-import { hereLink } from '@/ui/HereCard';
 import { RoundEnd } from '@/ui/RoundEnd';
 import { useKeys } from '@/ui/useKeys';
 import { Mistakes } from './Mistakes';
@@ -103,8 +102,8 @@ function Summary({ round }: { round: PracticeRound }) {
         : <Button look="primary" onClick={again}>{t('summary.again')}{arrow}</Button>}
       more={(
         <>
-          {mistakes.length > 0 && <button type="button" onClick={again} className={hereLink}>{t('summary.again')}</button>}
-          <Link to="/lid" className={hereLink}>{t('common.overview')}</Link>
+          {mistakes.length > 0 && <button type="button" onClick={again} className="chip">{t('summary.again')}</button>}
+          <Link to="/lid" className="chip">{t('common.overview')}</Link>
         </>
       )}
       below={<Mistakes items={mistakes} />}

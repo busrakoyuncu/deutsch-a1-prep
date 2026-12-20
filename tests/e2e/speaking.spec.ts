@@ -1,0 +1,222 @@
+import { AxeBuilder } from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+import { prepare, withRound } from './helpers';
+
+const title = (page: Page) => page.getByRole('heading', { level: 1 });
+const points = (page: Page, level: string) => page.getByRole('group', { name: 'Would your partner understand it, and does it fit?' }).getByText(level, { exact: true });
+
+/**
+ * A browser's speech recognition needs a microphone and the internet. The tests put this one in its place:
+ * it "hears" the sentences in `window.heard`, one piece after the other, as soon as it is started.
+ */
+const withMicrophone = (page: Page, heard: string[]) =>
+  page.addInitScript((pieces) => {
+    class Recognition {
+      onresult: ((event: unknown) => void) | null = null;
+      onerror: ((event: unknown) => void) | null = null;
+      onend: (() => void) | null = null;
+      onspeechstart: (() => void) | null = null;
+      start() {
+        setTimeout(() => this.onspeechstart?.(), 20);
+        pieces.forEach((_, i) => setTimeout(() => this.onresult?.({ results: pieces.slice(0, i + 1).map((transcript) => [{ transcript }]) }), 40 + i * 20));
+      }
+      stop() {
+        setTimeout(() => this.onend?.(), 0);
+      }
+      abort() {}
+    }
+    Object.defineProperty(window, 'webkitSpeechRecognition', { value: Recognition, configurable: true });
+    Object.defineProperty(window, 'SpeechRecognition', { value: Recognition, configurable: true });
+  }, heard);
+
+/** A browser that cannot turn speech into text, like Firefox. */
+const withoutMicrophone = (page: Page) =>
+  page.addInitScript(() => {
+    for (const name of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, name, { value: undefined, configurable: true });
+  });
+
+test('part 2 is a small conversation: your question, the answer, their question, your answer', async ({ page }) => {
+  await withoutMicrophone(page);
+  await withRound(page, ['p2-fruehstueck']);
+  await page.goto('/round');
+  await expect(title(page)).toHaveText('Ask and answer');
+  await expect(page.getByText('Thema: Essen und Trinken')).toBeVisible();
+  await expect(page.getByText('Frühstück', { exact: true })).toBeVisible();
+  await expect(page.getByText('This browser cannot turn speech into text.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Speak' })).toHaveCount(0);
+  const check = page.getByRole('button', { name: 'Check' });
+  await expect(check).toBeDisabled();
+
+  await page.getByLabel('Your question').fill('Wann frühstücken Sie?');
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('This has the form of a question.')).toBeVisible();
+  await expect(page.getByText('Your sentence is about the card.')).toBeVisible();
+  // The partner answers the question that was asked: "wann" gets a time.
+  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Ich frühstücke um sieben Uhr.');
+  await expect(page.getByRole('region', { name: 'Good questions' })).toContainText('Was essen Sie zum Frühstück?');
+  // The rules found nothing to ask about, so full points are suggested.
+  await expect(page.getByText('2 of 2 points')).toBeVisible();
+  for (const scheme of ['light', 'dark'] as const) {
+    // A fresh load in each colour scheme, so no colour is caught in the middle of its change.
+    await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
+    await page.reload();
+    await expect(page.getByText('2 of 2 points')).toBeVisible();
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.map((v) => `${scheme}: ${v.id} ${v.nodes[0]?.html}`)).toEqual([]);
+  }
+
+  await page.getByRole('button', { name: "Partner's turn" }).click();
+  const partner = page.getByRole('region', { name: 'Your partner' });
+  await expect(partner).toContainText('Was essen Sie gern zum Mittagessen?');
+  await expect(partner).toContainText('Their card: Mittagessen');
+  await page.getByLabel('Your answer').fill('Ich esse gern Suppe.');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByText('You answered with a whole sentence.')).toBeVisible();
+  await expect(page.getByText('3 of 3 points')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish' }).click();
+  await expect(title(page)).toHaveText('3 of 3 points');
+  // Nothing to repeat after a card that went well.
+  await expect(page.getByRole('region', { name: 'To repeat' })).toHaveCount(0);
+});
+
+test('a statement instead of a question is pointed out, and the learner decides the points', async ({ page }) => {
+  await withoutMicrophone(page);
+  await withRound(page, ['p2-fruehstueck']);
+  await page.goto('/round');
+  await page.getByLabel('Your question').fill('Ich esse Brot.');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByText('This sounds like a statement.')).toBeVisible();
+  await expect(page.getByText(/Is your sentence about the card\? Its word is\s*Frühstück\./)).toBeVisible();
+  await expect(page.getByText('Choose your points.')).toBeVisible();
+  const onward = page.getByRole('button', { name: "Partner's turn" });
+  await expect(onward).toBeDisabled();
+
+  // "Say it again" empties the field and puts the cursor back into it.
+  await page.getByRole('button', { name: 'Say it again' }).click();
+  await expect(page.getByLabel('Your question')).toHaveValue('');
+  await page.getByLabel('Your question').fill('Ich esse Brot.');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await points(page, 'not yet').click();
+  await onward.click();
+  await page.getByLabel('Your answer').fill('Suppe');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await points(page, 'partly').click();
+  await expect(page.getByText('0.5 of 3 points')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish' }).click();
+  await expect(title(page)).toHaveText('0.5 of 3 points');
+  // The card comes back, with a sentence that would have worked.
+  await expect(page.getByRole('region', { name: 'To repeat' })).toContainText('Was essen Sie zum Frühstück?');
+});
+
+test('part 3 asks for the pictured thing and reminds of "bitte"', async ({ page }) => {
+  await withoutMicrophone(page);
+  await withRound(page, ['p3-stift']);
+  await page.goto('/round');
+  await expect(title(page)).toHaveText('Make a request');
+  await expect(page.getByRole('heading', { name: 'Ask your partner for this.' })).toBeVisible();
+  // The picture has a name, and the German word is not given away before the try.
+  await expect(page.getByText('a pen', { exact: true })).toBeVisible();
+  await expect(page.getByText('der Kugelschreiber')).toHaveCount(0);
+
+  await page.getByLabel('Your request').fill('Geben Sie mir den Stift.');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByText('This has the form of a request.')).toBeVisible();
+  await expect(page.getByText('Without it a request sounds like an order.')).toBeVisible();
+  await expect(page.getByText('Choose your points.')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Good requests' })).toContainText('Your card: der Kugelschreiber');
+  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Ja, gern. Hier, bitte.');
+  await points(page, 'partly').click();
+  await page.getByRole('button', { name: "Partner's turn" }).click();
+  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Geben Sie mir bitte das Buch.');
+  await page.getByLabel('Your reaction').fill('Ja, gern.');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByText('A clear reaction.')).toBeVisible();
+  await expect(page.getByText('2 of 3 points')).toBeVisible();
+});
+
+test('the microphone writes what it hears into the field, and says once where the sound goes', async ({ page }) => {
+  await withMicrophone(page, ['was essen Sie', 'was essen Sie zum Frühstück']);
+  await withRound(page, ['p2-fruehstueck']);
+  await page.goto('/round');
+  const notice = page.getByText('Chrome sends the sound to Google for that.');
+  await expect(notice).toBeVisible();
+  const speak = page.getByRole('button', { name: 'Speak' });
+  await expect(speak).toHaveAttribute('aria-pressed', 'false');
+  await speak.click();
+  const stop = page.getByRole('button', { name: 'Stop listening' });
+  await expect(stop).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByText('Listening. Press the button again when you are done.')).toBeVisible();
+  // A phone that repeats everything it heard so far does not double the sentence.
+  await expect(page.getByLabel('Your question')).toHaveValue('was essen Sie zum Frühstück');
+  await stop.click();
+  await expect(speak).toHaveAttribute('aria-pressed', 'false');
+  // What was heard can be corrected by hand before it is checked.
+  await page.getByLabel('Your question').fill('Was essen Sie zum Frühstück');
+  await page.getByRole('button', { name: 'Check' }).click();
+  // Speech recognition writes no question mark. The form still counts.
+  await expect(page.getByText('This has the form of a question.')).toBeVisible();
+  await expect(page.getByText(/You started after \d+ seconds?\./)).toBeVisible();
+  // Once the microphone was used, the notice stays in the settings only.
+  await page.getByRole('button', { name: 'Say it again' }).click();
+  await expect(page.getByRole('button', { name: 'Speak' })).toBeVisible();
+  await expect(notice).toHaveCount(0);
+  await page.goto('/settings');
+  await expect(page.getByText('Chrome sends the sound to Google for that.')).toBeVisible();
+});
+
+test('a microphone that is not allowed says so, and typing still works', async ({ page }) => {
+  await page.addInitScript(() => {
+    class Blocked {
+      onerror: ((event: unknown) => void) | null = null;
+      onend: (() => void) | null = null;
+      start() {
+        setTimeout(() => {
+          this.onerror?.({ error: 'not-allowed' });
+          this.onend?.();
+        }, 20);
+      }
+      stop() {}
+      abort() {}
+    }
+    Object.defineProperty(window, 'webkitSpeechRecognition', { value: Blocked, configurable: true });
+    Object.defineProperty(window, 'SpeechRecognition', { value: Blocked, configurable: true });
+  });
+  await withRound(page, ['p3-stift']);
+  await page.goto('/round');
+  // The key M does what the button does.
+  await expect(page.getByRole('button', { name: 'Speak' })).toBeVisible();
+  await page.keyboard.press('m');
+  await expect(page.getByText('The microphone is not allowed on this page.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Speak' })).toHaveAttribute('aria-pressed', 'false');
+  await page.getByLabel('Your request').fill('Kann ich bitte einen Stift haben?');
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('2 of 2 points')).toBeVisible();
+});
+
+test('a half-done card is kept, and settings saved before the microphone existed still load', async ({ page }) => {
+  await withoutMicrophone(page);
+  await prepare(page, { 'a1.settings': { provider: 'telc', introduction: {} }, 'a1.session': { id: 'test', items: ['p2-fruehstueck'], results: [], draft: null } });
+  await page.goto('/round');
+  await page.getByLabel('Your question').fill('Trinken Sie Kaffee zum Frühstück?');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Ja. Ich esse Brot und trinke Kaffee.');
+  await page.reload();
+  await expect(page.getByRole('region', { name: 'You said' })).toContainText('Trinken Sie Kaffee zum Frühstück?');
+  await expect(page.getByText('2 of 2 points')).toBeVisible();
+});
+
+test('the two speaking parts are on the home page, with notes and study material', async ({ page }) => {
+  await page.goto('/part/P2');
+  await expect(title(page)).toHaveText('Ask and answer');
+  await expect(page.getByText('Sprechen Teil 2')).toBeVisible();
+  await expect(page.getByText('The question counts more than the answer.')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Question words' }).getByRole('table')).toContainText('Wie oft gehen Sie ins Kino?');
+  await page.getByRole('button', { name: 'Start a round' }).click();
+  await expect(page).toHaveURL('/round');
+  await expect(title(page)).toHaveText('Ask and answer');
+  await expect(page.getByText('Exercise 1 of 4')).toBeVisible();
+
+  await page.goto('/part/P3');
+  await expect(page.getByText('Always say bitte.')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Reacting' })).toContainText('Tut mir leid, das geht nicht.');
+});

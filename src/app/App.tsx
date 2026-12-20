@@ -26,7 +26,7 @@ function NotFound() {
   );
 }
 
-/** Addresses from earlier versions of the app: both lead to `/part/S1` now. */
+/** The address of a part in earlier versions of the app: `/practice/S1` leads to `/part/S1` now. */
 function OldPart() {
   const { part } = useParams();
   return <Navigate to={`/part/${part}`} replace />;
@@ -47,7 +47,7 @@ export function App() {
             <Route path="/lid" element={<Suspense fallback={null}><LidPage /></Suspense>} />
             <Route path="/part/:part" element={<PartPage />} />
             <Route path="/part/:part/:group" element={<GroupPage />} />
-            {['/practice/:part', '/station/:part'].map((path) => <Route key={path} path={path} element={<OldPart />} />)}
+            <Route path="/practice/:part" element={<OldPart />} />
             <Route path="/guide" element={<GuidePage />} />
             <Route path="/settings" element={<SettingsPage />} />
             {/* Screens from earlier versions. Everything on them is on the home page now. */}

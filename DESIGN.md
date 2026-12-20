@@ -139,7 +139,7 @@ A near-white page. Every group of things lies on its own flat, rounded field, an
 - Progress is always one solid, rounded bar that fills. Never rows or grids of small boxes, never "8 of 20" as the main display.
 - No schedule pressure anywhere: no streaks, dates, goals, countdowns, or "last practised".
 - German is always shown in its exact spelling and case, with `lang="de"`.
-- One word for a piece of the exam: "part". The interface, this file and the addresses (`/part/H2`) use it. The words of the rejected designs ("station", "line", "tile") never appear in the text, and not in the code either: there it is `part`, `round`, and the states `open`, `tried` and `right`.
+- One word for a piece of the exam: "part". The interface, this file and the addresses (`/part/H2`) use it. The words of the rejected designs ("station", "line", "tile", "You are here") never appear in the text, and not in the code either: there it is `part`, `round`, and the states `open`, `tried` and `right`.
 
 ## Colors
 
@@ -148,7 +148,7 @@ A near-white page. Every group of things lies on its own flat, rounded field, an
 - **Surface** (`surface`): a neutral field.
 - **Raised** (`paper-raised`): inputs, answer options, sheets of German text.
 - **Inset**: a row or patch on a field. White at 72% in light mode, white at 6% in dark mode, so it is always a lighter patch of whatever lies below.
-- **Ink** (`ink`): text, the primary button, the "here" field.
+- **Ink** (`ink`): text, the primary button, the "left off" field.
 - **Muted** (`muted`): secondary text. At least 4.5:1 on paper, surface and every tint.
 - **Track** (`track`): the empty part of a bar on a neutral field. On a tinted field the track is 20% of the skill colour.
 - **Line** (`line`): the hairline around a sheet of German text and between form rows. Nowhere else.
@@ -173,20 +173,20 @@ In dark mode the tints become deep tones of the same hue and the strong tones be
 ### Rules
 - **Colour is area.** A skill colour appears as the tint of a field, the fill of a bar, a mark, or the 10px dot before a name. Never as text colour.
 - **Never colour alone.** Every state is also a shape or a word: a mark is a ring, pale, or solid with a check; a bar comes with its counts in words; feedback has an icon and text.
-- **Inside ink, everything swaps.** In the "here" field and the bottom bar after a wrong answer, paper and ink change places and the skill colours take their light tones.
+- **Inside ink, everything swaps.** In the "left off" field and the bottom bar after a wrong answer, paper and ink change places and the skill colours take their light tones.
 
 ## Typography
 
 Two families, both installed from npm (open licence, bundled with the app, no request to another server).
 
-- **Bricolage Grotesque** (display): the big number, page titles, the title of the "here" field, and the German names of the four skills. Weight 700, tight tracking (-0.035em to -0.045em, -0.055em on the big number).
+- **Bricolage Grotesque** (display): the big number, page titles, the title of the "left off" field, and the German names of the four skills. Weight 700, tight tracking (-0.035em to -0.045em, -0.055em on the big number).
 - **Hanken Grotesk** (everything else): body, German text, buttons, labels. It has a plain zero, which matters in an app full of points.
 
 ### Hierarchy
 - **Big number:** display, clamp(5rem, 21vw, 7.5rem). One per home page. Its label ("answered right") stands beside it and moves under it where the field is too narrow.
 - **Page title (h1):** display, clamp(2rem, 7vw, 2.75rem).
 - **Skill name:** display, 3.25rem (clamp(2.75rem, 14.5vw, 3.5rem) on a phone), line height 0.9, in the strong colour of the skill. All four have the same size; "Schreiben" sets it.
-- **Title of the "here" field:** display, clamp(1.875rem, 14.5% of the field's inner width, 3.25rem), so the longest single word of a title ("Announcements") stays on one line.
+- **Title of the "left off" field:** display, clamp(1.875rem, 14.5% of the field's inner width, 3.25rem), so the longest single word of a title ("Announcements") stays on one line.
 - **Row name, button:** body, 600.
 - **German sentence:** body, 1.125rem, 600.
 - **Second line, chip, small control:** 0.9375rem (`text-aside`).
@@ -216,23 +216,23 @@ The four German skill names are the face of this page: large, each in its own co
 Two columns from 1280px:
 
 - **Left column** (26rem wide; it stays in view while the right one scrolls, and if it is taller than the window it stops with its end in view):
-  1. **Here**: the ink field. Small label ("You are here" or "Start here"), the name of the part in the display face as large as the field allows, its German name with a dot ("Hören Teil 2"), one bar across the field (the open round, or else the part), and the page's one primary button. Below it, as chips: the level check while there is no estimate, the parts practised before ("Go back to:"), other open rounds. It never mentions time.
+  1. **Left off**: the ink field. Small label ("Where you left off", or "Start here" before the first answer), the name of the part in the display face as large as the field allows, its German name with a dot ("Hören Teil 2"), one bar across the field (the open round, or else the part), and the page's one primary button. Below it, as chips: the level check while there is no estimate, the parts practised before ("Go back to:"), other open rounds. It never mentions time.
   2. **Overall**: the big number with "answered right", "of 444 exercises", one ink bar for everything, the estimate as one muted sentence, and a chip to the exam guide. It never promises a pass.
 - **Right column:**
   3. **Four skill fields**, one under the other, each in its tint. On the left the German name in the display face and in the strong colour of the skill, the English name under it, and at the bottom one 12px bar for the skill. On the right its exam parts as rows.
   4. **Trainers** (neutral), built the same way: label and one sentence on the left, Vocabulary and Grammar as rows on the right.
 
-Below 1280px there is one column. From 896px Here (7 of 12 columns) and Overall (5) share the first row. Below 768px the name and bar of a skill sit above its rows.
+Below 1280px there is one column. From 896px Left off (7 of 12 columns) and Overall (5) share the first row. Below 768px the name and bar of a skill sit above its rows.
 
 There is no separate field for the exam guide: the chip on the Overall field and the link in the header lead to it.
 
 ### Home, Leben in Deutschland
 The same two columns as the A1 home page, in orange.
 
-- **Left column** (26rem wide, stays in view): **Here** (the topic or round, its bar, the primary button, then as chips the topics practised before and the other rounds: mixed, my mistakes) and **Overall** (the big number with "answered right", "of 310 questions", one bar, the estimate against the pass mark).
+- **Left column** (26rem wide, stays in view): **Left off** (the topic or round, its bar, the primary button, then as chips the topics practised before and the other rounds: mixed, my mistakes) and **Overall** (the big number with "answered right", "of 310 questions", one bar, the estimate against the pass mark).
 - **Right column:** the nine topics as rows on one tinted field, and under it neutral fields: the test simulation and the facts about the real test side by side. Once a test is finished, a third field with the last results stands beside the test simulation, and the facts go under both. An open test shows a short bar and "5 of 33 answered".
 
-Below 1280px there is one column. From 896px Here (7 of 12 columns) and Overall (5) share the first row, and the neutral fields stand one above the other beside the topics (7 and 5). Below 896px everything is one column in reading order: Here, Overall, topics, test simulation, last tests, real test.
+Below 1280px there is one column. From 896px Left off (7 of 12 columns) and Overall (5) share the first row, and the neutral fields stand one above the other beside the topics (7 and 5). Below 896px everything is one column in reading order: Here, Overall, topics, test simulation, last tests, real test.
 
 Both home pages have no title on screen: the tab in the header says where you are. For a screen reader the page still starts with its name as a hidden title, and the big number is plain text, not a heading.
 
@@ -261,11 +261,11 @@ Flat. Fields are fills, not boxes: no borders around them and no shadows under t
 ### Field
 `card`: surface fill, 28px radius. `card-tint` gives it the tint of its skill. At most one label, small and muted, as the field's heading.
 
-### Here field
+### Left off field
 Ink fill, paper text, 28px radius. Label, title in the display face, the German name of the part with its dot, an 8px bar across the field, primary button (paper on ink here), chips below.
 
 ### Row
-One exam part, topic or rule on a field: an inset patch, 56px high, 16px radius. Name on the left (600), then "here" as a small ink pill if you stopped there, then a short bar (48px, 80px where the row is wide enough for it, 32px on phones narrower than 360px, where the row marked "here" has no bar at all, so that no name is broken inside a word) or a solid mark with a check once everything is right, then a caret. The whole row is one link or button. Hover: the patch turns fully white. Press: scale 0.99.
+One exam part, topic or rule on a field: an inset patch, 56px high, 16px radius. Name on the left (600), then "current" as a small ink pill if you left off there, then a short bar (48px, 80px where the row is wide enough for it, 32px on phones narrower than 360px, where the current row has no bar at all, so that no name is broken inside a word) or a solid mark with a check once everything is right, then a caret. The whole row is one link or button. Hover: the patch turns fully white. Press: scale 0.99.
 
 ### Progress: bars and marks
 - **Every exercise has one of three states:** open, tried (not right yet), or right (answered right at least once). A state never goes back.
@@ -303,6 +303,9 @@ Three to five per part on one neutral field, written like the working notes of a
 - **Writing a message:** the task, then the useful phrases, open on a neutral patch, then the writing field. Nothing is folded away.
 - **Audio:** a 56px ink circle to play. The plays that are left are shown as dots.
 - **German text to read:** a white sheet with a hairline, 20px radius.
+- **Speaking, parts 2 and 3:** one card is a small conversation of two turns, on four light screens: say your turn, look at it with your partner's reply, say your second turn after your partner's line, look at that. The card lies on the page like on the exam table: a white sheet with "Thema: …" and the word in the display face, or one large pictogram, and its English meaning below because this is practice. Under it the 56px ink circle with a microphone and a two-line text field side by side. The circle turns to the skill colour with a stop square while it listens. What is heard lands in the field and can be corrected; typing alone always works. One quiet line under the field says what is going on (listening, nothing heard, microphone not allowed). Where the sound goes is said there until the microphone was used once, and stays in the settings.
+- **Your partner:** a tinted field labelled "Your partner": a 44px ink circle to hear the line again, the German sentence and its meaning. The partner's own card is one small line under it.
+- **Looking at a turn:** neutral fields in reading order: the conversation as it went, "You said" with what the rules found (the word order is the only thing they call a mistake, everything else is a question to the learner), good sentences to compare with and to hear, and the points as one row of three levels. Full points are preselected only when the rules found nothing to ask about. The bottom bar is neutral and shows the points, never "Right" or "Not right": the learner is the examiner here. The seconds until the first sound are shown as a plain sentence, never as a clock that runs.
 - **Message check:** after "Check", four neutral fields in reading order: your message, what the app found (with the chip that copies everything for a chat assistant), the points, and the two sample messages. Two columns from 1100px: text and findings left, points and samples right. A row of the marking scheme shows its three levels side by side; the chosen one is filled with ink.
 
 ### Inputs

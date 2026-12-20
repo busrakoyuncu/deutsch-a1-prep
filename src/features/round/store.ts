@@ -19,12 +19,11 @@ const nextOf = (round: Round) => exerciseById(round.items[round.results.length] 
 /** Something was answered or written, and there is more to do. An exercise that no longer exists ends its round. */
 const isBegun = (round: Round | null): round is Round => isOpen(round) && nextOf(round) !== undefined && (round.results.length > 0 || round.draft !== null);
 
-/** The results of a round as answers. Messages and words are rated by the learner, so they follow the softer rule. */
-export const answersOf = (round: Round): Answer[] =>
-  round.results.map((result) => {
-    const type = exerciseById(result.exerciseId)?.type;
-    return { ...result, selfRated: type === 'message' || type === 'vocab' };
-  });
+/** The exercises that the learner rates. They follow the softer rule: right from a share of the points on. */
+const selfRated: ReadonlySet<string> = new Set(['message', 'vocab', 'speak_question', 'speak_request']);
+
+/** The results of a round as answers. */
+export const answersOf = (round: Round): Answer[] => round.results.map((result) => ({ ...result, selfRated: selfRated.has(exerciseById(result.exerciseId)?.type ?? '') }));
 
 export type OpenRound = {
   key: string;

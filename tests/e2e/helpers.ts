@@ -1,9 +1,9 @@
 import { expect, type Locator, type Page } from '@playwright/test';
 
-export const pages = ['/', '/part/H1', '/part/L3', '/part/S1', '/part/S2', '/part/P1', '/part/vocab', '/part/vocab/person', '/part/grammar', '/part/grammar/numbers', '/lid', '/guide', '/settings', '/nowhere'];
+export const pages = ['/', '/part/H1', '/part/L3', '/part/S1', '/part/S2', '/part/P1', '/part/P2', '/part/P3', '/part/vocab', '/part/vocab/person', '/part/grammar', '/part/grammar/numbers', '/lid', '/guide', '/settings', '/nowhere'];
 
 /** One exercise of every type. */
-export const samples = ['form-fitness', 'msg-geburtstag', 'l1-mail-umzug', 'l2-fahrrad', 'l3-baeckerei', 'h1-geburtstag', 'h1-kino', 'h2-flughafen', 'h3-sofa', 'order-freizeit-schach', 'choice-v2-freizeit', 'v-wohnung'];
+export const samples = ['form-fitness', 'msg-geburtstag', 'l1-mail-umzug', 'l2-fahrrad', 'l3-baeckerei', 'h1-geburtstag', 'h1-kino', 'h2-flughafen', 'h3-sofa', 'order-freizeit-schach', 'choice-v2-freizeit', 'v-wohnung', 'p2-fruehstueck', 'p3-stift'];
 
 /** The big number on a home page: how many exercises or questions were answered right. */
 export const expectRight = (page: Page, count: number, message?: string) =>

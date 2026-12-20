@@ -18,6 +18,8 @@ export const rounds: Partial<Record<ExamPart, { items: number; minutes: number }
   L1: { items: 2, minutes: 5 },
   L2: { items: 5, minutes: 5 },
   L3: { items: 5, minutes: 3 },
+  P2: { items: 4, minutes: 5 },
+  P3: { items: 4, minutes: 4 },
   grammar: { items: 8, minutes: 4 },
   vocab: { items: 10, minutes: 4 },
 };

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { countStates, isBegun, isComplete, shareOf, stateOf, statesFor, statesOf, whereAmI, withoutRound, withResults, type Answer, type ExerciseState } from './states';
+import { countStates, isBegun, isComplete, shareOf, stateOf, statesFor, statesOf, whereLeftOff, withoutRound, withResults, type Answer, type ExerciseState } from './states';
 
 const answer = (exerciseId: string, points: number, maxPoints = 1, selfRated = false): Answer => ({ exerciseId, points, maxPoints, selfRated });
 /** A row of states, one letter each: r for right, t for tried, o for open. */
@@ -85,31 +85,31 @@ describe('the end of a round', () => {
   });
 });
 
-describe('you are here', () => {
+describe('where the learner left off', () => {
   const places = ['H1', 'H2', 'L1', 'vocab'];
   const none = () => false;
 
   it('starts at the first place', () => {
-    expect(whereAmI({ places, visits: [], open: [], complete: none })).toEqual({ place: 'H1', first: true, before: [] });
+    expect(whereLeftOff({ places, visits: [], open: [], complete: none })).toEqual({ place: 'H1', first: true, before: [] });
   });
 
   it('is the place practised last, with the two before it', () => {
     const visits = [{ place: 'H2', at: 1 }, { place: 'vocab', at: 2 }, { place: 'H1', at: 3 }, { place: 'L1', at: 4 }, { place: 'L1', at: 5 }];
-    expect(whereAmI({ places, visits, open: [], complete: none })).toEqual({ place: 'L1', first: false, before: ['H1', 'vocab'] });
+    expect(whereLeftOff({ places, visits, open: [], complete: none })).toEqual({ place: 'L1', first: false, before: ['H1', 'vocab'] });
   });
 
   it('is the open round, wherever the last answer was', () => {
     const visits = [{ place: 'H2', at: 1 }, { place: 'L1', at: 2 }];
-    expect(whereAmI({ places, visits, open: ['H2', 'vocab'], complete: none })).toEqual({ place: 'H2', first: false, before: ['L1'] });
+    expect(whereLeftOff({ places, visits, open: ['H2', 'vocab'], complete: none })).toEqual({ place: 'H2', first: false, before: ['L1'] });
   });
 
   it('moves on from a complete place, around the end of the list', () => {
     const visits = [{ place: 'vocab', at: 1 }];
-    expect(whereAmI({ places, visits, open: [], complete: (place) => place === 'vocab' || place === 'H1' }).place).toBe('H2');
-    expect(whereAmI({ places, visits, open: [], complete: () => true }).place).toBe('vocab');
+    expect(whereLeftOff({ places, visits, open: [], complete: (place) => place === 'vocab' || place === 'H1' }).place).toBe('H2');
+    expect(whereLeftOff({ places, visits, open: [], complete: () => true }).place).toBe('vocab');
   });
 
   it('ignores places that are not in this list', () => {
-    expect(whereAmI({ places, visits: [{ place: 'P9', at: 9 }], open: ['P9'], complete: none })).toEqual({ place: 'H1', first: true, before: [] });
+    expect(whereLeftOff({ places, visits: [{ place: 'P9', at: 9 }], open: ['P9'], complete: none })).toEqual({ place: 'H1', first: true, before: [] });
   });
 });

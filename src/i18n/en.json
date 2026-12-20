@@ -32,7 +32,7 @@
     "S2": "Each of the 3 points is worth up to 3 points. Greeting and closing decide the last one. Keep every sentence short.",
     "P1": "Prepare 7 sentences: name, age, country, home, languages, job, hobby.",
     "P2": "Short questions are enough. What counts is that your partner understands you.",
-    "P3": "\"<de>Können Sie mir bitte … geben?</de>\" works for almost every card.",
+    "P3": "\"<de>Geben Sie mir bitte …</de>\" and \"<de>Machen Sie bitte …</de>\" work for almost every card.",
     "grammar": "In a normal sentence the verb is always in position 2.",
     "vocab": "Learn every noun together with <de>der</de>, <de>die</de> or <de>das</de>."
   },
@@ -62,8 +62,8 @@
   },
   "states": { "count": "{{right}} right, {{tried}} tried, {{open}} open", "right": "right", "tried": "tried", "open": "open", "written": "written" },
   "home": {
-    "hereShort": "here", "right": "answered right", "total": "of {{count}} exercises",
-    "here": "You are here", "startHere": "Start here", "before": "Go back to:", "alsoOpen": "Also open:",
+    "current": "current", "right": "answered right", "total": "of {{count}} exercises",
+    "leftOff": "Where you left off", "startHere": "Start here", "before": "Go back to:", "alsoOpen": "Also open:",
     "estimate": "Estimate today: {{range}} of {{total}} points. You pass with {{pass}}.",
     "estimatePart": "Estimate today: {{range}} of the {{outOf}} points you have practised. The exam has {{total}} points, and you pass with {{pass}}.",
     "noEstimate": "Too few answers for an estimate. The exam has {{total}} points, and you pass with {{pass}}.",
@@ -105,6 +105,41 @@
   },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
   "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With <de>der</de>, <de>die</de> or <de>das</de>", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
+  "speaking": {
+    "task": { "question": "Ask your partner a question with this word.", "request": "Ask your partner for this.", "answer": "Answer the question.", "reaction": "React to the request." },
+    "label": { "question": "Your question", "request": "Your request", "answer": "Your answer", "reaction": "Your reaction" },
+    "mic": "Speak", "micStop": "Stop listening", "listening": "Listening. Press the button again when you are done.",
+    "hint": "Say it aloud with the microphone, or type it. You can correct what was heard.", "noMic": "This browser cannot turn speech into text. Say your sentence aloud, then type it.",
+    "notice": "Your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text.",
+    "problem": {
+      "blocked": "The microphone is not allowed on this page. Allow it in the browser, or type your sentence.",
+      "offline": "Your voice could not be turned into text. That needs the internet. Type your sentence instead.",
+      "silent": "Nothing was heard. Try again, or type your sentence.",
+      "failed": "Listening did not work this time. Try again, or type your sentence."
+    },
+    "said": "You said", "partner": "Your partner", "theirCard": "Their card", "yourCard": "Your card",
+    "samples": { "question": "Good questions", "request": "Good requests", "answer": "Good answers", "reaction": "Good reactions" },
+    "points": "Give yourself points", "rate": "Would your partner understand it, and does it fit?", "full": "clear and fitting", "half": "partly", "none": "not yet", "rateFirst": "Choose your points.",
+    "limits": "The app checks with simple rules. It cannot hear how you pronounce the words.", "again": "Say it again", "onward": "Partner's turn",
+    "find": {
+      "questionGood": "This has the form of a question.",
+      "questionStatement": "This sounds like a statement. A question starts with a question word or with the verb: <de>Was …?</de> or <de>Haben Sie …?</de>",
+      "questionUnclear": "Is this a question? Start with a question word or with the verb: <de>Was …?</de> or <de>Haben Sie …?</de>",
+      "answerGood": "You answered with a whole sentence.",
+      "answerQuestion": "This sounds like a question. Your partner asked you, so answer first.",
+      "requestGood": "This has the form of a request.",
+      "requestUnclear": "Is this a request? Two safe forms: <de>Geben Sie mir bitte …</de> and <de>Kann ich bitte … haben?</de>",
+      "reactionGood": "A clear reaction.",
+      "reactionUnclear": "Is this a reaction? A short one is enough: <de>Ja, gern.</de> or <de>Tut mir leid, …</de>",
+      "wordGood": "Your sentence is about the card.",
+      "wordLook": "Is your sentence about the card? Its word is {{word}}.",
+      "politeGood": "With <de>bitte</de>, so it is polite.",
+      "politeLook": "Add <de>bitte</de>. Without it a request sounds like an order.",
+      "startGood_one": "You started after {{count}} second.", "startGood_other": "You started after {{count}} seconds.",
+      "startLook_one": "You started after {{count}} second.",
+      "startLook_other": "You started after {{count}} seconds. The exam gives no time to prepare, so begin with the first words you know."
+    }
+  },
   "summary": {
     "title": "Round done", "complete": "This part is complete.", "allRight": "Everything was right.", "mistakes": "To repeat", "retry": "Practise the mistakes", "again": "Another round", "next": "Next: {{part}}",
     "soFar": { "part": "This part so far", "topic": "This topic so far", "rule": "This rule so far", "check": "These exercises so far", "questions": "These questions so far" }
@@ -139,7 +174,11 @@
       "verb-form": "Verb endings", "article": "Articles and plural", "accusative": "The object: <de>einen, den</de>", "negation": "<de>nicht</de> or <de>kein</de>",
       "possessive": "<de>mein</de> or <de>meine</de>", "preposition": "Prepositions", "numbers": "Numbers, times and dates", "past": "Past forms"
     },
-    "message": { "greeting": "Message: greeting missing", "closing": "Message: closing or name missing", "register": "Message: <de>du</de> and <de>Sie</de> mixed", "point-missing": "Message: a point is missing" }
+    "message": { "greeting": "Message: greeting missing", "closing": "Message: closing or name missing", "register": "Message: <de>du</de> and <de>Sie</de> mixed", "point-missing": "Message: a point is missing" },
+    "speaking": {
+      "slow-start": "Speaking: slow to start", "no-question": "Speaking: a statement instead of a question", "no-request": "Speaking: no clear request form",
+      "no-bitte": "Speaking: request without <de>bitte</de>", "word-missing": "Speaking: sentence not about the card"
+    }
   },
   "guide": {
     "title": "Exam guide", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.",
@@ -150,6 +189,8 @@
     "title": "Settings", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.",
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.", "importNotKept": "The file is fine, but this browser could not store what is in it. Private windows often block storage.", "exportFailed": "Your progress could not be read in this browser, so no file was made.", "exportPartial": "The database of this browser could not be read. The file holds the answers that were kept outside it.",
+    "speech": "Speaking with the microphone",
+    "speechText": "In the speaking exercises your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text, on this device. You can always type instead.",
     "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."
   },
   "notFound": { "title": "This page does not exist" },

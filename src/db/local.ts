@@ -65,6 +65,8 @@ export function createStore<T>(key: string, initial: T, shape: z.ZodType<T>): St
 export interface Settings {
   provider: 'telc' | 'goethe';
   introduction: IntroductionData;
+  /** True once the microphone was used here. Until then the speaking exercises say where the sound goes. */
+  micUsed: boolean;
 }
 
 export const emptyIntroduction: IntroductionData = { name: '', age: '', country: '', city: '', languages: '', job: '', hobby: '' };
@@ -74,9 +76,10 @@ const text = z.string().catch('');
 const settings: z.ZodType<Settings> = z.object({
   provider: z.enum(['telc', 'goethe']).catch('telc'),
   introduction: z.object({ name: text, age: text, country: text, city: text, languages: text, job: text, hobby: text }).catch(emptyIntroduction),
+  micUsed: z.boolean().catch(false),
 });
 
-export const settingsStore = createStore<Settings>('a1.settings', { provider: 'telc', introduction: emptyIntroduction }, settings);
+export const settingsStore = createStore<Settings>('a1.settings', { provider: 'telc', introduction: emptyIntroduction, micUsed: false }, settings);
 export const updateSettings = (change: Partial<Settings>) => settingsStore.update((settings) => ({ ...settings, ...change }));
 
 const deviceStore = createStore<string>('a1.device', '', z.string());

@@ -55,6 +55,20 @@
     { "point": { "en": "What counts is that the examiner understands you." }, "more": { "en": "Speak slowly and clearly. A small mistake costs little when your sentence is understood." } },
     { "point": { "en": "Know your first sentence by heart." }, "more": { "en": "It gets you started, and the next sentences follow more easily." }, "examples": [{ "de": "Ich heiße Elif und komme aus der Türkei.", "meaning": { "en": "My name is Elif and I come from Turkey." } }] }
   ],
+  "P2": [
+    { "point": { "en": "Your card has a topic and one word. You ask a question with that word." }, "more": { "en": "The topic only sets the scene. The word must be in your question." }, "examples": [{ "de": "Was essen Sie zum Frühstück?", "meaning": { "en": "Topic: food and drink. Word: breakfast." } }] },
+    { "point": { "en": "Two patterns give you a question for every card." }, "more": { "en": "A question word, then the verb, then the person. Or the verb first for a yes/no question." }, "examples": [{ "de": "Wann frühstücken Sie?", "meaning": { "en": "When do you have breakfast?" } }, { "de": "Trinken Sie Kaffee zum Frühstück?", "meaning": { "en": "Do you drink coffee with breakfast?" } }] },
+    { "point": { "en": "Then someone asks you, and you answer." }, "more": { "en": "One short sentence is enough. A small detail makes it sound natural." }, "examples": [{ "de": "Ich esse Brot mit Käse und trinke Tee.", "meaning": { "en": "I eat bread with cheese and drink tea." } }] },
+    { "point": { "en": "The question counts more than the answer." }, "more": { "en": "telc gives 2 points for a question and 1 for an answer. So practise questions most." } },
+    { "point": { "en": "Start with a simple question instead of waiting for a perfect one." }, "more": { "en": "What counts is that the others understand you. The app shows how many seconds you needed to start, so you can watch it get shorter." } }
+  ],
+  "P3": [
+    { "point": { "en": "Your card has a picture. You ask your partner for the thing, or to do something with it." }, "more": { "en": "The picture is only a start. With a door you can ask someone to open it or to close it." }, "examples": [{ "de": "Machen Sie bitte die Tür zu.", "meaning": { "en": "Please close the door." } }] },
+    { "point": { "en": "Two patterns cover almost every picture." }, "more": { "en": "One asks someone to do something, the other asks for a thing." }, "examples": [{ "de": "Geben Sie mir bitte den Schlüssel.", "meaning": { "en": "Please give me the key." } }, { "de": "Kann ich bitte ein Glas Wasser haben?", "meaning": { "en": "Can I have a glass of water, please?" } }] },
+    { "point": { "en": "Always say bitte." }, "more": { "en": "Without it a request sounds like an order. With it even two words are polite." }, "examples": [{ "de": "Die Rechnung, bitte.", "meaning": { "en": "The bill, please." } }] },
+    { "point": { "en": "Then your partner asks you, and you react." }, "more": { "en": "A short friendly reaction is enough. You can say yes, or say sorry and give a reason." }, "examples": [{ "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } }, { "de": "Tut mir leid, ich habe keine Zeit.", "meaning": { "en": "Sorry, I have no time." } }] },
+    { "point": { "en": "Here a request counts 2 points and a reaction 1." }, "more": { "en": "That is how telc counts questions and answers in part 2. Practise the request most." } }
+  ],
   "vocab": [
     { "point": { "en": "Learn every noun together with der, die or das." }, "more": { "en": "The article belongs to the word. You need it for almost every sentence later." }, "examples": [{ "de": "der Tisch, die Lampe, das Bett", "meaning": { "en": "the table, the lamp, the bed" } }] },
     { "point": { "en": "Nouns always begin with a capital letter." }, "more": { "en": "That is how you find them in every text, and examiners look for it in your message." }, "examples": [{ "de": "Ich kaufe Brot und Milch.", "meaning": { "en": "I am buying bread and milk." } }] },

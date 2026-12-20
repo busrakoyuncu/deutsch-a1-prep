@@ -48,7 +48,7 @@ test('practising explains mistakes and remembers them', async ({ page }) => {
   await page.getByRole('link', { name: 'Overview' }).click();
   await expectRight(page, 1);
   await expect(page.getByText('of 310 questions')).toBeVisible();
-  await expect(page.getByRole('region', { name: 'You are here' })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Where you left off' })).toBeVisible();
   await page.getByRole('button', { name: 'My mistakes (1)' }).click();
   await expect(page.getByRole('heading', { name: emblem.question })).toBeVisible();
 
@@ -98,7 +98,7 @@ test('leaving a round keeps the place and the choice', async ({ page }) => {
   await page.getByRole('link', { name: 'Leave exercise' }).click();
   await page.reload();
   await expect(page.getByRole('button', { name: /^Basic rights/ })).toContainText('round open');
-  await page.getByRole('region', { name: 'You are here' }).getByRole('button', { name: 'Continue', exact: true }).click();
+  await page.getByRole('region', { name: 'Where you left off' }).getByRole('button', { name: 'Continue', exact: true }).click();
   await expect(page.locator(`input[value="${chosen}"]`)).toBeChecked();
 });
 

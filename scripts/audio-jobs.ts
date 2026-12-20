@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
-import type { Exercise, Listening, VoiceId } from '../src/content/schema';
+import type { Exercise, Listening, Speaking, VoiceId } from '../src/content/schema';
 import { spoken } from '../src/core/german/spoken';
+import { isSpeaking, partnerLines } from '../src/core/speaking';
 
 interface Voice {
   model: string;
@@ -38,7 +39,17 @@ export interface AudioJob {
 
 export const isListening = (item: Exercise): item is Listening => item.type === 'audio_choice' || item.type === 'audio_truefalse';
 
-export function jobOf(item: Listening): { job: AudioJob; hash: string } {
-  const job: AudioJob = { id: item.id, sound: sounds[item.examPart], lines: item.lines.map(({ voice, text, say }) => ({ text: say ?? spoken(text), ...voices[voice] })) };
-  return { job, hash: createHash('sha256').update(JSON.stringify([VERSION, job])).digest('hex').slice(0, 16) };
+type Hashed = { job: AudioJob; hash: string };
+const hashed = (job: AudioJob): Hashed => ({ job, hash: createHash('sha256').update(JSON.stringify([VERSION, job])).digest('hex').slice(0, 16) });
+
+export const jobOf = (item: Listening): Hashed =>
+  hashed({ id: item.id, sound: sounds[item.examPart], lines: item.lines.map(({ voice, text, say }) => ({ text: say ?? spoken(text), ...voices[voice] })) });
+
+/** A speaking card has one short recording for every line its partner can say. */
+export function partnerJobs(item: Speaking): Hashed[] {
+  const { replies, turn } = partnerLines(item);
+  return [...replies, turn].map((line) => hashed({ id: line.audio, sound: 'room', lines: [{ text: spoken(line.de), ...voices[item.voice] }] }));
 }
+
+/** Every recording the exercises need. */
+export const jobsOf = (items: Exercise[]): Hashed[] => items.flatMap((item) => (isListening(item) ? [jobOf(item)] : isSpeaking(item) ? partnerJobs(item) : []));

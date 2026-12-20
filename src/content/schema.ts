@@ -183,6 +183,8 @@ export const pictureIcons = [
   'bag', 'bank', 'bed', 'bike', 'bird', 'book', 'bread', 'bus', 'cake', 'car', 'cat', 'chair', 'cheese', 'cinema', 'city', 'coffee', 'computer', 'cook', 'cooking', 'doctor', 'dog', 'dress', 'drinks', 'ear', 'egg', 'fish',
   'flower', 'football', 'guitar', 'hand', 'lamp', 'mountains', 'museum', 'music', 'pharmacy', 'pizza', 'post', 'rain', 'sea', 'shoes', 'snow', 'soup', 'sun', 'swim', 'table', 'taxi', 'tea', 'teacher', 'tooth', 'train',
   'tree', 'trousers', 'tv', 'walk', 'washer', 'water',
+  // Request cards of the speaking exam.
+  'bill', 'camera', 'door', 'key', 'light', 'newspaper', 'nosmoking', 'pen', 'phone', 'suitcase', 'ticket',
 ] as const;
 
 export const picture = z.discriminatedUnion('kind', [
@@ -285,6 +287,62 @@ export const vocabItem = z
   })
   .strict();
 
+/** A German sentence with what it means. */
+const said = z.object({ de: z.string().min(1), meaning: translated }).strict();
+
+/** The kinds of question a partner can answer differently: "Was …?", "Wann …?", or a question that starts with the verb. */
+export const questionKinds = ['was', 'wann', 'wo', 'wohin', 'wer', 'wie', 'wie-viel', 'wie-lange', 'wie-oft', 'welche', 'warum', 'ja-nein'] as const;
+
+const speaking = {
+  ...base,
+  /** Beginnings of the words that count as using the card, in small letters: "frühstück" also finds "frühstücken". */
+  stems: z.array(z.string().min(3)).min(1),
+  /** Who your partner is. Only the steady voices, because every line is short. */
+  voice: z.enum(['w1', 'm1', 'w2', 'm2']),
+};
+
+/**
+ * Speaking part 2. Your card has a theme and a word: you ask a question with the word and your partner answers.
+ * Then your partner asks you, with another word of the same theme.
+ */
+export const speakQuestion = z
+  .object({
+    ...speaking,
+    type: z.literal('speak_question'),
+    examPart: z.literal('P2'),
+    /** As on the card, after "Thema:". */
+    theme: z.string().min(1),
+    word: z.string().min(1),
+    meaning: translated,
+    /** Good questions with the word. */
+    questions: z.array(said).min(2).max(3),
+    /** What your partner answers. The first reply whose kind of question was asked is said. The last one has no `on` and fits any question. */
+    replies: z.array(z.object({ on: z.array(z.enum(questionKinds)).min(1).optional(), de: z.string().min(1), meaning: translated }).strict()).min(2),
+    partner: z.object({ word: z.string().min(1), meaning: translated, question: said, answers: z.array(said).min(2).max(3) }).strict(),
+  })
+  .strict();
+
+/** What a request card shows: a picture, and its German word once the request is checked. */
+const requestCard = { picture, word: z.string().min(1), meaning: translated };
+
+/**
+ * Speaking part 3. Your card has a picture: you ask your partner for it and your partner reacts.
+ * Then your partner asks you for something, and you react.
+ */
+export const speakRequest = z
+  .object({
+    ...speaking,
+    type: z.literal('speak_request'),
+    examPart: z.literal('P3'),
+    ...requestCard,
+    /** Good requests for the card. */
+    requests: z.array(said).min(2).max(3),
+    /** How your partner reacts. */
+    reply: said,
+    partner: z.object({ ...requestCard, request: said, reactions: z.array(said).min(2).max(3) }).strict(),
+  })
+  .strict();
+
 export const exercise = z.discriminatedUnion('type', [
   formExercise,
   messageExercise,
@@ -296,6 +354,8 @@ export const exercise = z.discriminatedUnion('type', [
   drillOrder,
   drillChoice,
   vocabItem,
+  speakQuestion,
+  speakRequest,
 ]);
 
 export const blueprint = z
@@ -382,4 +442,9 @@ export type VoiceId = (typeof voiceIds)[number];
 export type DrillOrder = z.infer<typeof drillOrder>;
 export type DrillChoice = z.infer<typeof drillChoice>;
 export type VocabItem = z.infer<typeof vocabItem>;
+export type SpeakQuestion = z.infer<typeof speakQuestion>;
+export type SpeakRequest = z.infer<typeof speakRequest>;
+export type Speaking = SpeakQuestion | SpeakRequest;
+export type QuestionKind = (typeof questionKinds)[number];
+export type Said = z.infer<typeof said>;
 export type Blueprint = z.infer<typeof blueprint>;

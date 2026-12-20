@@ -16,7 +16,7 @@ test('the first visit shows every part of the exam and where to start', async ({
   await expect(page.getByText('The exam has 60 points, and you pass with 36.')).toBeVisible();
   // Each skill is named in German first, then in English.
   for (const skill of ['Hören Listening', 'Lesen Reading', 'Schreiben Writing', 'Sprechen Speaking']) await expect(page.getByRole('heading', { name: skill, exact: true })).toBeVisible();
-  for (const part of ['Everyday conversations', 'Read signs', 'Fill in a form', 'Write a short message', 'Introduce yourself', 'Vocabulary', 'Grammar']) await expect(rowOf(page, part)).toBeVisible();
+  for (const part of ['Everyday conversations', 'Read signs', 'Fill in a form', 'Write a short message', 'Introduce yourself', 'Ask and answer', 'Make a request', 'Vocabulary', 'Grammar']) await expect(rowOf(page, part)).toBeVisible();
   await expect(rowOf(page, 'Read signs')).toContainText('0 right, 0 tried, 25 open');
   // Nothing was tried yet, so no bar is drawn: a page of empty tracks looks as if it were still loading.
   await expect(page.locator('.bar')).toHaveCount(0);
@@ -89,25 +89,24 @@ test('the home page keeps every part name whole and leads to the exam guide', as
   await expect(page).toHaveURL('/guide');
 });
 
-test('on the narrowest phone the row marked "here" keeps its name whole', async ({ page }) => {
+test('on the narrowest phone no row name is broken inside a word', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto('/');
-  const here = rowOf(page, 'Everyday conversations');
-  await expect(here).toContainText('here');
-  expect(await brokenWords(here, 'Everyday conversations')).toEqual([]);
+  await expect(rowOf(page, 'Everyday conversations')).toContainText('current');
+  for (const name of ['Everyday conversations', 'Announcements', 'Phone messages', 'Read emails and notes', 'Choose the right website', 'Read signs', 'Fill in a form', 'Write a short message', 'Introduce yourself', 'Vocabulary', 'Grammar']) {
+    expect(await brokenWords(rowOf(page, name), name), name).toEqual([]);
+  }
 });
 
 test('old addresses lead to the new ones', async ({ page }) => {
-  for (const path of ['/welcome', '/practice', '/progress', '/part/P3', '/part/nothing', '/station/nothing']) {
+  for (const path of ['/welcome', '/practice', '/progress', '/part/nothing']) {
     await page.goto(path);
     await expect(page).toHaveURL('/');
     await expect(page.getByText('answered right')).toBeVisible();
   }
-  for (const path of ['/practice/S1', '/station/S1']) {
-    await page.goto(path);
-    await expect(page).toHaveURL('/part/S1');
-    await expect(title(page)).toHaveText('Fill in a form');
-  }
+  await page.goto('/practice/S1');
+  await expect(page).toHaveURL('/part/S1');
+  await expect(title(page)).toHaveText('Fill in a form');
 });
 
 test('the introduction turns details into sentences and counts them', async ({ page }) => {
@@ -141,10 +140,10 @@ test('something else in between loses neither a round nor a message', async ({ p
   await expect(title(page)).toHaveText('Vocabulary');
   await leave(page);
 
-  // The line shows where everything was left, without saying when.
-  const here = page.getByRole('region', { name: 'You are here' });
-  await expect(here.getByRole('heading')).toHaveText('Write a short message');
-  await expect(here.getByRole('button', { name: 'Read signs' })).toBeVisible();
+  // The home page shows where everything was left, without saying when.
+  const leftOff = page.getByRole('region', { name: 'Where you left off' });
+  await expect(leftOff.getByRole('heading')).toHaveText('Write a short message');
+  await expect(leftOff.getByRole('button', { name: 'Read signs' })).toBeVisible();
   await expect(rowOf(page, 'Read signs')).toContainText('round open');
   await page.reload();
   await page.goto('/part/S2');
@@ -190,13 +189,13 @@ test('a round fills the bar, a mistake stays "tried", and the home page knows wh
 
   await page.getByRole('link', { name: 'Overview' }).click();
   await expectRight(page, 2);
-  // Bars are there where something was done: the part, its skill, the whole exam and the field that says where you are.
+  // Bars are there where something was done: the part, its skill, the whole exam and the field that says where you left off.
   await expect(rowOf(page, 'Read signs').locator('.bar')).toHaveCount(1);
   await expect(page.getByRole('region', { name: 'Lesen Reading' }).getByRole('img', { name: /^2 right/ })).toBeVisible();
   await expect(page.getByRole('region', { name: 'Hören Listening' }).locator('.bar')).toHaveCount(0);
   await expect(page.getByRole('region', { name: 'Overall progress' }).locator('.bar')).toHaveCount(1);
-  await expect(page.getByRole('region', { name: 'You are here' }).getByRole('heading')).toHaveText('Read signs');
-  await expect(rowOf(page, 'Read signs')).toContainText('You are here');
+  await expect(page.getByRole('region', { name: 'Where you left off' }).getByRole('heading')).toHaveText('Read signs');
+  await expect(rowOf(page, 'Read signs')).toContainText('current');
 });
 
 test('the last exercise completes a part and points to the next one', async ({ page }) => {
@@ -320,7 +319,7 @@ test('the focus follows the round: a new exercise, the checked answer, the resul
 
 test('German words inside English sentences are marked as German', async ({ page }) => {
   await page.goto('/guide');
-  await expect(page.locator('span[lang="de"]', { hasText: 'Können Sie mir bitte … geben?' })).toBeVisible();
+  await expect(page.locator('span[lang="de"]', { hasText: 'Geben Sie mir bitte …' })).toBeVisible();
   await page.goto('/part/grammar');
   await expect(page.getByRole('link', { name: /^können, möchten, müssen/ }).locator('span[lang="de"]').first()).toHaveText('können, möchten, müssen');
   await withRound(page, ['form-fitness']);

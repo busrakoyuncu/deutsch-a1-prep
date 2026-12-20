@@ -10,7 +10,8 @@ import { numberOf } from '../src/core/german/numbers';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkMessage } from '../src/core/message';
-import { jobOf } from './audio-jobs';
+import { checkTurn, isReaction, isRequest, questionKind, replyTo, turnsOf } from '../src/core/speaking';
+import { jobOf, partnerJobs } from './audio-jobs';
 
 const root = join(import.meta.dirname, '..', 'content');
 const errors: string[] = [];
@@ -118,6 +119,33 @@ for (const item of all) {
       if (!item.fixedStart && !finiteForms.has(first) && !smallStarts.has(first)) fail(item.id, `the first tile "${item.tiles[0]}" would lose its capital letter on screen. Set fixedStart, or begin with a verb or a question word`);
       break;
     }
+    case 'speak_question':
+    case 'speak_request': {
+      // The app's own checks must find nothing to ask about in the sentences it shows as good ones.
+      const { turns, samples } = turnsOf(item);
+      for (const [i, list] of samples.entries()) {
+        if (new Set(list.map((sample) => sample.de)).size !== list.length) fail(item.id, 'a sample sentence is there twice');
+        for (const sample of list) {
+          const doubts = checkTurn(turns[i]!, sample.de, i === 0 ? { word: item.word, stems: item.stems } : undefined).findings.filter((finding) => finding.verdict !== 'good');
+          if (doubts.length > 0) fail(item.id, `the checker has doubts about the sample "${sample.de}": ${JSON.stringify(doubts)}`);
+        }
+      }
+      if (item.type === 'speak_question') {
+        const last = item.replies.length - 1;
+        if (item.replies.some((reply, i) => Boolean(reply.on) === (i === last))) fail(item.id, 'exactly the last reply fits any question and has no "on"');
+        for (const sample of item.questions) if (replyTo(sample.de, item.replies) === last) fail(item.id, `the sample "${sample.de}" gets only the reply that fits any question`);
+        for (const reply of item.replies) if (questionKind(reply.de) !== undefined) fail(item.id, `the reply "${reply.de}" sounds like a question`);
+        if (questionKind(item.partner.question.de) === undefined) fail(item.id, `"${item.partner.question.de}" is not a question the rules know`);
+      } else {
+        if (!isReaction(item.reply.de)) fail(item.id, `"${item.reply.de}" is not a reaction the rules know`);
+        if (!isRequest(item.partner.request.de)) fail(item.id, `"${item.partner.request.de}" is not a request the rules know`);
+      }
+      for (const { job, hash } of partnerJobs(item)) {
+        if (job.lines.some((line) => /\d/.test(line.text))) fail(item.id, 'a number in a partner line is not written out, see src/core/german/spoken.ts');
+        if (audioIndex[job.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${job.id}.mp3`))) fail(item.id, `the recording ${job.id} is missing or out of date. Run "npm run audio"`);
+      }
+      break;
+    }
     default:
   }
 }
@@ -142,6 +170,10 @@ const germanOf = (item: Exercise): string[] => {
     case 'drill_order': return [item.tiles.join(' ')];
     case 'drill_choice': return [choiceSentence(item)];
     case 'vocab': return [item.example];
+    case 'speak_question':
+      return [item.theme, item.word, item.partner.word, item.partner.question.de, ...[...item.questions, ...item.replies, ...item.partner.answers].map((line) => line.de)];
+    case 'speak_request':
+      return [item.word, item.partner.word, item.reply.de, item.partner.request.de, ...[...item.requests, ...item.partner.reactions].map((line) => line.de)];
   }
 };
 const unknown = new Map<string, string>();

@@ -1734,5 +1734,554 @@
         ]
       }
     ]
+  },
+  "P2": {
+    "sections": [
+      {
+        "title": {
+          "en": "How this part goes"
+        },
+        "text": {
+          "en": "A card shows a topic (<de>Thema</de>) and one word. You ask a question with your word, someone answers, and then you are asked. A question counts 2 points, an answer 1."
+        }
+      },
+      {
+        "title": {
+          "en": "Question words"
+        },
+        "text": {
+          "en": "Question word, verb, person. The verb is always second."
+        },
+        "table": {
+          "head": [
+            {
+              "en": "Word"
+            },
+            {
+              "en": "Asks about"
+            },
+            {
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "<de>Was</de>"
+              },
+              {
+                "en": "a thing, an activity"
+              },
+              {
+                "en": "<de>Was essen Sie gern?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wann</de>"
+              },
+              {
+                "en": "a time"
+              },
+              {
+                "en": "<de>Wann stehen Sie auf?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wo</de>"
+              },
+              {
+                "en": "a place"
+              },
+              {
+                "en": "<de>Wo wohnen Sie?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wohin</de>"
+              },
+              {
+                "en": "where to"
+              },
+              {
+                "en": "<de>Wohin fahren Sie im Sommer?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wer</de>"
+              },
+              {
+                "en": "a person"
+              },
+              {
+                "en": "<de>Wer kocht bei Ihnen?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wie</de>"
+              },
+              {
+                "en": "how, a name, an age"
+              },
+              {
+                "en": "<de>Wie alt sind Ihre Kinder?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wie viele</de>"
+              },
+              {
+                "en": "a number"
+              },
+              {
+                "en": "<de>Wie viele Zimmer hat Ihre Wohnung?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wie lange</de>"
+              },
+              {
+                "en": "how long"
+              },
+              {
+                "en": "<de>Wie lange schlafen Sie?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Wie oft</de>"
+              },
+              {
+                "en": "how often"
+              },
+              {
+                "en": "<de>Wie oft gehen Sie ins Kino?</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>Welche</de>"
+              },
+              {
+                "en": "which"
+              },
+              {
+                "en": "<de>Welche Sprachen sprechen Sie?</de>"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Yes/no questions"
+        },
+        "text": {
+          "en": "No question word? Then the verb comes first. The answer begins with <de>Ja</de> or <de>Nein</de>."
+        },
+        "lines": [
+          {
+            "de": "Haben Sie Kinder?",
+            "meaning": {
+              "en": "Do you have children?"
+            }
+          },
+          {
+            "de": "Kochen Sie gern?",
+            "meaning": {
+              "en": "Do you like cooking?"
+            }
+          },
+          {
+            "de": "Gehen Sie oft ins Kino?",
+            "meaning": {
+              "en": "Do you often go to the cinema?"
+            }
+          },
+          {
+            "de": "Arbeiten Sie am Wochenende?",
+            "meaning": {
+              "en": "Do you work at the weekend?"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Sie or du"
+        },
+        "text": {
+          "en": "Both are fine in the exam. Choose one and keep it. With <de>Sie</de> the verb ends in <de>-en</de>, with <de>du</de> in <de>-st</de>."
+        },
+        "lines": [
+          {
+            "de": "Was machen Sie am Wochenende?",
+            "meaning": {
+              "en": "Formal"
+            }
+          },
+          {
+            "de": "Was machst du am Wochenende?",
+            "meaning": {
+              "en": "Informal"
+            }
+          },
+          {
+            "de": "Wie ist Ihre Wohnung?",
+            "meaning": {
+              "en": "Formal: <de>Ihr, Ihre</de>"
+            }
+          },
+          {
+            "de": "Wie ist deine Wohnung?",
+            "meaning": {
+              "en": "Informal: <de>dein, deine</de>"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Answers that always work"
+        },
+        "text": {
+          "en": "You can begin with the time or the topic. Then the verb comes next, and <de>ich</de> after it."
+        },
+        "lines": [
+          {
+            "de": "Ja, sehr gern.",
+            "meaning": {
+              "en": "Yes, very much."
+            }
+          },
+          {
+            "de": "Nein, nicht so gern.",
+            "meaning": {
+              "en": "No, not so much."
+            }
+          },
+          {
+            "de": "Zum Frühstück esse ich Brot.",
+            "meaning": {
+              "en": "For breakfast I eat bread."
+            }
+          },
+          {
+            "de": "Am Wochenende treffe ich Freunde.",
+            "meaning": {
+              "en": "At the weekend I meet friends."
+            }
+          },
+          {
+            "de": "Ich weiß es nicht genau.",
+            "meaning": {
+              "en": "I don't know exactly."
+            }
+          },
+          {
+            "de": "Wie bitte? Noch einmal, bitte.",
+            "meaning": {
+              "en": "Sorry? Once more, please. Say this when you did not understand."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Was Sie essen zum Frühstück?",
+            "right": "Was essen Sie zum Frühstück?",
+            "why": {
+              "en": "The verb comes right after the question word."
+            }
+          },
+          {
+            "wrong": "Sie haben Kinder?",
+            "right": "Haben Sie Kinder?",
+            "why": {
+              "en": "A yes/no question begins with the verb."
+            }
+          },
+          {
+            "wrong": "Wo fahren Sie im Sommer?",
+            "right": "Wohin fahren Sie im Sommer?",
+            "why": {
+              "en": "<de>Wo</de> asks where something is. <de>Wohin</de> asks where you go."
+            }
+          },
+          {
+            "wrong": "Wie viel Kinder haben Sie?",
+            "right": "Wie viele Kinder haben Sie?",
+            "why": {
+              "en": "Things you can count take <de>wie viele</de>."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "P3": {
+    "sections": [
+      {
+        "title": {
+          "en": "How this part goes"
+        },
+        "text": {
+          "en": "A card shows a picture. You ask your partner for the thing, or to do something with it, and your partner reacts. Then your partner asks you and you react."
+        }
+      },
+      {
+        "title": {
+          "en": "Asking someone to do something"
+        },
+        "text": {
+          "en": "With <de>Sie</de>: the verb first, then <de>Sie</de>. With <de>du</de>: the short verb form and no <de>du</de>."
+        },
+        "lines": [
+          {
+            "de": "Geben Sie mir bitte das Buch.",
+            "meaning": {
+              "en": "Please give me the book."
+            }
+          },
+          {
+            "de": "Rufen Sie bitte ein Taxi.",
+            "meaning": {
+              "en": "Please call a taxi."
+            }
+          },
+          {
+            "de": "Helfen Sie mir bitte.",
+            "meaning": {
+              "en": "Please help me."
+            }
+          },
+          {
+            "de": "Mach bitte die Tür zu.",
+            "meaning": {
+              "en": "Please close the door. Informal."
+            }
+          },
+          {
+            "de": "Bring mir bitte einen Stuhl.",
+            "meaning": {
+              "en": "Please bring me a chair. Informal."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Asking for a thing"
+        },
+        "text": {
+          "en": "The thing you ask for changes only with <de>der</de> words: <de>der</de> becomes <de>den</de>, <de>ein</de> becomes <de>einen</de>."
+        },
+        "lines": [
+          {
+            "de": "Ich möchte bitte einen Tee.",
+            "meaning": {
+              "en": "I would like a tea, please."
+            }
+          },
+          {
+            "de": "Kann ich bitte ein Glas Wasser haben?",
+            "meaning": {
+              "en": "Can I have a glass of water, please?"
+            }
+          },
+          {
+            "de": "Ich brauche bitte einen Stift.",
+            "meaning": {
+              "en": "I need a pen, please."
+            }
+          },
+          {
+            "de": "Einen Kaffee mit Milch, bitte.",
+            "meaning": {
+              "en": "A coffee with milk, please."
+            }
+          }
+        ],
+        "table": {
+          "head": [
+            {
+              "en": "On the card"
+            },
+            {
+              "en": "In your request"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "<de>der Schlüssel</de>"
+              },
+              {
+                "en": "<de>den Schlüssel, einen Schlüssel</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>die Zeitung</de>"
+              },
+              {
+                "en": "<de>die Zeitung, eine Zeitung</de>"
+              }
+            ],
+            [
+              {
+                "en": "<de>das Fahrrad</de>"
+              },
+              {
+                "en": "<de>das Fahrrad, ein Fahrrad</de>"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Verbs that split"
+        },
+        "text": {
+          "en": "With <de>aufmachen</de>, <de>zumachen</de>, <de>anmachen</de>, <de>ausmachen</de> and <de>anrufen</de> the small part goes to the end."
+        },
+        "lines": [
+          {
+            "de": "Machen Sie bitte das Fenster auf.",
+            "meaning": {
+              "en": "Please open the window."
+            }
+          },
+          {
+            "de": "Machen Sie bitte die Tür zu.",
+            "meaning": {
+              "en": "Please close the door."
+            }
+          },
+          {
+            "de": "Machen Sie bitte das Licht an.",
+            "meaning": {
+              "en": "Please turn on the light."
+            }
+          },
+          {
+            "de": "Machen Sie bitte die Musik aus.",
+            "meaning": {
+              "en": "Please turn off the music."
+            }
+          },
+          {
+            "de": "Rufen Sie mich bitte an.",
+            "meaning": {
+              "en": "Please call me."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Reacting"
+        },
+        "text": {
+          "en": "Say yes in two or three words. When you say no, say sorry first and give a short reason."
+        },
+        "lines": [
+          {
+            "de": "Ja, gern.",
+            "meaning": {
+              "en": "Yes, gladly."
+            }
+          },
+          {
+            "de": "Ja, natürlich.",
+            "meaning": {
+              "en": "Yes, of course."
+            }
+          },
+          {
+            "de": "Ja, sofort.",
+            "meaning": {
+              "en": "Yes, right away."
+            }
+          },
+          {
+            "de": "Kein Problem.",
+            "meaning": {
+              "en": "No problem."
+            }
+          },
+          {
+            "de": "Hier, bitte.",
+            "meaning": {
+              "en": "Here you are."
+            }
+          },
+          {
+            "de": "Einen Moment, bitte.",
+            "meaning": {
+              "en": "One moment, please."
+            }
+          },
+          {
+            "de": "Tut mir leid, das geht nicht.",
+            "meaning": {
+              "en": "Sorry, that is not possible."
+            }
+          },
+          {
+            "de": "Tut mir leid, ich habe keine Zeit.",
+            "meaning": {
+              "en": "Sorry, I have no time."
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Common mistakes"
+        },
+        "mistakes": [
+          {
+            "wrong": "Geben Sie mir das Buch.",
+            "right": "Geben Sie mir bitte das Buch.",
+            "why": {
+              "en": "Without <de>bitte</de> it sounds like an order."
+            }
+          },
+          {
+            "wrong": "Ich möchte ein Tee.",
+            "right": "Ich möchte einen Tee.",
+            "why": {
+              "en": "<de>der Tee</de>: what you ask for takes <de>einen</de>."
+            }
+          },
+          {
+            "wrong": "Machen Sie bitte zu die Tür.",
+            "right": "Machen Sie bitte die Tür zu.",
+            "why": {
+              "en": "The small part of the verb goes to the end."
+            }
+          },
+          {
+            "wrong": "Kann ich haben ein Wasser?",
+            "right": "Kann ich ein Wasser haben?",
+            "why": {
+              "en": "After <de>kann</de> the second verb goes to the end."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

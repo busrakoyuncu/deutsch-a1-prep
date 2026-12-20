@@ -77,11 +77,11 @@ export function withResults(states: Map<string, ExerciseState>, results: Answer[
 }
 
 /**
- * Where the learner stopped: the place of an open round, or else the one practised last. When that one is complete,
+ * Where the learner left off: the place of an open round, or else the one practised last. When that one is complete,
  * the next place in the list that is not. A place is an exam part or a civics topic. Time only puts things in order
  * here. How long ago something was is never used.
  */
-export function whereAmI<S extends string>({ places, visits, open, complete }: {
+export function whereLeftOff<S extends string>({ places, visits, open, complete }: {
   /** Every place, in the order of the page. */
   places: S[];
   /** Every answer given, with its place. */

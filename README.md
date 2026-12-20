@@ -17,7 +17,7 @@ Then open http://localhost:5173.
 | `npm run check` | Type check, content check and unit tests: the quick check before a commit |
 | `npm test` | Content check and unit tests |
 | `npm run test:e2e` | Browser tests on laptop and phone size, with accessibility checks. Uses the installed Chrome. |
-| `npm run audio` | Makes the recordings for new and changed listening exercises, see below |
+| `npm run audio` | Makes the recordings for new and changed listening exercises and speaking partners, see below |
 | `npm run build` | Content check, type check and production build in `dist/` |
 
 ## Where things are
@@ -59,10 +59,10 @@ Storage: everything read from the browser's storage is checked against its shape
 
 ## Recordings
 
-The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The recordings are in git, so you only need this section to change or add some.
+The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The partner in the speaking exercises (`content/a1/speaking.json`) has one short recording for every line, named after the card: `p2-bus.r0.mp3` for a reply, `p2-bus.q.mp3` for the partner's own turn. The recordings are in git, so you only need this section to change or add some.
 
-1. Edit `content/a1/listening.json`.
-2. Run `npm run audio`. It makes only new and changed recordings.
+1. Edit `content/a1/listening.json` or `content/a1/speaking.json`.
+2. Run `npm run audio`. It makes only new and changed recordings, and removes the ones no exercise uses any more.
 3. Run `npm test`. It fails when a recording is missing or older than its text.
 
 The speech program [Piper](https://github.com/OHF-Voice/piper1-gpl) runs on your own computer. It needs `ffmpeg`, Python 3 and about 350 MB in `.audio/`, which git ignores:
@@ -80,6 +80,15 @@ python3 -m venv .audio/venv
 | `w1`, `w2` | Kerstin | CC0 |
 | `m1`, `m2` | Thorsten | CC0 |
 | `w3`, `m3` | Multilingual LibriSpeech, speakers 3244 and 13494 | CC BY 4.0, credited in the settings |
+
+## Speaking with the microphone
+
+Speaking parts 2 and 3 (`src/features/trainers/SpeakingTrainer.tsx`) use the browser's own speech recognition (`src/providers/dictation.ts`) to turn the voice into text. The checks in `src/core/speaking.ts` then work on that text, so typing does the same job.
+
+- Chrome and Safari have it. In Chrome the sound goes to Google. The app says so before the first use and in the settings, and keeps only the text.
+- A browser asks for the microphone only on `localhost` or over HTTPS. On a phone the app therefore needs HTTPS hosting before the microphone works there.
+- Firefox has no speech recognition. The exercise then asks to say the sentence aloud and type it.
+- The browser tests cannot use a real microphone. `tests/e2e/speaking.spec.ts` puts a small stand-in in its place, so the path from a heard sentence to the points is tested, the recognition itself is not.
 
 ## Leben in Deutschland
 
