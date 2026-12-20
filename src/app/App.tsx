@@ -2,6 +2,8 @@ import { lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
 import { BrowserRouter, Link, Navigate, Route, Routes, useParams } from 'react-router';
 import { GuidePage } from '@/features/guide/GuidePage';
+import { MockPage } from '@/features/mock/MockPage';
+import { MockRunPage } from '@/features/mock/MockRunPage';
 import { GroupPage } from '@/features/part/GroupPage';
 import { PartPage } from '@/features/part/PartPage';
 import { RoundPage } from '@/features/round/RoundPage';
@@ -40,6 +42,7 @@ export function App() {
           <Route path="/round" element={<RoundPage />} />
           {/* The address of a round in earlier versions. */}
           <Route path="/session" element={<Navigate to="/round" replace />} />
+          <Route path="/mock/:id/run" element={<MockRunPage />} />
           <Route path="/lid/practice" element={<Suspense fallback={null}><LidPractice /></Suspense>} />
           <Route path="/lid/test" element={<Suspense fallback={null}><LidTest /></Suspense>} />
           <Route element={<Shell />}>
@@ -48,6 +51,7 @@ export function App() {
             <Route path="/part/:part" element={<PartPage />} />
             <Route path="/part/:part/:group" element={<GroupPage />} />
             <Route path="/practice/:part" element={<OldPart />} />
+            <Route path="/mock/:id" element={<MockPage />} />
             <Route path="/guide" element={<GuidePage />} />
             <Route path="/settings" element={<SettingsPage />} />
             {/* Screens from earlier versions. Everything on them is on the home page now. */}

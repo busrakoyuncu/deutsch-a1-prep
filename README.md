@@ -23,7 +23,7 @@ Then open http://localhost:5173.
 ## Where things are
 
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
-- `content/a1/`: exercises as JSON. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
+- `content/a1/`: exercises as JSON. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
@@ -37,7 +37,7 @@ The code, from the logic up to the screens:
 | `src/db/` | What the browser stores. `records.ts` holds the shape of every stored answer, `local.ts` the small values, `progress.ts` the answers, `backup.ts` the file for another device. |
 | `src/providers/` | Things that may come from outside later, such as feedback on a message. |
 | `src/ui/` | Building blocks without knowledge of the exam: bar, row, button, field. |
-| `src/features/` | One folder per screen: `start` (home), `part` (page of one exam part), `round` (a round of exercises and its end), `trainers` (one per kind of exercise), `lid`, `guide`, `settings`. |
+| `src/features/` | One folder per screen: `start` (home), `part` (page of one exam part), `round` (a round of exercises and its end), `trainers` (one per kind of exercise), `mock` (the mock exam: its page, its sections, its result), `lid`, `guide`, `settings`. |
 | `src/app/` | Addresses, the frame around the pages, and the page shown when something breaks. |
 
 ## Rules the code keeps
@@ -50,18 +50,19 @@ The code, from the logic up to the screens:
 
 Words: a **part** is a piece of the exam, a **round** is one sitting of a few exercises, and every exercise is **open**, **tried** or **right**. The code uses the same words as the screen.
 
-Storage: everything read from the browser's storage is checked against its shape first. A value the app cannot read counts as not there. An answer is noted in `localStorage` before it goes into the database, counts from that moment, and is written to the database again on every later start until it is there. The names in storage (`a1.session` and others) never change, because rounds begun earlier live under them.
+Storage: everything read from the browser's storage is checked against its shape first. A value the app cannot read counts as not there. An answer is noted in `localStorage` before it goes into the database, counts from that moment, and is written to the database again on every later start until it is there. The names in storage (`a1.session` and others) never change, because rounds begun earlier live under them. A mock exam that was begun is kept under `a1.mock`. Its answers go into the same log as all others, marked with the sitting they belong to, and the results of finished mock exams are read from that log, so they move to another device with the progress file.
 
 ## Rules for content
 
 - All exercises are original. They copy the format of the exam, never its texts.
+- A mock exam is a whole exam of its own. Its exercises are in `content/a1/mock-1.json` and so on, marked `"pool": "mock"`, and never come up in practice. `content/mocks.json` lists them part by part, and the check makes sure every part is worth exactly its points. To add one: write the file, add an entry to `mocks.json`, run `npm run audio`.
 - The official "Leben in Deutschland" questions are not in this repository. They stay in `content/lid/`, which git ignores, until their reuse is cleared.
 
 ## Recordings
 
-The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The partner in the speaking exercises (`content/a1/speaking.json`) has one short recording for every line, named after the card: `p2-bus.r0.mp3` for a reply, `p2-bus.q.mp3` for the partner's own turn. The recordings are in git, so you only need this section to change or add some.
+The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The partner in the speaking exercises (`content/a1/speaking.json`) has one short recording for every line, named after the card: `p2-bus.r0.mp3` for a reply, `p2-bus.q.mp3` for the partner's own turn. The exercises of the mock exams (`content/a1/mock-1.json` and so on) get their recordings the same way. The recordings are in git, so you only need this section to change or add some.
 
-1. Edit `content/a1/listening.json` or `content/a1/speaking.json`.
+1. Edit `content/a1/listening.json`, `content/a1/speaking.json` or the file of a mock exam.
 2. Run `npm run audio`. It makes only new and changed recordings, and removes the ones no exercise uses any more.
 3. Run `npm test`. It fails when a recording is missing or older than its text.
 

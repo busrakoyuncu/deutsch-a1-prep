@@ -1,10 +1,21 @@
 import { createContext, use, useEffect, useRef, type ReactNode } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Button } from '@/ui/Button';
 import { Mixed } from '@/ui/German';
 import { Note, type Tone } from '@/ui/Note';
 import { Sheet, widths } from '@/ui/Page';
 
 /** What is good to know before the first exercise of a round. */
 export const Tip = createContext<string | undefined>(undefined);
+
+/**
+ * Set inside a mock exam. While answering, nothing is checked and nothing is explained: the main button only moves on,
+ * and `back` leads to the exercise before. When rating, a text that was written before is given its points.
+ */
+export const Exam = createContext<{ phase: 'answer' | 'rate'; back?: () => void } | undefined>(undefined);
+
+/** True while an exercise is answered under exam conditions. */
+export const useExam = (): boolean => use(Exam)?.phase === 'answer';
 
 /** The bar at the bottom takes the colour of the verdict: soft green when right, ink when not. A wrong answer is never red. */
 const bars: Record<Tone, string> = {
@@ -26,7 +37,9 @@ export function Frame({ children, verdict, extra, action, wide = false }: {
   action: ReactNode;
   wide?: boolean;
 }) {
+  const { t } = useTranslation();
   const tip = use(Tip);
+  const exam = use(Exam);
   const width = wide ? 'home' : 'read';
   const content = useRef<HTMLDivElement>(null);
   const main = useRef<HTMLSpanElement>(null);
@@ -59,6 +72,7 @@ export function Frame({ children, verdict, extra, action, wide = false }: {
           <div aria-live="polite" className="mr-auto pl-2 font-semibold empty:absolute">
             {verdict && <Note tone={verdict.tone}>{verdict.text}</Note>}
           </div>
+          {exam?.back && <Button onClick={exam.back}>{t('common.back')}</Button>}
           {extra}
           <span ref={main} className="contents">{action}</span>
         </div>

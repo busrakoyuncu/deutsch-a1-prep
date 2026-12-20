@@ -1,3 +1,6 @@
+/** The words on the card of speaking part 1, in the order of the exam. */
+export const introductionCard = ['Name?', 'Alter?', 'Land?', 'Wohnort?', 'Sprachen?', 'Beruf?', 'Hobby?'] as const;
+
 export interface IntroductionData {
   name: string;
   age: string;

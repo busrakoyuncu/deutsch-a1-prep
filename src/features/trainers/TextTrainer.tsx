@@ -8,7 +8,7 @@ import { Highlighted } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { useKeys } from '@/ui/useKeys';
 import { textDraft } from './drafts';
-import { Frame } from './Frame';
+import { Frame, useExam } from './Frame';
 import { useTrueFalse } from './simple';
 import type { TrainerProps } from './types';
 
@@ -18,6 +18,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
   const { statements } = exercise;
   const [answers, setAnswers] = useState(() => textDraft(draft, statements.length));
   const [checked, setChecked] = useState(false);
+  const exam = useExam();
   const isRight = (i: number) => answers[i] === String(statements[i]?.correct);
   const points = statements.filter((_, i) => isRight(i)).length;
   const complete = answers.every((answer) => answer !== null);
@@ -33,7 +34,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
     setChecked(true);
     onResult({ points, maxPoints: statements.length, responses: answers });
   };
-  const act = checked ? next.go : check;
+  const act = checked || exam ? next.go : check;
   const firstOpen = answers.indexOf(null);
   const trueFalse = useTrueFalse();
   useKeys({ Enter: act, ...(checked ? {} : { 1: () => answer(firstOpen, 'true'), 2: () => answer(firstOpen, 'false') }) });
@@ -42,7 +43,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
     <Frame
       wide
       verdict={checked ? { tone: points === statements.length ? 'right' : 'wrong', text: points === statements.length ? t('common.right') : t('common.partly', { points: number(points), max: statements.length }) } : undefined}
-      action={<Button look="primary" onClick={act} disabled={!complete}>{checked ? next.label : t('common.check')}</Button>}
+      action={<Button look="primary" onClick={act} disabled={!complete && !exam}>{checked || exam ? next.label : t('common.check')}</Button>}
     >
       <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">
         <p lang="de" className="paper p-5 leading-relaxed whitespace-pre-line desk:sticky desk:top-20">

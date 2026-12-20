@@ -216,11 +216,12 @@ The four German skill names are the face of this page: large, each in its own co
 Two columns from 1280px:
 
 - **Left column** (26rem wide; it stays in view while the right one scrolls, and if it is taller than the window it stops with its end in view):
-  1. **Left off**: the ink field. Small label ("Where you left off", or "Start here" before the first answer), the name of the part in the display face as large as the field allows, its German name with a dot ("Hören Teil 2"), one bar across the field (the open round, or else the part), and the page's one primary button. Below it, as chips: the level check while there is no estimate, the parts practised before ("Go back to:"), other open rounds. It never mentions time.
+  1. **Left off**: the ink field. Small label ("Where you left off", or "Start here" before the first answer), the name of the part in the display face as large as the field allows, its German name with a dot ("Hören Teil 2"), one bar across the field (the open round, or else the part), and the page's one primary button. Below it, as chips: the level check while there is no estimate, the parts practised before ("Go back to:"), other open rounds and open mock exams. It never mentions time.
   2. **Overall**: the big number with "answered right", "of 444 exercises", one ink bar for everything, the estimate as one muted sentence, and a chip to the exam guide. It never promises a pass.
 - **Right column:**
   3. **Four skill fields**, one under the other, each in its tint. On the left the German name in the display face and in the strong colour of the skill, the English name under it, and at the bottom one 12px bar for the skill. On the right its exam parts as rows.
-  4. **Trainers** (neutral), built the same way: label and one sentence on the left, Vocabulary and Grammar as rows on the right.
+  4. **Mock exam** (neutral): label and one sentence on the left, one row per mock exam on the right. A row shows "begun" while the exam is open, or else its latest result ("41.5 of 60 points") with a short bar. It opens the page of that exam.
+  5. **Trainers** (neutral), built the same way: label and one sentence on the left, Vocabulary and Grammar as rows on the right.
 
 Below 1280px there is one column. From 896px Left off (7 of 12 columns) and Overall (5) share the first row. Below 768px the name and bar of a skill sit above its rows.
 
@@ -244,6 +245,16 @@ A row of a topic (Vocabulary) or a rule (Grammar) opens its own page: a chip bac
 
 ### Round end
 One tinted field. A quiet line names the part (or topic, or test) with its dot. The headline is the result in numbers: "3 of 5 points", "20 of 33 right". Under it, only when it applies, one muted sentence: "Everything was right.", "This part is complete.", or the verdict of a civics test. Then the bar, growing by what the round added, and its legend, which starts with what it counts ("This part so far"), because the headline counts the round and the bar counts the whole part. Then the ways on: one primary button and at most two chips. While there are mistakes to repeat, the next part is not offered. Enter takes the primary button. Below the field a neutral field "To repeat", one row per mistake with the reason.
+
+### Mock exam
+A whole exam in three sections: Hören, Lesen und Schreiben (one clock for both), Sprechen. It can be left at any point and between sections.
+
+- **Page of a mock exam:** a chip back to the overview, then one neutral field: the title ("Mock exam 1"), one sentence, the three sections as inset rows (German name with its dot, points and minutes; a check and "handed in" once a section is done, an ink tag "next" on the one that comes now), and the page's primary button: "Start the exam", "Continue the exam", or "See the result" with a chip "Sit it again". Below it neutral fields: the results so far (the latest first, each with its points, the four skills and a bar with the pass mark; never a date), and "Good to know" with four plain sentences on how this differs from the real exam.
+- **A section** uses the exercise screen with three changes. Nothing is checked or explained: the main button is "Next", and "Back" stands beside it. The header always counts ("3 / 15") and shows the time left as quiet text ("38 min left"). Help that only practice has is gone: the phrases and the English lines of a message, the meaning under a speaking card, "Say it again".
+- **The clock** is the one clock in the app. It only tells: when the time is over it says "Time is over" in ink and nothing else changes. Sprechen has no clock, because the exam's 15 minutes are for a group.
+- **Handing in:** the last page of a written section names the exercises without an answer as chips and has its own button "Hand in". Enter does nothing there. After Lesen und Schreiben the message gets its points on the usual message check, without "Change my text".
+- **Sprechen:** the introduction is one screen with the exam's card (seven German words on a white sheet) and the two things the examiner asks afterwards, then a screen to give the points, next to the sentences written on the page of that part. The cards of parts 2 and 3 are rated as in practice.
+- **Result:** the round end on a neutral field. The headline is the total ("41.5 of 60 points"), under it one muted sentence with the pass mark and that the message and speaking are the learner's own rating, then one bar with a small mark at the pass mark. A line names the part that lost the most points, and the primary button practises it. Below it neutral fields: "By skill" (each German skill name in its colour with its points and a 12px bar, and its parts as small lines), "Time" (minutes per section beside what the exam gives), and "To repeat". It never promises a pass.
 
 ## Elevation & Depth
 
@@ -320,7 +331,7 @@ Only state changes move. No page transitions, nothing on keyboard shortcuts, not
 ### Words
 - **right** means answered right: the verdict ("Right", "Not right"), the counts ("12 right"), and the correction in a form ("Right answer: 10969").
 - **true / false** translate the exam's "richtig" and "falsch" on the answer options and in instructions ("True or false?"). Never "right / wrong" for these.
-- **part** is a piece of the exam (Hören Teil 2), **round** is one sitting of a few exercises, **points** are exam points.
+- **part** is a piece of the exam (Hören Teil 2), **round** is one sitting of a few exercises, **points** are exam points. A mock exam has three **sections**, and a section is **handed in**.
 
 ## Do's and Don'ts
 
@@ -339,6 +350,6 @@ Only state changes move. No page transitions, nothing on keyboard shortcuts, not
 - **Don't** stack headings. One title per page, one quiet label per field.
 - **Don't** separate things with rules or frames.
 - **Don't** use gradients, glows, glass, shadows under fields, or capitals for emphasis.
-- **Don't** show streaks, countdowns, dates, missed days, goals or reminders. That includes a clock in a practice test.
+- **Don't** show streaks, countdowns, dates, missed days, goals or reminders. That includes a clock in a practice test. The one clock is in a section of a mock exam, because the exam has one, and it never stops anything.
 - **Don't** fold information away. What helps is on the page; a click starts something.
 - **Don't** promise a pass.

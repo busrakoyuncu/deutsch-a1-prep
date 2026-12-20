@@ -9,7 +9,7 @@ import { de, German, Highlighted, Mixed } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { useKeys } from '@/ui/useKeys';
 import { formDraft } from './drafts';
-import { Explanation, Frame } from './Frame';
+import { Explanation, Frame, useExam } from './Frame';
 import type { TrainerProps } from './types';
 
 function FieldFeedback({ form, field, result }: { form: FormExercise; field: FormField; result: FieldResult }) {
@@ -43,6 +43,7 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
   const form = useRef<HTMLFormElement>(null);
   const [answers, setAnswers] = useState(() => formDraft(draft));
   const [results, setResults] = useState<FieldResult[]>();
+  const exam = useExam();
   const open = openFields(exercise);
   const points = results?.filter((result) => result.correct).length ?? 0;
 
@@ -62,9 +63,9 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
       errorTags: [...new Set(marked.flatMap((result) => result.tag ?? []))],
     });
   };
-  const act = results ? next.go : check;
+  const act = results || exam ? next.go : check;
   const filled = open.every((field) => answers[field.id]?.trim());
-  useKeys({ Enter: () => (results ? next.go() : filled && check()) });
+  useKeys({ Enter: () => (results || exam ? next.go() : filled && check()) });
 
   /** Enter moves on to the next empty field, like Tab. After the last one it hands in the form, but never a half-filled one. */
   const onEnter = (event: KeyboardEvent<HTMLInputElement>) => {
@@ -75,7 +76,7 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
     if (following) return following.focus();
     // Out of the field first, so that the next Enter goes on to the next exercise.
     event.currentTarget.blur();
-    if (filled) check();
+    if (filled && !exam) check();
   };
 
   return (
@@ -83,7 +84,7 @@ export function FormTrainer({ exercise, draft, onDraft, onResult, next }: Traine
       wide
       verdict={results ? { tone: points === results.length ? 'right' : 'wrong', text: points === results.length ? t('common.right') : t('common.partly', { points: number(points), max: results.length }) } : undefined}
       extra={!results && <ExtraKeys />}
-      action={<Button look="primary" onClick={act} disabled={!results && open.every((field) => !answers[field.id]?.trim())}>{results ? next.label : t('common.check')}</Button>}
+      action={<Button look="primary" onClick={act} disabled={!results && !exam && open.every((field) => !answers[field.id]?.trim())}>{results || exam ? next.label : t('common.check')}</Button>}
     >
       <p className="mb-5 text-muted">{t('form.instruction')}</p>
       <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">

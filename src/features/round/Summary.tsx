@@ -15,8 +15,8 @@ import { Card } from '@/ui/Card';
 import { hueOf } from '@/ui/hue';
 import { Marker } from '@/ui/Marker';
 import { RoundEnd } from '@/ui/RoundEnd';
+import { Mistakes } from './Mistakes';
 import { isSingle, type Round } from './round';
-import { solutionOf } from './solution';
 import { answersOf, keyOf, useStartRound } from './store';
 
 /** Points per part, after a level check. */
@@ -48,7 +48,7 @@ function Parts({ results }: { results: Round['results'] }) {
 
 export function Summary({ round, progress }: { round: Round; progress: Progress }) {
   const { t } = useTranslation();
-  const { pick, number } = useLanguage();
+  const { number } = useLanguage();
   const navigate = useNavigate();
   const blueprint = useBlueprint();
   const text = useCountText();
@@ -124,21 +124,7 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
       below={(
         <>
           {check && <Parts results={round.results} />}
-          {mistakes.length > 0 && (
-            <Card label={t('summary.mistakes')}>
-              <ul className="grid gap-1.5">
-                {mistakes.map((exercise) => {
-                  const { german, note } = solutionOf(exercise);
-                  return (
-                    <li key={exercise.id} className="rounded-row bg-inset px-4 py-3">
-                      <p lang="de" className="text-lg leading-[1.4] font-semibold whitespace-pre-line">{german}</p>
-                      {note && <p className="mt-0.5 text-muted">{pick(note)}</p>}
-                    </li>
-                  );
-                })}
-              </ul>
-            </Card>
-          )}
+          <Mistakes exercises={mistakes} />
         </>
       )}
     >

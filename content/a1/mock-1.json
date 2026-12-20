@@ -1,0 +1,1011 @@
+[
+  {
+    "id": "m1-h1-1",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "termine",
+    "difficulty": 1,
+    "question": "Wann treffen sich Lena und Paul am Bahnhof?",
+    "lines": [
+      { "voice": "w1", "text": "Paul, unser Zug nach Dresden fährt morgen um neun Uhr." },
+      { "voice": "m1", "text": "Gut. Treffen wir uns um halb neun am Bahnhof?" },
+      { "voice": "w1", "text": "Das ist zu spät. Ich möchte noch die Fahrkarten kaufen. Treffen wir uns um Viertel nach acht." },
+      { "voice": "m1", "text": "In Ordnung, um Viertel nach acht. Bis morgen, Lena!" }
+    ],
+    "options": [
+      {
+        "text": "um Viertel nach acht",
+        "meaning": { "en": "at a quarter past eight" },
+        "picture": { "kind": "clock", "time": "8:15" }
+      },
+      {
+        "text": "um halb neun",
+        "meaning": { "en": "at half past eight" },
+        "picture": { "kind": "clock", "time": "8:30" }
+      },
+      {
+        "text": "um neun",
+        "meaning": { "en": "at nine" },
+        "picture": { "kind": "clock", "time": "9:00" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "In Ordnung, um Viertel nach acht.",
+    "explanation": { "en": "Nine is when the train leaves, and half past eight is too late for Lena. They agree on \"Viertel nach acht\": 8:15." }
+  },
+  {
+    "id": "m1-h1-2",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "question": "Wie viel bezahlt die Frau?",
+    "lines": [
+      { "voice": "w2", "text": "Entschuldigung, was kostet diese Lampe?" },
+      { "voice": "m2", "text": "Diese Lampe kostet 54 Euro. Die kleine Lampe hier ist im Angebot, sie kostet nur 35 Euro." },
+      { "voice": "w2", "text": "Und die Lampe dort am Fenster?" },
+      { "voice": "m2", "text": "Die kostet 45 Euro." },
+      { "voice": "w2", "text": "Die ist schön. Ich nehme die Lampe am Fenster." }
+    ],
+    "options": [
+      {
+        "text": "35 Euro",
+        "meaning": { "en": "35 euros" },
+        "picture": { "kind": "price", "amount": "35 €" }
+      },
+      {
+        "text": "45 Euro",
+        "meaning": { "en": "45 euros" },
+        "picture": { "kind": "price", "amount": "45 €" }
+      },
+      {
+        "text": "54 Euro",
+        "meaning": { "en": "54 euros" },
+        "picture": { "kind": "price", "amount": "54 €" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Die kostet 45 Euro.",
+    "explanation": { "en": "She takes the lamp at the window (die Lampe am Fenster), and that one costs 45 euros. Listen closely: fünfundvierzig is 45, vierundfünfzig is 54." }
+  },
+  {
+    "id": "m1-h1-3",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "question": "Was hat der Mann vergessen?",
+    "lines": [
+      { "voice": "w1", "text": "Hast du alles? Den Koffer und die Fahrkarten?" },
+      { "voice": "m1", "text": "Der Koffer ist hier, und die Fahrkarten habe ich in der Tasche." },
+      { "voice": "w1", "text": "Und dein Handy?" },
+      { "voice": "m1", "text": "Oh nein! Das Handy liegt noch zu Hause auf dem Tisch." },
+      { "voice": "w1", "text": "Kein Problem. Du kannst mein Handy nehmen." }
+    ],
+    "options": [
+      {
+        "text": "den Koffer",
+        "meaning": { "en": "the suitcase" },
+        "picture": { "kind": "icon", "name": "suitcase" }
+      },
+      {
+        "text": "die Fahrkarten",
+        "meaning": { "en": "the tickets" },
+        "picture": { "kind": "icon", "name": "ticket" }
+      },
+      {
+        "text": "das Handy",
+        "meaning": { "en": "the mobile phone" },
+        "picture": { "kind": "icon", "name": "phone" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Das Handy liegt noch zu Hause auf dem Tisch.",
+    "explanation": { "en": "He has the suitcase and the tickets. His phone is still at home: \"liegt noch zu Hause\"." }
+  },
+  {
+    "id": "m1-h1-4",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "essen",
+    "difficulty": 1,
+    "question": "Was möchte der Mann jetzt?",
+    "lines": [
+      { "voice": "w2", "text": "Möchten Sie noch einen Kaffee?" },
+      { "voice": "m2", "text": "Nein, danke. Der Kuchen war sehr gut, aber ich muss jetzt gehen." },
+      { "voice": "w2", "text": "Dann bringe ich Ihnen die Rechnung?" },
+      { "voice": "m2", "text": "Ja, bitte. Ich möchte bezahlen." }
+    ],
+    "options": [
+      {
+        "text": "die Rechnung",
+        "meaning": { "en": "the bill" },
+        "picture": { "kind": "icon", "name": "bill" }
+      },
+      {
+        "text": "einen Kaffee",
+        "meaning": { "en": "a coffee" },
+        "picture": { "kind": "icon", "name": "coffee" }
+      },
+      {
+        "text": "einen Kuchen",
+        "meaning": { "en": "a cake" },
+        "picture": { "kind": "icon", "name": "cake" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Ich möchte bezahlen.",
+    "explanation": { "en": "He says no to another coffee, and the cake is finished. \"Ich möchte bezahlen\": he wants the bill (die Rechnung)." }
+  },
+  {
+    "id": "m1-h1-5",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "question": "Wie fährt Frau Kaya zum Flughafen?",
+    "lines": [
+      { "voice": "m1", "text": "Frau Kaya, nehmen Sie morgen ein Taxi zum Flughafen?" },
+      { "voice": "w1", "text": "Nein, das Taxi ist mir zu teuer." },
+      { "voice": "m1", "text": "Dann fahren Sie mit dem Bus?" },
+      { "voice": "w1", "text": "Der Bus braucht eine Stunde. Ich nehme den Zug, der ist in zwanzig Minuten dort." }
+    ],
+    "options": [
+      {
+        "text": "mit dem Taxi",
+        "meaning": { "en": "by taxi" },
+        "picture": { "kind": "icon", "name": "taxi" }
+      },
+      {
+        "text": "mit dem Bus",
+        "meaning": { "en": "by bus" },
+        "picture": { "kind": "icon", "name": "bus" }
+      },
+      {
+        "text": "mit dem Zug",
+        "meaning": { "en": "by train" },
+        "picture": { "kind": "icon", "name": "train" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Ich nehme den Zug",
+    "explanation": { "en": "The taxi is too expensive (zu teuer) and the bus takes an hour. \"Ich nehme den Zug\": she goes by train." }
+  },
+  {
+    "id": "m1-h1-6",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "pool": "mock",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "question": "Was macht Elif heute Abend?",
+    "lines": [
+      { "voice": "m2", "text": "Elif, was machst du heute Abend? Siehst du wieder fern?" },
+      { "voice": "w2", "text": "Nein, heute nicht. Meine Eltern kommen zu Besuch, und ich koche für uns." },
+      { "voice": "m2", "text": "Wie schön! Ich bleibe zu Hause und lese mein Buch." }
+    ],
+    "options": [
+      {
+        "text": "Sie sieht fern.",
+        "meaning": { "en": "She watches TV." },
+        "picture": { "kind": "icon", "name": "tv" }
+      },
+      {
+        "text": "Sie kocht.",
+        "meaning": { "en": "She cooks." },
+        "picture": { "kind": "icon", "name": "cooking" }
+      },
+      {
+        "text": "Sie liest.",
+        "meaning": { "en": "She reads." },
+        "picture": { "kind": "icon", "name": "book" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "ich koche für uns",
+    "explanation": { "en": "No TV tonight (heute nicht), and the book is what the man reads. Elif cooks for her parents: \"ich koche für uns\"." }
+  },
+  {
+    "id": "m1-h2-1",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "pool": "mock",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "lines": [
+      { "voice": "w3", "text": "Guten Tag, liebe Kunden! Haben Sie Hunger? Unser Restaurant im zweiten Stock ist geöffnet. Heute gibt es Suppe mit Brot und ein Getränk für 4 Euro." }
+    ],
+    "statement": "Das Restaurant ist im ersten Stock.",
+    "correct": false,
+    "evidence": "Unser Restaurant im zweiten Stock ist geöffnet.",
+    "explanation": { "en": "\"Im zweiten Stock\" is the second floor, not the first (im ersten Stock)." }
+  },
+  {
+    "id": "m1-h2-2",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "pool": "mock",
+    "topic": "alltag",
+    "difficulty": 1,
+    "lines": [
+      { "voice": "m3", "text": "Die Nummer 58, bitte! Kommen Sie bitte in Zimmer 4 und bringen Sie Ihren Ausweis und das Formular mit." }
+    ],
+    "statement": "In Zimmer 4 braucht man seinen Ausweis.",
+    "correct": true,
+    "evidence": "bringen Sie Ihren Ausweis und das Formular mit",
+    "explanation": { "en": "\"Bringen Sie Ihren Ausweis mit\": you have to bring your ID to room 4." }
+  },
+  {
+    "id": "m1-h2-3",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "pool": "mock",
+    "topic": "lernen",
+    "difficulty": 2,
+    "lines": [
+      { "voice": "w2", "text": "Achtung, eine Information für den Kurs von Frau Roth: Der Kurs beginnt heute nicht um 9 Uhr. Er beginnt erst um 10 Uhr, in Raum 12." }
+    ],
+    "statement": "Der Kurs von Frau Roth beginnt heute um 9 Uhr.",
+    "correct": false,
+    "evidence": "Er beginnt erst um 10 Uhr",
+    "explanation": { "en": "Listen for \"nicht\": not at 9 today. \"Erst um 10 Uhr\" means not before 10." }
+  },
+  {
+    "id": "m1-h2-4",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "pool": "mock",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "lines": [
+      { "voice": "m3", "text": "Achtung, bitte! Heute Abend gibt es Musik vor dem Rathaus. Wir beginnen um 20 Uhr. Sie müssen nichts bezahlen: Der Eintritt ist frei." }
+    ],
+    "statement": "Die Musik am Abend kostet nichts.",
+    "correct": true,
+    "evidence": "Der Eintritt ist frei.",
+    "explanation": { "en": "\"Der Eintritt ist frei\" means you get in without paying. \"Sie müssen nichts bezahlen\" says the same." }
+  },
+  {
+    "id": "m1-h3-1",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "pool": "mock",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "question": "Wann kommt der Mann für die Heizung?",
+    "lines": [
+      { "voice": "m3", "text": "Guten Tag, Frau Demir, hier ist Ihr Vermieter, Thomas Berger. Der Mann für die Heizung kann am Mittwoch nicht kommen, und am Freitag arbeitet er nicht. Er kommt am Donnerstag um 8 Uhr. Sind Sie dann zu Hause? Bitte rufen Sie mich an." }
+    ],
+    "options": [
+      { "text": "Am Mittwoch." },
+      { "text": "Am Donnerstag." },
+      { "text": "Am Freitag." }
+    ],
+    "correct": 1,
+    "evidence": "Er kommt am Donnerstag um 8 Uhr.",
+    "explanation": { "en": "Wednesday is not possible (kann nicht kommen) and on Friday he does not work. He comes on Thursday at 8." }
+  },
+  {
+    "id": "m1-h3-2",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "pool": "mock",
+    "topic": "familie",
+    "difficulty": 1,
+    "question": "Was soll Lena machen?",
+    "lines": [
+      { "voice": "w1", "text": "Hallo Lena, hier ist Mama. Ich muss heute lange arbeiten und komme erst um sieben Uhr. Kannst du bitte deinen Bruder um vier von der Schule abholen? Du musst nicht kochen, das Essen ist schon fertig. Bis später!" }
+    ],
+    "options": [
+      { "text": "Ihren Bruder abholen." },
+      { "text": "Das Essen kochen." },
+      { "text": "Lange arbeiten." }
+    ],
+    "correct": 0,
+    "evidence": "Kannst du bitte deinen Bruder um vier von der Schule abholen?",
+    "explanation": { "en": "The mother works late, not Lena. \"Du musst nicht kochen\": no cooking. Lena picks up her brother from school." }
+  },
+  {
+    "id": "m1-h3-3",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "pool": "mock",
+    "topic": "lernen",
+    "difficulty": 1,
+    "question": "Was soll Herr Haddad mitbringen?",
+    "lines": [
+      { "voice": "w3", "text": "Guten Tag, Herr Haddad, hier ist die Sprachschule am Markt. Ihre Prüfung ist am 12. Juni um 9 Uhr in Raum 3. Bitte bringen Sie Ihren Ausweis mit. Ihr Buch und Ihr Handy brauchen Sie nicht." }
+    ],
+    "options": [
+      { "text": "Sein Buch." },
+      { "text": "Sein Handy." },
+      { "text": "Seinen Ausweis." }
+    ],
+    "correct": 2,
+    "evidence": "Bitte bringen Sie Ihren Ausweis mit.",
+    "explanation": { "en": "Book and phone are not needed (brauchen Sie nicht). He should bring his ID: \"Ihren Ausweis\"." }
+  },
+  {
+    "id": "m1-h3-4",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "pool": "mock",
+    "topic": "arbeit",
+    "difficulty": 2,
+    "question": "Was möchte Can?",
+    "lines": [
+      { "voice": "m1", "text": "Hallo Emre, hier ist Can. Mein Auto ist kaputt. Fährst du morgen mit dem Auto zur Arbeit? Dann möchte ich gern mit dir fahren. Ich warte um 7 Uhr an der Haltestelle in der Marktstraße. Ruf mich bitte an!" }
+    ],
+    "options": [
+      { "text": "Ein Auto kaufen." },
+      { "text": "Mit Emre zur Arbeit fahren." },
+      { "text": "Mit dem Bus fahren." }
+    ],
+    "correct": 1,
+    "evidence": "Dann möchte ich gern mit dir fahren.",
+    "explanation": { "en": "His car is broken, but he does not talk about buying one. He waits at the bus stop for Emre, not for the bus: \"mit dir fahren\"." }
+  },
+  {
+    "id": "m1-h3-5",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "pool": "mock",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "question": "Warum feiert Olga am Samstag?",
+    "lines": [
+      { "voice": "w2", "text": "Hallo Maria, hier ist Olga. Am Samstag feiern wir in unserer neuen Wohnung: Mein Mann hat Geburtstag. Kommst du auch? Wir beginnen um 18 Uhr. Bis Samstag!" }
+    ],
+    "options": [
+      { "text": "Ihr Mann hat Geburtstag." },
+      { "text": "Sie hat Geburtstag." },
+      { "text": "Sie hat eine neue Arbeit." }
+    ],
+    "correct": 0,
+    "evidence": "Mein Mann hat Geburtstag.",
+    "explanation": { "en": "The party is in the new flat, but the reason is her husband's birthday: \"Mein Mann hat Geburtstag\"." }
+  },
+  {
+    "id": "m1-l1-1",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "pool": "mock",
+    "topic": "arbeit",
+    "format": "email",
+    "text": "Liebe Sara,\nwie geht es dir? Ich habe eine neue Arbeit: Seit Montag arbeite ich in einer Bäckerei in der Hauptstraße. Ich muss jeden Tag um fünf Uhr aufstehen! Aber um 13 Uhr bin ich fertig und habe den Nachmittag frei. Hast du am Freitag um 15 Uhr Zeit? Dann trinken wir zusammen einen Kaffee.\nViele Grüße\nAylin",
+    "statements": [
+      {
+        "text": "Aylin arbeitet auch am Nachmittag.",
+        "correct": false,
+        "evidence": "um 13 Uhr bin ich fertig",
+        "explanation": {
+          "en": "She finishes at 1 pm and has the afternoon off: \"habe den Nachmittag frei\"."
+        }
+      },
+      {
+        "text": "Aylin möchte Sara am Freitag treffen.",
+        "correct": true,
+        "evidence": "Hast du am Freitag um 15 Uhr Zeit?",
+        "explanation": {
+          "en": "She asks if Sara has time on Friday at 3 pm, for a coffee together."
+        }
+      }
+    ]
+  },
+  {
+    "id": "m1-l1-2",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "pool": "mock",
+    "topic": "lernen",
+    "format": "letter",
+    "text": "Liebe Eltern,\nam Donnerstag, 14. Mai, macht die Klasse einen Ausflug ins Museum. Wir treffen uns um 8 Uhr vor der Schule und fahren zusammen mit dem Bus. Die Kinder brauchen 6 Euro und etwas zu essen und zu trinken. Um 15 Uhr sind wir wieder an der Schule.\nViele Grüße\nMaike Lind, Lehrerin",
+    "statements": [
+      {
+        "text": "Der Ausflug ist am Donnerstag.",
+        "correct": true,
+        "evidence": "am Donnerstag, 14. Mai",
+        "explanation": {
+          "en": "The day is in the first sentence: Thursday, 14 May."
+        }
+      },
+      {
+        "text": "Die Klasse fährt mit dem Zug ins Museum.",
+        "correct": false,
+        "evidence": "fahren zusammen mit dem Bus",
+        "explanation": {
+          "en": "They go by bus (mit dem Bus), not by train."
+        }
+      },
+      {
+        "text": "Die Kinder sollen Geld mitbringen.",
+        "correct": true,
+        "evidence": "Die Kinder brauchen 6 Euro",
+        "explanation": {
+          "en": "The children need 6 euros, so they have to bring money."
+        }
+      }
+    ]
+  },
+  {
+    "id": "m1-l2-1",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "pool": "mock",
+    "topic": "freizeit",
+    "situation": "Sie sind 30 Jahre alt und möchten Gitarre spielen lernen.",
+    "ads": [
+      {
+        "site": "www.musik-fuer-kinder.example",
+        "heading": "Musik für Kinder",
+        "lines": [
+          "Gitarre lernen: für Kinder von 6 bis 14 Jahren",
+          "Kurse am Nachmittag"
+        ]
+      },
+      {
+        "site": "www.gitarre-am-abend.example",
+        "heading": "Gitarre lernen",
+        "lines": [
+          "Kurse für Erwachsene, auch für Anfänger",
+          "Montag und Mittwoch ab 19 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is only for children from 6 to 14. B has courses for adults (für Erwachsene)."
+    }
+  },
+  {
+    "id": "m1-l2-2",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "pool": "mock",
+    "topic": "verkehr",
+    "situation": "Sie fahren mit dem Zug nach Hamburg und suchen ein Hotel am Bahnhof.",
+    "ads": [
+      {
+        "site": "www.hotel-lind-hamburg.example",
+        "heading": "Hotel Lind",
+        "lines": [
+          "Nur 2 Minuten zu Fuß vom Bahnhof",
+          "Zimmer ab 69 Euro mit Frühstück"
+        ]
+      },
+      {
+        "site": "www.hotel-am-park.example",
+        "heading": "Hotel am Park",
+        "lines": [
+          "Ruhig und grün, mit Parkplatz",
+          "30 Minuten mit dem Bus zum Bahnhof"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is 2 minutes on foot from the station. B is 30 minutes away by bus."
+    }
+  },
+  {
+    "id": "m1-l2-3",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "pool": "mock",
+    "topic": "einkaufen",
+    "situation": "Es ist Sonntag. Sie möchten Brötchen kaufen.",
+    "ads": [
+      {
+        "site": "www.baeckerei-roth.example",
+        "heading": "Bäckerei Roth",
+        "lines": [
+          "Brot, Brötchen und Kuchen",
+          "Montag bis Samstag 6–18 Uhr"
+        ]
+      },
+      {
+        "site": "www.baeckerei-am-park.example",
+        "heading": "Bäckerei am Park",
+        "lines": [
+          "Brot und Brötchen, jeden Tag",
+          "Auch am Sonntag: 7–12 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is open Monday to Saturday only. B is open on Sunday too: \"auch am Sonntag\"."
+    }
+  },
+  {
+    "id": "m1-l2-4",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "pool": "mock",
+    "topic": "alltag",
+    "situation": "Sie brauchen heute ein Foto für Ihren Ausweis.",
+    "ads": [
+      {
+        "site": "www.foto-schulz.example",
+        "heading": "Foto Schulz",
+        "lines": [
+          "Fotos für Ihren Ausweis",
+          "Ohne Termin, in 10 Minuten fertig"
+        ]
+      },
+      {
+        "site": "www.fotokurs-berlin.example",
+        "heading": "Gute Fotos machen",
+        "lines": [
+          "Ein Kurs für Anfänger",
+          "Jeden Samstag, 4 Wochen, 80 Euro"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A takes ID photos, ready in 10 minutes. B is a course where you learn to take photos."
+    }
+  },
+  {
+    "id": "m1-l2-5",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "pool": "mock",
+    "topic": "freizeit",
+    "situation": "Sie möchten im Urlaub in den Bergen wandern.",
+    "ads": [
+      {
+        "site": "www.sonne-und-meer.example",
+        "heading": "Urlaub am Meer",
+        "lines": [
+          "Hotels direkt am Meer",
+          "Schwimmen, Sonne und gutes Essen"
+        ]
+      },
+      {
+        "site": "www.berghotel-seidel.example",
+        "heading": "Hotel Seidel in den Bergen",
+        "lines": [
+          "Wandern von Mai bis Oktober",
+          "Zimmer mit Frühstück ab 55 Euro"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is a holiday by the sea (am Meer). B is in the mountains, with hiking in summer: \"wandern\"."
+    }
+  },
+  {
+    "id": "m1-l3-1",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "pool": "mock",
+    "topic": "einkaufen",
+    "place": "An der Tür von einem Laden",
+    "sign": [
+      "Blumen Vogel",
+      "Neue Adresse ab 1. Mai:",
+      "Marktstraße 8"
+    ],
+    "statement": "Im Mai finden Sie den Laden in der Marktstraße.",
+    "correct": true,
+    "explanation": {
+      "en": "\"Neue Adresse ab 1. Mai\": from 1 May the shop is at Marktstraße 8."
+    }
+  },
+  {
+    "id": "m1-l3-2",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "pool": "mock",
+    "topic": "verkehr",
+    "place": "An der Haltestelle",
+    "sign": [
+      "Der Automat ist kaputt.",
+      "Fahrkarten bekommen Sie heute im Bus."
+    ],
+    "statement": "Heute kann man im Bus eine Fahrkarte kaufen.",
+    "correct": true,
+    "explanation": {
+      "en": "The machine is broken, but you get tickets on the bus today: \"im Bus\"."
+    }
+  },
+  {
+    "id": "m1-l3-3",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "pool": "mock",
+    "topic": "wohnen",
+    "place": "An Ihrer Tür",
+    "sign": [
+      "Sie waren nicht zu Hause.",
+      "Ihr Paket ist bei Familie Kaya im 2. Stock."
+    ],
+    "statement": "Ihr Paket liegt bei der Post.",
+    "correct": false,
+    "explanation": {
+      "en": "The parcel is with your neighbours, the Kaya family on the second floor, not at the post office."
+    }
+  },
+  {
+    "id": "m1-l3-4",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "pool": "mock",
+    "topic": "gesundheit",
+    "place": "Im Krankenhaus",
+    "sign": [
+      "Besuch",
+      "jeden Tag von 14 bis 18 Uhr"
+    ],
+    "statement": "Am Sonntag um 15 Uhr können Sie hier einen Freund besuchen.",
+    "correct": true,
+    "explanation": {
+      "en": "\"Jeden Tag\" is every day, so Sunday too, and 3 pm is between 2 and 6 pm."
+    }
+  },
+  {
+    "id": "m1-l3-5",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "pool": "mock",
+    "topic": "essen",
+    "place": "Im Café",
+    "sign": [
+      "Bitte bestellen und bezahlen Sie an der Kasse.",
+      "Wir bringen das Essen an Ihren Tisch."
+    ],
+    "statement": "Man bezahlt hier am Tisch.",
+    "correct": false,
+    "explanation": {
+      "en": "You order and pay at the till (an der Kasse). Only the food comes to your table."
+    }
+  },
+  {
+    "id": "m1-s1",
+    "type": "form",
+    "examPart": "S1",
+    "pool": "mock",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "tags": [],
+    "title": "Anmeldung für eine Reise",
+    "formTitle": "Reisebüro am Markt · Mit dem Bus nach Wien",
+    "situation": "Ihr Kollege Murat Arslan möchte im Sommer mit seiner Frau, seiner Tochter und seiner Mutter nach Wien fahren. Die Familie fährt am 4. August mit dem Bus und bleibt eine Woche. Herr Arslan wohnt in Hannover, in der Schulstraße 21. Er bezahlt die Reise mit Karte. Seine Telefonnummer ist 0511 663420.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Arslan"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "en": "First name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Murat"
+        ],
+        "evidence": "Murat Arslan"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "accepted": [
+          "Schulstraße 21",
+          "Schulstr. 21"
+        ],
+        "evidence": "Schulstraße 21"
+      },
+      {
+        "id": "ort",
+        "label": "Postleitzahl, Ort",
+        "meaning": {
+          "en": "Postcode, city"
+        },
+        "kind": "text",
+        "given": "30159 Hannover"
+      },
+      {
+        "id": "personen",
+        "label": "Personen",
+        "meaning": {
+          "en": "Number of people"
+        },
+        "kind": "number",
+        "accepted": [
+          "4",
+          "vier"
+        ],
+        "evidence": "mit seiner Frau, seiner Tochter und seiner Mutter"
+      },
+      {
+        "id": "abfahrt",
+        "label": "Abfahrt am",
+        "meaning": {
+          "en": "Date of departure"
+        },
+        "kind": "date",
+        "accepted": [
+          "4.8."
+        ],
+        "evidence": "am 4. August"
+      },
+      {
+        "id": "zahlung",
+        "label": "Bezahlung",
+        "meaning": {
+          "en": "Payment"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Karte"
+        ],
+        "options": [
+          "bar",
+          "Karte",
+          "Rechnung"
+        ],
+        "evidence": "mit Karte"
+      }
+    ],
+    "explanation": {
+      "en": "Count the people yourself: Murat, his wife, his daughter and his mother are 4. Street and house number go together in one field."
+    }
+  },
+  {
+    "id": "m1-s2",
+    "type": "message",
+    "examPart": "S2",
+    "pool": "mock",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "tags": [],
+    "title": "Besuch bei einem Freund",
+    "register": "du",
+    "situation": "Sie fahren am Wochenende nach Leipzig und möchten Ihren Freund Stefan besuchen. Schreiben Sie ihm.",
+    "situationHelp": {
+      "en": "You are going to Leipzig at the weekend and want to visit your friend Stefan. Write to him."
+    },
+    "points": [
+      {
+        "text": "Wann kommen Sie an?",
+        "help": {
+          "en": "When do you arrive?"
+        },
+        "cues": [
+          [
+            "samstag",
+            "freitag",
+            "sonntag",
+            "uhr",
+            "morgen",
+            "abend"
+          ]
+        ]
+      },
+      {
+        "text": "Wie lange bleiben Sie?",
+        "help": {
+          "en": "How long are you staying?"
+        },
+        "cues": [
+          [
+            "bleibe",
+            "bis sonntag",
+            "bis montag",
+            "tage",
+            "nacht",
+            "naechte",
+            "wochenende"
+          ]
+        ]
+      },
+      {
+        "text": "Stefan soll Sie am Bahnhof abholen.",
+        "help": {
+          "en": "Stefan should pick you up at the station."
+        },
+        "cues": [
+          [
+            "abholen",
+            "holst",
+            "hol mich",
+            "holen"
+          ],
+          [
+            "bahnhof"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich komme am Samstag um … Uhr an.",
+        "meaning": {
+          "en": "I arrive on Saturday at … o'clock."
+        }
+      },
+      {
+        "de": "Ich bleibe bis Sonntag.",
+        "meaning": {
+          "en": "I am staying until Sunday."
+        }
+      },
+      {
+        "de": "Kannst du mich bitte abholen?",
+        "meaning": {
+          "en": "Can you pick me up, please?"
+        }
+      },
+      {
+        "de": "Ich freue mich!",
+        "meaning": {
+          "en": "I am looking forward to it!"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Lieber Stefan,\nam Samstag komme ich nach Leipzig. Mein Zug kommt um 10 Uhr an. Ich bleibe bis Sonntag.\nKannst du mich bitte am Bahnhof abholen?\nViele Grüße\nDeniz",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Stefan,\nich komme am Samstag um 10 Uhr. Kannst du mich abholen am Bahnhof?\nBis bald\nDeniz",
+        "note": {
+          "en": "It does not say how long you stay: the second point gets 0. It should be \"am Bahnhof abholen\", but it is understandable."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Three points, three short sentences. ankommen and abholen split up: Mein Zug kommt um 10 Uhr an. After kannst, abholen stays whole at the end."
+    }
+  },
+  {
+    "id": "m1-p2-1",
+    "type": "speak_question",
+    "examPart": "P2",
+    "pool": "mock",
+    "topic": "essen",
+    "voice": "w1",
+    "theme": "Essen und Trinken",
+    "word": "Abendessen",
+    "meaning": { "en": "dinner" },
+    "stems": ["abendessen"],
+    "questions": [
+      { "de": "Was essen Sie zum Abendessen?", "meaning": { "en": "What do you eat for dinner?" } },
+      { "de": "Wann gibt es bei dir Abendessen?", "meaning": { "en": "When is dinner at your place?" } },
+      { "de": "Wer kocht bei Ihnen das Abendessen?", "meaning": { "en": "Who cooks dinner at your home?" } }
+    ],
+    "replies": [
+      { "on": ["was", "welche"], "de": "Am Abend esse ich gern Suppe oder Salat.", "meaning": { "en": "In the evening I like to eat soup or salad." } },
+      { "on": ["wann", "wie-oft", "wie-lange"], "de": "Wir essen um sieben Uhr.", "meaning": { "en": "We eat at seven o'clock." } },
+      { "on": ["wer"], "de": "Mein Mann kocht das Abendessen.", "meaning": { "en": "My husband cooks dinner." } },
+      { "on": ["ja-nein"], "de": "Ja, ich koche jeden Abend.", "meaning": { "en": "Yes, I cook every evening." } },
+      { "de": "Wir essen um sieben Uhr. Ich koche oft Suppe.", "meaning": { "en": "We eat at seven. I often make soup." } }
+    ],
+    "partner": {
+      "word": "Kaffee",
+      "meaning": { "en": "coffee" },
+      "question": { "de": "Trinken Sie gern Kaffee?", "meaning": { "en": "Do you like drinking coffee?" } },
+      "answers": [
+        { "de": "Ja, ich trinke jeden Morgen Kaffee.", "meaning": { "en": "Yes, I drink coffee every morning." } },
+        { "de": "Nein, ich trinke lieber Tee.", "meaning": { "en": "No, I prefer tea." } },
+        { "de": "Ja, aber nur mit Milch.", "meaning": { "en": "Yes, but only with milk." } }
+      ]
+    }
+  },
+  {
+    "id": "m1-p2-2",
+    "type": "speak_question",
+    "examPart": "P2",
+    "pool": "mock",
+    "topic": "freizeit",
+    "voice": "m1",
+    "theme": "Freizeit",
+    "word": "Freunde",
+    "meaning": { "en": "friends" },
+    "stems": ["freund"],
+    "questions": [
+      { "de": "Was machen Sie gern mit Ihren Freunden?", "meaning": { "en": "What do you like doing with your friends?" } },
+      { "de": "Wann triffst du deine Freunde?", "meaning": { "en": "When do you meet your friends?" } },
+      { "de": "Haben Sie hier viele Freunde?", "meaning": { "en": "Do you have many friends here?" } }
+    ],
+    "replies": [
+      { "on": ["was", "welche"], "de": "Wir gehen zusammen ins Kino oder kochen.", "meaning": { "en": "We go to the cinema together or cook." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich treffe meine Freunde am Wochenende.", "meaning": { "en": "I meet my friends at the weekend." } },
+      { "on": ["wo", "wohin"], "de": "Wir treffen uns oft im Park.", "meaning": { "en": "We often meet in the park." } },
+      { "on": ["ja-nein"], "de": "Ja, ich habe hier viele Freunde.", "meaning": { "en": "Yes, I have many friends here." } },
+      { "de": "Ich treffe meine Freunde am Wochenende. Wir kochen oft zusammen.", "meaning": { "en": "I meet my friends at the weekend. We often cook together." } }
+    ],
+    "partner": {
+      "word": "Fernsehen",
+      "meaning": { "en": "television" },
+      "question": { "de": "Was sehen Sie gern im Fernsehen?", "meaning": { "en": "What do you like watching on TV?" } },
+      "answers": [
+        { "de": "Ich sehe gern Filme.", "meaning": { "en": "I like watching films." } },
+        { "de": "Am Abend sehe ich oft Fußball.", "meaning": { "en": "In the evening I often watch football." } },
+        { "de": "Ich sehe nicht viel fern. Ich lese lieber.", "meaning": { "en": "I don't watch much TV. I prefer reading." } }
+      ]
+    }
+  },
+  {
+    "id": "m1-p3-1",
+    "type": "speak_request",
+    "examPart": "P3",
+    "pool": "mock",
+    "topic": "essen",
+    "voice": "w2",
+    "picture": { "kind": "icon", "name": "soup" },
+    "word": "die Suppe",
+    "meaning": { "en": "a soup" },
+    "stems": ["suppe"],
+    "requests": [
+      { "de": "Ich möchte bitte eine Suppe.", "meaning": { "en": "I would like a soup, please." } },
+      { "de": "Bringen Sie mir bitte die Suppe.", "meaning": { "en": "Please bring me the soup." } },
+      { "de": "Kann ich bitte eine Suppe haben?", "meaning": { "en": "Can I have a soup, please?" } }
+    ],
+    "reply": { "de": "Ja, gern. Die Suppe kommt sofort.", "meaning": { "en": "Yes, gladly. The soup is coming right away." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "cheese" },
+      "word": "der Käse",
+      "meaning": { "en": "the cheese" },
+      "request": { "de": "Geben Sie mir bitte den Käse.", "meaning": { "en": "Please pass me the cheese." } },
+      "reactions": [
+        { "de": "Ja, hier bitte.", "meaning": { "en": "Yes, here you are." } },
+        { "de": "Gern. Bitte schön.", "meaning": { "en": "Gladly. Here you are." } },
+        { "de": "Tut mir leid, wir haben keinen Käse mehr.", "meaning": { "en": "Sorry, we have no cheese left." } }
+      ]
+    }
+  },
+  {
+    "id": "m1-p3-2",
+    "type": "speak_request",
+    "examPart": "P3",
+    "pool": "mock",
+    "topic": "gesundheit",
+    "voice": "m2",
+    "picture": { "kind": "icon", "name": "doctor" },
+    "word": "der Arzt",
+    "meaning": { "en": "a doctor" },
+    "stems": ["arzt", "ärztin", "doktor"],
+    "requests": [
+      { "de": "Rufen Sie bitte einen Arzt.", "meaning": { "en": "Please call a doctor." } },
+      { "de": "Kannst du bitte den Arzt anrufen?", "meaning": { "en": "Can you call the doctor, please?" } },
+      { "de": "Ich brauche bitte einen Arzt.", "meaning": { "en": "I need a doctor, please." } }
+    ],
+    "reply": { "de": "Ja, natürlich. Ich rufe sofort an.", "meaning": { "en": "Yes, of course. I will call right away." } },
+    "partner": {
+      "picture": { "kind": "icon", "name": "lamp" },
+      "word": "die Lampe",
+      "meaning": { "en": "the lamp" },
+      "request": { "de": "Machen Sie bitte die Lampe an.", "meaning": { "en": "Please switch the lamp on." } },
+      "reactions": [
+        { "de": "Ja, gern.", "meaning": { "en": "Yes, gladly." } },
+        { "de": "Natürlich, sofort.", "meaning": { "en": "Of course, right away." } },
+        { "de": "Ja, einen Moment bitte.", "meaning": { "en": "Yes, one moment please." } }
+      ]
+    }
+  }
+]

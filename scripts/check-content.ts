@@ -2,7 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { blueprint, civicsAnswer, civicsTopics, drillRules, exercise, notes, studyFile, topics, type CivicsQuestion, type Exercise, type StudySheet } from '../src/content/schema';
+import { blueprint, civicsAnswer, civicsTopics, drillRules, exercise, mockExam, notes, studyFile, topics, type Blueprint, type CivicsQuestion, type Exercise, type StudySheet } from '../src/content/schema';
 import { joinCivics } from '../src/core/civics';
 import { choiceSentence } from '../src/core/drill';
 import { checkForm } from '../src/core/form';
@@ -10,6 +10,7 @@ import { numberOf } from '../src/core/german/numbers';
 import { finiteForms, infinitives } from '../src/core/german/verbs';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkMessage } from '../src/core/message';
+import { maxPointsOf } from '../src/core/mock';
 import { checkTurn, isReaction, isRequest, questionKind, replyTo, turnsOf } from '../src/core/speaking';
 import { jobOf, partnerJobs } from './audio-jobs';
 
@@ -24,10 +25,12 @@ for (const file of readdirSync(join(root, 'a1')).filter((name) => name.endsWith(
   if (result.success) all.push(...result.data);
   else fail(file, z.prettifyError(result.error));
 }
+const blueprints: Blueprint[] = [];
 for (const file of readdirSync(join(root, 'exams'))) {
   const result = blueprint.safeParse(readJson(join(root, 'exams', file)));
   if (!result.success) fail(file, z.prettifyError(result.error));
   else {
+    blueprints.push(result.data);
     const sum = result.data.blocks.flatMap((b) => b.modules).flatMap((m) => m.parts).reduce((total, part) => total + part.points, 0);
     if (sum !== result.data.rawTotal) fail(file, `parts add up to ${sum}, expected ${result.data.rawTotal}`);
   }
@@ -190,6 +193,37 @@ const checkGerman = (id: string, text: string) => {
   vocabulary(id, text);
 };
 for (const item of all) for (const text of germanOf(item)) checkGerman(item.id, text);
+
+// ---- Mock exams: each is a whole exam, part by part, made of exercises that practice never shows.
+const mockFile = z.array(mockExam).safeParse(readJson(join(root, 'mocks.json')));
+if (!mockFile.success) fail('mocks.json', z.prettifyError(mockFile.error));
+else {
+  const byId = new Map(all.map((item) => [item.id, item]));
+  const usedIn = new Map<string, string>();
+  if (new Set(mockFile.data.map((mock) => mock.id)).size !== mockFile.data.length) fail('mocks.json', 'two mock exams have the same id');
+  for (const mock of mockFile.data) {
+    for (const [part, list] of Object.entries(mock.parts)) {
+      for (const id of list) {
+        const item = byId.get(id);
+        if (!item) fail(mock.id, `the exercise ${id} does not exist`);
+        else if (item.pool !== 'mock') fail(id, 'is part of a mock exam, so its pool must be "mock"');
+        else if (item.examPart !== part) fail(id, `is listed under ${part} but belongs to ${item.examPart}`);
+        if (usedIn.has(id)) fail(id, 'is used twice in the mock exams');
+        usedIn.set(id, mock.id);
+      }
+    }
+    // The introduction is the one part without exercises. Every other part must be worth exactly its points.
+    for (const exam of blueprints) {
+      for (const part of exam.blocks.flatMap((block) => block.modules).flatMap((module) => module.parts)) {
+        if (part.id === 'P1') continue;
+        const worth = (mock.parts[part.id] ?? []).reduce((sum, id) => sum + (byId.has(id) ? maxPointsOf(byId.get(id)!) : 0), 0);
+        if (worth !== part.points) fail(mock.id, `${part.id} is worth ${worth} points, in ${exam.id} it has ${part.points}`);
+      }
+    }
+    for (const line of [mock.introduction.spell, mock.introduction.number]) checkGerman(mock.id, line.de);
+  }
+  for (const item of all) if (item.pool === 'mock' && !usedIn.has(item.id)) fail(item.id, 'is kept for a mock exam, but no mock exam uses it');
+}
 
 // ---- Notes: every part that has exercises has notes, and their German examples are held to the same level.
 const partNotes = notes.safeParse(readJson(join(root, 'notes.json')));

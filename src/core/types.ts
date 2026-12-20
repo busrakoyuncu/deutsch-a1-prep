@@ -14,6 +14,8 @@ interface Answered {
   errorTags: string[];
   durationMs: number;
   selfRated: boolean;
+  /** Mock exam only: the sitting this answer belongs to. Its three sections are saved at different moments. */
+  run?: string;
 }
 
 /** One answered exercise. Attempts are only ever added, never changed, so two devices can be merged safely. */

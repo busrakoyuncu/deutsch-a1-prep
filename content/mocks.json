@@ -1,0 +1,146 @@
+[
+  {
+    "id": "mock-1",
+    "parts": {
+      "H1": [
+        "m1-h1-1",
+        "m1-h1-2",
+        "m1-h1-3",
+        "m1-h1-4",
+        "m1-h1-5",
+        "m1-h1-6"
+      ],
+      "H2": [
+        "m1-h2-1",
+        "m1-h2-2",
+        "m1-h2-3",
+        "m1-h2-4"
+      ],
+      "H3": [
+        "m1-h3-1",
+        "m1-h3-2",
+        "m1-h3-3",
+        "m1-h3-4",
+        "m1-h3-5"
+      ],
+      "L1": [
+        "m1-l1-1",
+        "m1-l1-2"
+      ],
+      "L2": [
+        "m1-l2-1",
+        "m1-l2-2",
+        "m1-l2-3",
+        "m1-l2-4",
+        "m1-l2-5"
+      ],
+      "L3": [
+        "m1-l3-1",
+        "m1-l3-2",
+        "m1-l3-3",
+        "m1-l3-4",
+        "m1-l3-5"
+      ],
+      "S1": [
+        "m1-s1"
+      ],
+      "S2": [
+        "m1-s2"
+      ],
+      "P2": [
+        "m1-p2-1",
+        "m1-p2-2"
+      ],
+      "P3": [
+        "m1-p3-1",
+        "m1-p3-2"
+      ]
+    },
+    "introduction": {
+      "spell": {
+        "de": "Buchstabieren Sie bitte Ihren Familiennamen.",
+        "meaning": {
+          "en": "Please spell your family name."
+        }
+      },
+      "number": {
+        "de": "Wie ist Ihre Telefonnummer?",
+        "meaning": {
+          "en": "What is your phone number?"
+        }
+      }
+    }
+  },
+  {
+    "id": "mock-2",
+    "parts": {
+      "H1": [
+        "m2-h1-1",
+        "m2-h1-2",
+        "m2-h1-3",
+        "m2-h1-4",
+        "m2-h1-5",
+        "m2-h1-6"
+      ],
+      "H2": [
+        "m2-h2-1",
+        "m2-h2-2",
+        "m2-h2-3",
+        "m2-h2-4"
+      ],
+      "H3": [
+        "m2-h3-1",
+        "m2-h3-2",
+        "m2-h3-3",
+        "m2-h3-4",
+        "m2-h3-5"
+      ],
+      "L1": [
+        "m2-l1-1",
+        "m2-l1-2"
+      ],
+      "L2": [
+        "m2-l2-1",
+        "m2-l2-2",
+        "m2-l2-3",
+        "m2-l2-4",
+        "m2-l2-5"
+      ],
+      "L3": [
+        "m2-l3-1",
+        "m2-l3-2",
+        "m2-l3-3",
+        "m2-l3-4",
+        "m2-l3-5"
+      ],
+      "S1": [
+        "m2-s1"
+      ],
+      "S2": [
+        "m2-s2"
+      ],
+      "P2": [
+        "m2-p2-1",
+        "m2-p2-2"
+      ],
+      "P3": [
+        "m2-p3-1",
+        "m2-p3-2"
+      ]
+    },
+    "introduction": {
+      "spell": {
+        "de": "Wie heißt Ihre Straße? Buchstabieren Sie bitte.",
+        "meaning": {
+          "en": "What is the name of your street? Please spell it."
+        }
+      },
+      "number": {
+        "de": "Wie ist Ihre Postleitzahl?",
+        "meaning": {
+          "en": "What is your postcode?"
+        }
+      }
+    }
+  }
+]

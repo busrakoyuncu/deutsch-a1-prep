@@ -101,7 +101,7 @@
   "reading": { "true": "true", "false": "false", "instruction1": "Are the sentences true or false?", "instruction2": "Which website helps?", "instruction3": "Is the sentence true or false?" },
   "listening": {
     "play": "Play", "playing": "Playing", "again": "Listen again", "pause": "Pause", "slow": "Slower", "limit_one": "You hear it once, as in the exam.", "limit_other": "You hear it up to {{count}} times, as in the exam.", "left_one": "You can play it once more.", "left_other": "You can play it {{count}} more times.",
-    "used": "Choose an answer. After checking you can listen again.", "transcript": "What you heard", "failed": "The recording could not be played. Check your connection and try again."
+    "used": "Choose an answer. After checking you can listen again.", "usedExam": "You have heard it as often as the exam allows. Choose an answer.", "transcript": "What you heard", "failed": "The recording could not be played. Check your connection and try again."
   },
   "drill": { "build": "Build the German sentence", "sentence": "Your sentence", "words": "Words", "emptySentence": "Choose the words in order.", "remove": "Remove {{word}}", "alsoRight": "Right. This order works, too." },
   "vocab": { "recognise": "What does it mean?", "produce": "How do you say it in German?", "withArticle": "With <de>der</de>, <de>die</de> or <de>das</de>", "show": "Show answer", "plural": "Plural", "again": "Did not know", "almost": "Almost", "knew": "Knew it" },
@@ -147,6 +147,36 @@
   "check": {
     "title": "Level check", "text": "{{items}} exercises from almost every part, about {{count}} min.", "start": "Start the level check",
     "parts": "Result by part", "leftOut": "Writing a message (10 points) and speaking (15 points) are not part of this check.", "toMap": "See my estimate"
+  },
+  "mock": {
+    "title": "Mock exam", "name": "Mock exam {{number}}", "homeText": "A whole exam, with exercises that practice never shows.", "open": "begun",
+    "what": "A whole exam with exercises you have not seen, in {{count}} sections. Sit them in one go, or one at a time.",
+    "sectionClock": "{{points}} points, {{count}} minutes", "sectionFree": "{{points}} points, no clock", "next": "next", "handedIn": "handed in",
+    "start": "Start the exam", "continue": "Continue the exam", "result": "See the result", "again": "Sit it again",
+    "know": "Good to know",
+    "knowPlays": "You start each recording yourself. It plays as often as in the exam: twice, and an announcement once.",
+    "knowMarks": "Nothing is marked while you work. Every answer is shown at the end.",
+    "knowRating": "Your message and your speaking get their points from you, next to samples. That makes the total an estimate.",
+    "knowClock": "The clock only tells the time. It never stops you.",
+    "results": "Your results", "latest": "latest",
+    "left": "{{count}} min left", "over": "Time is over", "overLong": "The time for this section is over. You can still finish it.",
+    "handInTitle": "Hand in this section?", "allAnswered": "Every exercise has an answer.",
+    "stillOpen_one": "One exercise has no answer yet. It counts as wrong, so a guess never hurts.",
+    "stillOpen_other": "These exercises have no answer yet. They count as wrong, so a guess never hurts.",
+    "manyOpen": "{{count}} exercises have no answer yet. They count as wrong, so a guess never hurts.", "firstOpen": "Go on at exercise {{number}}", "exercise": "Exercise {{number}}",
+    "handInText": "After this, the answers of this section cannot be changed.",
+    "handInRate": "After this, the answers of this section cannot be changed. Then you give your message its points.",
+    "handIn": "Hand in",
+    "rateTip": "The section is handed in. The app cannot mark a message, so give yours its points the way an examiner would.",
+    "intro": {
+      "task": "Introduce yourself aloud, with one sentence for each word.", "then": "Then the examiner asks", "done": "I have said it",
+      "rate": "Did you say a sentence for each word, spell the word and say the number?",
+      "limits": "Nobody was listening, so be honest with yourself. In the exam it is enough to be understood."
+    },
+    "passed": "With this you reach the pass mark of {{pass}} points.", "notYet": "The pass mark is {{pass}} points.",
+    "selfRated": "The message and the speaking are your own rating, so read the total as an estimate.",
+    "lostMost": "Most points were lost in: {{part}}.", "practise": "Practise this part", "bySkill": "By skill", "time": "Time",
+    "timeOf": "{{count}} of {{given}} min", "timeFree": "{{count}} min"
   },
   "lid": {
     "title": "Leben in Deutschland", "text": "The civics test for the settlement permit and for citizenship.",

@@ -13,7 +13,7 @@ vi.stubGlobal('localStorage', {
   },
 });
 const { db } = await import('./db');
-const { backupOf, recordCivics } = await import('./progress');
+const { backupOf, recordCivics, recordMock } = await import('./progress');
 
 const answer = (questionId: string) => [{ questionId, right: true, response: 1, durationMs: 10 }];
 const noted = () => (JSON.parse(kept.get('a1.unsaved') ?? '{"attempts":[]}') as { attempts: { exerciseId: string }[] }).attempts.map((one) => one.exerciseId);
@@ -64,6 +64,16 @@ describe('saving an answer', () => {
     const { backup, complete } = await backupOf();
     expect(backup.attempts.map((one) => one.exerciseId)).toContain('kept outside');
     expect(complete).toBe(false);
+  });
+
+  it('keeps the answers of a mock exam together by their sitting, and takes them along to another device', async () => {
+    const result = { points: 0.5, maxPoints: 1, responses: null, selfRated: true };
+    await recordMock('sitting-1', [{ exerciseId: 'mock-a', examPart: 'H1', result, durationMs: 10 }, { exerciseId: 'mock-b', examPart: 'P1', result, durationMs: 10 }]);
+    const { backup } = await backupOf();
+    const saved = backup.attempts.filter((one) => one.exerciseId.startsWith('mock-'));
+    expect(saved).toHaveLength(2);
+    for (const one of saved) expect(one).toMatchObject({ run: 'sitting-1', mode: 'mock', track: 'a1', points: 0.5, selfRated: true, errorTags: [] });
+    await db.attempts.bulkDelete(saved.map((one) => one.id));
   });
 
   it('fails only when the answer could be kept nowhere', async () => {

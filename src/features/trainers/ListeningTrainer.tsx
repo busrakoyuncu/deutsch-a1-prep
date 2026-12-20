@@ -14,6 +14,7 @@ import { Note } from '@/ui/Note';
 import { Picture } from '@/ui/Picture';
 import { useKeys } from '@/ui/useKeys';
 import { ChoiceTask } from './ChoiceTask';
+import { useExam } from './Frame';
 import { listeningDraft, type ListeningDraft } from './drafts';
 import { useTrueFalse } from './simple';
 import type { TrainerProps } from './types';
@@ -21,6 +22,7 @@ import type { TrainerProps } from './types';
 /** Before the answer: as often as in the exam and without a pause. Afterwards: as often as you like. */
 function Player({ recording, plays, allowed, checked }: { recording: Recording; plays: number; allowed: number; checked: boolean }) {
   const { t } = useTranslation();
+  const exam = useExam();
   const { state, position, slow, play, pause, setSlow } = recording;
   const playing = state === 'playing';
   // A phone call or pulled-out headphones can pause it. Going on does not count as another play.
@@ -30,7 +32,7 @@ function Player({ recording, plays, allowed, checked }: { recording: Recording; 
   useKeys({ p: () => !locked && act() });
 
   const label = checked ? t(playing ? 'listening.pause' : 'listening.again') : t(playing ? 'listening.playing' : paused ? 'common.continue' : 'listening.play');
-  const hint = plays === 0 ? t('listening.limit', { count: allowed }) : plays < allowed ? t('listening.left', { count: allowed - plays }) : t('listening.used');
+  const hint = plays === 0 ? t('listening.limit', { count: allowed }) : plays < allowed ? t('listening.left', { count: allowed - plays }) : t(exam ? 'listening.usedExam' : 'listening.used');
   return (
     <div>
       <div className="flex items-center gap-4">

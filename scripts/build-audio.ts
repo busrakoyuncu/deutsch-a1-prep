@@ -16,7 +16,9 @@ if (!existsSync(python)) {
 }
 
 mkdirSync(target, { recursive: true });
-const items = ['listening.json', 'speaking.json'].flatMap((file) => z.array(exercise).parse(JSON.parse(readFileSync(join(root, 'content/a1', file), 'utf8'))));
+// Every exercise file, so the recordings of a mock exam are made with the others.
+const files = readdirSync(join(root, 'content/a1')).filter((name) => name.endsWith('.json') && name !== 'lexicon.json').sort();
+const items = files.flatMap((file) => z.array(exercise).parse(JSON.parse(readFileSync(join(root, 'content/a1', file), 'utf8'))));
 const index: Record<string, string> = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')) : {};
 const wanted = jobsOf(items);
 const open = wanted.filter(({ job, hash }) => index[job.id] !== hash || !existsSync(join(target, `${job.id}.mp3`)));

@@ -1,5 +1,5 @@
 import { CopyIcon } from '@phosphor-icons/react';
-import { useId, useState } from 'react';
+import { use, useEffect, useId, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { MessageExercise } from '@/content/schema';
 import { countWords, type MessageFeedback } from '@/core/message';
@@ -13,7 +13,7 @@ import { takeCursor } from '@/ui/focus';
 import { German } from '@/ui/German';
 import { assistantPrompt } from './assistant-prompt';
 import { Findings } from './Findings';
-import { Frame } from './Frame';
+import { Exam, Frame } from './Frame';
 import { LevelRow } from './LevelRow';
 import type { TrainerProps } from './types';
 
@@ -29,6 +29,12 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
   const [reopened, setReopened] = useState(false);
   const phrases = useId();
   const words = countWords(text);
+  // In a mock exam the text is written without help and handed in with its section. It gets its points afterwards.
+  const exam = use(Exam)?.phase;
+  useEffect(() => {
+    if (exam === 'rate') void provider.checkMessage(exercise, text).then(setFound);
+    // Once, for the text as it was handed in.
+  }, []);
 
   const rubric = content.every((level) => level !== undefined) && style !== undefined ? ({ content, style } as MessageRubric) : undefined;
   const points = rubric ? scoreMessage(rubric) : undefined;
@@ -60,7 +66,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
   const task = (
     <>
       <p lang="de" className="text-lg leading-relaxed">{exercise.situation}</p>
-      <p className="mt-1 text-muted">{pick(exercise.situationHelp)}</p>
+      {!exam && <p className="mt-1 text-muted">{pick(exercise.situationHelp)}</p>}
       <h2 className="mt-6">{t('message.points')}</h2>
       <ul className="mt-2 grid gap-2">
         {exercise.points.map((point) => (
@@ -68,7 +74,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
             <span aria-hidden className="mt-2.5 size-1.5 shrink-0 rounded-full bg-ink" />
             <span>
               <German className="font-semibold">{point.text}</German>
-              <span className="block text-muted">{pick(point.help)}</span>
+              {!exam && <span className="block text-muted">{pick(point.help)}</span>}
             </span>
           </li>
         ))}
@@ -79,20 +85,23 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
   // Writing and looking at the result are two screens. Each has its own key, so each takes the focus when it appears
   // and the pressed "Check" never turns into "Save points" under the finger.
   if (!found) {
+    // The moment until the rules have read a handed-in text.
+    if (exam === 'rate') return null;
+    const action = exam ? <Button look="primary" onClick={next.go}>{next.label}</Button> : <Button look="primary" onClick={() => void check()} disabled={words === 0}>{t('common.check')}</Button>;
     return (
-      <Frame key="write" wide extra={<ExtraKeys />} action={<Button look="primary" onClick={() => void check()} disabled={words === 0}>{t('common.check')}</Button>}>
+      <Frame key="write" wide extra={<ExtraKeys />} action={action}>
         <div className="grid items-start gap-8 desk:grid-cols-2 desk:gap-12">
           <div>
             {task}
-            {/* Open, not behind a click: this is practice, and these are the sentences to learn. */}
-            <section aria-labelledby={phrases} className="mt-8 rounded-row bg-surface p-4">
+            {/* Open, not behind a click: this is practice, and these are the sentences to learn. An exam has none. */}
+            {!exam && <section aria-labelledby={phrases} className="mt-8 rounded-row bg-surface p-4">
               <h2 id={phrases} className="label">{t('message.phrases')}</h2>
               <ul className="mt-2 grid gap-3">
                 {exercise.phrases.map((phrase) => (
                   <li key={phrase.de}><German className="font-semibold">{phrase.de}</German><span className="block text-muted">{pick(phrase.meaning)}</span></li>
                 ))}
               </ul>
-            </section>
+            </section>}
           </div>
           <div>
             {/* Neither side breaks inside itself: where both do not fit, the count goes under the label as a whole. */}
@@ -136,7 +145,7 @@ export function MessageTrainer({ exercise, draft, onDraft, onResult, next }: Tra
       key="review"
       wide
       verdict={points === undefined ? { tone: 'info', text: t('message.scoreFirst') } : { tone: 'info', text: t('common.pointsOf', { points: number(points), max: MESSAGE_MAX }) }}
-      extra={<Button onClick={edit}>{t('message.edit')}</Button>}
+      extra={!exam && <Button onClick={edit}>{t('message.edit')}</Button>}
       action={<Button look="primary" onClick={save} disabled={!rubric}>{t('message.saveScore')}</Button>}
     >
       {/* Reading order: the text, what was found in it, the points, and the samples to compare with. From the desktop width on, two columns. */}

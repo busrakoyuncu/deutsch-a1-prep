@@ -5,7 +5,7 @@ import { useLanguage } from '@/i18n';
 import { Button } from '@/ui/Button';
 import { Choices, type ChoiceOption } from '@/ui/Choice';
 import { useKeys } from '@/ui/useKeys';
-import { Explanation, Frame } from './Frame';
+import { Explanation, Frame, useExam } from './Frame';
 import type { TrainerProps } from './types';
 
 /** One question, one right option. Used for recordings, websites, signs and grammar choices. */
@@ -29,6 +29,7 @@ export function ChoiceTask({ trainer, question, stimulus, options, solution, exp
   const { draft, exercise, next, onDraft, onResult } = trainer;
   const [value, setValue] = useState(typeof draft === 'string' ? draft : undefined);
   const [checked, setChecked] = useState(false);
+  const exam = useExam();
   const right = value === solution;
 
   const choose = (choice: string) => {
@@ -40,7 +41,8 @@ export function ChoiceTask({ trainer, question, stimulus, options, solution, exp
     setChecked(true);
     onResult({ points: right ? 1 : 0, maxPoints: 1, responses: value, errorTags: right || !errorTag ? [] : [errorTag] });
   };
-  const act = checked ? next.go : check;
+  // In an exam nothing is checked here: the answer is kept, and marked when the section is handed in.
+  const act = checked || exam ? next.go : check;
   useKeys({
     Enter: act,
     ...(checked ? {} : Object.fromEntries(options.map((option, i) => [String(i + 1), () => choose(option.value)]))),
@@ -50,7 +52,7 @@ export function ChoiceTask({ trainer, question, stimulus, options, solution, exp
     <Frame
       verdict={checked ? { tone: right ? 'right' : 'wrong', text: t(right ? 'common.right' : 'common.wrong') } : undefined}
       extra={checked && extra}
-      action={<Button look="primary" onClick={act} disabled={!checked && (value === undefined || blocked)}>{checked ? next.label : t('common.check')}</Button>}
+      action={<Button look="primary" onClick={act} disabled={!checked && !exam && (value === undefined || blocked)}>{checked || exam ? next.label : t('common.check')}</Button>}
     >
       {stimulus}
       <h2 className={stimulus ? 'mt-8 mb-3' : 'mb-4'}>{question}</h2>

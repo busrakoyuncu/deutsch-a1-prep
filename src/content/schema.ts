@@ -358,6 +358,18 @@ export const exercise = z.discriminatedUnion('type', [
   speakRequest,
 ]);
 
+/**
+ * A complete exam: its exercises part by part, in the order they are sat. They are written for this exam and never come up in practice.
+ * Speaking part 1 has no exercise. After the introduction the examiner asks for a word to be spelled and for a number.
+ */
+export const mockExam = z
+  .object({
+    id: z.string().regex(/^[a-z0-9-]+$/),
+    parts: z.partialRecord(examPart, z.array(z.string()).min(1)),
+    introduction: z.object({ spell: said, number: said }).strict(),
+  })
+  .strict();
+
 export const blueprint = z
   .object({
     id: z.string(),
@@ -448,3 +460,4 @@ export type Speaking = SpeakQuestion | SpeakRequest;
 export type QuestionKind = (typeof questionKinds)[number];
 export type Said = z.infer<typeof said>;
 export type Blueprint = z.infer<typeof blueprint>;
+export type MockExam = z.infer<typeof mockExam>;

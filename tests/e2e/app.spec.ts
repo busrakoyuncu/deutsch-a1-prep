@@ -390,6 +390,9 @@ test('very long input does not break a narrow phone', async ({ page }) => {
 });
 
 /** Some of everything: right and tried answers in every colour, a finished part, an open round and a weak spot. */
+/** The time limit of the two tests that visit everything, in milliseconds. */
+const LONG_WALK = 180_000;
+
 const someProgress = {
   attempts: [
     ...signs.map(({ id }) => answered(id, 'L3')),
@@ -402,7 +405,8 @@ const someProgress = {
 
 for (const state of ['first visit', 'with progress'] as const) for (const scheme of ['light', 'dark'] as const) {
   test(`every page is accessible, fits the screen and puts no pressure on (${state}, ${scheme})`, async ({ page }) => {
-    test.slow();
+    // It walks through every page, so it grows with the app. The limit leaves room for a busy machine.
+    test.setTimeout(LONG_WALK);
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
     page.on('console', (message) => message.type() === 'error' && errors.push(message.text()));
@@ -428,7 +432,7 @@ for (const state of ['first visit', 'with progress'] as const) for (const scheme
 }
 
 test(`every exercise type is accessible and fits a narrow phone`, async ({ page }) => {
-  test.slow();
+  test.setTimeout(LONG_WALK);
   await page.goto('/');
   for (const id of samples) {
     for (const scheme of ['light', 'dark'] as const) {

@@ -16,6 +16,7 @@ const answered = {
   errorTags: z.array(z.string()),
   durationMs: z.number(),
   selfRated: z.boolean(),
+  run: z.string().optional(),
 };
 
 export const attempt: z.ZodType<StoredAttempt> = z.discriminatedUnion('track', [

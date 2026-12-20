@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo } from 'react';
 import { z } from 'zod';
-import type { Exercise } from '@/content/schema';
+import type { ExamPart, Exercise } from '@/content/schema';
 import type { Attempt, CivicsAttempt, Mode, Review, VocabRating } from '@/core/types';
 import { joined, readAll, toBackup, type Backup } from './backup';
 import { db, type AppDatabase } from './db';
@@ -107,6 +107,17 @@ export async function recordResult(exercise: Exercise, result: Result, durationM
   await save({
     attempts: [{ ...shared, id: newId(), track: exercise.track, examPart: exercise.examPart, mode, points, maxPoints, responses, errorTags, durationMs, selfRated }],
     reviews: rating ? [{ ...shared, id: newId(), rating }] : [],
+  });
+}
+
+/** Saves one section of a mock exam. `run` ties the sections of one sitting together, because they are handed in one after the other. */
+export async function recordMock(run: string, answers: { exerciseId: string; examPart: ExamPart; result: Result; durationMs: number }[]): Promise<void> {
+  const shared = { deviceId: deviceId(), at: Date.now(), track: 'a1', mode: 'mock', run } as const;
+  await save({
+    attempts: answers.map(({ exerciseId, examPart, durationMs, result: { points, maxPoints, responses, errorTags = [], selfRated = false } }) => ({
+      ...shared, id: newId(), exerciseId, examPart, points, maxPoints, responses, errorTags, durationMs, selfRated,
+    })),
+    reviews: [],
   });
 }
 

@@ -3,11 +3,15 @@ import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router';
 import { useBlueprint } from '@/content/exam';
+import { mocks } from '@/content/mocks';
 import type { ExamPart } from '@/content/schema';
 import { estimateScore } from '@/core/mastery';
+import { sittingsOf } from '@/core/mock';
 import { levelCheck } from '@/core/suggest';
 import { countStates, isBegun, isComplete, whereLeftOff } from '@/core/states';
 import { useProgress, type Progress } from '@/db/progress';
+import { MockRow } from '@/features/mock/MockRow';
+import { runOf, runsStore } from '@/features/mock/store';
 import { partsOf, skillsOf, trainers, usePartStates } from '@/features/part/parts';
 import { roundOf, useOpenRounds, useStartRound } from '@/features/round/store';
 import { useLanguage } from '@/i18n';
@@ -39,8 +43,8 @@ function Home({ progress }: { progress: Progress }) {
   const count = countStates(all);
   const where = whereLeftOff({
     places: parts,
-    // A level check belongs to no part: neither its answers nor its open round say where you were working.
-    visits: progress.attempts.filter(({ mode }) => mode !== 'check').map(({ examPart, at }) => ({ place: examPart, at })),
+    // A level check and a mock exam belong to no part: neither their answers nor their open rounds say where you were working.
+    visits: progress.attempts.filter(({ mode }) => mode === 'practice').map(({ examPart, at }) => ({ place: examPart, at })),
     open: open.filter((round) => !round.check).map((round) => round.part),
     complete: (part) => isComplete(statesIn(part)),
   });
@@ -48,6 +52,11 @@ function Home({ progress }: { progress: Progress }) {
   // A part with an open round is listed once, as a round to continue.
   const before = where.before.filter((part) => !open.some((other) => other.part === part));
   const nameOf = (part: ExamPart) => t(`parts.${part}.name`);
+  // Mock exams: which are begun, and the latest result of each.
+  const runs = runsStore.use();
+  const sittings = sittingsOf(progress.attempts, mocks, blueprint);
+  const exams = mocks.map((mock, i) => ({ id: mock.id, name: t('mock.name', { number: i + 1 }), open: runOf(runs, mock.id)?.finished === false, sitting: sittings.find((sitting) => sitting.mock === mock.id) }));
+  const openExams = exams.filter((exam) => exam.open);
   // The introduction has no rounds. It is written on its own page.
   const go = (part: ExamPart) => (part === 'P1' ? void navigate('/part/P1') : start(part));
 
@@ -97,9 +106,10 @@ function Home({ progress }: { progress: Progress }) {
                 {before.map((part) => <Link key={part} to={`/part/${part}`} className="chip">{nameOf(part)}</Link>)}
               </MoreLinks>
             )}
-            {others.length > 0 && (
+            {others.length + openExams.length > 0 && (
               <MoreLinks label={t('home.alsoOpen')}>
                 {others.map((other) => <button key={other.key} type="button" onClick={() => start(other.key)} className="chip">{other.check ? t('check.title') : nameOf(other.part)}</button>)}
+                {openExams.map((exam) => <Link key={exam.id} to={`/mock/${exam.id}`} className="chip">{exam.name}</Link>)}
               </MoreLinks>
             )}
           </ContinueCard>
@@ -138,6 +148,19 @@ function Home({ progress }: { progress: Progress }) {
               </section>
             );
           })}
+
+          {/* The whole exam in one go. It stands after the skills it is made of. */}
+          {exams.length > 0 && (
+            <section aria-labelledby="mocks" data-hue="stone" className="card md:flex md:gap-5">
+              <div className="shrink-0 md:w-58">
+                <h2 id="mocks" className="label">{t('mock.title')}</h2>
+                <p className="mt-2 text-aside text-muted">{t('mock.homeText')}</p>
+              </div>
+              <ol className="mt-4 grid min-w-0 flex-1 content-start gap-1.5 md:mt-0">
+                {exams.map((exam) => <li key={exam.id}><MockRow {...exam} /></li>)}
+              </ol>
+            </section>
+          )}
 
           <section aria-labelledby="trainers" data-hue="stone" className="card md:flex md:gap-5">
             <div className="shrink-0 md:w-58">

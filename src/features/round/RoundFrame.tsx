@@ -14,7 +14,7 @@ const MOST_WITHOUT_NUMBERS = 12;
  * Full-screen layout for a round of exercises: leave, the part, how far you are.
  * A rounded bar under the header fills as the round goes on.
  */
-export function RoundFrame({ title, hue, closeTo, index, total, numbers = false, children }: {
+export function RoundFrame({ title, hue, closeTo, index, total, numbers = false, aside, children }: {
   title: ReactNode;
   hue?: Hue;
   closeTo: string;
@@ -22,6 +22,8 @@ export function RoundFrame({ title, hue, closeTo, index, total, numbers = false,
   total: number;
   /** Always show "3 / 33", as in a test. */
   numbers?: boolean;
+  /** A few quiet words on the right, such as the time that is left. */
+  aside?: ReactNode;
   children: ReactNode;
 }) {
   const { t } = useTranslation();
@@ -34,6 +36,7 @@ export function RoundFrame({ title, hue, closeTo, index, total, numbers = false,
             <XIcon size={20} weight="bold" aria-hidden />
           </Link>
           <h1 className="flex min-w-0 flex-1 items-center gap-2 font-sans text-base leading-snug font-semibold tracking-normal"><Marker hue={hue} /><span className="min-w-0">{title}</span></h1>
+          {aside && <span className="shrink-0 text-right text-sm text-muted tabular-nums">{aside}</span>}
           {running && (
             <>
               {/* Always there, so a screen reader says it whenever the next exercise comes. */}

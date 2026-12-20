@@ -17,12 +17,12 @@ import { Note } from '@/ui/Note';
 import { Picture } from '@/ui/Picture';
 import { useKeys } from '@/ui/useKeys';
 import { speakingDraft, type SpeakingDraft, type SpeakingTurn } from './drafts';
-import { Frame } from './Frame';
+import { Frame, useExam } from './Frame';
 import { LevelRow } from './LevelRow';
 import type { TrainerProps } from './types';
 
 /** The card as it lies on the table in the exam: a theme and a word, or a picture. What it means stands below, because this is practice. */
-function ExamCard({ exercise }: { exercise: Speaking }) {
+function ExamCard({ exercise, bare }: { exercise: Speaking; /** As in the exam: without what it means. */ bare: boolean }) {
   const { pick } = useLanguage();
   return (
     <div className="card flex justify-center">
@@ -35,7 +35,7 @@ function ExamCard({ exercise }: { exercise: Speaking }) {
         ) : (
           <Picture picture={exercise.picture} large />
         )}
-        <p className="mt-2 text-muted">{pick(exercise.meaning)}</p>
+        {!bare && <p className="mt-2 text-muted">{pick(exercise.meaning)}</p>}
       </div>
     </div>
   );
@@ -204,6 +204,7 @@ export function SpeakingTrainer({ exercise, draft, onDraft, onResult, next }: Tr
   const { pick, number } = useLanguage();
   const [state, setState] = useState(() => speakingDraft(draft));
   const voice = useVoice();
+  const exam = useExam();
   /** When the card or the partner's line was there to react to. */
   const shownAt = useRef(0);
   const lines = partnerLines(exercise);
@@ -275,7 +276,7 @@ export function SpeakingTrainer({ exercise, draft, onDraft, onResult, next }: Tr
       <Frame key={`say-${at}`} extra={<ExtraKeys />} action={<Button look="primary" onClick={check} disabled={turn.text.trim() === ''}>{t('common.check')}</Button>}>
         {at === 1 && <div className="mb-8"><Partner exercise={exercise} line={lines.turn} voice={voice} withCard /></div>}
         <h2>{t(`speaking.task.${turns[at]}`)}</h2>
-        {at === 0 && <div className="mt-4"><ExamCard exercise={exercise} /></div>}
+        {at === 0 && <div className="mt-4"><ExamCard exercise={exercise} bare={exam} /></div>}
         <SayBox
           label={t(`speaking.label.${turns[at]}`)}
           value={turn.text}
@@ -296,7 +297,7 @@ export function SpeakingTrainer({ exercise, draft, onDraft, onResult, next }: Tr
     <Frame
       key={`look-${at}`}
       verdict={{ tone: 'info', text: points === undefined ? t('speaking.rateFirst') : t('common.pointsOf', { points: number(points), max: at === 0 ? max : SPEAK_MAX }) }}
-      extra={<Button onClick={again}>{t('speaking.again')}</Button>}
+      extra={!exam && <Button onClick={again}>{t('speaking.again')}</Button>}
       action={<Button look="primary" onClick={onward} disabled={turn.level === undefined}>{at === 0 ? t('speaking.onward') : next.label}</Button>}
     >
       {/* Reading order: the conversation as it went, what the rules found, sentences to compare with, and the points. */}
