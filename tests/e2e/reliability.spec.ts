@@ -1,7 +1,7 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
-import { answered, expectRight, prepare, withRound } from './helpers';
+import { answered, expectRight, inPart, prepare, withRound } from './helpers';
 
 const title = (page: Page) => page.getByRole('heading', { level: 1 });
 const rowOf = (page: Page, name: string) => page.getByRole('link', { name: new RegExp(`^${name}`) });
@@ -142,7 +142,7 @@ test('without a database, answers still count and survive a reload', async ({ pa
   await expect(page.getByText('Everything was right.')).toBeVisible();
   for (const visit of ['first', 'after a reload']) {
     await page.goto('/');
-    await expect(rowOf(page, 'Read signs'), visit).toContainText('1 right, 0 tried, 24 open');
+    await expect(rowOf(page, 'Read signs'), visit).toContainText(`1 right, 0 tried, ${inPart('L3').length - 1} open`);
     await expectRight(page, 1, visit);
   }
   await page.goto('/settings');

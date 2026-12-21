@@ -185,6 +185,9 @@ export const pictureIcons = [
   'tree', 'trousers', 'tv', 'walk', 'washer', 'water',
   // Request cards of the speaking exam.
   'bill', 'camera', 'door', 'key', 'light', 'newspaper', 'nosmoking', 'pen', 'phone', 'suitcase', 'ticket',
+  // Added with the full set of exercises.
+  'baby', 'backpack', 'calendar', 'card', 'carrot', 'cart', 'cloud', 'family', 'fork', 'gift', 'glasses', 'hospital', 'house', 'icecream', 'idcard', 'lift', 'map', 'mobile', 'notebook', 'orange', 'oven', 'package',
+  'pencil', 'piano', 'plane', 'pullover', 'radio', 'run', 'ship', 'shop', 'shower', 'sofa', 'stairs', 'stamp', 'tennis', 'thermometer', 'toilet', 'tram', 'trash', 'tshirt', 'umbrella', 'watch', 'wind', 'wine',
 ] as const;
 
 export const picture = z.discriminatedUnion('kind', [

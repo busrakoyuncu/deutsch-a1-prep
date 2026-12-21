@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "choice-verb-bin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch … Lehrerin und komme aus Polen."
+    },
+    "options": [
+      "bin",
+      "ist",
+      "bist"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With ich, sein is bin: ich bin, du bist, sie ist."
+    }
+  },
+  {
+    "id": "choice-verb-liest",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "verbs",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nMein Vater … jeden Morgen die Zeitung."
+    },
+    "options": [
+      "lesen",
+      "liest",
+      "lest"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "lesen changes its vowel with er/sie/es: er liest."
+    }
+  },
+  {
+    "id": "choice-verb-nimmst",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "verbs",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nWas … du, Tee oder Kaffee?"
+    },
+    "options": [
+      "nehmst",
+      "nimmt",
+      "nimmst"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "nehmen changes its vowel with du and er: du nimmst, er nimmt."
+    }
+  },
+  {
+    "id": "choice-verb-schlaeft",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMein Sohn … noch."
+    },
+    "options": [
+      "schlafen",
+      "schlaft",
+      "schläft"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "schlafen takes an umlaut with er/sie/es: er schläft."
+    }
+  },
+  {
+    "id": "choice-verb-sehen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nAm Abend … wir einen Film."
+    },
+    "options": [
+      "sehen",
+      "seht",
+      "sieht"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With wir the verb stays in its infinitive form: wir sehen."
+    }
+  },
+  {
+    "id": "choice-verb-sprichst",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "verbs",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nDu … sehr gut Deutsch, Anna!"
+    },
+    "options": [
+      "sprecht",
+      "sprichst",
+      "sprechst"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "sprechen changes its vowel with du: du sprichst."
+    }
+  },
+  {
+    "id": "choice-verb-habt",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… ihr morgen Zeit?"
+    },
+    "options": [
+      "Hat",
+      "Habt",
+      "Haben"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With ihr, haben is habt: ihr habt."
+    }
+  },
+  {
+    "id": "choice-verb-arbeiten",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nFrau Demir und ihr Mann … in einer Bäckerei."
+    },
+    "options": [
+      "arbeitet",
+      "arbeite",
+      "arbeiten"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Two people are sie (plural), and sie takes -en: sie arbeiten."
+    }
+  },
+  {
+    "id": "choice-verb-heisst",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWie … du?"
+    },
+    "options": [
+      "heißt",
+      "heiße",
+      "heißen"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With du the ending is -st, and after ß only -t is added: du heißt."
+    }
+  },
+  {
+    "id": "choice-verb-fahrt",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIhr … mit dem Zug nach München, oder?"
+    },
+    "options": [
+      "fährt",
+      "fahren",
+      "fahrt"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The vowel change of fahren is only for du and er. With ihr it is regular: ihr fahrt."
+    }
+  },
+  {
+    "id": "choice-verb-sind",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMeine Kinder … in der Schule."
+    },
+    "options": [
+      "ist",
+      "sind",
+      "seid"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Meine Kinder is sie (plural), and sein is sind: sie sind."
+    }
+  },
+  {
+    "id": "choice-verb-bist",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "verbs",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDu … müde. Wir gehen nach Hause."
+    },
+    "options": [
+      "bist",
+      "ist",
+      "bin"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With du, sein is bist: du bist."
+    }
+  },
+  {
+    "id": "choice-verb-schlaeft-s",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "verbs",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Er schlaft am Sonntag lange.",
+      "Er schläft am Sonntag lange.",
+      "Er schlafen am Sonntag lange."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "schlafen: er schläft, with an umlaut and the ending -t."
+    }
+  },
+  {
+    "id": "choice-art-tisch",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Tisch im Wohnzimmer ist neu."
+    },
+    "options": [
+      "Der",
+      "Die",
+      "Das"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "It is der Tisch. Wohnzimmer is the room, the table is the subject."
+    }
+  },
+  {
+    "id": "choice-art-brot",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Brot ist heute billig."
+    },
+    "options": [
+      "Der",
+      "Das",
+      "Die"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "It is das Brot."
+    }
+  },
+  {
+    "id": "choice-art-sonntag",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Sonntag ist frei."
+    },
+    "options": [
+      "Die",
+      "Das",
+      "Der"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Days of the week are all der: der Sonntag."
+    }
+  },
+  {
+    "id": "choice-art-zeitung",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Zeitung ist von heute."
+    },
+    "options": [
+      "Der",
+      "Das",
+      "Die"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Words ending in -ung take die: die Zeitung."
+    }
+  },
+  {
+    "id": "choice-art-broetchen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "articles",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch möchte … Brötchen mit Käse."
+    },
+    "options": [
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Words ending in -chen are das, so the article is ein: das Brötchen, ein Brötchen."
+    }
+  },
+  {
+    "id": "choice-art-tasche",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDas ist … Tasche von Anna."
+    },
+    "options": [
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "It is die Tasche, so you say eine Tasche."
+    }
+  },
+  {
+    "id": "choice-art-maedchen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "articles",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Mädchen dort ist meine Tochter."
+    },
+    "options": [
+      "Die",
+      "Das",
+      "Der"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Words ending in -chen take das, even for a girl: das Mädchen."
+    }
+  },
+  {
+    "id": "choice-art-suppe",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nHeute gibt es leider … Suppe."
+    },
+    "options": [
+      "kein",
+      "keinen",
+      "keine"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "die Suppe: the negative form is keine Suppe."
+    }
+  },
+  {
+    "id": "choice-art-aerztin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Ärztin ist sehr nett."
+    },
+    "options": [
+      "Die",
+      "Der",
+      "Das"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Women's job names end in -in and take die: die Ärztin."
+    }
+  },
+  {
+    "id": "choice-art-bett",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIm Zimmer ist … Bett."
+    },
+    "options": [
+      "keine",
+      "keinen",
+      "kein"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "das Bett: the negative form is kein Bett."
+    }
+  },
+  {
+    "id": "choice-art-lehrer",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Lehrer heißt Herr Berg."
+    },
+    "options": [
+      "Die",
+      "Der",
+      "Das"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A man is der Lehrer. The verb heißt is singular, so die would be wrong."
+    }
+  },
+  {
+    "id": "choice-art-schwestern",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "articles",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich habe zwei Schwestern.",
+      "Ich habe zwei Schwesters.",
+      "Ich habe zwei Schwester."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "die Schwester, die Schwestern. The plural ends in -n."
+    }
+  },
+  {
+    "id": "choice-art-handy",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "articles",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Handy ist leider kaputt."
+    },
+    "options": [
+      "Der",
+      "Das",
+      "Die"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "It is das Handy."
+    }
+  },
+  {
+    "id": "choice-art-fahrrad",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "articles",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Der Fahrrad ist kaputt.",
+      "Die Fahrrad ist kaputt.",
+      "Das Fahrrad ist kaputt."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Fahrrad is das Fahrrad, and the last part of a word decides."
+    }
+  },
+  {
+    "id": "choice-acc-kaffee",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch möchte … Kaffee, bitte."
+    },
+    "options": [
+      "einen",
+      "ein",
+      "eine"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "der Kaffee is a der word, and as the object ein becomes einen."
+    }
+  },
+  {
+    "id": "choice-acc-ausweis",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nHast du … Bruder?"
+    },
+    "options": [
+      "ein",
+      "einen",
+      "eine"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "der Bruder as the object: einen Bruder."
+    }
+  },
+  {
+    "id": "choice-acc-garten",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir haben … Garten hinter dem Haus."
+    },
+    "options": [
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "haben takes an object, and der Garten becomes einen Garten."
+    }
+  },
+  {
+    "id": "choice-acc-ihn-schluessel",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWo ist mein Schlüssel? Ich finde … nicht."
+    },
+    "options": [
+      "er",
+      "ihm",
+      "ihn"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The key is der Schlüssel (er). As the object, er becomes ihn."
+    }
+  },
+  {
+    "id": "choice-acc-dich",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch besuche … am Sonntag."
+    },
+    "options": [
+      "dich",
+      "du",
+      "dir"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "besuchen takes an object, and du becomes dich."
+    }
+  },
+  {
+    "id": "choice-acc-chef-mich",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMein Chef braucht … heute nicht."
+    },
+    "options": [
+      "ich",
+      "mich",
+      "mir"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "brauchen takes an object, and ich becomes mich."
+    }
+  },
+  {
+    "id": "choice-acc-bahnhof",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nEntschuldigung, wo finde ich … Bahnhof?"
+    },
+    "options": [
+      "der",
+      "den",
+      "die"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "der Bahnhof as the object is den Bahnhof."
+    }
+  },
+  {
+    "id": "choice-acc-keinen-termin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir haben leider … Termin frei."
+    },
+    "options": [
+      "kein",
+      "keine",
+      "keinen"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "der Termin as the object: keinen Termin."
+    }
+  },
+  {
+    "id": "choice-acc-apfel",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "accusative",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich esse einen Apfel.",
+      "Ich esse ein Apfel.",
+      "Ich esse eine Apfel."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "der Apfel as the object is einen Apfel."
+    }
+  },
+  {
+    "id": "choice-acc-computer",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch brauche … Computer für den Kurs."
+    },
+    "options": [
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "brauchen takes an object, and der Computer becomes einen Computer."
+    }
+  },
+  {
+    "id": "choice-acc-arzt",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch suche … Arzt in der Nähe."
+    },
+    "options": [
+      "ein",
+      "einen",
+      "eine"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "suchen takes an object: einen Arzt."
+    }
+  },
+  {
+    "id": "choice-acc-ihn-kuchen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "accusative",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nDer Kuchen ist lecker. Ich esse … gern."
+    },
+    "options": [
+      "ihn",
+      "er",
+      "es"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "der Kuchen is er, and as the object er becomes ihn."
+    }
+  },
+  {
+    "id": "choice-acc-mantel",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "accusative",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch kaufe heute … Mantel."
+    },
+    "options": [
+      "ein",
+      "einen",
+      "eine"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "kaufen takes an object: der Mantel becomes einen Mantel."
+    }
+  },
+  {
+    "id": "choice-neg-hunger",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch habe … Hunger."
+    },
+    "options": [
+      "keinen",
+      "kein",
+      "nicht"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Hunger is a noun (der Hunger) and an object, so it takes keinen."
+    }
+  },
+  {
+    "id": "choice-neg-kinder",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nTom hat … Kinder."
+    },
+    "options": [
+      "nicht",
+      "keine",
+      "keinen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Kinder is a plural noun: keine Kinder."
+    }
+  },
+  {
+    "id": "choice-neg-handy",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "negation",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Das ist kein mein Handy.",
+      "Das ist mein nicht Handy.",
+      "Das ist nicht mein Handy."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Before mein, dein or ihr you use nicht: nicht mein Handy."
+    }
+  },
+  {
+    "id": "choice-neg-arbeiten",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch arbeite am Samstag …"
+    },
+    "options": [
+      "kein",
+      "keine",
+      "nicht"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A verb without a noun is negated with nicht, at the end: Ich arbeite nicht."
+    }
+  },
+  {
+    "id": "choice-neg-wetter",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDas Wetter ist heute … gut."
+    },
+    "options": [
+      "nicht",
+      "kein",
+      "keine"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Before an adjective you use nicht: nicht gut."
+    }
+  },
+  {
+    "id": "choice-neg-krank",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch bin … krank."
+    },
+    "options": [
+      "kein",
+      "nicht",
+      "keine"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "krank is an adjective, so nicht goes before it."
+    }
+  },
+  {
+    "id": "choice-neg-milch",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch trinke … Milch."
+    },
+    "options": [
+      "kein",
+      "keine",
+      "keinen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "die Milch: the negative form is keine Milch."
+    }
+  },
+  {
+    "id": "choice-neg-kann",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "negation",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch kann am Montag … kommen."
+    },
+    "options": [
+      "kein",
+      "keine",
+      "nicht"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Before the second verb you use nicht: nicht kommen."
+    }
+  },
+  {
+    "id": "choice-neg-wohnen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "negation",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wir wohnen nicht in Berlin.",
+      "Wir wohnen kein in Berlin.",
+      "Wir nicht wohnen in Berlin."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "nicht stands before a place: nicht in Berlin. It does not stand before the verb."
+    }
+  },
+  {
+    "id": "choice-neg-haus",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMeine Eltern haben … Haus."
+    },
+    "options": [
+      "nicht",
+      "keine",
+      "kein"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "das Haus with ein would be ein Haus, so the negative form is kein Haus."
+    }
+  },
+  {
+    "id": "choice-neg-bus",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDer Bus fährt am Sonntag …"
+    },
+    "options": [
+      "kein",
+      "nicht",
+      "keinen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Without a noun, nicht goes to the end: Der Bus fährt nicht."
+    }
+  },
+  {
+    "id": "choice-neg-unterricht",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "negation",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nHeute haben wir … Unterricht."
+    },
+    "options": [
+      "keinen",
+      "kein",
+      "nicht"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "der Unterricht as the object: keinen Unterricht."
+    }
+  },
+  {
+    "id": "choice-neg-pullover",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "negation",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Der Pullover ist kein teuer.",
+      "Der Pullover ist nicht teuer.",
+      "Der Pullover nicht ist teuer."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Before an adjective you use nicht: nicht teuer. The verb stays in position 2."
+    }
+  },
+  {
+    "id": "choice-neg-fussball",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "negation",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch spiele … gern Fußball."
+    },
+    "options": [
+      "kein",
+      "keinen",
+      "nicht"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "nicht gern means I don't like to. kein goes only with a noun."
+    }
+  },
+  {
+    "id": "choice-pos-mutter",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDas ist Anna und das ist … Mutter."
+    },
+    "options": [
+      "ihre",
+      "seine",
+      "ihr"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Anna is she, so the word is ihr. Mutter is a die word, so it takes -e: ihre Mutter."
+    }
+  },
+  {
+    "id": "choice-pos-seine-frau",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDas ist Herr Braun. … Frau arbeitet im Krankenhaus."
+    },
+    "options": [
+      "Sein",
+      "Seine",
+      "Seinen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Herr Braun is he, so the word is sein. Frau is a die word: seine Frau."
+    }
+  },
+  {
+    "id": "choice-pos-unser-kind",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir haben ein Kind. … Kind ist drei Jahre alt."
+    },
+    "options": [
+      "Unsere",
+      "Unseren",
+      "Unser"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "das Kind is a das word, so there is no ending: unser Kind."
+    }
+  },
+  {
+    "id": "choice-pos-unsere",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir wohnen im zweiten Stock. … Wohnung ist klein."
+    },
+    "options": [
+      "Unser",
+      "Unseren",
+      "Unsere"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "die Wohnung is a die word, so it takes -e: unsere Wohnung."
+    }
+  },
+  {
+    "id": "choice-pos-dein-handy",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWo ist … Handy?"
+    },
+    "options": [
+      "dein",
+      "deine",
+      "deinen"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "das Handy is a das word, so there is no ending: dein Handy."
+    }
+  },
+  {
+    "id": "choice-pos-deinen-hund",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "possessive",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nNimmst du … Hund mit?"
+    },
+    "options": [
+      "dein",
+      "deinen",
+      "deine"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "der Hund as the object takes -en: deinen Hund."
+    }
+  },
+  {
+    "id": "choice-pos-ihre-nummer",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nGuten Tag, Frau Kaya. Wie ist … Telefonnummer?"
+    },
+    "options": [
+      "Ihr",
+      "Ihre",
+      "Sie"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With Sie, the word is Ihr. Telefonnummer is a die word: Ihre Telefonnummer."
+    }
+  },
+  {
+    "id": "choice-pos-ihren-ausweis",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "possessive",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nHaben Sie … Ausweis dabei?"
+    },
+    "options": [
+      "Ihr",
+      "Ihre",
+      "Ihren"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "der Ausweis as the object takes -en: Ihren Ausweis."
+    }
+  },
+  {
+    "id": "choice-pos-meine-kinder",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Kinder spielen im Garten."
+    },
+    "options": [
+      "Meine",
+      "Mein",
+      "Meinen"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Kinder is a plural, and the plural takes -e: meine Kinder."
+    }
+  },
+  {
+    "id": "choice-pos-ihr-brot",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "possessive",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nFrau Weber kauft … Brot beim Bäcker."
+    },
+    "options": [
+      "ihre",
+      "sein",
+      "ihr"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Frau Weber is she, so ihr. das Brot is a das word, so there is no ending."
+    }
+  },
+  {
+    "id": "choice-pos-meine-brille",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch suche … Brille."
+    },
+    "options": [
+      "mein",
+      "meine",
+      "meinen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "die Brille is a die word, so it takes -e: meine Brille."
+    }
+  },
+  {
+    "id": "choice-pos-seinen-hund",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "possessive",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nTom sucht … Hund im Park."
+    },
+    "options": [
+      "seinen",
+      "sein",
+      "seine"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Tom is he, so sein. der Hund as the object takes -en: seinen Hund."
+    }
+  },
+  {
+    "id": "choice-pos-unseren-onkel",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "possessive",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir besuchen am Sonntag … Onkel."
+    },
+    "options": [
+      "unser",
+      "unseren",
+      "unsere"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "der Onkel as the object takes -en: unseren Onkel."
+    }
+  },
+  {
+    "id": "choice-pos-ihr-buch",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "possessive",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nEntschuldigung, ist das … Buch?"
+    },
+    "options": [
+      "Ihre",
+      "Sie",
+      "Ihr"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "With Sie, the word is Ihr. das Buch as the subject has no ending: Ihr Buch."
+    }
+  },
+  {
+    "id": "choice-pre-bei-tante",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nAm Samstag bin ich … meiner Tante."
+    },
+    "options": [
+      "bei",
+      "zu",
+      "nach"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "bei says you are at a person's place: bei meiner Tante."
+    }
+  },
+  {
+    "id": "choice-pre-zur-arbeit",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch gehe jetzt … Arbeit."
+    },
+    "options": [
+      "im",
+      "zur",
+      "beim"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "zur is zu der, going to die Arbeit: Ich gehe zur Arbeit."
+    }
+  },
+  {
+    "id": "choice-pre-seit",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "prepositions",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch lerne … drei Monaten Deutsch."
+    },
+    "options": [
+      "für",
+      "um",
+      "seit"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "seit says since when something is going on: Ich lerne seit drei Monaten Deutsch."
+    }
+  },
+  {
+    "id": "choice-pre-ohne",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "prepositions",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch trinke keine Milch. Ich möchte einen Kaffee … Milch."
+    },
+    "options": [
+      "mit",
+      "bei",
+      "ohne"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "ohne means without. The first sentence says no milk: einen Kaffee ohne Milch."
+    }
+  },
+  {
+    "id": "choice-pre-auf",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDer Bus kommt nicht. Ich warte … den Bus."
+    },
+    "options": [
+      "auf",
+      "an",
+      "für"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "warten goes with auf: auf den Bus warten."
+    }
+  },
+  {
+    "id": "choice-pre-am-abend",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nDas Konzert ist … Abend."
+    },
+    "options": [
+      "im",
+      "am",
+      "um"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Parts of the day take am: am Morgen, am Abend."
+    }
+  },
+  {
+    "id": "choice-pre-nach-kurs",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… dem Kurs gehe ich nach Hause."
+    },
+    "options": [
+      "Zu",
+      "Nach",
+      "Um"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "nach means after: nach dem Kurs."
+    }
+  },
+  {
+    "id": "choice-pre-mit-fahrrad",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir fahren … dem Fahrrad zur Schule."
+    },
+    "options": [
+      "auf",
+      "bei",
+      "mit"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Transport takes mit: mit dem Fahrrad, mit dem Bus."
+    }
+  },
+  {
+    "id": "choice-pre-von-bis",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch arbeite … Montag bis Freitag."
+    },
+    "options": [
+      "von",
+      "nach",
+      "zu"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "von … bis gives the start and the end: von Montag bis Freitag."
+    }
+  },
+  {
+    "id": "choice-pre-ins-kino",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir gehen heute Abend … Kino."
+    },
+    "options": [
+      "im",
+      "am",
+      "ins"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "ins is in das, and it says where to: ins Kino gehen."
+    }
+  },
+  {
+    "id": "choice-pre-um-13",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "prepositions",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir essen … 13 Uhr zu Mittag."
+    },
+    "options": [
+      "am",
+      "um",
+      "im"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With a clock time you use um: um 13 Uhr."
+    }
+  },
+  {
+    "id": "choice-past-waren",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nGestern … wir im Park."
+    },
+    "options": [
+      "waren",
+      "war",
+      "wart"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With wir, war becomes waren: wir waren."
+    }
+  },
+  {
+    "id": "choice-past-hatte",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nAm Montag … ich Kopfschmerzen."
+    },
+    "options": [
+      "hatten",
+      "hatte",
+      "hast"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With ich, hatte is the past of haben: ich hatte."
+    }
+  },
+  {
+    "id": "choice-past-gelesen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nHast du das Buch …?"
+    },
+    "options": [
+      "lesen",
+      "gelest",
+      "gelesen"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The past form of lesen is gelesen, and it goes to the end: Hast du das Buch gelesen?"
+    }
+  },
+  {
+    "id": "choice-past-bin-gekommen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "past",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch … gestern spät nach Hause gekommen."
+    },
+    "options": [
+      "habe",
+      "hat",
+      "bin"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Coming and going take sein: ich bin gekommen."
+    }
+  },
+  {
+    "id": "choice-past-hat-gegessen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMeine Frau … gestern Fisch gegessen."
+    },
+    "options": [
+      "hat",
+      "ist",
+      "war"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "essen takes haben: sie hat gegessen."
+    }
+  },
+  {
+    "id": "choice-past-gemacht",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWas hast du am Wochenende …?"
+    },
+    "options": [
+      "machen",
+      "gemacht",
+      "gemachen"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The past form of machen is gemacht, at the end of the sentence."
+    }
+  },
+  {
+    "id": "choice-past-gearbeitet",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nGestern habe ich zehn Stunden …"
+    },
+    "options": [
+      "arbeitet",
+      "gearbeitet",
+      "gearbeit"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The past form of arbeiten is gearbeitet: ich habe gearbeitet."
+    }
+  },
+  {
+    "id": "choice-past-gefahren",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWir sind mit dem Zug nach Wien …"
+    },
+    "options": [
+      "gefahrt",
+      "fahren",
+      "gefahren"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The past form of fahren is gefahren: wir sind gefahren."
+    }
+  },
+  {
+    "id": "choice-past-gegangen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nAm Abend sind wir ins Restaurant …"
+    },
+    "options": [
+      "gegangen",
+      "gegehen",
+      "gegeht"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The past form of gehen is gegangen: wir sind gegangen."
+    }
+  },
+  {
+    "id": "choice-past-aufgestanden",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "past",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIch bin heute um sechs Uhr …"
+    },
+    "options": [
+      "aufgestehen",
+      "aufgestand",
+      "aufgestanden"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The past form of aufstehen is aufgestanden, and it takes sein."
+    }
+  },
+  {
+    "id": "choice-past-geblieben",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "past",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nEs war kalt. Wir sind zu Hause …"
+    },
+    "options": [
+      "gebleibt",
+      "geblieben",
+      "bleiben"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Staying takes sein, and the past form of bleiben is geblieben."
+    }
+  },
+  {
+    "id": "choice-past-gekauft-s",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "past",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich habe gestern Brot gekauft.",
+      "Ich bin gestern Brot gekauft.",
+      "Ich habe gestern Brot kaufen."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "kaufen takes haben, and the past form goes to the end: habe … gekauft."
+    }
+  },
+  {
+    "id": "choice-past-warst",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "past",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nWo … du gestern Abend?"
+    },
+    "options": [
+      "war",
+      "warst",
+      "waren"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With du, war becomes warst: du warst."
+    }
+  },
+  {
+    "id": "choice-past-hattet",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "past",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nLetzte Woche … ihr keine Zeit, oder?"
+    },
+    "options": [
+      "hatten",
+      "hatte",
+      "hattet"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "With ihr, hatte becomes hattet: ihr hattet."
+    }
+  }
+]

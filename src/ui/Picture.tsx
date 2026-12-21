@@ -3,17 +3,31 @@ import {
   CloudRainIcon, CloudSnowIcon, DoorIcon, KeyIcon, LightbulbIcon, NewspaperIcon, PenIcon, PhoneIcon, ReceiptIcon, SuitcaseIcon, TicketIcon,
   CoffeeIcon, CookingPotIcon, DeskIcon, DogIcon, DressIcon, EarIcon, EggIcon, EnvelopeIcon, FilmSlateIcon, FishIcon, FlowerTulipIcon, GuitarIcon, HandIcon, HandbagIcon, LampIcon, LaptopIcon, MoneyIcon, MountainsIcon, MusicNotesIcon,
   PantsIcon, PersonSimpleSwimIcon, PersonSimpleWalkIcon, PillIcon, PintGlassIcon, PizzaIcon, SneakerIcon, SoccerBallIcon, StethoscopeIcon, SunIcon, TaxiIcon, TeaBagIcon, TelevisionIcon, ToothIcon, TrainIcon, TreeIcon, WashingMachineIcon, WavesIcon,
-  type Icon,
+  AirplaneIcon, BabyIcon, BackpackIcon, BoatIcon, CalendarBlankIcon, CarrotIcon, CloudIcon, CouchIcon, CreditCardIcon, DeviceMobileIcon, ElevatorIcon, EyeglassesIcon, GiftIcon, HoodieIcon, HospitalIcon, HouseIcon, IceCreamIcon,
+  IdentificationCardIcon, MapTrifoldIcon, NotebookIcon, OrangeIcon, OvenIcon, PackageIcon, PencilIcon, PersonSimpleRunIcon, PianoKeysIcon, RadioIcon, ShoppingCartIcon, ShowerIcon, StairsIcon, StampIcon, StorefrontIcon, TennisBallIcon, ThermometerIcon,
+  ToiletIcon, TramIcon, TrashIcon, TShirtIcon, UmbrellaIcon, UsersIcon, WatchIcon, WindIcon, WineIcon,
 } from '@phosphor-icons/react';
+import type { ComponentType } from 'react';
 import type { Picture as PictureData, PictureIcon } from '@/content/schema';
 
-const icons: Record<PictureIcon, Icon> = {
+/** A fork alone. The icon set only has one with a knife beside it, and a card that asks for the fork must show just that. */
+const ForkIcon = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 256 256" className={className} fill="none" stroke="currentColor" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round">
+    <path d="M84 32v52a44 44 0 0 0 88 0V32M128 32v200" />
+  </svg>
+);
+
+const icons: Record<PictureIcon, ComponentType<{ className?: string; weight?: 'light' }>> = {
   bag: HandbagIcon, bank: MoneyIcon, bed: BedIcon, bike: BicycleIcon, bird: BirdIcon, book: BookIcon, bread: BreadIcon, bus: BusIcon, cake: CakeIcon, car: CarIcon, cat: CatIcon, chair: ChairIcon, cheese: CheeseIcon, cinema: FilmSlateIcon,
   city: CityIcon, coffee: CoffeeIcon, computer: LaptopIcon, cook: ChefHatIcon, cooking: CookingPotIcon, doctor: StethoscopeIcon, dog: DogIcon, dress: DressIcon, drinks: BeerBottleIcon, ear: EarIcon, egg: EggIcon, fish: FishIcon, flower: FlowerTulipIcon,
   football: SoccerBallIcon, guitar: GuitarIcon, hand: HandIcon, lamp: LampIcon, mountains: MountainsIcon, museum: BankIcon, music: MusicNotesIcon, pharmacy: PillIcon, pizza: PizzaIcon, post: EnvelopeIcon, rain: CloudRainIcon, sea: WavesIcon,
   shoes: SneakerIcon, snow: CloudSnowIcon, soup: BowlSteamIcon, sun: SunIcon, swim: PersonSimpleSwimIcon, table: DeskIcon, taxi: TaxiIcon, tea: TeaBagIcon, teacher: ChalkboardTeacherIcon, tooth: ToothIcon, train: TrainIcon, tree: TreeIcon,
   trousers: PantsIcon, tv: TelevisionIcon, walk: PersonSimpleWalkIcon, washer: WashingMachineIcon, water: PintGlassIcon,
   bill: ReceiptIcon, camera: CameraIcon, door: DoorIcon, key: KeyIcon, light: LightbulbIcon, newspaper: NewspaperIcon, nosmoking: CigaretteSlashIcon, pen: PenIcon, phone: PhoneIcon, suitcase: SuitcaseIcon, ticket: TicketIcon,
+  baby: BabyIcon, backpack: BackpackIcon, calendar: CalendarBlankIcon, card: CreditCardIcon, carrot: CarrotIcon, cart: ShoppingCartIcon, cloud: CloudIcon, family: UsersIcon, fork: ForkIcon, gift: GiftIcon, glasses: EyeglassesIcon,
+  hospital: HospitalIcon, house: HouseIcon, icecream: IceCreamIcon, idcard: IdentificationCardIcon, lift: ElevatorIcon, map: MapTrifoldIcon, mobile: DeviceMobileIcon, notebook: NotebookIcon, orange: OrangeIcon, oven: OvenIcon, package: PackageIcon,
+  pencil: PencilIcon, piano: PianoKeysIcon, plane: AirplaneIcon, pullover: HoodieIcon, radio: RadioIcon, run: PersonSimpleRunIcon, ship: BoatIcon, shop: StorefrontIcon, shower: ShowerIcon, sofa: CouchIcon, stairs: StairsIcon, stamp: StampIcon,
+  tennis: TennisBallIcon, thermometer: ThermometerIcon, toilet: ToiletIcon, tram: TramIcon, trash: TrashIcon, tshirt: TShirtIcon, umbrella: UmbrellaIcon, watch: WatchIcon, wind: WindIcon, wine: WineIcon,
 };
 
 function Clock({ time, size }: { time: string; size: string }) {

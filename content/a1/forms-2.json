@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "form-handy",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "title": "Telefon und Internet für das Handy",
+    "formTitle": "Handy Hallo · Anmeldung",
+    "situation": "Ihr Freund Karim Haddad braucht Telefon und Internet für sein Handy. Er ist am 14. Juni 1990 in Damaskus geboren. Jetzt wohnt er in Köln, in der Bergstraße 7. Die Postleitzahl ist 50667. Karim möchte nur 20 Euro im Monat bezahlen. Sein Handy ist erst ein Jahr alt und noch gut.",
+    "fields": [
+      {
+        "id": "nachname",
+        "label": "Familienname",
+        "meaning": {
+          "en": "Last name"
+        },
+        "kind": "text",
+        "given": "Haddad"
+      },
+      {
+        "id": "vorname",
+        "label": "Vorname",
+        "meaning": {
+          "en": "First name"
+        },
+        "kind": "text",
+        "given": "Karim"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "14.6.1990"
+        ],
+        "evidence": "am 14. Juni 1990"
+      },
+      {
+        "id": "geburtsort",
+        "label": "Geburtsort",
+        "meaning": {
+          "en": "Place of birth (city)"
+        },
+        "kind": "text",
+        "accepted": [
+          "Damaskus"
+        ],
+        "evidence": "in Damaskus geboren"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "given": "Bergstraße 7"
+      },
+      {
+        "id": "plz",
+        "label": "Postleitzahl",
+        "meaning": {
+          "en": "Postcode"
+        },
+        "kind": "number",
+        "accepted": [
+          "50667"
+        ],
+        "evidence": "50667"
+      },
+      {
+        "id": "angebot",
+        "label": "Angebot",
+        "meaning": {
+          "en": "Plan"
+        },
+        "kind": "choice",
+        "accepted": [
+          "M: 20 Euro im Monat"
+        ],
+        "options": [
+          "S: 10 Euro im Monat",
+          "M: 20 Euro im Monat",
+          "L: 30 Euro im Monat"
+        ],
+        "evidence": "20 Euro im Monat"
+      },
+      {
+        "id": "handy",
+        "label": "Neues Handy",
+        "meaning": {
+          "en": "New phone"
+        },
+        "kind": "choice",
+        "accepted": [
+          "nein"
+        ],
+        "options": [
+          "ja",
+          "nein"
+        ],
+        "evidence": "Sein Handy ist erst ein Jahr alt und noch gut"
+      }
+    ],
+    "explanation": {
+      "en": "Karim wants to pay \"20 Euro im Monat\", so he takes plan M. His phone is \"noch gut\", so he does not need a new one: tick nein."
+    }
+  },
+  {
+    "id": "form-paket",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "title": "Ein Paket schicken",
+    "formTitle": "Post · Ein Paket schicken",
+    "situation": "Frau Ana Ribeiro aus Stuttgart schickt ein Paket an ihre Schwester Carla Ribeiro. Carla wohnt in Österreich, in der Bahnhofstraße 5 in 1050 Wien. Im Paket sind Kleidung und Bücher. Das sind Geschenke für Carla. Das Paket ist 4 Kilo schwer. Es muss nicht schnell ankommen, denn Carla hat erst im Mai Geburtstag.",
+    "fields": [
+      {
+        "id": "absender",
+        "label": "Absender: Name",
+        "meaning": {
+          "en": "Sender: name"
+        },
+        "kind": "text",
+        "given": "Ana Ribeiro"
+      },
+      {
+        "id": "absender-ort",
+        "label": "Absender: Ort",
+        "meaning": {
+          "en": "Sender: town"
+        },
+        "kind": "text",
+        "given": "Stuttgart"
+      },
+      {
+        "id": "empfaenger",
+        "label": "Empfänger: Name",
+        "meaning": {
+          "en": "Recipient: name"
+        },
+        "kind": "text",
+        "accepted": [
+          "Carla Ribeiro"
+        ],
+        "evidence": "ihre Schwester Carla Ribeiro"
+      },
+      {
+        "id": "strasse",
+        "label": "Empfänger: Straße, Hausnummer",
+        "meaning": {
+          "en": "Recipient: street and house number"
+        },
+        "kind": "text",
+        "given": "Bahnhofstraße 5"
+      },
+      {
+        "id": "ort",
+        "label": "Empfänger: Postleitzahl, Ort",
+        "meaning": {
+          "en": "Recipient: postcode and town"
+        },
+        "kind": "text",
+        "given": "1050 Wien"
+      },
+      {
+        "id": "land",
+        "label": "Land",
+        "meaning": {
+          "en": "Country"
+        },
+        "kind": "text",
+        "accepted": [
+          "Österreich"
+        ],
+        "evidence": "Carla wohnt in Österreich"
+      },
+      {
+        "id": "kilo",
+        "label": "Kilo",
+        "meaning": {
+          "en": "Weight in kilos"
+        },
+        "kind": "number",
+        "accepted": [
+          "4",
+          "4 kg",
+          "4 Kilo",
+          "vier Kilo"
+        ],
+        "evidence": "Das Paket ist 4 Kilo schwer"
+      },
+      {
+        "id": "inhalt",
+        "label": "Was ist im Paket?",
+        "meaning": {
+          "en": "What is in the parcel?"
+        },
+        "kind": "text",
+        "accepted": [
+          "Kleidung und Bücher",
+          "Kleidung, Bücher"
+        ],
+        "evidence": "Kleidung und Bücher"
+      },
+      {
+        "id": "schnell",
+        "label": "Wie schnell?",
+        "meaning": {
+          "en": "How fast?"
+        },
+        "kind": "choice",
+        "accepted": [
+          "in 2 bis 3 Tagen"
+        ],
+        "options": [
+          "in 1 Tag",
+          "in 2 bis 3 Tagen"
+        ],
+        "evidence": "Es muss nicht schnell ankommen"
+      }
+    ],
+    "explanation": {
+      "en": "The Empfänger is the person who gets the parcel: Carla, not Ana. \"Es muss nicht schnell ankommen\" means the slower, normal delivery is enough."
+    }
+  },
+  {
+    "id": "form-besuch",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "arbeit",
+    "difficulty": 1,
+    "title": "Besuch in einer Firma",
+    "formTitle": "Firma Weber · Anmeldung für Gäste",
+    "situation": "Herr Jan Kowalski arbeitet bei der Firma Lange in Hannover. Am Dienstag, dem 18. März, besucht er die Firma Weber in Kassel. Er hat dort um 10 Uhr einen Termin bei Frau Schulz. Herr Kowalski kommt mit dem Auto. Er bleibt bis 14 Uhr.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Jan Kowalski"
+      },
+      {
+        "id": "firma",
+        "label": "Ihre Firma",
+        "meaning": {
+          "en": "Your company"
+        },
+        "kind": "text",
+        "accepted": [
+          "Firma Lange",
+          "Lange"
+        ],
+        "evidence": "bei der Firma Lange"
+      },
+      {
+        "id": "bei",
+        "label": "Termin bei",
+        "meaning": {
+          "en": "Appointment with"
+        },
+        "kind": "text",
+        "accepted": [
+          "Frau Schulz",
+          "Schulz"
+        ],
+        "evidence": "einen Termin bei Frau Schulz"
+      },
+      {
+        "id": "datum",
+        "label": "Datum",
+        "meaning": {
+          "en": "Date"
+        },
+        "kind": "date",
+        "accepted": [
+          "18.3."
+        ],
+        "evidence": "dem 18. März"
+      },
+      {
+        "id": "zeit",
+        "label": "Uhrzeit",
+        "meaning": {
+          "en": "Time"
+        },
+        "kind": "number",
+        "accepted": [
+          "10 Uhr",
+          "10.00",
+          "10:00"
+        ],
+        "evidence": "um 10 Uhr"
+      },
+      {
+        "id": "parkplatz",
+        "label": "Parkplatz",
+        "meaning": {
+          "en": "Parking space"
+        },
+        "kind": "choice",
+        "accepted": [
+          "ja"
+        ],
+        "options": [
+          "ja",
+          "nein"
+        ],
+        "evidence": "kommt mit dem Auto"
+      }
+    ],
+    "explanation": {
+      "en": "\"Ihre Firma\" is his own company, Lange, not the company he visits. He \"kommt mit dem Auto\", so he needs a parking space."
+    }
+  },
+  {
+    "id": "form-supermarkt",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "arbeit",
+    "difficulty": 2,
+    "title": "Arbeit im Supermarkt",
+    "formTitle": "Supermarkt Sonne · Arbeit bei uns",
+    "situation": "Ihre Nachbarin Fatma Arslan sucht Arbeit im Supermarkt Sonne. Fatma ist 34 Jahre alt und hat drei Kinder. Am Vormittag sind die Kinder in der Schule, und dann hat sie Zeit. Sie möchte 20 Stunden in der Woche arbeiten. Fatma spricht Türkisch, Deutsch und ein bisschen Englisch. Sie kann ab dem 1. April arbeiten.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Fatma Arslan"
+      },
+      {
+        "id": "alter",
+        "label": "Alter",
+        "meaning": {
+          "en": "Age"
+        },
+        "kind": "number",
+        "accepted": [
+          "34",
+          "34 Jahre"
+        ],
+        "evidence": "34 Jahre alt"
+      },
+      {
+        "id": "stunden",
+        "label": "Stunden pro Woche",
+        "meaning": {
+          "en": "Hours per week"
+        },
+        "kind": "number",
+        "accepted": [
+          "20",
+          "20 Stunden"
+        ],
+        "evidence": "20 Stunden in der Woche"
+      },
+      {
+        "id": "zeit",
+        "label": "Zeit",
+        "meaning": {
+          "en": "Working time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "vormittags"
+        ],
+        "options": [
+          "vormittags",
+          "nachmittags",
+          "abends"
+        ],
+        "evidence": "Am Vormittag sind die Kinder in der Schule, und dann hat sie Zeit"
+      },
+      {
+        "id": "sprachen",
+        "label": "Sprachen",
+        "meaning": {
+          "en": "Languages"
+        },
+        "kind": "text",
+        "accepted": [
+          "Türkisch, Deutsch, Englisch",
+          "Türkisch, Deutsch und Englisch",
+          "Türkisch, Deutsch und ein bisschen Englisch"
+        ],
+        "evidence": "Türkisch, Deutsch und ein bisschen Englisch"
+      },
+      {
+        "id": "beginn",
+        "label": "Beginn",
+        "meaning": {
+          "en": "Start date"
+        },
+        "kind": "date",
+        "accepted": [
+          "1.4."
+        ],
+        "evidence": "ab dem 1. April"
+      }
+    ],
+    "explanation": {
+      "en": "There are three numbers in the text: her age (34), her children (drei) and her hours (20). She is free when the children are at school, \"am Vormittag\"."
+    }
+  },
+  {
+    "id": "form-fahrkarte",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "title": "Fahrkarten für den Zug",
+    "formTitle": "Reisebüro am Bahnhof · Fahrkarten bestellen",
+    "situation": "Herr Ahmad Karimi wohnt in Köln. Am Freitag, dem 3. Oktober, möchte er mit dem Zug nach Hamburg fahren. Dort wohnt sein Bruder. Seine Frau, sein Sohn und seine Mutter fahren auch mit. Der Sohn ist vier Jahre alt. Am Sonntag, dem 5. Oktober, fahren sie wieder nach Hause. Herr Karimi möchte nicht viel Geld bezahlen.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Ahmad Karimi"
+      },
+      {
+        "id": "von",
+        "label": "Von",
+        "meaning": {
+          "en": "From"
+        },
+        "kind": "text",
+        "given": "Köln"
+      },
+      {
+        "id": "nach",
+        "label": "Nach",
+        "meaning": {
+          "en": "To"
+        },
+        "kind": "text",
+        "accepted": [
+          "Hamburg"
+        ],
+        "evidence": "nach Hamburg fahren"
+      },
+      {
+        "id": "hin",
+        "label": "Fahrt am",
+        "meaning": {
+          "en": "Travel date"
+        },
+        "kind": "date",
+        "accepted": [
+          "3.10."
+        ],
+        "evidence": "Am Freitag, dem 3. Oktober"
+      },
+      {
+        "id": "zurueck",
+        "label": "Zurück am",
+        "meaning": {
+          "en": "Return date"
+        },
+        "kind": "date",
+        "accepted": [
+          "5.10."
+        ],
+        "evidence": "Am Sonntag, dem 5. Oktober"
+      },
+      {
+        "id": "erwachsene",
+        "label": "Erwachsene",
+        "meaning": {
+          "en": "Number of adults"
+        },
+        "kind": "number",
+        "accepted": [
+          "3",
+          "drei"
+        ],
+        "evidence": "Seine Frau, sein Sohn und seine Mutter fahren auch mit"
+      },
+      {
+        "id": "klasse",
+        "label": "Klasse",
+        "meaning": {
+          "en": "Class"
+        },
+        "kind": "choice",
+        "accepted": [
+          "2. Klasse"
+        ],
+        "options": [
+          "1. Klasse",
+          "2. Klasse"
+        ],
+        "evidence": "Herr Karimi möchte nicht viel Geld bezahlen"
+      }
+    ],
+    "explanation": {
+      "en": "Herr Karimi, his wife and his mother are 3 adults; the son (4) is a child. He does not want to pay much, so he takes the cheaper 2. Klasse."
+    }
+  },
+  {
+    "id": "form-lauf",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "title": "Laufen im Park",
+    "formTitle": "Laufen im Park · Anmeldung",
+    "situation": "Am Sonntag, dem 14. September, ist „Laufen im Park“. Ihr Kollege Tobias Becker möchte auch laufen. Er ist 29 Jahre alt und wohnt in Bonn. Tobias läuft jede Woche zweimal 5 Kilometer. Am Sonntag möchte er zum ersten Mal 10 Kilometer laufen. Alle bekommen ein T-Shirt. Tobias trägt Größe L. Seine Handynummer ist 0160 4433218.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Tobias Becker"
+      },
+      {
+        "id": "alter",
+        "label": "Alter",
+        "meaning": {
+          "en": "Age"
+        },
+        "kind": "number",
+        "accepted": [
+          "29",
+          "29 Jahre"
+        ],
+        "evidence": "Er ist 29 Jahre alt"
+      },
+      {
+        "id": "ort",
+        "label": "Wohnort",
+        "meaning": {
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "accepted": [
+          "Bonn"
+        ],
+        "evidence": "wohnt in Bonn"
+      },
+      {
+        "id": "strecke",
+        "label": "Kilometer",
+        "meaning": {
+          "en": "Distance"
+        },
+        "kind": "choice",
+        "accepted": [
+          "10 km"
+        ],
+        "options": [
+          "5 km",
+          "10 km",
+          "21 km"
+        ],
+        "evidence": "Am Sonntag möchte er zum ersten Mal 10 Kilometer laufen"
+      },
+      {
+        "id": "groesse",
+        "label": "T-Shirt: Größe",
+        "meaning": {
+          "en": "T-shirt size"
+        },
+        "kind": "choice",
+        "accepted": [
+          "L"
+        ],
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "evidence": "Tobias trägt Größe L"
+      },
+      {
+        "id": "telefon",
+        "label": "Handy",
+        "meaning": {
+          "en": "Mobile number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0160 4433218"
+        ],
+        "evidence": "0160 4433218"
+      }
+    ],
+    "explanation": {
+      "en": "Tobias usually runs 5 km, but on Sunday he wants to run 10 km \"zum ersten Mal\" (for the first time). The form asks about Sunday."
+    }
+  },
+  {
+    "id": "form-tanzkurs",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "title": "Anmeldung zum Tanzkurs",
+    "formTitle": "Tanzen lernen · Anmeldung",
+    "situation": "Ihre Kollegin Lucía Fernández möchte tanzen lernen. Sie möchte Salsa tanzen, nicht Tango. Ihr Freund Paul kommt auch mit. Lucía arbeitet jeden Tag bis 18 Uhr. Der Kurs am Montag ist um 17 Uhr, der Kurs am Donnerstag ist um 19.30 Uhr. Ihre Handynummer ist 0172 5566031.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Lucía Fernández"
+      },
+      {
+        "id": "kurs",
+        "label": "Kurs",
+        "meaning": {
+          "en": "Course"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Salsa"
+        ],
+        "options": [
+          "Salsa",
+          "Tango",
+          "Walzer"
+        ],
+        "evidence": "Sie möchte Salsa tanzen, nicht Tango"
+      },
+      {
+        "id": "partner",
+        "label": "Partner / Partnerin",
+        "meaning": {
+          "en": "Dance partner"
+        },
+        "kind": "text",
+        "accepted": [
+          "Paul"
+        ],
+        "evidence": "Ihr Freund Paul kommt auch mit"
+      },
+      {
+        "id": "tag",
+        "label": "Tag",
+        "meaning": {
+          "en": "Day"
+        },
+        "kind": "text",
+        "accepted": [
+          "Donnerstag",
+          "am Donnerstag"
+        ],
+        "evidence": "der Kurs am Donnerstag ist um 19.30 Uhr"
+      },
+      {
+        "id": "zeit",
+        "label": "Uhrzeit",
+        "meaning": {
+          "en": "Time"
+        },
+        "kind": "number",
+        "accepted": [
+          "19.30",
+          "19:30",
+          "19.30 Uhr"
+        ],
+        "evidence": "um 19.30 Uhr"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0172 5566031"
+        ],
+        "evidence": "0172 5566031"
+      }
+    ],
+    "explanation": {
+      "en": "Lucía works until 18 Uhr, so the Monday course at 17 Uhr is too early. She can only come on Thursday at 19.30."
+    }
+  },
+  {
+    "id": "form-geburtstag",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "familie",
+    "difficulty": 2,
+    "title": "Geburtstag im Museum",
+    "formTitle": "Museum am Markt · Geburtstag für Kinder",
+    "situation": "Frau Svetlana Ivanova möchte den Geburtstag von ihrem Sohn Leon im Museum feiern. Leon hat am 12. Mai Geburtstag und wird sieben Jahre alt. Die Party ist am Samstag, dem 13. Mai. Leon und acht Freunde aus seiner Klasse kommen. Frau Ivanova und ihre Schwester kommen auch mit. Den Kuchen macht Frau Ivanova zu Hause.",
+    "fields": [
+      {
+        "id": "mutter",
+        "label": "Name der Mutter / des Vaters",
+        "meaning": {
+          "en": "Name of the mother / father"
+        },
+        "kind": "text",
+        "given": "Svetlana Ivanova"
+      },
+      {
+        "id": "kind",
+        "label": "Name des Kindes",
+        "meaning": {
+          "en": "Name of the child"
+        },
+        "kind": "text",
+        "given": "Leon Ivanov"
+      },
+      {
+        "id": "alter",
+        "label": "Alter des Kindes",
+        "meaning": {
+          "en": "Age of the child"
+        },
+        "kind": "number",
+        "accepted": [
+          "7",
+          "sieben",
+          "7 Jahre"
+        ],
+        "evidence": "wird sieben Jahre alt"
+      },
+      {
+        "id": "datum",
+        "label": "Datum der Party",
+        "meaning": {
+          "en": "Date of the party"
+        },
+        "kind": "date",
+        "accepted": [
+          "13.5."
+        ],
+        "evidence": "am Samstag, dem 13. Mai"
+      },
+      {
+        "id": "kinder",
+        "label": "Kinder",
+        "meaning": {
+          "en": "Number of children"
+        },
+        "kind": "number",
+        "accepted": [
+          "9",
+          "neun"
+        ],
+        "evidence": "Leon und acht Freunde aus seiner Klasse kommen"
+      },
+      {
+        "id": "erwachsene",
+        "label": "Erwachsene",
+        "meaning": {
+          "en": "Number of adults"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "Frau Ivanova und ihre Schwester kommen auch mit"
+      },
+      {
+        "id": "kuchen",
+        "label": "Kuchen vom Museum",
+        "meaning": {
+          "en": "Cake from the museum"
+        },
+        "kind": "choice",
+        "accepted": [
+          "nein"
+        ],
+        "options": [
+          "ja",
+          "nein"
+        ],
+        "evidence": "Den Kuchen macht Frau Ivanova zu Hause"
+      }
+    ],
+    "explanation": {
+      "en": "Leon and eight friends are 9 children. The birthday is on 12 May, but the form asks for the party: 13 May. The mother makes the cake, so no cake from the museum."
+    }
+  },
+  {
+    "id": "form-schulessen",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "essen",
+    "difficulty": 1,
+    "title": "Mittagessen in der Schule",
+    "formTitle": "Schule am Park · Mittagessen",
+    "situation": "Frau Yasmin Saleh meldet ihre Tochter Lina für das Mittagessen in der Schule an. Lina ist in der Klasse 2b. Sie isst kein Fleisch. Lina isst nur am Montag, Dienstag und Donnerstag in der Schule. Am Mittwoch und Freitag isst sie zu Hause. Ein Essen kostet 3,50 Euro. Die Telefonnummer von Frau Saleh ist 0176 2233445.",
+    "fields": [
+      {
+        "id": "kind",
+        "label": "Name des Kindes",
+        "meaning": {
+          "en": "Name of the child"
+        },
+        "kind": "text",
+        "given": "Lina Saleh"
+      },
+      {
+        "id": "klasse",
+        "label": "Klasse",
+        "meaning": {
+          "en": "School class"
+        },
+        "kind": "text",
+        "accepted": [
+          "2b",
+          "2 b",
+          "Klasse 2b"
+        ],
+        "evidence": "Klasse 2b"
+      },
+      {
+        "id": "essen",
+        "label": "Essen",
+        "meaning": {
+          "en": "Meals"
+        },
+        "kind": "choice",
+        "accepted": [
+          "vegetarisch"
+        ],
+        "options": [
+          "mit Fleisch",
+          "vegetarisch"
+        ],
+        "evidence": "Sie isst kein Fleisch"
+      },
+      {
+        "id": "tage",
+        "label": "Tage pro Woche",
+        "meaning": {
+          "en": "Days per week"
+        },
+        "kind": "number",
+        "accepted": [
+          "3",
+          "drei",
+          "3 Tage"
+        ],
+        "evidence": "nur am Montag, Dienstag und Donnerstag"
+      },
+      {
+        "id": "eltern",
+        "label": "Name der Mutter / des Vaters",
+        "meaning": {
+          "en": "Name of the mother / father"
+        },
+        "kind": "text",
+        "accepted": [
+          "Yasmin Saleh"
+        ],
+        "evidence": "Frau Yasmin Saleh"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0176 2233445"
+        ],
+        "evidence": "0176 2233445"
+      }
+    ],
+    "explanation": {
+      "en": "\"Kein Fleisch\" (no meat) is vegetarisch. Count the days: Montag, Dienstag and Donnerstag are 3 days."
+    }
+  },
+  {
+    "id": "form-zahnarzt",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "title": "Beim Zahnarzt",
+    "formTitle": "Zahnarzt Berg · Neue Patienten",
+    "situation": "Herr Thanh Nguyen ist neu in Dresden. Er braucht einen Zahnarzt. Herr Nguyen ist am 2. Oktober 1985 geboren. Er hat keine Schmerzen, aber er war lange nicht beim Zahnarzt. Er arbeitet jeden Tag von 7 bis 15 Uhr. Seine Telefonnummer ist 0351 7712904.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Thanh Nguyen"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "2.10.1985"
+        ],
+        "evidence": "am 2. Oktober 1985"
+      },
+      {
+        "id": "ort",
+        "label": "Wohnort",
+        "meaning": {
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "accepted": [
+          "Dresden"
+        ],
+        "evidence": "neu in Dresden"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0351 7712904"
+        ],
+        "evidence": "0351 7712904"
+      },
+      {
+        "id": "grund",
+        "label": "Warum kommen Sie?",
+        "meaning": {
+          "en": "Why are you coming?"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Kontrolle"
+        ],
+        "options": [
+          "Schmerzen",
+          "Kontrolle"
+        ],
+        "evidence": "Er hat keine Schmerzen"
+      },
+      {
+        "id": "termin",
+        "label": "Termin",
+        "meaning": {
+          "en": "Appointment time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "nachmittags"
+        ],
+        "options": [
+          "vormittags",
+          "nachmittags"
+        ],
+        "evidence": "Er arbeitet jeden Tag von 7 bis 15 Uhr"
+      }
+    ],
+    "explanation": {
+      "en": "He has no pain (\"keine Schmerzen\"), so he comes for a Kontrolle (check-up). He works until 15 Uhr, so he can only come in the afternoon."
+    }
+  },
+  {
+    "id": "form-fahrrad",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "title": "Das Fahrrad ist kaputt",
+    "formTitle": "Fahrräder Meyer · Formular",
+    "situation": "Frau Hanna Berger bringt ihr Fahrrad zu Fahrräder Meyer. Das Fahrrad ist alt und blau. Das Licht ist kaputt. Frau Berger möchte nicht mehr als 40 Euro bezahlen. Sie kann das Fahrrad am Freitag nach der Arbeit abholen. Ihre Handynummer ist 0152 7788990.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Hanna Berger"
+      },
+      {
+        "id": "farbe",
+        "label": "Farbe",
+        "meaning": {
+          "en": "Colour"
+        },
+        "kind": "text",
+        "accepted": [
+          "blau"
+        ],
+        "evidence": "Das Fahrrad ist alt und blau"
+      },
+      {
+        "id": "kaputt",
+        "label": "Was ist kaputt?",
+        "meaning": {
+          "en": "What is broken?"
+        },
+        "kind": "text",
+        "accepted": [
+          "Licht",
+          "das Licht"
+        ],
+        "evidence": "Das Licht ist kaputt"
+      },
+      {
+        "id": "preis",
+        "label": "Preis bis",
+        "meaning": {
+          "en": "Maximum price"
+        },
+        "kind": "number",
+        "accepted": [
+          "40",
+          "40 Euro",
+          "40 €"
+        ],
+        "evidence": "nicht mehr als 40 Euro"
+      },
+      {
+        "id": "tag",
+        "label": "Abholen am",
+        "meaning": {
+          "en": "Pick-up day"
+        },
+        "kind": "text",
+        "accepted": [
+          "Freitag",
+          "am Freitag"
+        ],
+        "evidence": "am Freitag nach der Arbeit"
+      },
+      {
+        "id": "telefon",
+        "label": "Handy",
+        "meaning": {
+          "en": "Mobile number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0152 7788990"
+        ],
+        "evidence": "0152 7788990"
+      }
+    ],
+    "explanation": {
+      "en": "\"Nicht mehr als 40 Euro\" means 40 Euro is the highest price. \"Abholen\" means to pick up."
+    }
+  },
+  {
+    "id": "form-kundenkarte",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "title": "Eine Karte für Kunden",
+    "formTitle": "Kleidung Schmidt · Ihre Karte",
+    "situation": "Herr Marco Rossi kauft bei Kleidung Schmidt oft Hemden und Hosen für die Arbeit. Er möchte eine Karte von Kleidung Schmidt, denn dann ist alles billiger. Herr Rossi ist am 25. November 1979 in Neapel geboren. Er wohnt mit seiner Frau und seiner Tochter in Mainz. Er möchte keine E-Mails vom Geschäft.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Marco Rossi"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "25.11.1979"
+        ],
+        "evidence": "am 25. November 1979"
+      },
+      {
+        "id": "ort",
+        "label": "Wohnort",
+        "meaning": {
+          "en": "City where the person lives"
+        },
+        "kind": "text",
+        "accepted": [
+          "Mainz"
+        ],
+        "evidence": "in Mainz"
+      },
+      {
+        "id": "familie",
+        "label": "Personen in der Familie",
+        "meaning": {
+          "en": "People in the family"
+        },
+        "kind": "number",
+        "accepted": [
+          "3",
+          "drei"
+        ],
+        "evidence": "mit seiner Frau und seiner Tochter"
+      },
+      {
+        "id": "kauft",
+        "label": "Kleidung für",
+        "meaning": {
+          "en": "Clothes for"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Herren"
+        ],
+        "options": [
+          "Damen",
+          "Herren",
+          "Kinder"
+        ],
+        "evidence": "Hemden und Hosen für die Arbeit"
+      },
+      {
+        "id": "mail",
+        "label": "E-Mails vom Geschäft",
+        "meaning": {
+          "en": "E-mails from the shop"
+        },
+        "kind": "choice",
+        "accepted": [
+          "nein"
+        ],
+        "options": [
+          "ja",
+          "nein"
+        ],
+        "evidence": "Er möchte keine E-Mails vom Geschäft"
+      }
+    ],
+    "explanation": {
+      "en": "Count Herr Rossi too: he, his wife and his daughter are 3 people. He buys shirts and trousers for himself, so tick Herren (men)."
+    }
+  },
+  {
+    "id": "form-wohnung",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "title": "Eine Wohnung ansehen",
+    "formTitle": "Wohnung in der Schulstraße 4 · Bitte ausfüllen",
+    "situation": "Ihre Freundin Aylin Çelik sucht eine neue Wohnung. Heute sieht sie die Wohnung in der Schulstraße 4 an. Aylin wohnt mit ihrem Mann zusammen. Sie haben eine Katze. Aylin ist Verkäuferin, und ihr Mann ist Lehrer. Sie möchten ab dem 1. Juli in der neuen Wohnung wohnen. Die Handynummer von Aylin ist 0163 9081726.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Aylin Çelik"
+      },
+      {
+        "id": "personen",
+        "label": "Personen",
+        "meaning": {
+          "en": "Number of people"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "Aylin wohnt mit ihrem Mann zusammen"
+      },
+      {
+        "id": "tiere",
+        "label": "Tiere",
+        "meaning": {
+          "en": "Pets"
+        },
+        "kind": "choice",
+        "accepted": [
+          "ja"
+        ],
+        "options": [
+          "ja",
+          "nein"
+        ],
+        "evidence": "Sie haben eine Katze"
+      },
+      {
+        "id": "beruf",
+        "label": "Ihr Beruf",
+        "meaning": {
+          "en": "Your job"
+        },
+        "kind": "text",
+        "accepted": [
+          "Verkäuferin"
+        ],
+        "evidence": "Aylin ist Verkäuferin"
+      },
+      {
+        "id": "beginn",
+        "label": "Mietbeginn",
+        "meaning": {
+          "en": "Start of the tenancy (move-in date)"
+        },
+        "kind": "date",
+        "accepted": [
+          "1.7."
+        ],
+        "evidence": "ab dem 1. Juli"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0163 9081726"
+        ],
+        "evidence": "0163 9081726"
+      }
+    ],
+    "explanation": {
+      "en": "The form is for Aylin, so \"Ihr Beruf\" is her job, not her husband's. A cat is a pet: tick ja."
+    }
+  },
+  {
+    "id": "form-hausfest",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "title": "Feier im Garten",
+    "formTitle": "Feier im Garten · Wer hilft?",
+    "situation": "Am Samstag, dem 6. September, ist im Garten eine Feier für alle Nachbarn. Ihr Nachbar Piotr Zieliński möchte helfen. Er wohnt in der Hauptstraße 12. Piotr bringt einen Kuchen mit. Sein Sohn Kuba hilft auch. Am Vormittag arbeitet Piotr. Am Nachmittag hat er Zeit, aber am Abend nicht. Seine Handynummer ist 0157 6612340.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Piotr Zieliński"
+      },
+      {
+        "id": "hausnummer",
+        "label": "Hausnummer",
+        "meaning": {
+          "en": "House number"
+        },
+        "kind": "number",
+        "accepted": [
+          "12"
+        ],
+        "evidence": "Hauptstraße 12"
+      },
+      {
+        "id": "personen",
+        "label": "Wie viele Personen helfen?",
+        "meaning": {
+          "en": "How many people help?"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "Sein Sohn Kuba hilft auch"
+      },
+      {
+        "id": "hilfe",
+        "label": "Hilfe",
+        "meaning": {
+          "en": "Help"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Kuchen mitbringen"
+        ],
+        "options": [
+          "Tische aufstellen",
+          "Kuchen mitbringen",
+          "Musik machen"
+        ],
+        "evidence": "Piotr bringt einen Kuchen mit"
+      },
+      {
+        "id": "zeit",
+        "label": "Zeit",
+        "meaning": {
+          "en": "Time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "14 bis 18 Uhr"
+        ],
+        "options": [
+          "10 bis 14 Uhr",
+          "14 bis 18 Uhr",
+          "18 bis 22 Uhr"
+        ],
+        "evidence": "Am Nachmittag hat er Zeit, aber am Abend nicht"
+      },
+      {
+        "id": "telefon",
+        "label": "Handy",
+        "meaning": {
+          "en": "Mobile number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0157 6612340"
+        ],
+        "evidence": "0157 6612340"
+      }
+    ],
+    "explanation": {
+      "en": "Piotr and his son Kuba help, so 2 people. He has time in the afternoon only: 14 to 18 Uhr."
+    }
+  },
+  {
+    "id": "form-restaurant",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "essen",
+    "difficulty": 1,
+    "title": "Einen Tisch reservieren",
+    "formTitle": "Restaurant Sonne · Tisch reservieren",
+    "situation": "Herr Kemal Öztürk hat Geburtstag. Er möchte mit seiner Frau und sechs Freunden im Restaurant Sonne essen. Das Essen ist am Freitag, dem 21. November, um 19.30 Uhr. Zwei Freunde essen kein Fleisch. Im November ist es draußen zu kalt.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Kemal Öztürk"
+      },
+      {
+        "id": "datum",
+        "label": "Datum",
+        "meaning": {
+          "en": "Date"
+        },
+        "kind": "date",
+        "accepted": [
+          "21.11."
+        ],
+        "evidence": "am Freitag, dem 21. November"
+      },
+      {
+        "id": "zeit",
+        "label": "Uhrzeit",
+        "meaning": {
+          "en": "Time"
+        },
+        "kind": "number",
+        "accepted": [
+          "19.30",
+          "19:30",
+          "19.30 Uhr"
+        ],
+        "evidence": "um 19.30 Uhr"
+      },
+      {
+        "id": "personen",
+        "label": "Personen",
+        "meaning": {
+          "en": "Number of people"
+        },
+        "kind": "number",
+        "accepted": [
+          "8",
+          "acht"
+        ],
+        "evidence": "mit seiner Frau und sechs Freunden"
+      },
+      {
+        "id": "ohne",
+        "label": "Personen ohne Fleisch",
+        "meaning": {
+          "en": "People who eat no meat"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "Zwei Freunde essen kein Fleisch"
+      },
+      {
+        "id": "platz",
+        "label": "Tisch",
+        "meaning": {
+          "en": "Table"
+        },
+        "kind": "choice",
+        "accepted": [
+          "drinnen"
+        ],
+        "options": [
+          "drinnen",
+          "draußen"
+        ],
+        "evidence": "Im November ist es draußen zu kalt"
+      }
+    ],
+    "explanation": {
+      "en": "Count everyone: Herr Öztürk, his wife and six friends are 8 people. It is too cold outside (\"draußen zu kalt\"), so tick drinnen (inside)."
+    }
+  },
+  {
+    "id": "form-ausflug",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "lernen",
+    "difficulty": 1,
+    "title": "Ausflug mit dem Deutschkurs",
+    "formTitle": "Sprachschule Wort · Ausflug nach Heidelberg",
+    "situation": "Ihr Deutschkurs macht am Samstag einen Ausflug nach Heidelberg. Ihre Freundin Mei Chen kommt mit. Mei ist im Kurs am Abend, ihre Lehrerin ist Frau Roth. Mei bringt ihren Sohn mit. Er ist neun Jahre alt. Zum Mittagessen geht Mei nicht ins Restaurant, denn sie nimmt Brote mit.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Mei Chen"
+      },
+      {
+        "id": "kurs",
+        "label": "Kurs",
+        "meaning": {
+          "en": "Course"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Abend"
+        ],
+        "options": [
+          "Vormittag",
+          "Nachmittag",
+          "Abend"
+        ],
+        "evidence": "Mei ist im Kurs am Abend"
+      },
+      {
+        "id": "lehrer",
+        "label": "Lehrer / Lehrerin",
+        "meaning": {
+          "en": "Teacher"
+        },
+        "kind": "text",
+        "accepted": [
+          "Frau Roth",
+          "Roth"
+        ],
+        "evidence": "ihre Lehrerin ist Frau Roth"
+      },
+      {
+        "id": "kinder",
+        "label": "Kinder",
+        "meaning": {
+          "en": "Number of children"
+        },
+        "kind": "number",
+        "accepted": [
+          "1",
+          "eins",
+          "ein Kind"
+        ],
+        "evidence": "Mei bringt ihren Sohn mit"
+      },
+      {
+        "id": "alter",
+        "label": "Alter des Kindes",
+        "meaning": {
+          "en": "Age of the child"
+        },
+        "kind": "number",
+        "accepted": [
+          "9",
+          "neun",
+          "9 Jahre"
+        ],
+        "evidence": "Er ist neun Jahre alt"
+      },
+      {
+        "id": "mittag",
+        "label": "Mittagessen",
+        "meaning": {
+          "en": "Lunch"
+        },
+        "kind": "choice",
+        "accepted": [
+          "Ich bringe Essen mit."
+        ],
+        "options": [
+          "im Restaurant",
+          "Ich bringe Essen mit."
+        ],
+        "evidence": "sie nimmt Brote mit"
+      }
+    ],
+    "explanation": {
+      "en": "Mei brings one child, her son, and he is 9. She takes sandwiches (\"Brote\"), so she brings her own lunch."
+    }
+  },
+  {
+    "id": "form-friseur",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "termine",
+    "difficulty": 1,
+    "title": "Ein Termin beim Friseur",
+    "formTitle": "Friseur Schön · Termin",
+    "situation": "Ihre Freundin Amina Diallo braucht einen Termin beim Friseur. Amina hat am Montag und am Samstag frei. Am Montag ist der Friseur aber geschlossen. Sie kommt gern am Vormittag. Ihre Tochter Awa ist sechs Jahre alt und möchte auch einen Termin. Die Telefonnummer von Amina ist 0711 3349870.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Amina Diallo"
+      },
+      {
+        "id": "tag",
+        "label": "Tag",
+        "meaning": {
+          "en": "Day"
+        },
+        "kind": "text",
+        "accepted": [
+          "Samstag",
+          "am Samstag"
+        ],
+        "evidence": "Am Montag ist der Friseur aber geschlossen"
+      },
+      {
+        "id": "zeit",
+        "label": "Zeit",
+        "meaning": {
+          "en": "Time"
+        },
+        "kind": "choice",
+        "accepted": [
+          "vormittags"
+        ],
+        "options": [
+          "vormittags",
+          "nachmittags"
+        ],
+        "evidence": "Sie kommt gern am Vormittag"
+      },
+      {
+        "id": "personen",
+        "label": "Personen",
+        "meaning": {
+          "en": "Number of people"
+        },
+        "kind": "number",
+        "accepted": [
+          "2",
+          "zwei"
+        ],
+        "evidence": "Ihre Tochter Awa ist sechs Jahre alt und möchte auch einen Termin"
+      },
+      {
+        "id": "alter",
+        "label": "Kinder: Alter",
+        "meaning": {
+          "en": "Children: age"
+        },
+        "kind": "number",
+        "accepted": [
+          "6",
+          "sechs",
+          "6 Jahre"
+        ],
+        "evidence": "Awa ist sechs Jahre alt"
+      },
+      {
+        "id": "telefon",
+        "label": "Telefon",
+        "meaning": {
+          "en": "Phone number"
+        },
+        "kind": "number",
+        "accepted": [
+          "0711 3349870"
+        ],
+        "evidence": "0711 3349870"
+      }
+    ],
+    "explanation": {
+      "en": "Amina is free on Monday and Saturday, but the hairdresser is closed on Monday (\"geschlossen\"), so only Saturday is left. Amina and her daughter are 2 people."
+    }
+  },
+  {
+    "id": "form-anmeldung",
+    "type": "form",
+    "examPart": "S1",
+    "topic": "person",
+    "difficulty": 2,
+    "title": "Anmeldung in der Stadt",
+    "formTitle": "Stadt Mannheim · Anmeldung",
+    "situation": "Herr Dimitris Papadopoulos ist neu in Mannheim. Er kommt aus Griechenland und ist am 8. Februar 1988 in Athen geboren. Er ist verheiratet und hat zwei Kinder. Seine Frau und die Kinder wohnen noch in Athen. Seit dem 1. Oktober wohnt Herr Papadopoulos in der Lindenstraße 15.",
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "meaning": {
+          "en": "Name"
+        },
+        "kind": "text",
+        "given": "Dimitris Papadopoulos"
+      },
+      {
+        "id": "geburt",
+        "label": "Geburtsdatum",
+        "meaning": {
+          "en": "Date of birth"
+        },
+        "kind": "date",
+        "accepted": [
+          "8.2.1988"
+        ],
+        "evidence": "am 8. Februar 1988"
+      },
+      {
+        "id": "geburtsort",
+        "label": "Geburtsort",
+        "meaning": {
+          "en": "Place of birth (city)"
+        },
+        "kind": "text",
+        "given": "Athen"
+      },
+      {
+        "id": "land",
+        "label": "Staatsangehörigkeit",
+        "meaning": {
+          "en": "Nationality"
+        },
+        "kind": "text",
+        "accepted": [
+          "griechisch",
+          "Griechenland",
+          "Grieche"
+        ],
+        "evidence": "Er kommt aus Griechenland"
+      },
+      {
+        "id": "stand",
+        "label": "Familienstand",
+        "meaning": {
+          "en": "Marital status"
+        },
+        "kind": "choice",
+        "accepted": [
+          "verheiratet"
+        ],
+        "options": [
+          "ledig",
+          "verheiratet",
+          "geschieden"
+        ],
+        "evidence": "Er ist verheiratet"
+      },
+      {
+        "id": "strasse",
+        "label": "Straße, Hausnummer",
+        "meaning": {
+          "en": "Street and house number"
+        },
+        "kind": "text",
+        "given": "Lindenstraße 15"
+      },
+      {
+        "id": "seit",
+        "label": "Wohnt hier seit",
+        "meaning": {
+          "en": "Lives here since"
+        },
+        "kind": "date",
+        "accepted": [
+          "1.10."
+        ],
+        "evidence": "Seit dem 1. Oktober"
+      },
+      {
+        "id": "personen",
+        "label": "Personen in der Wohnung",
+        "meaning": {
+          "en": "People in the flat"
+        },
+        "kind": "number",
+        "accepted": [
+          "1",
+          "eins",
+          "allein"
+        ],
+        "evidence": "Seine Frau und die Kinder wohnen noch in Athen"
+      }
+    ],
+    "explanation": {
+      "en": "His wife and children still live in Athens, so only 1 person lives in the flat. \"Aus Griechenland\" gives the nationality: griechisch."
+    }
+  }
+]

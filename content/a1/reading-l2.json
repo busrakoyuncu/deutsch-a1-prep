@@ -1,0 +1,741 @@
+[
+  {
+    "id": "l2-balkon",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "wohnen",
+    "situation": "Sie suchen eine Wohnung mit drei Zimmern und Balkon.",
+    "ads": [
+      {
+        "site": "www.wohnen-lindenweg.example",
+        "heading": "3-Zimmer-Wohnung mit Garten",
+        "lines": [
+          "3 Zimmer, 68 m², Erdgeschoss",
+          "Kein Balkon, aber ein kleiner Garten",
+          "790 Euro warm"
+        ]
+      },
+      {
+        "site": "www.wohnen-am-ring.example",
+        "heading": "Schöne 3-Zimmer-Wohnung",
+        "lines": [
+          "3 Zimmer, Küche, Bad, 72 m²",
+          "2. Stock, großer Balkon",
+          "850 Euro warm"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both flats have three rooms, but A says „Kein Balkon“. B has a „großer Balkon“."
+    }
+  },
+  {
+    "id": "l2-senioren",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "person",
+    "situation": "Sie sind 66 Jahre alt und möchten Sport machen.",
+    "ads": [
+      {
+        "site": "www.sportverein-linden.example",
+        "heading": "Sport ab 60",
+        "lines": [
+          "Tanzen und Schwimmen in der Gruppe",
+          "Mittwoch und Freitag 10 Uhr"
+        ]
+      },
+      {
+        "site": "www.sport-am-abend.example",
+        "heading": "Sport am Abend",
+        "lines": [
+          "Für Leute von 18 bis 35 Jahren",
+          "Jeden Abend 19 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is only for people from 18 to 35 (von 18 bis 35 Jahren). A is „Sport ab 60“, for people over 60."
+    }
+  },
+  {
+    "id": "l2-markt",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "einkaufen",
+    "situation": "Sie möchten am Samstag auf dem Markt Obst und Gemüse kaufen.",
+    "ads": [
+      {
+        "site": "www.markt-im-park.example",
+        "heading": "Markt im Park",
+        "lines": [
+          "Obst und Gemüse, Käse und Eier",
+          "Jeden Samstag 8–14 Uhr"
+        ]
+      },
+      {
+        "site": "www.markt-am-bahnhof.example",
+        "heading": "Markt am Bahnhof",
+        "lines": [
+          "Obst, Gemüse, Brot und Blumen",
+          "Dienstag und Freitag 7–13 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is only on Tuesday and Friday (Dienstag und Freitag). A is open „Jeden Samstag“."
+    }
+  },
+  {
+    "id": "l2-kita",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "familie",
+    "situation": "Ihr Sohn ist zwei Jahre alt. Sie suchen einen Platz in einer Kita.",
+    "ads": [
+      {
+        "site": "www.kita-sonnenblume.example",
+        "heading": "Kita Sonnenblume",
+        "lines": [
+          "Für Kinder von 3 bis 6 Jahren",
+          "Mo–Fr 7–16 Uhr"
+        ]
+      },
+      {
+        "site": "www.kita-kleine-fuesse.example",
+        "heading": "Kita Kleine Füße",
+        "lines": [
+          "Für Kinder von 1 bis 6 Jahren",
+          "Mo–Fr 7.30–17 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Your son is two. A only takes children „von 3 bis 6 Jahren“. B takes children from one."
+    }
+  },
+  {
+    "id": "l2-mittagessen",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "essen",
+    "difficulty": 2,
+    "situation": "Sie essen kein Fleisch. Sie möchten in der Mittagspause essen gehen.",
+    "ads": [
+      {
+        "site": "www.restaurant-am-markt.example",
+        "heading": "Restaurant am Markt",
+        "lines": [
+          "Mittagessen Mo–Fr 11.30–14 Uhr",
+          "Heute: Hähnchen mit Reis oder Wurst mit Kartoffeln"
+        ]
+      },
+      {
+        "site": "www.cafe-garten.example",
+        "heading": "Café Garten",
+        "lines": [
+          "Mittagessen Mo–Fr 12–15 Uhr",
+          "Suppe, Salat und Nudeln",
+          "Alles ohne Fleisch"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A only has meat today (Hähnchen, Wurst). B says „Alles ohne Fleisch“."
+    }
+  },
+  {
+    "id": "l2-katze",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "wohnen",
+    "situation": "Sie suchen ein Zimmer. Sie haben eine Katze.",
+    "ads": [
+      {
+        "site": "www.zimmer-am-bach.example",
+        "heading": "Großes Zimmer frei",
+        "lines": [
+          "18 m², frei ab 1. März",
+          "390 Euro im Monat",
+          "Tiere sind kein Problem."
+        ]
+      },
+      {
+        "site": "www.zimmer-nord.example",
+        "heading": "Zimmer frei",
+        "lines": [
+          "14 m², möbliert",
+          "350 Euro im Monat",
+          "Leider keine Tiere"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B says „Leider keine Tiere“ (no pets). A says „Tiere sind kein Problem“."
+    }
+  },
+  {
+    "id": "l2-sofa",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "einkaufen",
+    "situation": "Sie möchten ein Sofa kaufen. Sie haben kein Auto.",
+    "ads": [
+      {
+        "site": "www.moebel-kranich.example",
+        "heading": "Möbel für Ihre Wohnung",
+        "lines": [
+          "Viele Sofas, gute Preise",
+          "Wir bringen die Möbel kostenlos zu Ihnen nach Hause."
+        ]
+      },
+      {
+        "site": "www.sofa-zu-verkaufen.example",
+        "heading": "Sofa, 2 Jahre alt, 120 Euro",
+        "lines": [
+          "Grau, sehr schön",
+          "Sie müssen das Sofa selbst abholen."
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Without a car you need delivery. A brings the furniture to your home (zu Ihnen nach Hause). At B you must collect it yourself (selbst abholen)."
+    }
+  },
+  {
+    "id": "l2-babybett",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "familie",
+    "situation": "Sie möchten ein Bett für Ihr Baby kaufen. Sie haben nur 100 Euro.",
+    "ads": [
+      {
+        "site": "www.von-familie-zu-familie.example",
+        "heading": "Bett für ein Baby, gebraucht",
+        "lines": [
+          "Weiß, 1 Jahr alt, wie neu",
+          "Preis: 70 Euro"
+        ]
+      },
+      {
+        "site": "www.baby-welt-sommer.example",
+        "heading": "Betten für Babys und Kinder",
+        "lines": [
+          "Alle Betten neu",
+          "Preise ab 189 Euro"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "You only have 100 euros. The beds at B cost from 189 euros (ab 189 Euro); the used bed at A costs 70 euros."
+    }
+  },
+  {
+    "id": "l2-pizza",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "essen",
+    "situation": "Sie möchten heute Abend Pizza essen. Sie möchten zu Hause bleiben.",
+    "ads": [
+      {
+        "site": "www.restaurant-am-park.example",
+        "heading": "Restaurant am Park",
+        "lines": [
+          "Pizza und Salat ab 8 Euro",
+          "Essen nur im Restaurant",
+          "Wir bringen kein Essen nach Hause."
+        ]
+      },
+      {
+        "site": "www.pizza-marco.example",
+        "heading": "Pizza Marco",
+        "lines": [
+          "Pizza ab 7 Euro",
+          "Wir bringen das Essen zu Ihnen nach Hause.",
+          "Jeden Tag 17–23 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "You want to stay at home. B brings the food to your home; A says „Wir bringen kein Essen nach Hause“."
+    }
+  },
+  {
+    "id": "l2-kellnerin",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "arbeit",
+    "situation": "Sie möchten als Kellnerin arbeiten, aber nur 20 Stunden in der Woche.",
+    "ads": [
+      {
+        "site": "www.cafe-anna.example",
+        "heading": "Café Anna sucht Kellnerin oder Kellner",
+        "lines": [
+          "40 Stunden in der Woche",
+          "Montag bis Freitag"
+        ]
+      },
+      {
+        "site": "www.gasthaus-am-park.example",
+        "heading": "Gasthaus am Park sucht Kellnerin oder Kellner",
+        "lines": [
+          "20 Stunden in der Woche",
+          "Am Abend und am Wochenende"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A wants someone for 40 hours a week. B is „20 Stunden in der Woche“."
+    }
+  },
+  {
+    "id": "l2-hotel-arbeit",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "arbeit",
+    "situation": "Sie suchen eine Arbeit in einem Hotel. Sie möchten gern in der Küche arbeiten.",
+    "ads": [
+      {
+        "site": "www.hotel-am-see.example",
+        "heading": "Hotel am See sucht Hilfe in der Küche",
+        "lines": [
+          "Von 6 bis 14 Uhr",
+          "Auch am Wochenende"
+        ]
+      },
+      {
+        "site": "www.hotel-zur-post.example",
+        "heading": "Hotel zur Post sucht Hilfe",
+        "lines": [
+          "Sie putzen die Zimmer und machen die Betten.",
+          "Von 9 bis 15 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "You want to work in the kitchen. A looks for help „in der Küche“. At B you clean the rooms and make the beds (Sie putzen die Zimmer)."
+    }
+  },
+  {
+    "id": "l2-kino-kinder",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "freizeit",
+    "situation": "Sie möchten mit Ihrer Tochter ins Kino gehen. Sie ist fünf Jahre alt.",
+    "ads": [
+      {
+        "site": "www.kino-im-park.example",
+        "heading": "Kino im Park: Film für Kinder",
+        "lines": [
+          "Samstag 15 Uhr: „Die große Reise“",
+          "Für Kinder ab 10 Jahren"
+        ]
+      },
+      {
+        "site": "www.kino-sonne.example",
+        "heading": "Kino Sonne: Film für Kinder",
+        "lines": [
+          "Sonntag 15 Uhr: „Der kleine Hund“",
+          "Für Kinder ab 4 Jahren"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Your daughter is five. The film at A is „ab 10 Jahren“ (from 10); the film at B is from 4."
+    }
+  },
+  {
+    "id": "l2-museum",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "freizeit",
+    "situation": "Sie möchten am Montag ins Museum gehen.",
+    "ads": [
+      {
+        "site": "www.museum-am-see.example",
+        "heading": "Museum am See",
+        "lines": [
+          "Jeden Tag 10–17 Uhr",
+          "Eintritt frei"
+        ]
+      },
+      {
+        "site": "www.museum-am-markt.example",
+        "heading": "Museum am Markt",
+        "lines": [
+          "Di–So 10–18 Uhr",
+          "Montag geschlossen",
+          "Eintritt 6 Euro"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is „Montag geschlossen“ (closed on Monday). A is open every day."
+    }
+  },
+  {
+    "id": "l2-tanzkurs",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "freizeit",
+    "situation": "Sie möchten mit Ihrem Mann tanzen lernen. Sie haben am Freitagabend Zeit.",
+    "ads": [
+      {
+        "site": "www.tanzen-macht-spass.example",
+        "heading": "Tanzen macht Spaß!",
+        "lines": [
+          "Kurs nur für Frauen",
+          "Freitag 19–20 Uhr"
+        ]
+      },
+      {
+        "site": "www.tanzen-am-freitag.example",
+        "heading": "Tanzen am Freitag",
+        "lines": [
+          "Kurs für Frauen und Männer",
+          "Freitag 19–20.30 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is „nur für Frauen“ (only for women), so your husband cannot come. B is for women and men on Friday."
+    }
+  },
+  {
+    "id": "l2-friseur",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "termine",
+    "situation": "Sie möchten heute zum Friseur gehen. Sie haben keinen Termin.",
+    "ads": [
+      {
+        "site": "www.friseur-weber.example",
+        "heading": "Friseur Weber",
+        "lines": [
+          "Damen und Herren",
+          "Nur mit Termin, bitte anrufen"
+        ]
+      },
+      {
+        "site": "www.friseur-demir.example",
+        "heading": "Friseur Demir",
+        "lines": [
+          "Damen, Herren und Kinder",
+          "Ohne Termin: Mo–Sa 9–18 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A works „Nur mit Termin“ (only by appointment). At B you can come „Ohne Termin“."
+    }
+  },
+  {
+    "id": "l2-umzug",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "termine",
+    "difficulty": 2,
+    "situation": "Sie ziehen am 20. Mai um und suchen Hilfe.",
+    "ads": [
+      {
+        "site": "www.umzug-mueller.example",
+        "heading": "Umzug? Wir helfen!",
+        "lines": [
+          "Wir haben ein großes Auto.",
+          "Im Mai noch Termine frei"
+        ]
+      },
+      {
+        "site": "www.umzug-schnell.example",
+        "heading": "Hilfe beim Umzug",
+        "lines": [
+          "Wir haben ein großes Auto.",
+          "Im Mai leider keine Termine",
+          "Termine ab 1. Juni"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "You move on 20 May. B has „Im Mai leider keine Termine“; A still has dates free in May (Im Mai noch Termine frei)."
+    }
+  },
+  {
+    "id": "l2-fahrschule",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "verkehr",
+    "situation": "Sie möchten Auto fahren lernen. Sie sprechen Arabisch und noch nicht gut Deutsch.",
+    "ads": [
+      {
+        "site": "www.fahrlehrer-nord.example",
+        "heading": "Auto fahren? Kein Problem!",
+        "lines": [
+          "Kurse nur auf Deutsch",
+          "Mo und Mi 18 Uhr"
+        ]
+      },
+      {
+        "site": "www.auto-fahren-lernen.example",
+        "heading": "Auto fahren lernen",
+        "lines": [
+          "Kurse auf Deutsch, Englisch und Arabisch",
+          "Di und Do 18.30 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A has „Kurse nur auf Deutsch“ (only in German). B also has courses in Arabic (Arabisch)."
+    }
+  },
+  {
+    "id": "l2-hund-urlaub",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "verkehr",
+    "situation": "Sie möchten an der Ostsee Urlaub machen. Ihr Hund kommt mit.",
+    "ads": [
+      {
+        "site": "www.haus-sonne-ostsee.example",
+        "heading": "Haus Sonne",
+        "lines": [
+          "5 Minuten zum Meer",
+          "Zimmer ab 60 Euro",
+          "Hunde sind willkommen!"
+        ]
+      },
+      {
+        "site": "www.hotel-seeblick.example",
+        "heading": "Hotel Seeblick",
+        "lines": [
+          "Alle Zimmer mit Balkon",
+          "Zimmer ab 75 Euro",
+          "Leider keine Hunde"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B says „Leider keine Hunde“ (no dogs). A says „Hunde sind willkommen“."
+    }
+  },
+  {
+    "id": "l2-kinderarzt",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "gesundheit",
+    "situation": "Ihr Sohn hat Fieber. Sie können erst am Nachmittag zum Arzt gehen.",
+    "ads": [
+      {
+        "site": "www.praxis-nowak.example",
+        "heading": "Dr. Nowak, Ärztin für Kinder",
+        "lines": [
+          "Sprechzeiten: Mo–Fr 9–12 Uhr und 15–18 Uhr"
+        ]
+      },
+      {
+        "site": "www.praxis-arslan.example",
+        "heading": "Dr. Arslan, Arzt für Kinder",
+        "lines": [
+          "Sprechzeiten: Mo–Fr 8–12 Uhr",
+          "Termine nur am Telefon"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is only open in the morning (8–12 Uhr). A is also open in the afternoon, 15–18 Uhr."
+    }
+  },
+  {
+    "id": "l2-ruecken",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "gesundheit",
+    "difficulty": 2,
+    "situation": "Ihr Rücken tut oft weh. Ihre Ärztin sagt: „Machen Sie Sport im Wasser.“",
+    "ads": [
+      {
+        "site": "www.sportverein-mitte.example",
+        "heading": "Sport für den Rücken",
+        "lines": [
+          "Kurs im Park",
+          "Mo und Mi 18 Uhr"
+        ]
+      },
+      {
+        "site": "www.hallenbad-sued.example",
+        "heading": "Sport für den Rücken",
+        "lines": [
+          "Kurs im Schwimmbad",
+          "Di und Do 18 Uhr"
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The doctor wants sport in the water. B is „im Schwimmbad“ (in the pool); A is „im Park“."
+    }
+  },
+  {
+    "id": "l2-kochkurs",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "lernen",
+    "situation": "Sie möchten kochen lernen. Sie haben nur am Wochenende Zeit.",
+    "ads": [
+      {
+        "site": "www.kochschule-pfeffer.example",
+        "heading": "Italienisch kochen",
+        "lines": [
+          "Jeden Mittwoch 18–21 Uhr",
+          "80 Euro für vier Wochen"
+        ]
+      },
+      {
+        "site": "www.kochstudio-salz.example",
+        "heading": "Kochen für Anfänger",
+        "lines": [
+          "Samstag 10–14 Uhr",
+          "Wir kochen und essen zusammen."
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is on Wednesdays (Mittwoch). B is on Saturday, at the weekend."
+    }
+  },
+  {
+    "id": "l2-englisch",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "lernen",
+    "situation": "Sie möchten Englisch lernen, aber nicht in einer Gruppe.",
+    "ads": [
+      {
+        "site": "www.englisch-bei-ihnen.example",
+        "heading": "Englisch bei Ihnen zu Hause",
+        "lines": [
+          "Unsere Lehrerin kommt zu Ihnen.",
+          "Nur Sie und die Lehrerin: 25 Euro für eine Stunde"
+        ]
+      },
+      {
+        "site": "www.sprachschule-am-markt.example",
+        "heading": "Englisch in kleinen Gruppen",
+        "lines": [
+          "In unserer Schule am Markt",
+          "Mo und Mi 18–19.30 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is a course „in kleinen Gruppen“ (in small groups). At A you learn alone with the teacher: „Nur Sie und die Lehrerin“."
+    }
+  },
+  {
+    "id": "l2-spanien",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "person",
+    "situation": "Sie kommen aus Spanien. Sie möchten in Ihrer Stadt Leute aus Spanien treffen.",
+    "ads": [
+      {
+        "site": "www.treffpunkt-italien.example",
+        "heading": "Leute aus Italien treffen",
+        "lines": [
+          "Jeden Freitag ab 19 Uhr im Café am Park",
+          "Musik und Essen, wir sprechen Italienisch und Deutsch."
+        ]
+      },
+      {
+        "site": "www.treffpunkt-spanien.example",
+        "heading": "Leute aus Spanien treffen",
+        "lines": [
+          "Jeden Freitag ab 19 Uhr im Café am Markt",
+          "Musik und Essen, wir sprechen Spanisch und Deutsch."
+        ]
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A is for people from Italy (Leute aus Italien). B is for people from Spain (Leute aus Spanien)."
+    }
+  },
+  {
+    "id": "l2-fahrrad-werkstatt",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "alltag",
+    "situation": "Ihr Fahrrad ist kaputt. Sie haben nur am Samstag Zeit.",
+    "ads": [
+      {
+        "site": "www.fahrrad-am-bahnhof.example",
+        "heading": "Fahrräder am Bahnhof",
+        "lines": [
+          "Reparatur in einer Stunde",
+          "Mo–Sa 9–16 Uhr"
+        ]
+      },
+      {
+        "site": "www.fahrrad-zentrum.example",
+        "heading": "Fahrräder im Zentrum",
+        "lines": [
+          "Wir reparieren alle Fahrräder.",
+          "Mo–Fr 10–19 Uhr"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "B is only open Monday to Friday (Mo–Fr). A is also open on Saturday (Mo–Sa)."
+    }
+  },
+  {
+    "id": "l2-handy",
+    "type": "ad_choice",
+    "examPart": "L2",
+    "topic": "alltag",
+    "difficulty": 2,
+    "situation": "Ihr Handy ist kaputt. Sie haben nur 40 Euro für die Reparatur.",
+    "ads": [
+      {
+        "site": "www.handy-schnell.example",
+        "heading": "Wir reparieren Ihr Handy",
+        "lines": [
+          "In 30 Minuten fertig",
+          "Preis: ab 25 Euro"
+        ]
+      },
+      {
+        "site": "www.hilfe-fuers-handy.example",
+        "heading": "Hilfe für Ihr Handy",
+        "lines": [
+          "Reparatur ab 60 Euro",
+          "Auch ohne Termin"
+        ]
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "You only have 40 euros. Repairs at B start at 60 euros (ab 60 Euro); at A they start at 25 euros."
+    }
+  }
+]

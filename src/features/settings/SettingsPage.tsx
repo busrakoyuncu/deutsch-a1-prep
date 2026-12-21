@@ -1,15 +1,54 @@
 import { DownloadSimpleIcon, UploadSimpleIcon } from '@phosphor-icons/react';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { recordingUrls } from '@/content/audio';
 import { mergeBackup, NotABackup } from '@/db/backup';
 import { db } from '@/db/db';
 import { settingsStore, updateSettings, type Settings } from '@/db/local';
 import { backupOf } from '@/db/progress';
+import { keepRecordings, keptRecordings, offlineAvailable } from '@/providers/offline';
+import { ShareBar } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { Choices } from '@/ui/Choice';
 import { Note, type Tone } from '@/ui/Note';
 import { Page } from '@/ui/Page';
+
+/** The app without internet: what it keeps by itself, and one button to keep every recording. */
+function Offline() {
+  const { t } = useTranslation();
+  const total = recordingUrls.length;
+  const [kept, setKept] = useState(0);
+  const [state, setState] = useState<'idle' | 'busy' | 'failed'>('idle');
+  useEffect(() => {
+    if (offlineAvailable()) void keptRecordings(recordingUrls).then(setKept);
+  }, []);
+
+  if (!offlineAvailable()) return <Card label={t('settings.offline')}><p className="text-muted">{t('settings.offlineNot')}</p></Card>;
+  const keep = async () => {
+    setState('busy');
+    const now = await keepRecordings(recordingUrls, setKept).catch(() => -1);
+    setState(now === total ? 'idle' : 'failed');
+  };
+  const all = kept === total;
+  return (
+    <Card label={t('settings.offline')}>
+      <p>{t('settings.offlineText')}</p>
+      {!all && (
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <Button onClick={() => void keep()} disabled={state === 'busy'}><DownloadSimpleIcon size={20} aria-hidden />{t('settings.offlineKeep')}</Button>
+          <span className="text-aside text-muted">{t('settings.offlineSize', { size: __RECORDINGS_MB__ })}</span>
+        </div>
+      )}
+      {/* The bar is only drawn once something is there: an empty one would say nothing. */}
+      {kept > 0 && !all && <div className="mt-4"><ShareBar share={kept / total} className="h-2" /></div>}
+      <div aria-live="polite" className="mt-4 empty:hidden">
+        {all ? <Note tone="right">{t('settings.offlineKept')}</Note> : state === 'busy' ? <p className="text-aside text-muted">{t('settings.offlineKeeping')}</p> : state === 'failed' && <Note tone="error" boxed>{t('settings.offlineFailed')}</Note>}
+      </div>
+      {kept > 0 && !all && <p className="sr-only">{t('settings.offlineCount', { kept, total })}</p>}
+    </Card>
+  );
+}
 
 export function SettingsPage() {
   const { t } = useTranslation();
@@ -71,6 +110,7 @@ export function SettingsPage() {
         </div>
         <div aria-live="polite" className="mt-4 empty:hidden">{message && <Note tone={message.tone} boxed>{message.text}</Note>}</div>
       </Card>
+      <Offline />
       <Card label={t('settings.speech')}>
         <p className="text-muted">{t('settings.speechText')}</p>
       </Card>

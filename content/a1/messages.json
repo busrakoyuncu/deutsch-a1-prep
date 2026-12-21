@@ -206,10 +206,10 @@
         }
       },
       {
-        "points": 7,
+        "points": 8,
         "text": "Hallo Frau Klein,\nich krank heute. Ich komme nicht Kurs. Ich komme am Montag.\nWas ist Hausaufgabe?\nViele Grüße\nCan",
         "note": {
-          "en": "All three points are there. The verb (bin) is missing in \"ich krank heute\", so the first point gets half. \"Hallo\" is a little casual for Frau Klein."
+          "en": "All three points are there. The verb (bin) is missing in \"ich krank heute\", so the first point gets half. \"Hallo\" is a little casual for Frau Klein: that costs half a point for the form."
         }
       }
     ],

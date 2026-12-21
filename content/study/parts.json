@@ -1608,7 +1608,7 @@
             ],
             [
               {
-                "en": "ß"
+                "en": "<de>ß</de>"
               },
               {
                 "en": "ess-tset"
@@ -1616,7 +1616,7 @@
             ],
             [
               {
-                "en": "Ä, Ö, Ü"
+                "en": "<de>Ä</de>, <de>Ö</de>, <de>Ü</de>"
               },
               {
                 "en": "say the letter and <de>Umlaut</de>: <de>A-Umlaut</de>"

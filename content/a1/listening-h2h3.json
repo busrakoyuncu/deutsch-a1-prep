@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "h2-fahrrad",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Liebe Fahrgäste! Der Zug nach Bremen hat heute nur vier Wagen. Mit dem Fahrrad steigen Sie bitte in Wagen 1 ein, nicht in Wagen 4. Vielen Dank!"
+      }
+    ],
+    "statement": "Fahrgäste mit Fahrrad sollen in Wagen 1 einsteigen.",
+    "correct": true,
+    "evidence": "Mit dem Fahrrad steigen Sie bitte in Wagen 1 ein",
+    "explanation": {
+      "en": "\"Mit dem Fahrrad steigen Sie bitte in Wagen 1 ein\": with a bike you get on in car 1, not in car 4."
+    }
+  },
+  {
+    "id": "h2-madrid",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Eine Information zum Flug nach Madrid: Der Flug geht heute nicht um 15.10 Uhr. Er geht erst um 16.40 Uhr. Bitte warten Sie an Ausgang C 12."
+      }
+    ],
+    "statement": "Der Flug nach Madrid geht um 15.10 Uhr.",
+    "correct": false,
+    "evidence": "Er geht erst um 16.40 Uhr",
+    "explanation": {
+      "en": "\"nicht um 15.10 Uhr\": the flight leaves later, \"erst um 16.40 Uhr\"."
+    }
+  },
+  {
+    "id": "h2-seestrasse",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Liebe Fahrgäste, die Seestraße ist heute geschlossen. Dieser Bus fährt heute über die Bergstraße. Die Haltestelle „See“ ist heute in der Bergstraße, vor dem Kino."
+      }
+    ],
+    "statement": "Der Bus fährt heute durch die Seestraße.",
+    "correct": false,
+    "evidence": "Dieser Bus fährt heute über die Bergstraße",
+    "explanation": {
+      "en": "The Seestraße is closed (\"geschlossen\"). Today the bus goes \"über die Bergstraße\"."
+    }
+  },
+  {
+    "id": "h2-wochenende",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "alltag",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Und jetzt das Wetter für das Wochenende: Am Samstag scheint die Sonne, und es wird 25 Grad warm. Am Sonntag regnet es am Vormittag, und es sind nur 18 Grad."
+      }
+    ],
+    "statement": "Am Samstag sind es 25 Grad.",
+    "correct": true,
+    "evidence": "Am Samstag scheint die Sonne, und es wird 25 Grad warm",
+    "explanation": {
+      "en": "Saturday: sun and 25 degrees (\"25 Grad warm\"). The 18 degrees are for Sunday."
+    }
+  },
+  {
+    "id": "h2-kasse",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Liebe Kundinnen und Kunden! Die Kassen im Erdgeschoss sind heute geschlossen. Bitte bezahlen Sie im ersten Stock, neben den Taschen. Vielen Dank!"
+      }
+    ],
+    "statement": "Man kann heute im Erdgeschoss bezahlen.",
+    "correct": false,
+    "evidence": "Die Kassen im Erdgeschoss sind heute geschlossen",
+    "explanation": {
+      "en": "The tills on the ground floor are closed (\"geschlossen\"). You pay \"im ersten Stock\"."
+    }
+  },
+  {
+    "id": "h2-brot",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "essen",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Liebe Kunden, unsere Bäckerei hat heute ein Angebot für Sie: Ab 18 Uhr kosten alle Brote nur 1 Euro. Wir sind bis 20 Uhr für Sie da.",
+        "say": "Liebe Kunden, unsere Bäckerei hat heute ein Angebot für Sie: Ab achtzehn Uhr kosten alle Brote nur einen Euro. Wir sind bis zwanzig Uhr für Sie da."
+      }
+    ],
+    "statement": "Am Abend kostet ein Brot 1 Euro.",
+    "correct": true,
+    "evidence": "Ab 18 Uhr kosten alle Brote nur 1 Euro",
+    "explanation": {
+      "en": "\"Ab 18 Uhr kosten alle Brote nur 1 Euro\": from 6 p.m. every loaf costs 1 euro."
+    }
+  },
+  {
+    "id": "h2-tanzkurs",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Liebe Gäste! Wir tanzen heute nicht in Raum 2. Der Kurs um 17 Uhr ist heute in Raum 5, im ersten Stock. Viel Spaß!"
+      }
+    ],
+    "statement": "Der Kurs um 17 Uhr ist heute in Raum 2.",
+    "correct": false,
+    "evidence": "Der Kurs um 17 Uhr ist heute in Raum 5",
+    "explanation": {
+      "en": "\"Wir tanzen heute nicht in Raum 2\": today the dance class is \"in Raum 5\"."
+    }
+  },
+  {
+    "id": "h2-eintritt",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Liebe Gäste, das Museum schließt heute schon um 16 Uhr. Am Sonntag ist der Eintritt frei. Wir freuen uns auf Ihren Besuch!"
+      }
+    ],
+    "statement": "Am Sonntag muss man im Museum nichts bezahlen.",
+    "correct": true,
+    "evidence": "Am Sonntag ist der Eintritt frei",
+    "explanation": {
+      "en": "\"Am Sonntag ist der Eintritt frei\": on Sunday you get in for free."
+    }
+  },
+  {
+    "id": "h2-anmeldung",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "lernen",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Guten Tag! Die Anmeldung für die neuen Kurse ist ab Montag im Büro, Zimmer 3. Das Büro ist von 9 bis 12 Uhr geöffnet. Bitte bringen Sie Ihren Pass mit."
+      }
+    ],
+    "statement": "Man kann sich am Nachmittag anmelden.",
+    "correct": false,
+    "evidence": "Das Büro ist von 9 bis 12 Uhr geöffnet",
+    "explanation": {
+      "en": "The office is open \"von 9 bis 12 Uhr\", so only in the morning, not in the afternoon."
+    }
+  },
+  {
+    "id": "h2-schulfest",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "familie",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Liebe Eltern! Am Freitag feiern wir in der Schule. Die Feier beginnt um 15 Uhr im Garten. Bitte bringen Sie einen Kuchen oder einen Salat mit."
+      }
+    ],
+    "statement": "Die Feier beginnt am Freitagvormittag.",
+    "correct": false,
+    "evidence": "Die Feier beginnt um 15 Uhr",
+    "explanation": {
+      "en": "\"Die Feier beginnt um 15 Uhr\": the school party starts at 3 p.m., in the afternoon, not in the morning (Vormittag)."
+    }
+  },
+  {
+    "id": "h2-fest-markt",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Heute feiert unsere Stadt! Ab 14 Uhr gibt es Musik und Essen auf dem Markt. Die Straßen im Zentrum sind heute bis 24 Uhr für Autos geschlossen. Bitte kommen Sie mit dem Bus oder mit dem Fahrrad."
+      }
+    ],
+    "statement": "Heute kann man im Zentrum nicht mit dem Auto fahren.",
+    "correct": true,
+    "evidence": "Die Straßen im Zentrum sind heute bis 24 Uhr für Autos geschlossen",
+    "explanation": {
+      "en": "\"für Autos geschlossen\": the streets in the centre are closed to cars today."
+    }
+  },
+  {
+    "id": "h2-doktor-weber",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Liebe Patienten, Doktor Klein ist heute nicht in der Praxis. Heute ist Doktor Weber für Sie da. Bitte geben Sie Ihre Karte an der Anmeldung ab."
+      }
+    ],
+    "statement": "Heute ist Doktor Klein in der Praxis.",
+    "correct": false,
+    "evidence": "Doktor Klein ist heute nicht in der Praxis",
+    "explanation": {
+      "en": "\"Doktor Klein ist heute nicht in der Praxis\": today Doktor Weber is there instead."
+    }
+  },
+  {
+    "id": "h2-hitze",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Das Wetter für heute: Es wird sehr heiß, bis 34 Grad. Bitte trinken Sie viel Wasser. Bleiben Sie am Nachmittag im Haus."
+      }
+    ],
+    "statement": "Man soll heute viel Wasser trinken.",
+    "correct": true,
+    "evidence": "Bitte trinken Sie viel Wasser",
+    "explanation": {
+      "en": "It gets very hot (34 Grad), so: \"Bitte trinken Sie viel Wasser\"."
+    }
+  },
+  {
+    "id": "h2-mittagessen",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "arbeit",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Liebe Kolleginnen und Kollegen! Unser Café im Erdgeschoss ist heute geschlossen. Mittagessen gibt es heute in Raum 104, im ersten Stock, von 12 bis 14 Uhr."
+      }
+    ],
+    "statement": "Das Mittagessen gibt es heute im Erdgeschoss.",
+    "correct": false,
+    "evidence": "Mittagessen gibt es heute in Raum 104, im ersten Stock",
+    "explanation": {
+      "en": "The café on the ground floor is closed. Lunch is \"in Raum 104, im ersten Stock\"."
+    }
+  },
+  {
+    "id": "h2-kasse-leute",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "arbeit",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Liebe Kundinnen und Kunden! Unser Supermarkt sucht neue Kolleginnen und Kollegen für die Kasse und für die Bäckerei. Möchten Sie bei uns arbeiten? Fragen Sie bitte an der Information nach Frau Ludwig."
+      }
+    ],
+    "statement": "Der Supermarkt sucht Leute für die Kasse.",
+    "correct": true,
+    "evidence": "Unser Supermarkt sucht neue Kolleginnen und Kollegen für die Kasse",
+    "explanation": {
+      "en": "\"Unser Supermarkt sucht neue Kolleginnen und Kollegen für die Kasse\": the shop is looking for new staff for the tills."
+    }
+  },
+  {
+    "id": "h2-sofas",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Liebe Kunden! Heute sind alle Sofas im Angebot. Sie finden die Sofas im zweiten Stock, neben den Lampen. Wir bringen Ihr neues Sofa auch nach Hause."
+      }
+    ],
+    "statement": "Die Sofas sind im ersten Stock.",
+    "correct": false,
+    "evidence": "Sie finden die Sofas im zweiten Stock",
+    "explanation": {
+      "en": "\"im zweiten Stock\": the sofas are on the second floor, not the first."
+    }
+  },
+  {
+    "id": "h2-neue-wohnungen",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Sie suchen eine Wohnung? In der Lindenstraße gibt es zwölf neue Wohnungen. Alle Wohnungen haben zwei oder drei Zimmer und einen Balkon. Sie können die Wohnungen am Samstag von 10 bis 13 Uhr sehen."
+      }
+    ],
+    "statement": "Man kann die Wohnungen am Sonntag sehen.",
+    "correct": false,
+    "evidence": "Sie können die Wohnungen am Samstag von 10 bis 13 Uhr sehen",
+    "explanation": {
+      "en": "You can see the flats \"am Samstag\", not on Sunday."
+    }
+  },
+  {
+    "id": "h2-nummer",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "termine",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "w3",
+        "text": "Die Nummer 245 bitte zu Platz 6. Noch einmal: Nummer 245 bitte zu Platz 6. Alle anderen warten bitte noch."
+      }
+    ],
+    "statement": "Die Person mit der Nummer 245 soll zu Platz 6 gehen.",
+    "correct": true,
+    "evidence": "Die Nummer 245 bitte zu Platz 6",
+    "explanation": {
+      "en": "\"Nummer 245 bitte zu Platz 6\": number 245 goes to desk 6. Everyone else still waits."
+    }
+  },
+  {
+    "id": "h2-post",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "alltag",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Liebe Kundinnen und Kunden, ab Montag ist unsere Post in der Bahnhofstraße 12. Hier in der Marktstraße ist die Post nur noch bis Samstag geöffnet."
+      }
+    ],
+    "statement": "Ab Montag ist die Post in der Bahnhofstraße.",
+    "correct": true,
+    "evidence": "ab Montag ist unsere Post in der Bahnhofstraße 12",
+    "explanation": {
+      "en": "\"ab Montag ... in der Bahnhofstraße 12\": from Monday the post office is in the Bahnhofstraße."
+    }
+  },
+  {
+    "id": "h2-fahrer",
+    "type": "audio_truefalse",
+    "examPart": "H2",
+    "topic": "person",
+    "difficulty": 2,
+    "lines": [
+      {
+        "voice": "m3",
+        "text": "Guten Morgen, meine Damen und Herren! Ich heiße Karim Mansour, und ich bin heute Ihr Fahrer. Wir fahren jetzt mit dem Bus nach Dresden. Mein Kollege heißt Peter Schulz, er fährt ab Leipzig."
+      }
+    ],
+    "statement": "Ab Leipzig fährt Herr Schulz den Bus.",
+    "correct": true,
+    "evidence": "er fährt ab Leipzig",
+    "explanation": {
+      "en": "Karim Mansour drives the bus first. His colleague Peter Schulz drives \"ab Leipzig\", from Leipzig on."
+    }
+  },
+  {
+    "id": "h3-wasser",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "question": "Was darf Herr Popescu am Morgen machen?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Guten Tag, Herr Popescu. Hier ist die Praxis Doktor Braun. Sie haben morgen um 8 Uhr einen Termin. Bitte essen Sie am Morgen nichts und trinken Sie keinen Kaffee. Wasser dürfen Sie trinken. Auf Wiederhören!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Frühstücken."
+      },
+      {
+        "text": "Wasser trinken."
+      },
+      {
+        "text": "Kaffee trinken."
+      }
+    ],
+    "correct": 1,
+    "evidence": "Wasser dürfen Sie trinken",
+    "explanation": {
+      "en": "\"Bitte essen Sie am Morgen nichts und trinken Sie keinen Kaffee\". Only water is allowed: \"Wasser dürfen Sie trinken\"."
+    }
+  },
+  {
+    "id": "h3-brille",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "question": "Wie viel muss Frau Arslan noch bezahlen?",
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Guten Tag, Frau Arslan, hier ist Brillen Müller. Ihre neue Brille ist fertig. Sie kostet 129 Euro. Sie haben schon 50 Euro bezahlt. Bitte bringen Sie noch 79 Euro mit. Bis bald!"
+      }
+    ],
+    "options": [
+      {
+        "text": "50 Euro."
+      },
+      {
+        "text": "129 Euro."
+      },
+      {
+        "text": "79 Euro."
+      }
+    ],
+    "correct": 2,
+    "evidence": "Bitte bringen Sie noch 79 Euro mit",
+    "explanation": {
+      "en": "The glasses cost 129 euros and 50 are already paid (\"schon ... bezahlt\"). She still brings \"noch 79 Euro\"."
+    }
+  },
+  {
+    "id": "h3-fieber",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "question": "Wann ist Frau Costa wieder im Büro?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Herr Weber, hier ist Maria Costa. Ich bin krank, ich habe Fieber. Ich bleibe heute und morgen zu Hause. Am Donnerstag bin ich wieder im Büro. Bis dann!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Am Donnerstag."
+      },
+      {
+        "text": "Morgen."
+      },
+      {
+        "text": "Heute."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Am Donnerstag bin ich wieder im Büro",
+    "explanation": {
+      "en": "She stays at home \"heute und morgen\". She is back \"am Donnerstag\"."
+    }
+  },
+  {
+    "id": "h3-tauschen",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "arbeit",
+    "difficulty": 1,
+    "question": "Wann soll Marek für Fatma arbeiten?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Hallo Marek, hier ist Fatma. Ich habe eine Frage: Kannst du am Samstag für mich arbeiten? Ich arbeite dann am Sonntag für dich. Am Samstag beginnt die Arbeit um 6 Uhr. Ruf mich bitte an!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Am Sonntag."
+      },
+      {
+        "text": "Am Montag."
+      },
+      {
+        "text": "Am Samstag."
+      }
+    ],
+    "correct": 2,
+    "evidence": "Kannst du am Samstag für mich arbeiten",
+    "explanation": {
+      "en": "Fatma asks: \"Kannst du am Samstag für mich arbeiten?\" On Sunday she works for him."
+    }
+  },
+  {
+    "id": "h3-firma",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "arbeit",
+    "difficulty": 3,
+    "question": "Wo ist das Büro?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Guten Tag, Herr Okafor, hier ist Frau Müller von der Firma Holz Schwarz. Wir suchen einen Fahrer. Können Sie am Mittwoch um 14 Uhr zu uns kommen? Unser Büro ist in der Hauptstraße 18, im zweiten Stock, Zimmer 8. Auf Wiederhören!"
+      }
+    ],
+    "options": [
+      {
+        "text": "In der Hauptstraße 8."
+      },
+      {
+        "text": "In der Hauptstraße 18."
+      },
+      {
+        "text": "In der Hauptstraße 80."
+      }
+    ],
+    "correct": 1,
+    "evidence": "Unser Büro ist in der Hauptstraße 18",
+    "explanation": {
+      "en": "\"Hauptstraße 18\": achtzehn. The 8 is the room number (\"Zimmer 8\")."
+    }
+  },
+  {
+    "id": "h3-friseur",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "termine",
+    "difficulty": 2,
+    "question": "Wann soll Frau Moreno zum Friseur kommen?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Guten Tag, Frau Moreno, hier ist der Friseur Lange. Sie haben am 4. März einen Termin. Da ist unser Geschäft leider geschlossen. Können Sie am 14. März um 10 Uhr kommen? Bitte rufen Sie uns an. Danke!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Am 14. März."
+      },
+      {
+        "text": "Am 4. März."
+      },
+      {
+        "text": "Am 10. März."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Können Sie am 14. März um 10 Uhr kommen",
+    "explanation": {
+      "en": "On 4 March the shop is closed (\"geschlossen\"). The new date is \"am 14. März\" (vierzehnten), at 10 o'clock."
+    }
+  },
+  {
+    "id": "h3-eltern",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "familie",
+    "difficulty": 1,
+    "question": "Wann beginnt das Treffen für die Eltern?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Herr Haddad, hier ist Frau Weiß aus der Kita. Das Treffen für die Eltern ist am Mittwoch. Es beginnt nicht um 19 Uhr, es beginnt schon um 18 Uhr. Die Kinder können gern mitkommen. Bis Mittwoch!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Um 19 Uhr."
+      },
+      {
+        "text": "Um 17 Uhr."
+      },
+      {
+        "text": "Um 18 Uhr."
+      }
+    ],
+    "correct": 2,
+    "evidence": "es beginnt schon um 18 Uhr",
+    "explanation": {
+      "en": "\"nicht um 19 Uhr ... schon um 18 Uhr\": the meeting starts earlier, at 6 p.m."
+    }
+  },
+  {
+    "id": "h3-kein-wasser",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "question": "Wann gibt es kein Wasser?",
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Guten Tag, Frau Ivanova, hier ist Herr Klein, Ihr Vermieter. Am Dienstag gibt es im Haus von 8 bis 12 Uhr kein Wasser. Am Nachmittag gibt es wieder Wasser. Vielen Dank und auf Wiederhören!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Am Dienstag am Vormittag."
+      },
+      {
+        "text": "Am Dienstag am Nachmittag."
+      },
+      {
+        "text": "Am Donnerstag am Vormittag."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Am Dienstag gibt es im Haus von 8 bis 12 Uhr kein Wasser",
+    "explanation": {
+      "en": "\"Am Dienstag ... von 8 bis 12 Uhr\": Tuesday morning. In the afternoon there is water again."
+    }
+  },
+  {
+    "id": "h3-schluessel",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "alltag",
+    "difficulty": 1,
+    "question": "Wo ist der Schlüssel?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Herr Kaplan, hier ist Anna Berger. Sie haben gestern Ihren Schlüssel bei mir vergessen. Ich bin heute nicht zu Hause. Der Schlüssel ist nicht im Briefkasten. Er ist bei Frau Koch im Erdgeschoss. Bis bald!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Bei Anna Berger."
+      },
+      {
+        "text": "Bei Frau Koch."
+      },
+      {
+        "text": "Im Briefkasten."
+      }
+    ],
+    "correct": 1,
+    "evidence": "Er ist bei Frau Koch im Erdgeschoss",
+    "explanation": {
+      "en": "He left the key at Anna's place, but she is not at home and it is \"nicht im Briefkasten\". The key is \"bei Frau Koch im Erdgeschoss\"."
+    }
+  },
+  {
+    "id": "h3-opa",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "familie",
+    "difficulty": 1,
+    "question": "Wo feiert die Familie?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Hallo Selin, hier ist Mama. Am Sonntag hat Opa Geburtstag, er wird 80! Wir gehen nicht ins Restaurant. Wir essen um 13 Uhr bei Tante Hülya. Kannst du einen Kuchen mitbringen? Tschüs!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Bei Opa."
+      },
+      {
+        "text": "Im Restaurant."
+      },
+      {
+        "text": "Bei Tante Hülya."
+      }
+    ],
+    "correct": 2,
+    "evidence": "Wir essen um 13 Uhr bei Tante Hülya",
+    "explanation": {
+      "en": "\"nicht ins Restaurant\": the family eats \"bei Tante Hülya\"."
+    }
+  },
+  {
+    "id": "h3-verspaetung",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "question": "Wann kommt Piotr an?",
+    "lines": [
+      {
+        "voice": "m2",
+        "text": "Hallo Olga, hier ist Piotr. Mein Zug hat Verspätung. Ich komme nicht um 17.15 Uhr an, ich komme erst um 17.50 Uhr. Wartest du bitte am Ausgang? Bis später!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Um 17.50 Uhr."
+      },
+      {
+        "text": "Um 17.15 Uhr."
+      },
+      {
+        "text": "Um 18.15 Uhr."
+      }
+    ],
+    "correct": 0,
+    "evidence": "ich komme erst um 17.50 Uhr",
+    "explanation": {
+      "en": "The train is late (\"Verspätung\"): not 17.15 but \"erst um 17.50 Uhr\"."
+    }
+  },
+  {
+    "id": "h3-linie",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "question": "Welchen Bus nehmen Nina und Lena?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Nina, hier ist Lena. Morgen fahren wir mit dem Bus zum Schwimmbad. Wir nehmen nicht die 17, wir nehmen die 7. Wir treffen uns um 8.10 Uhr an der Haltestelle am Rathaus. Bis morgen!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Die 17."
+      },
+      {
+        "text": "Die 7."
+      },
+      {
+        "text": "Die 70."
+      }
+    ],
+    "correct": 1,
+    "evidence": "wir nehmen die 7",
+    "explanation": {
+      "en": "\"nicht die 17, wir nehmen die 7\": they take bus number 7 (sieben)."
+    }
+  },
+  {
+    "id": "h3-spanien",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "freizeit",
+    "difficulty": 2,
+    "question": "Wann kann Frau Nguyen fliegen?",
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Guten Tag, Frau Nguyen, hier ist das Reisebüro Sonne. Wir haben einen Flug nach Spanien für Sie. Am 13. Juni gibt es leider keine Plätze mehr, aber am 3. Juni gibt es noch Plätze. Der Flug kostet 240 Euro. Bitte rufen Sie uns an."
+      }
+    ],
+    "options": [
+      {
+        "text": "Am 13. Juni."
+      },
+      {
+        "text": "Am 30. Juni."
+      },
+      {
+        "text": "Am 3. Juni."
+      }
+    ],
+    "correct": 2,
+    "evidence": "am 3. Juni gibt es noch Plätze",
+    "explanation": {
+      "en": "On 13 June there are no seats (\"keine Plätze mehr\"). There are seats \"am 3. Juni\" (dritten)."
+    }
+  },
+  {
+    "id": "h3-wandern",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "question": "Wo treffen sich Sara und Herr Wolf?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Hallo Herr Wolf, hier ist Sara. Wir wandern am Sonntag. Wir treffen uns um 9 Uhr am Bahnhof, nicht am Parkplatz. Um 12 Uhr essen wir im Restaurant am See. Bis Sonntag!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Am Bahnhof."
+      },
+      {
+        "text": "Am Parkplatz."
+      },
+      {
+        "text": "Am See."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Wir treffen uns um 9 Uhr am Bahnhof",
+    "explanation": {
+      "en": "\"am Bahnhof, nicht am Parkplatz\": they meet at the station. The lake is for lunch."
+    }
+  },
+  {
+    "id": "h3-raum",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "lernen",
+    "difficulty": 2,
+    "question": "In welchem Raum ist der Kurs?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Guten Tag, Frau Haidari, hier ist die Sprachschule am Markt. Ihr Deutschkurs beginnt am Montag um 8.30 Uhr. Er ist in Raum 214, im zweiten Stock. Der Kurs kostet 320 Euro. Bitte bezahlen Sie bis Freitag."
+      }
+    ],
+    "options": [
+      {
+        "text": "In Raum 204."
+      },
+      {
+        "text": "In Raum 214."
+      },
+      {
+        "text": "In Raum 240."
+      }
+    ],
+    "correct": 1,
+    "evidence": "Er ist in Raum 214",
+    "explanation": {
+      "en": "\"Raum 214\": zweihundertvierzehn. Listen for -zehn, not -zig."
+    }
+  },
+  {
+    "id": "h3-pruefung",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "lernen",
+    "difficulty": 1,
+    "question": "Wann soll Herr Mendes da sein?",
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Hallo Herr Mendes, hier ist Herr Koch von der Volkshochschule. Ihre Prüfung ist am Samstag. Sie beginnt um 9 Uhr. Kommen Sie bitte schon um 8.30 Uhr. Bringen Sie Ihren Ausweis und einen Kugelschreiber mit."
+      }
+    ],
+    "options": [
+      {
+        "text": "Um 9 Uhr."
+      },
+      {
+        "text": "Um 8 Uhr."
+      },
+      {
+        "text": "Um 8.30 Uhr."
+      }
+    ],
+    "correct": 2,
+    "evidence": "Kommen Sie bitte schon um 8.30 Uhr",
+    "explanation": {
+      "en": "The exam starts at 9, but he should come earlier: \"schon um 8.30 Uhr\"."
+    }
+  },
+  {
+    "id": "h3-tisch-frei",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "essen",
+    "difficulty": 1,
+    "question": "Wann hat das Restaurant einen Tisch frei?",
+    "lines": [
+      {
+        "voice": "m2",
+        "text": "Guten Tag, Herr Rossi, hier ist das Restaurant am See. Sie möchten heute Abend um 19 Uhr bei uns essen. Um 19 Uhr ist leider kein Tisch frei. Um 20.30 Uhr haben wir aber noch einen Tisch für Sie. Geht das? Bitte rufen Sie uns an."
+      }
+    ],
+    "options": [
+      {
+        "text": "Um 20.30 Uhr."
+      },
+      {
+        "text": "Um 19 Uhr."
+      },
+      {
+        "text": "Um 19.30 Uhr."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Um 20.30 Uhr haben wir aber noch einen Tisch für Sie",
+    "explanation": {
+      "en": "At 19.00 no table is free (\"kein Tisch frei\"). There is a table \"um 20.30 Uhr\"."
+    }
+  },
+  {
+    "id": "h3-kuchen",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "essen",
+    "difficulty": 2,
+    "question": "Wie viel muss Frau Schulz zusammen bezahlen?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Guten Tag, Frau Schulz, hier ist die Bäckerei Vogel. Ihr Kuchen für den Geburtstag ist fertig. Er kostet 28 Euro. Mit den zehn Brötchen sind das zusammen 32 Euro. Sie können alles morgen ab 7 Uhr abholen."
+      }
+    ],
+    "options": [
+      {
+        "text": "28 Euro."
+      },
+      {
+        "text": "32 Euro."
+      },
+      {
+        "text": "10 Euro."
+      }
+    ],
+    "correct": 1,
+    "evidence": "sind das zusammen 32 Euro",
+    "explanation": {
+      "en": "The cake alone costs 28 euros. With the ten rolls: \"sind das zusammen 32 Euro\"."
+    }
+  },
+  {
+    "id": "h3-tomaten",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "question": "Was gibt es im Supermarkt nicht?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Tom, hier ist Mama. Ich bin noch im Supermarkt. Ich möchte heute Abend eine Suppe kochen, aber es gibt keine Tomaten mehr. Es gibt nur Kartoffeln und Reis. Was möchtest du? Ruf mich bitte schnell an!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Kartoffeln."
+      },
+      {
+        "text": "Tomaten."
+      },
+      {
+        "text": "Reis."
+      }
+    ],
+    "correct": 1,
+    "evidence": "es gibt keine Tomaten mehr",
+    "explanation": {
+      "en": "\"es gibt keine Tomaten mehr\": there are no tomatoes left. There are only potatoes and rice."
+    }
+  },
+  {
+    "id": "h3-tasche",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "alltag",
+    "difficulty": 2,
+    "question": "Wo ist die Tasche jetzt?",
+    "lines": [
+      {
+        "voice": "m1",
+        "text": "Guten Tag, Herr Santos, hier ist die Information am Hauptbahnhof. Ein Mann hat Ihre Tasche im Zug gefunden. Ihr Handy ist auch in der Tasche. Die Tasche ist jetzt nicht mehr bei uns. Sie ist bei der Polizei im Bahnhof, neben Gleis 1."
+      }
+    ],
+    "options": [
+      {
+        "text": "Im Zug."
+      },
+      {
+        "text": "An der Information."
+      },
+      {
+        "text": "Bei der Polizei."
+      }
+    ],
+    "correct": 2,
+    "evidence": "Sie ist bei der Polizei im Bahnhof",
+    "explanation": {
+      "en": "The bag was found in the train and is \"nicht mehr bei uns\". Now it is \"bei der Polizei\"."
+    }
+  },
+  {
+    "id": "h3-foto",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "person",
+    "difficulty": 1,
+    "question": "Was braucht Frau Schwarz noch?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Guten Tag, Herr Ruiz, hier ist Frau Schwarz vom Rathaus. Für Ihren neuen Ausweis brauchen wir noch ein Foto. Ihren Pass und Ihre Adresse haben wir schon. Bitte bringen Sie das Foto bis Mittwoch zu uns."
+      }
+    ],
+    "options": [
+      {
+        "text": "Ein Foto."
+      },
+      {
+        "text": "Den Pass."
+      },
+      {
+        "text": "Die Adresse."
+      }
+    ],
+    "correct": 0,
+    "evidence": "brauchen wir noch ein Foto",
+    "explanation": {
+      "en": "\"brauchen wir noch ein Foto\". The passport and address they have already (\"haben wir schon\")."
+    }
+  },
+  {
+    "id": "h3-mexiko",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "person",
+    "difficulty": 1,
+    "question": "Woher kommt Paula?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Hallo Ivan, hier ist Paula. Ich habe deine Nummer von Frau Weiß aus dem Deutschkurs. Ich möchte gern mit dir Deutsch und Spanisch lernen. Ich komme aus Mexiko, aber meine Mutter kommt aus Spanien. Ruf mich doch mal an!"
+      }
+    ],
+    "options": [
+      {
+        "text": "Aus Spanien."
+      },
+      {
+        "text": "Aus Mexiko."
+      },
+      {
+        "text": "Aus Deutschland."
+      }
+    ],
+    "correct": 1,
+    "evidence": "Ich komme aus Mexiko",
+    "explanation": {
+      "en": "\"Ich komme aus Mexiko\". Her mother comes from Spain."
+    }
+  },
+  {
+    "id": "h3-samstagabend",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "termine",
+    "difficulty": 1,
+    "question": "Wann kann Julia kommen?",
+    "lines": [
+      {
+        "voice": "w2",
+        "text": "Hallo Frau Demir, hier ist Julia. Am Freitag kann ich leider nicht zu Ihren Kindern kommen. Aber am Samstag habe ich Zeit, von 18 bis 23 Uhr. Geht das? Bitte schreiben Sie mir eine Nachricht."
+      }
+    ],
+    "options": [
+      {
+        "text": "Am Freitag."
+      },
+      {
+        "text": "Am Sonntag."
+      },
+      {
+        "text": "Am Samstag."
+      }
+    ],
+    "correct": 2,
+    "evidence": "am Samstag habe ich Zeit",
+    "explanation": {
+      "en": "\"Am Freitag kann ich leider nicht\": Friday does not work. \"am Samstag habe ich Zeit\"."
+    }
+  },
+  {
+    "id": "h3-frueher",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "termine",
+    "difficulty": 2,
+    "question": "Wann soll Herr Mahmoud in der Praxis sein?",
+    "lines": [
+      {
+        "voice": "w1",
+        "text": "Guten Tag, Herr Mahmoud, hier ist die Praxis Doktor Wolf. Sie haben morgen um 8.15 Uhr einen Termin. Bitte kommen Sie zehn Minuten früher, also um 8.05 Uhr. Wir brauchen noch Ihre neue Adresse."
+      }
+    ],
+    "options": [
+      {
+        "text": "Um 8.15 Uhr."
+      },
+      {
+        "text": "Um 8.50 Uhr."
+      },
+      {
+        "text": "Um 8.05 Uhr."
+      }
+    ],
+    "correct": 2,
+    "evidence": "also um 8.05 Uhr",
+    "explanation": {
+      "en": "The appointment is at 8.15, but he comes \"zehn Minuten früher, also um 8.05 Uhr\"."
+    }
+  },
+  {
+    "id": "h3-keller",
+    "type": "audio_choice",
+    "examPart": "H3",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "question": "Wohin soll Frau Aydin ihr Fahrrad stellen?",
+    "lines": [
+      {
+        "voice": "m2",
+        "text": "Guten Tag, Frau Aydin, hier ist Herr Vogel aus dem Erdgeschoss. Am Montag machen wir den Keller sauber. Bitte stellen Sie Ihr Fahrrad am Sonntag in den Garten. Vor dem Haus ist kein Platz. Vielen Dank!"
+      }
+    ],
+    "options": [
+      {
+        "text": "In den Garten."
+      },
+      {
+        "text": "In den Keller."
+      },
+      {
+        "text": "Vor das Haus."
+      }
+    ],
+    "correct": 0,
+    "evidence": "Bitte stellen Sie Ihr Fahrrad am Sonntag in den Garten",
+    "explanation": {
+      "en": "The cellar is being cleaned and there is no room in front of the house. The bike goes \"in den Garten\"."
+    }
+  }
+]

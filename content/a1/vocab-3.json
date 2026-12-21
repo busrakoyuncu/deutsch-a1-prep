@@ -1,0 +1,2653 @@
+[
+  {
+    "id": "v-spiel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Spiel",
+    "article": "das",
+    "plural": "Spiele",
+    "meaning": {
+      "en": "game"
+    },
+    "example": "Das Spiel ist leicht und macht Spaß."
+  },
+  {
+    "id": "v-fussball",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Fußball",
+    "article": "der",
+    "meaning": {
+      "en": "football"
+    },
+    "example": "Am Samstag spiele ich Fußball."
+  },
+  {
+    "id": "v-spass",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Spaß",
+    "article": "der",
+    "meaning": {
+      "en": "fun"
+    },
+    "example": "Der Ausflug macht viel Spaß."
+  },
+  {
+    "id": "v-konzert",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Konzert",
+    "article": "das",
+    "plural": "Konzerte",
+    "meaning": {
+      "en": "concert"
+    },
+    "example": "Das Konzert beginnt um 20 Uhr."
+  },
+  {
+    "id": "v-park",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Park",
+    "article": "der",
+    "plural": "Parks",
+    "meaning": {
+      "en": "park"
+    },
+    "example": "Im Park sind viele Kinder."
+  },
+  {
+    "id": "v-foto",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Foto",
+    "article": "das",
+    "plural": "Fotos",
+    "meaning": {
+      "en": "photo"
+    },
+    "example": "Ich mache ein Foto von dir."
+  },
+  {
+    "id": "v-reise",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Reise",
+    "article": "die",
+    "plural": "Reisen",
+    "meaning": {
+      "en": "trip"
+    },
+    "example": "Die Reise nach Wien dauert fünf Stunden."
+  },
+  {
+    "id": "v-spaziergang",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Spaziergang",
+    "article": "der",
+    "plural": "Spaziergänge",
+    "meaning": {
+      "en": "walk"
+    },
+    "example": "Nach dem Essen machen wir einen Spaziergang."
+  },
+  {
+    "id": "v-museum",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Museum",
+    "article": "das",
+    "plural": "Museen",
+    "meaning": {
+      "en": "museum"
+    },
+    "example": "Das Museum ist am Montag geschlossen."
+  },
+  {
+    "id": "v-theater",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Theater",
+    "article": "das",
+    "plural": "Theater",
+    "meaning": {
+      "en": "theatre"
+    },
+    "example": "Wir gehen heute Abend ins Theater."
+  },
+  {
+    "id": "v-zeitung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Zeitung",
+    "article": "die",
+    "plural": "Zeitungen",
+    "meaning": {
+      "en": "newspaper"
+    },
+    "example": "Mein Vater liest jeden Morgen die Zeitung."
+  },
+  {
+    "id": "v-radio",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Radio",
+    "article": "das",
+    "plural": "Radios",
+    "meaning": {
+      "en": "radio"
+    },
+    "example": "Ich höre gern Radio."
+  },
+  {
+    "id": "v-fernseher",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Fernseher",
+    "article": "der",
+    "plural": "Fernseher",
+    "meaning": {
+      "en": "television set"
+    },
+    "example": "Der Fernseher ist neu."
+  },
+  {
+    "id": "v-gitarre",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Gitarre",
+    "article": "die",
+    "plural": "Gitarren",
+    "meaning": {
+      "en": "guitar"
+    },
+    "example": "Mein Bruder spielt Gitarre."
+  },
+  {
+    "id": "v-lied",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Lied",
+    "article": "das",
+    "plural": "Lieder",
+    "meaning": {
+      "en": "song"
+    },
+    "example": "Das Lied ist schön."
+  },
+  {
+    "id": "v-strand",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Strand",
+    "article": "der",
+    "plural": "Strände",
+    "meaning": {
+      "en": "beach"
+    },
+    "example": "Am Strand ist es heute heiß."
+  },
+  {
+    "id": "v-meer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Meer",
+    "article": "das",
+    "plural": "Meere",
+    "meaning": {
+      "en": "sea"
+    },
+    "example": "Wir fahren im Urlaub ans Meer."
+  },
+  {
+    "id": "v-berg",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Berg",
+    "article": "der",
+    "plural": "Berge",
+    "meaning": {
+      "en": "mountain"
+    },
+    "example": "Im Urlaub gehen wir in die Berge."
+  },
+  {
+    "id": "v-see",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "See",
+    "article": "der",
+    "plural": "Seen",
+    "meaning": {
+      "en": "lake"
+    },
+    "example": "Am See ist es ruhig."
+  },
+  {
+    "id": "v-hotel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Hotel",
+    "article": "das",
+    "plural": "Hotels",
+    "meaning": {
+      "en": "hotel"
+    },
+    "example": "Das Hotel ist nicht teuer."
+  },
+  {
+    "id": "v-schwimmbad",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Schwimmbad",
+    "article": "das",
+    "plural": "Schwimmbäder",
+    "meaning": {
+      "en": "swimming pool"
+    },
+    "example": "Am Sonntag gehen wir ins Schwimmbad."
+  },
+  {
+    "id": "v-besuch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Besuch",
+    "article": "der",
+    "meaning": {
+      "en": "visit"
+    },
+    "example": "Morgen bekomme ich Besuch."
+  },
+  {
+    "id": "v-einladung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Einladung",
+    "article": "die",
+    "plural": "Einladungen",
+    "meaning": {
+      "en": "invitation"
+    },
+    "example": "Danke für die Einladung!"
+  },
+  {
+    "id": "v-singen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "singen",
+    "meaning": {
+      "en": "to sing"
+    },
+    "example": "Sie singt sehr gut."
+  },
+  {
+    "id": "v-fotografieren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "fotografieren",
+    "meaning": {
+      "en": "to take photos"
+    },
+    "example": "Ich fotografiere gern."
+  },
+  {
+    "id": "v-reisen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "reisen",
+    "meaning": {
+      "en": "to travel"
+    },
+    "example": "Wir reisen gern."
+  },
+  {
+    "id": "v-fernsehen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "fernsehen",
+    "meaning": {
+      "en": "to watch TV"
+    },
+    "example": "Abends sehe ich oft fern."
+  },
+  {
+    "id": "v-laufen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "laufen",
+    "meaning": {
+      "en": "to run, to walk"
+    },
+    "example": "Ich laufe jeden Morgen im Park."
+  },
+  {
+    "id": "v-malen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "malen",
+    "meaning": {
+      "en": "to paint"
+    },
+    "example": "Meine Tochter malt gern."
+  },
+  {
+    "id": "v-tennis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Tennis",
+    "article": "das",
+    "meaning": {
+      "en": "tennis"
+    },
+    "example": "Ich spiele am Samstag Tennis."
+  },
+  {
+    "id": "v-kamera",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Kamera",
+    "article": "die",
+    "plural": "Kameras",
+    "meaning": {
+      "en": "camera"
+    },
+    "example": "Ich habe eine neue Kamera."
+  },
+  {
+    "id": "v-internet",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Internet",
+    "article": "das",
+    "meaning": {
+      "en": "internet"
+    },
+    "example": "Ich suche im Internet einen Film."
+  },
+  {
+    "id": "v-disco",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "Disco",
+    "article": "die",
+    "plural": "Discos",
+    "meaning": {
+      "en": "club, disco"
+    },
+    "example": "Am Samstag tanzen wir in der Disco."
+  },
+  {
+    "id": "v-joggen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "de": "joggen",
+    "meaning": {
+      "en": "to jog"
+    },
+    "example": "Ich jogge jeden Morgen im Park."
+  },
+  {
+    "id": "v-tag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Tag",
+    "article": "der",
+    "plural": "Tage",
+    "meaning": {
+      "en": "day"
+    },
+    "example": "Ich arbeite fünf Tage in der Woche."
+  },
+  {
+    "id": "v-stunde",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Stunde",
+    "article": "die",
+    "plural": "Stunden",
+    "meaning": {
+      "en": "hour"
+    },
+    "example": "Der Kurs dauert zwei Stunden."
+  },
+  {
+    "id": "v-minute",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Minute",
+    "article": "die",
+    "plural": "Minuten",
+    "meaning": {
+      "en": "minute"
+    },
+    "example": "Der Bus kommt in zehn Minuten."
+  },
+  {
+    "id": "v-montag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Montag",
+    "article": "der",
+    "plural": "Montage",
+    "meaning": {
+      "en": "Monday"
+    },
+    "example": "Am Montag habe ich einen Termin."
+  },
+  {
+    "id": "v-dienstag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Dienstag",
+    "article": "der",
+    "plural": "Dienstage",
+    "meaning": {
+      "en": "Tuesday"
+    },
+    "example": "Am Dienstag habe ich Deutschkurs."
+  },
+  {
+    "id": "v-mittwoch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Mittwoch",
+    "article": "der",
+    "plural": "Mittwoche",
+    "meaning": {
+      "en": "Wednesday"
+    },
+    "example": "Am Mittwoch arbeite ich nicht."
+  },
+  {
+    "id": "v-donnerstag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Donnerstag",
+    "article": "der",
+    "plural": "Donnerstage",
+    "meaning": {
+      "en": "Thursday"
+    },
+    "example": "Am Donnerstag gehe ich zum Arzt."
+  },
+  {
+    "id": "v-freitag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Freitag",
+    "article": "der",
+    "plural": "Freitage",
+    "meaning": {
+      "en": "Friday"
+    },
+    "example": "Am Freitag bin ich zu Hause."
+  },
+  {
+    "id": "v-samstag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Samstag",
+    "article": "der",
+    "plural": "Samstage",
+    "meaning": {
+      "en": "Saturday"
+    },
+    "example": "Am Samstag gehe ich einkaufen."
+  },
+  {
+    "id": "v-sonntag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Sonntag",
+    "article": "der",
+    "plural": "Sonntage",
+    "meaning": {
+      "en": "Sunday"
+    },
+    "example": "Am Sonntag schlafe ich lange."
+  },
+  {
+    "id": "v-vormittag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Vormittag",
+    "article": "der",
+    "plural": "Vormittage",
+    "meaning": {
+      "en": "morning (before noon)"
+    },
+    "example": "Am Vormittag habe ich Unterricht."
+  },
+  {
+    "id": "v-mittag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Mittag",
+    "article": "der",
+    "meaning": {
+      "en": "midday"
+    },
+    "example": "Zu Mittag esse ich Suppe."
+  },
+  {
+    "id": "v-nachmittag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Nachmittag",
+    "article": "der",
+    "plural": "Nachmittage",
+    "meaning": {
+      "en": "afternoon"
+    },
+    "example": "Am Nachmittag gehe ich in den Park."
+  },
+  {
+    "id": "v-abend",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Abend",
+    "article": "der",
+    "plural": "Abende",
+    "meaning": {
+      "en": "evening"
+    },
+    "example": "Am Abend sehe ich fern."
+  },
+  {
+    "id": "v-nacht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Nacht",
+    "article": "die",
+    "plural": "Nächte",
+    "meaning": {
+      "en": "night"
+    },
+    "example": "Gute Nacht!"
+  },
+  {
+    "id": "v-kalender",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Kalender",
+    "article": "der",
+    "plural": "Kalender",
+    "meaning": {
+      "en": "calendar"
+    },
+    "example": "Ich schreibe den Termin in den Kalender."
+  },
+  {
+    "id": "v-januar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Januar",
+    "article": "der",
+    "meaning": {
+      "en": "January"
+    },
+    "example": "Im Januar ist es kalt."
+  },
+  {
+    "id": "v-februar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Februar",
+    "article": "der",
+    "meaning": {
+      "en": "February"
+    },
+    "example": "Der Februar hat nur 28 Tage."
+  },
+  {
+    "id": "v-maerz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "März",
+    "article": "der",
+    "meaning": {
+      "en": "March"
+    },
+    "example": "Im März beginnt mein Kurs."
+  },
+  {
+    "id": "v-april",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "April",
+    "article": "der",
+    "meaning": {
+      "en": "April"
+    },
+    "example": "Im April regnet es oft."
+  },
+  {
+    "id": "v-mai",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Mai",
+    "article": "der",
+    "meaning": {
+      "en": "May"
+    },
+    "example": "Im Mai ist es schön."
+  },
+  {
+    "id": "v-juni",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Juni",
+    "article": "der",
+    "meaning": {
+      "en": "June"
+    },
+    "example": "Im Juni habe ich Urlaub."
+  },
+  {
+    "id": "v-juli",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Juli",
+    "article": "der",
+    "meaning": {
+      "en": "July"
+    },
+    "example": "Im Juli ist es heiß."
+  },
+  {
+    "id": "v-august",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "August",
+    "article": "der",
+    "meaning": {
+      "en": "August"
+    },
+    "example": "Im August fahren wir ans Meer."
+  },
+  {
+    "id": "v-september",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "September",
+    "article": "der",
+    "meaning": {
+      "en": "September"
+    },
+    "example": "Im September beginnt die Schule."
+  },
+  {
+    "id": "v-oktober",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Oktober",
+    "article": "der",
+    "meaning": {
+      "en": "October"
+    },
+    "example": "Im Oktober habe ich Geburtstag."
+  },
+  {
+    "id": "v-november",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "November",
+    "article": "der",
+    "meaning": {
+      "en": "November"
+    },
+    "example": "Im November ist es kalt."
+  },
+  {
+    "id": "v-dezember",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "Dezember",
+    "article": "der",
+    "meaning": {
+      "en": "December"
+    },
+    "example": "Im Dezember schneit es oft."
+  },
+  {
+    "id": "v-jetzt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "jetzt",
+    "meaning": {
+      "en": "now"
+    },
+    "example": "Ich habe jetzt Zeit."
+  },
+  {
+    "id": "v-bald",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "bald",
+    "meaning": {
+      "en": "soon"
+    },
+    "example": "Der Zug kommt bald."
+  },
+  {
+    "id": "v-immer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "immer",
+    "meaning": {
+      "en": "always"
+    },
+    "example": "Er kommt immer pünktlich."
+  },
+  {
+    "id": "v-oft",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "oft",
+    "meaning": {
+      "en": "often"
+    },
+    "example": "Ich gehe oft ins Kino."
+  },
+  {
+    "id": "v-nie",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "nie",
+    "meaning": {
+      "en": "never"
+    },
+    "example": "Ich komme nie zu spät."
+  },
+  {
+    "id": "v-warten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "termine",
+    "difficulty": 1,
+    "de": "warten",
+    "meaning": {
+      "en": "to wait"
+    },
+    "example": "Ich warte seit zehn Minuten auf den Bus."
+  },
+  {
+    "id": "v-taxi",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Taxi",
+    "article": "das",
+    "plural": "Taxis",
+    "meaning": {
+      "en": "taxi"
+    },
+    "example": "Ich nehme ein Taxi."
+  },
+  {
+    "id": "v-strassenbahn",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Straßenbahn",
+    "article": "die",
+    "plural": "Straßenbahnen",
+    "meaning": {
+      "en": "tram"
+    },
+    "example": "Ich fahre mit der Straßenbahn nach Hause."
+  },
+  {
+    "id": "v-flugzeug",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Flugzeug",
+    "article": "das",
+    "plural": "Flugzeuge",
+    "meaning": {
+      "en": "plane"
+    },
+    "example": "Das Flugzeug fliegt um 9 Uhr."
+  },
+  {
+    "id": "v-fahrplan",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Fahrplan",
+    "article": "der",
+    "plural": "Fahrpläne",
+    "meaning": {
+      "en": "timetable"
+    },
+    "example": "Im Fahrplan steht die Uhrzeit."
+  },
+  {
+    "id": "v-eingang",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Eingang",
+    "article": "der",
+    "plural": "Eingänge",
+    "meaning": {
+      "en": "entrance"
+    },
+    "example": "Der Eingang ist links."
+  },
+  {
+    "id": "v-ampel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Ampel",
+    "article": "die",
+    "plural": "Ampeln",
+    "meaning": {
+      "en": "traffic light"
+    },
+    "example": "Die Ampel ist rot."
+  },
+  {
+    "id": "v-kreuzung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Kreuzung",
+    "article": "die",
+    "plural": "Kreuzungen",
+    "meaning": {
+      "en": "junction"
+    },
+    "example": "An der Kreuzung gehen Sie links."
+  },
+  {
+    "id": "v-parkplatz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Parkplatz",
+    "article": "der",
+    "plural": "Parkplätze",
+    "meaning": {
+      "en": "car park"
+    },
+    "example": "Hier ist ein Parkplatz."
+  },
+  {
+    "id": "v-fuehrerschein",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Führerschein",
+    "article": "der",
+    "plural": "Führerscheine",
+    "meaning": {
+      "en": "driving licence"
+    },
+    "example": "Ich habe keinen Führerschein."
+  },
+  {
+    "id": "v-weg",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Weg",
+    "article": "der",
+    "plural": "Wege",
+    "meaning": {
+      "en": "way"
+    },
+    "example": "Ich kenne den Weg nicht."
+  },
+  {
+    "id": "v-ecke",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Ecke",
+    "article": "die",
+    "plural": "Ecken",
+    "meaning": {
+      "en": "corner"
+    },
+    "example": "An der Ecke ist eine Bäckerei."
+  },
+  {
+    "id": "v-fahrt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Fahrt",
+    "article": "die",
+    "plural": "Fahrten",
+    "meaning": {
+      "en": "journey"
+    },
+    "example": "Die Fahrt dauert eine Stunde."
+  },
+  {
+    "id": "v-bahnsteig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Bahnsteig",
+    "article": "der",
+    "plural": "Bahnsteige",
+    "meaning": {
+      "en": "platform"
+    },
+    "example": "Der Zug kommt auf Bahnsteig 3."
+  },
+  {
+    "id": "v-koffer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Koffer",
+    "article": "der",
+    "plural": "Koffer",
+    "meaning": {
+      "en": "suitcase"
+    },
+    "example": "Mein Koffer ist schwer."
+  },
+  {
+    "id": "v-gepaeck",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Gepäck",
+    "article": "das",
+    "meaning": {
+      "en": "luggage"
+    },
+    "example": "Ich habe viel Gepäck."
+  },
+  {
+    "id": "v-motorrad",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Motorrad",
+    "article": "das",
+    "plural": "Motorräder",
+    "meaning": {
+      "en": "motorbike"
+    },
+    "example": "Das Motorrad ist laut."
+  },
+  {
+    "id": "v-bruecke",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Brücke",
+    "article": "die",
+    "plural": "Brücken",
+    "meaning": {
+      "en": "bridge"
+    },
+    "example": "Die Brücke ist groß."
+  },
+  {
+    "id": "v-tankstelle",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Tankstelle",
+    "article": "die",
+    "plural": "Tankstellen",
+    "meaning": {
+      "en": "petrol station"
+    },
+    "example": "Die Tankstelle ist an der Straße."
+  },
+  {
+    "id": "v-stau",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Stau",
+    "article": "der",
+    "plural": "Staus",
+    "meaning": {
+      "en": "traffic jam"
+    },
+    "example": "Auf der Straße ist ein Stau."
+  },
+  {
+    "id": "v-platz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Platz",
+    "article": "der",
+    "plural": "Plätze",
+    "meaning": {
+      "en": "seat, square"
+    },
+    "example": "Ist hier noch ein Platz frei?"
+  },
+  {
+    "id": "v-richtung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Richtung",
+    "article": "die",
+    "plural": "Richtungen",
+    "meaning": {
+      "en": "direction"
+    },
+    "example": "Der Zug fährt in Richtung Köln."
+  },
+  {
+    "id": "v-kilometer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Kilometer",
+    "article": "der",
+    "plural": "Kilometer",
+    "meaning": {
+      "en": "kilometre"
+    },
+    "example": "Die Stadt ist zehn Kilometer weit weg."
+  },
+  {
+    "id": "v-ticket",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Ticket",
+    "article": "das",
+    "plural": "Tickets",
+    "meaning": {
+      "en": "ticket"
+    },
+    "example": "Ich kaufe ein Ticket für den Bus."
+  },
+  {
+    "id": "v-fahren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "fahren",
+    "meaning": {
+      "en": "to drive, to go"
+    },
+    "example": "Ich fahre mit dem Bus zur Arbeit."
+  },
+  {
+    "id": "v-fliegen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "fliegen",
+    "meaning": {
+      "en": "to fly"
+    },
+    "example": "Wir fliegen morgen nach Madrid."
+  },
+  {
+    "id": "v-parken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "parken",
+    "meaning": {
+      "en": "to park"
+    },
+    "example": "Hier können Sie nicht parken."
+  },
+  {
+    "id": "v-einsteigen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "einsteigen",
+    "meaning": {
+      "en": "to get on"
+    },
+    "example": "Bitte einsteigen!"
+  },
+  {
+    "id": "v-aussteigen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "aussteigen",
+    "meaning": {
+      "en": "to get off"
+    },
+    "example": "Ich steige an der Haltestelle aus."
+  },
+  {
+    "id": "v-abbiegen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "abbiegen",
+    "meaning": {
+      "en": "to turn"
+    },
+    "example": "Hier müssen Sie links abbiegen."
+  },
+  {
+    "id": "v-weit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "weit",
+    "meaning": {
+      "en": "far"
+    },
+    "example": "Ist es weit bis zum Bahnhof?"
+  },
+  {
+    "id": "v-nah",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "nah",
+    "meaning": {
+      "en": "near"
+    },
+    "example": "Die Schule ist ganz nah."
+  },
+  {
+    "id": "v-verkehr",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Verkehr",
+    "article": "der",
+    "meaning": {
+      "en": "traffic"
+    },
+    "example": "Am Morgen ist viel Verkehr."
+  },
+  {
+    "id": "v-autobahn",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "de": "Autobahn",
+    "article": "die",
+    "plural": "Autobahnen",
+    "meaning": {
+      "en": "motorway"
+    },
+    "example": "Auf der Autobahn fahren viele Autos."
+  },
+  {
+    "id": "v-koerper",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Körper",
+    "article": "der",
+    "plural": "Körper",
+    "meaning": {
+      "en": "body"
+    },
+    "example": "Mein Körper braucht Sport."
+  },
+  {
+    "id": "v-arm",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Arm",
+    "article": "der",
+    "plural": "Arme",
+    "meaning": {
+      "en": "arm"
+    },
+    "example": "Mein Arm tut weh."
+  },
+  {
+    "id": "v-bein",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Bein",
+    "article": "das",
+    "plural": "Beine",
+    "meaning": {
+      "en": "leg"
+    },
+    "example": "Mein Bein tut weh."
+  },
+  {
+    "id": "v-hand",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Hand",
+    "article": "die",
+    "plural": "Hände",
+    "meaning": {
+      "en": "hand"
+    },
+    "example": "Ich wasche meine Hände."
+  },
+  {
+    "id": "v-fuss",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Fuß",
+    "article": "der",
+    "plural": "Füße",
+    "meaning": {
+      "en": "foot"
+    },
+    "example": "Mein Fuß tut weh."
+  },
+  {
+    "id": "v-finger",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Finger",
+    "article": "der",
+    "plural": "Finger",
+    "meaning": {
+      "en": "finger"
+    },
+    "example": "Ich habe zehn Finger."
+  },
+  {
+    "id": "v-auge",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Auge",
+    "article": "das",
+    "plural": "Augen",
+    "meaning": {
+      "en": "eye"
+    },
+    "example": "Sie hat blaue Augen."
+  },
+  {
+    "id": "v-ohr",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Ohr",
+    "article": "das",
+    "plural": "Ohren",
+    "meaning": {
+      "en": "ear"
+    },
+    "example": "Mein Ohr tut weh."
+  },
+  {
+    "id": "v-nase",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Nase",
+    "article": "die",
+    "plural": "Nasen",
+    "meaning": {
+      "en": "nose"
+    },
+    "example": "Meine Nase ist rot."
+  },
+  {
+    "id": "v-mund",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Mund",
+    "article": "der",
+    "plural": "Münder",
+    "meaning": {
+      "en": "mouth"
+    },
+    "example": "Bitte machen Sie den Mund auf."
+  },
+  {
+    "id": "v-zahn",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Zahn",
+    "article": "der",
+    "plural": "Zähne",
+    "meaning": {
+      "en": "tooth"
+    },
+    "example": "Mein Zahn tut weh."
+  },
+  {
+    "id": "v-hals",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Hals",
+    "article": "der",
+    "plural": "Hälse",
+    "meaning": {
+      "en": "throat, neck"
+    },
+    "example": "Mein Hals tut weh."
+  },
+  {
+    "id": "v-ruecken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Rücken",
+    "article": "der",
+    "plural": "Rücken",
+    "meaning": {
+      "en": "back"
+    },
+    "example": "Mein Rücken tut weh."
+  },
+  {
+    "id": "v-bauch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Bauch",
+    "article": "der",
+    "plural": "Bäuche",
+    "meaning": {
+      "en": "stomach, belly"
+    },
+    "example": "Mein Bauch tut weh."
+  },
+  {
+    "id": "v-gesicht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Gesicht",
+    "article": "das",
+    "plural": "Gesichter",
+    "meaning": {
+      "en": "face"
+    },
+    "example": "Ich wasche mein Gesicht."
+  },
+  {
+    "id": "v-haar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Haar",
+    "article": "das",
+    "plural": "Haare",
+    "meaning": {
+      "en": "hair"
+    },
+    "example": "Sie hat lange Haare."
+  },
+  {
+    "id": "v-herz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Herz",
+    "article": "das",
+    "plural": "Herzen",
+    "meaning": {
+      "en": "heart"
+    },
+    "example": "Mein Herz ist gesund."
+  },
+  {
+    "id": "v-erkaeltung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Erkältung",
+    "article": "die",
+    "plural": "Erkältungen",
+    "meaning": {
+      "en": "cold"
+    },
+    "example": "Ich habe eine Erkältung."
+  },
+  {
+    "id": "v-grippe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Grippe",
+    "article": "die",
+    "meaning": {
+      "en": "flu"
+    },
+    "example": "Er hat Grippe und liegt im Bett."
+  },
+  {
+    "id": "v-husten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Husten",
+    "article": "der",
+    "meaning": {
+      "en": "cough"
+    },
+    "example": "Ich habe Husten."
+  },
+  {
+    "id": "v-rezept",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Rezept",
+    "article": "das",
+    "plural": "Rezepte",
+    "meaning": {
+      "en": "prescription"
+    },
+    "example": "Hier ist das Rezept für die Apotheke."
+  },
+  {
+    "id": "v-sprechstunde",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Sprechstunde",
+    "article": "die",
+    "plural": "Sprechstunden",
+    "meaning": {
+      "en": "consulting hours"
+    },
+    "example": "Die Sprechstunde beginnt um 8 Uhr."
+  },
+  {
+    "id": "v-wartezimmer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Wartezimmer",
+    "article": "das",
+    "plural": "Wartezimmer",
+    "meaning": {
+      "en": "waiting room"
+    },
+    "example": "Im Wartezimmer sitzen viele Patienten."
+  },
+  {
+    "id": "v-patient",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Patient",
+    "article": "der",
+    "plural": "Patienten",
+    "meaning": {
+      "en": "patient"
+    },
+    "example": "Der Patient wartet im Wartezimmer."
+  },
+  {
+    "id": "v-krankenkasse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Krankenkasse",
+    "article": "die",
+    "plural": "Krankenkassen",
+    "meaning": {
+      "en": "health insurance"
+    },
+    "example": "Ich rufe die Krankenkasse an."
+  },
+  {
+    "id": "v-hilfe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Hilfe",
+    "article": "die",
+    "meaning": {
+      "en": "help"
+    },
+    "example": "Ich brauche Hilfe."
+  },
+  {
+    "id": "v-untersuchen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "untersuchen",
+    "meaning": {
+      "en": "to examine"
+    },
+    "example": "Der Arzt untersucht den Patienten."
+  },
+  {
+    "id": "v-fit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "fit",
+    "meaning": {
+      "en": "fit"
+    },
+    "example": "Ich bin heute nicht fit."
+  },
+  {
+    "id": "v-schlimm",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "schlimm",
+    "meaning": {
+      "en": "bad, serious"
+    },
+    "example": "Das ist nicht so schlimm."
+  },
+  {
+    "id": "v-magen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Magen",
+    "article": "der",
+    "plural": "Mägen",
+    "meaning": {
+      "en": "stomach"
+    },
+    "example": "Mein Magen tut weh."
+  },
+  {
+    "id": "v-krankheit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Krankheit",
+    "article": "die",
+    "plural": "Krankheiten",
+    "meaning": {
+      "en": "illness"
+    },
+    "example": "Ich bin krank, aber die Krankheit ist nicht schlimm."
+  },
+  {
+    "id": "v-gesundheit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "de": "Gesundheit",
+    "article": "die",
+    "meaning": {
+      "en": "health"
+    },
+    "example": "Für die Gesundheit esse ich viel Obst."
+  },
+  {
+    "id": "v-lehrer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Lehrer",
+    "article": "der",
+    "plural": "Lehrer",
+    "meaning": {
+      "en": "teacher"
+    },
+    "example": "Mein Lehrer ist sehr nett."
+  },
+  {
+    "id": "v-schule",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Schule",
+    "article": "die",
+    "plural": "Schulen",
+    "meaning": {
+      "en": "school"
+    },
+    "example": "Meine Tochter geht in die Schule."
+  },
+  {
+    "id": "v-unterricht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Unterricht",
+    "article": "der",
+    "meaning": {
+      "en": "lessons, class"
+    },
+    "example": "Der Unterricht beginnt um 9 Uhr."
+  },
+  {
+    "id": "v-klasse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Klasse",
+    "article": "die",
+    "plural": "Klassen",
+    "meaning": {
+      "en": "class"
+    },
+    "example": "In der Klasse sind zwölf Personen."
+  },
+  {
+    "id": "v-schueler",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Schüler",
+    "article": "der",
+    "plural": "Schüler",
+    "meaning": {
+      "en": "pupil"
+    },
+    "example": "Der Schüler schreibt einen Test."
+  },
+  {
+    "id": "v-heft",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Heft",
+    "article": "das",
+    "plural": "Hefte",
+    "meaning": {
+      "en": "exercise book"
+    },
+    "example": "Ich schreibe die Wörter in mein Heft."
+  },
+  {
+    "id": "v-woerterbuch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Wörterbuch",
+    "article": "das",
+    "plural": "Wörterbücher",
+    "meaning": {
+      "en": "dictionary"
+    },
+    "example": "Das Wort suche ich im Wörterbuch."
+  },
+  {
+    "id": "v-satz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Satz",
+    "article": "der",
+    "plural": "Sätze",
+    "meaning": {
+      "en": "sentence"
+    },
+    "example": "Bitte schreiben Sie einen Satz."
+  },
+  {
+    "id": "v-text",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Text",
+    "article": "der",
+    "plural": "Texte",
+    "meaning": {
+      "en": "text"
+    },
+    "example": "Der Text ist leicht."
+  },
+  {
+    "id": "v-frage",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Frage",
+    "article": "die",
+    "plural": "Fragen",
+    "meaning": {
+      "en": "question"
+    },
+    "example": "Ich habe eine Frage."
+  },
+  {
+    "id": "v-uebung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Übung",
+    "article": "die",
+    "plural": "Übungen",
+    "meaning": {
+      "en": "exercise"
+    },
+    "example": "Die Übung ist schwer."
+  },
+  {
+    "id": "v-fehler",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Fehler",
+    "article": "der",
+    "plural": "Fehler",
+    "meaning": {
+      "en": "mistake"
+    },
+    "example": "Hier ist ein Fehler."
+  },
+  {
+    "id": "v-beispiel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Beispiel",
+    "article": "das",
+    "plural": "Beispiele",
+    "meaning": {
+      "en": "example"
+    },
+    "example": "Ein Beispiel, bitte!"
+  },
+  {
+    "id": "v-seite",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Seite",
+    "article": "die",
+    "plural": "Seiten",
+    "meaning": {
+      "en": "page"
+    },
+    "example": "Bitte öffnen Sie das Buch auf Seite 10."
+  },
+  {
+    "id": "v-buchstabe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Buchstabe",
+    "article": "der",
+    "plural": "Buchstaben",
+    "meaning": {
+      "en": "letter"
+    },
+    "example": "Das Wort hat fünf Buchstaben."
+  },
+  {
+    "id": "v-zahl",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Zahl",
+    "article": "die",
+    "plural": "Zahlen",
+    "meaning": {
+      "en": "number"
+    },
+    "example": "Ich lerne die Zahlen auf Deutsch."
+  },
+  {
+    "id": "v-tafel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Tafel",
+    "article": "die",
+    "plural": "Tafeln",
+    "meaning": {
+      "en": "board"
+    },
+    "example": "Der Lehrer schreibt an die Tafel."
+  },
+  {
+    "id": "v-test",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Test",
+    "article": "der",
+    "plural": "Tests",
+    "meaning": {
+      "en": "test"
+    },
+    "example": "Morgen schreiben wir einen Test."
+  },
+  {
+    "id": "v-kugelschreiber",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Kugelschreiber",
+    "article": "der",
+    "plural": "Kugelschreiber",
+    "meaning": {
+      "en": "pen"
+    },
+    "example": "Haben Sie einen Kugelschreiber?"
+  },
+  {
+    "id": "v-deutschkurs",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Deutschkurs",
+    "article": "der",
+    "plural": "Deutschkurse",
+    "meaning": {
+      "en": "German course"
+    },
+    "example": "Ich mache einen Deutschkurs."
+  },
+  {
+    "id": "v-fragen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "fragen",
+    "meaning": {
+      "en": "to ask"
+    },
+    "example": "Ich frage den Lehrer."
+  },
+  {
+    "id": "v-antworten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "antworten",
+    "meaning": {
+      "en": "to answer"
+    },
+    "example": "Bitte antworten Sie langsam."
+  },
+  {
+    "id": "v-schreiben",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "schreiben",
+    "meaning": {
+      "en": "to write"
+    },
+    "example": "Ich schreibe eine E-Mail."
+  },
+  {
+    "id": "v-hoeren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "hören",
+    "meaning": {
+      "en": "to hear, to listen"
+    },
+    "example": "Ich höre den Text zweimal."
+  },
+  {
+    "id": "v-ueben",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "üben",
+    "meaning": {
+      "en": "to practise"
+    },
+    "example": "Ich übe jeden Tag Deutsch."
+  },
+  {
+    "id": "v-erklaeren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "erklären",
+    "meaning": {
+      "en": "to explain"
+    },
+    "example": "Können Sie das bitte erklären?"
+  },
+  {
+    "id": "v-richtig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "richtig",
+    "meaning": {
+      "en": "right, correct"
+    },
+    "example": "Die Antwort ist richtig."
+  },
+  {
+    "id": "v-falsch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "falsch",
+    "meaning": {
+      "en": "wrong"
+    },
+    "example": "Das ist leider falsch."
+  },
+  {
+    "id": "v-leicht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "leicht",
+    "meaning": {
+      "en": "easy"
+    },
+    "example": "Die Aufgabe ist leicht."
+  },
+  {
+    "id": "v-schwer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "schwer",
+    "meaning": {
+      "en": "difficult, heavy"
+    },
+    "example": "Der Test ist schwer."
+  },
+  {
+    "id": "v-student",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Student",
+    "article": "der",
+    "plural": "Studenten",
+    "meaning": {
+      "en": "student"
+    },
+    "example": "Mein Bruder ist Student."
+  },
+  {
+    "id": "v-note",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "lernen",
+    "difficulty": 1,
+    "de": "Note",
+    "article": "die",
+    "plural": "Noten",
+    "meaning": {
+      "en": "grade"
+    },
+    "example": "Ich habe im Test eine gute Note."
+  },
+  {
+    "id": "v-sonne",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Sonne",
+    "article": "die",
+    "meaning": {
+      "en": "sun"
+    },
+    "example": "Heute scheint die Sonne."
+  },
+  {
+    "id": "v-regen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Regen",
+    "article": "der",
+    "meaning": {
+      "en": "rain"
+    },
+    "example": "Heute gibt es viel Regen."
+  },
+  {
+    "id": "v-wind",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Wind",
+    "article": "der",
+    "plural": "Winde",
+    "meaning": {
+      "en": "wind"
+    },
+    "example": "Heute ist viel Wind."
+  },
+  {
+    "id": "v-schnee",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Schnee",
+    "article": "der",
+    "meaning": {
+      "en": "snow"
+    },
+    "example": "Im Winter liegt Schnee."
+  },
+  {
+    "id": "v-temperatur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Temperatur",
+    "article": "die",
+    "plural": "Temperaturen",
+    "meaning": {
+      "en": "temperature"
+    },
+    "example": "Die Temperatur im Zimmer ist gut."
+  },
+  {
+    "id": "v-grad",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Grad",
+    "article": "der",
+    "plural": "Grad",
+    "meaning": {
+      "en": "degree"
+    },
+    "example": "Heute sind es 20 Grad."
+  },
+  {
+    "id": "v-warm",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "warm",
+    "meaning": {
+      "en": "warm"
+    },
+    "example": "Im Sommer ist es warm."
+  },
+  {
+    "id": "v-kalt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "kalt",
+    "meaning": {
+      "en": "cold"
+    },
+    "example": "Im Winter ist es kalt."
+  },
+  {
+    "id": "v-heiss",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "heiß",
+    "meaning": {
+      "en": "hot"
+    },
+    "example": "Heute ist es sehr heiß."
+  },
+  {
+    "id": "v-regnen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "regnen",
+    "meaning": {
+      "en": "to rain"
+    },
+    "example": "Es regnet schon den ganzen Tag."
+  },
+  {
+    "id": "v-schneien",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "schneien",
+    "meaning": {
+      "en": "to snow"
+    },
+    "example": "Im Januar schneit es."
+  },
+  {
+    "id": "v-duschen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "duschen",
+    "meaning": {
+      "en": "to shower"
+    },
+    "example": "Ich dusche jeden Morgen."
+  },
+  {
+    "id": "v-waschen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "waschen",
+    "meaning": {
+      "en": "to wash"
+    },
+    "example": "Ich wasche meine Hände."
+  },
+  {
+    "id": "v-putzen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "putzen",
+    "meaning": {
+      "en": "to clean"
+    },
+    "example": "Am Samstag putze ich die Wohnung."
+  },
+  {
+    "id": "v-aufraeumen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "aufräumen",
+    "meaning": {
+      "en": "to tidy up"
+    },
+    "example": "Ich räume mein Zimmer auf."
+  },
+  {
+    "id": "v-fruehstuecken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "frühstücken",
+    "meaning": {
+      "en": "to have breakfast"
+    },
+    "example": "Wir frühstücken um 7 Uhr."
+  },
+  {
+    "id": "v-waesche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Wäsche",
+    "article": "die",
+    "meaning": {
+      "en": "laundry"
+    },
+    "example": "Ich mache die Wäsche."
+  },
+  {
+    "id": "v-bank",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Bank",
+    "article": "die",
+    "plural": "Banken",
+    "meaning": {
+      "en": "bank"
+    },
+    "example": "Die Bank ist um 9 Uhr offen."
+  },
+  {
+    "id": "v-polizei",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Polizei",
+    "article": "die",
+    "meaning": {
+      "en": "police"
+    },
+    "example": "Die Polizei ist an der Ecke."
+  },
+  {
+    "id": "v-rathaus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Rathaus",
+    "article": "das",
+    "plural": "Rathäuser",
+    "meaning": {
+      "en": "town hall"
+    },
+    "example": "Ich gehe zum Rathaus."
+  },
+  {
+    "id": "v-bibliothek",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Bibliothek",
+    "article": "die",
+    "plural": "Bibliotheken",
+    "meaning": {
+      "en": "library"
+    },
+    "example": "In der Bibliothek ist es ruhig."
+  },
+  {
+    "id": "v-paket",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Paket",
+    "article": "das",
+    "plural": "Pakete",
+    "meaning": {
+      "en": "parcel"
+    },
+    "example": "Ich hole ein Paket bei der Post ab."
+  },
+  {
+    "id": "v-briefmarke",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Briefmarke",
+    "article": "die",
+    "plural": "Briefmarken",
+    "meaning": {
+      "en": "stamp"
+    },
+    "example": "Ich brauche eine Briefmarke."
+  },
+  {
+    "id": "v-briefkasten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Briefkasten",
+    "article": "der",
+    "plural": "Briefkästen",
+    "meaning": {
+      "en": "letterbox"
+    },
+    "example": "Der Brief ist im Briefkasten."
+  },
+  {
+    "id": "v-konto",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Konto",
+    "article": "das",
+    "plural": "Konten",
+    "meaning": {
+      "en": "bank account"
+    },
+    "example": "Ich habe ein Konto bei der Bank."
+  },
+  {
+    "id": "v-telefon",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Telefon",
+    "article": "das",
+    "plural": "Telefone",
+    "meaning": {
+      "en": "telephone"
+    },
+    "example": "Mein Telefon ist kaputt."
+  },
+  {
+    "id": "v-nummer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Nummer",
+    "article": "die",
+    "plural": "Nummern",
+    "meaning": {
+      "en": "number"
+    },
+    "example": "Welche Nummer hat der Bus?"
+  },
+  {
+    "id": "v-sauber",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "sauber",
+    "meaning": {
+      "en": "clean"
+    },
+    "example": "Die Küche ist sauber."
+  },
+  {
+    "id": "v-nachricht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Nachricht",
+    "article": "die",
+    "plural": "Nachrichten",
+    "meaning": {
+      "en": "message"
+    },
+    "example": "Ich schreibe dir eine Nachricht."
+  },
+  {
+    "id": "v-muell",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Müll",
+    "article": "der",
+    "meaning": {
+      "en": "rubbish"
+    },
+    "example": "Der Müll ist in der Küche."
+  },
+  {
+    "id": "v-information",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Information",
+    "article": "die",
+    "plural": "Informationen",
+    "meaning": {
+      "en": "information"
+    },
+    "example": "Hier sind alle Informationen."
+  },
+  {
+    "id": "v-wecker",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Wecker",
+    "article": "der",
+    "plural": "Wecker",
+    "meaning": {
+      "en": "alarm clock"
+    },
+    "example": "Mein Wecker ist kaputt."
+  },
+  {
+    "id": "v-handtuch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "alltag",
+    "difficulty": 1,
+    "de": "Handtuch",
+    "article": "das",
+    "plural": "Handtücher",
+    "meaning": {
+      "en": "towel"
+    },
+    "example": "Ich brauche ein Handtuch."
+  }
+]

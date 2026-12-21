@@ -19,9 +19,31 @@ const errors: string[] = [];
 const fail = (id: string, message: string) => errors.push(`${id}: ${message}`);
 const readJson = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 
+/**
+ * Drafting, for content that is still being written, also by several writers at once:
+ * `CONTENT_DRAFT=<folder> CONTENT_ONLY=<file> npm run content:check`
+ * - Every `*.txt` in the folder is a list of words that count as approved for this run. When the content is done, they go into the lexicon.
+ * - A `mocks.json` in the folder adds mock exams to those in `content/mocks.json`.
+ * - Recordings are not asked for: they are made at the end.
+ * - With CONTENT_ONLY, only the problems of that file in `content/a1` are shown.
+ */
+const draftFolder = process.env.CONTENT_DRAFT;
+const draft = draftFolder !== undefined;
+const only = process.env.CONTENT_ONLY;
+const own = new Set<string>(only ? [only, only.replace(/\.json$/, '')] : []);
+
 const all: Exercise[] = [];
 for (const file of readdirSync(join(root, 'a1')).filter((name) => name.endsWith('.json') && name !== 'lexicon.json')) {
-  const result = z.array(exercise).safeParse(readJson(join(root, 'a1', file)));
+  let read: unknown;
+  try {
+    read = readJson(join(root, 'a1', file));
+  } catch (error) {
+    fail(file, `is not valid JSON: ${String(error)}`);
+    continue;
+  }
+  // Ids are collected before the file is checked, so the problems of a file that does not parse still belong to it.
+  if (file === only && Array.isArray(read)) for (const item of read) if (typeof item?.id === 'string') own.add(item.id);
+  const result = z.array(exercise).safeParse(read);
   if (result.success) all.push(...result.data);
   else fail(file, z.prettifyError(result.error));
 }
@@ -94,7 +116,7 @@ for (const item of all) {
       const { job, hash } = jobOf(item);
       if (job.lines.some((line) => /\d/.test(line.text))) fail(item.id, 'a number in the recording is not written out, see src/core/german/spoken.ts');
       if (!item.lines.some((line) => line.text.includes(item.evidence))) fail(item.id, `evidence "${item.evidence}" is not in the recording`);
-      if (audioIndex[item.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${item.id}.mp3`))) fail(item.id, 'the recording is missing or out of date. Run "npm run audio"');
+      if (!draft && (audioIndex[item.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${item.id}.mp3`)))) fail(item.id, 'the recording is missing or out of date. Run "npm run audio"');
       if (item.examPart === 'H1' && item.lines.some((line) => line.voice === 'w3' || line.voice === 'm3')) fail(item.id, 'the voices w3 and m3 are not steady enough for conversations');
       if (item.type === 'audio_choice') {
         if (new Set(item.options.map((o) => o.text)).size !== item.options.length) fail(item.id, 'duplicate options');
@@ -145,7 +167,7 @@ for (const item of all) {
       }
       for (const { job, hash } of partnerJobs(item)) {
         if (job.lines.some((line) => /\d/.test(line.text))) fail(item.id, 'a number in a partner line is not written out, see src/core/german/spoken.ts');
-        if (audioIndex[job.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${job.id}.mp3`))) fail(item.id, `the recording ${job.id} is missing or out of date. Run "npm run audio"`);
+        if (!draft && (audioIndex[job.id] !== hash || !existsSync(join(root, 'a1', 'audio', `${job.id}.mp3`)))) fail(item.id, `the recording ${job.id} is missing or out of date. Run "npm run audio"`);
       }
       break;
     }
@@ -156,6 +178,19 @@ for (const item of all) {
 // ---- Vocabulary level: every German word must be taught, be a common form, or be approved in lexicon.json.
 const lexiconPath = join(root, 'a1', 'lexicon.json');
 const approved = new Set<string>(existsSync(lexiconPath) ? z.array(z.string()).parse(readJson(lexiconPath)) : []);
+if (draftFolder && existsSync(draftFolder)) {
+  for (const file of readdirSync(draftFolder).filter((name) => name.endsWith('.txt'))) {
+    for (const word of readFileSync(join(draftFolder, file), 'utf8').split(/\s+/)) if (word) approved.add(word.toLowerCase());
+  }
+}
+// The same word on two cards would be asked twice.
+const cards = new Map<string, string>();
+for (const item of all) {
+  if (item.type !== 'vocab') continue;
+  const key = `${item.article ?? ''} ${item.de}`.trim().toLowerCase();
+  if (cards.has(key)) fail(item.id, `the word "${item.de}" already has the card ${cards.get(key)}`);
+  else cards.set(key, item.id);
+}
 const taught = new Set<string>();
 const words = (text: string) => text.replace(/\S+@\S+|www\.\S+/g, ' ').match(/\p{L}[\p{L}-]*/gu) ?? [];
 for (const item of all) if (item.type === 'vocab') for (const w of words(`${item.de} ${item.plural ?? ''}`)) taught.add(w.toLowerCase());
@@ -180,12 +215,17 @@ const germanOf = (item: Exercise): string[] => {
   }
 };
 const unknown = new Map<string, string>();
+/** Every place an unknown word is used, for drafts. */
+const unknownAt = new Set<string>();
 /** Every German word must be taught as a card or approved in the lexicon. Number words up to 100 are known as they are. */
 const vocabulary = (id: string, text: string) => {
   // Endings and beginnings such as "-ung" or "ge-" are parts of words, not words.
   for (const w of words(text.replace(/(^|[\s(])-\p{L}+|\p{L}+-(?=[\s,.)]|$)/gu, ' '))) {
     const key = w.toLowerCase();
-    if (w.length > 1 && !taught.has(key) && !approved.has(key) && !approved.has(w) && numberOf(w) === undefined) unknown.set(key, id);
+    if (w.length > 1 && !taught.has(key) && !approved.has(key) && !approved.has(w) && numberOf(w) === undefined) {
+      unknown.set(key, id);
+      unknownAt.add(`${id}\t${key}`);
+    }
   }
 };
 const checkGerman = (id: string, text: string) => {
@@ -195,7 +235,8 @@ const checkGerman = (id: string, text: string) => {
 for (const item of all) for (const text of germanOf(item)) checkGerman(item.id, text);
 
 // ---- Mock exams: each is a whole exam, part by part, made of exercises that practice never shows.
-const mockFile = z.array(mockExam).safeParse(readJson(join(root, 'mocks.json')));
+const draftMocks = draftFolder ? join(draftFolder, 'mocks.json') : '';
+const mockFile = z.array(mockExam).safeParse([...(readJson(join(root, 'mocks.json')) as unknown[]), ...(existsSync(draftMocks) ? (readJson(draftMocks) as unknown[]) : [])]);
 if (!mockFile.success) fail('mocks.json', z.prettifyError(mockFile.error));
 else {
   const byId = new Map(all.map((item) => [item.id, item]));
@@ -225,7 +266,12 @@ else {
   for (const item of all) if (item.pool === 'mock' && !usedIn.has(item.id)) fail(item.id, 'is kept for a mock exam, but no mock exam uses it');
 }
 
-// ---- Notes: every part that has exercises has notes, and their German examples are held to the same level.
+/** English with German words marked: the marks must be closed, and the German in them is held to the same level. */
+const english = (id: string, text: string) => {
+  if (text.split('<de>').length !== text.split('</de>').length || /<de>[^<]*<de>/.test(text)) fail(id, `unbalanced <de> in "${text}"`);
+  for (const [, german] of text.matchAll(/<de>(.*?)<\/de>/gs)) vocabulary(id, german!);
+};
+// ---- Notes: every part that has exercises has notes, and their German words and examples are held to the same level.
 const partNotes = notes.safeParse(readJson(join(root, 'notes.json')));
 if (!partNotes.success) fail('notes.json', z.prettifyError(partNotes.error));
 else {
@@ -233,16 +279,16 @@ else {
   for (const [part, list] of Object.entries(partNotes.data)) {
     for (const [i, entry] of list.entries()) {
       if ((entry.more?.en.match(/[.?!](\s|$)/g)?.length ?? 0) > 3) fail('notes.json', `${part} note ${i + 1} is too long`);
+      for (const text of [entry.point.en, entry.more?.en ?? '']) {
+        english(`notes ${part}`, text);
+        // A German word in an English sentence needs its mark, or a screen reader says it the English way.
+        if (/[äöüßÄÖÜ]/.test(text.replace(/<de>.*?<\/de>/gs, ''))) fail('notes.json', `${part} note ${i + 1} has German without <de>: "${text}"`);
+      }
       for (const example of entry.examples ?? []) checkGerman(`notes ${part}`, example.de);
     }
   }
 }
 // ---- Study material: every part with a page, every vocabulary topic and every grammar rule has it, at the same level.
-/** English with German words marked: the marks must be closed, and the German in them is held to the same level. */
-const english = (id: string, text: string) => {
-  if (text.split('<de>').length !== text.split('</de>').length || /<de>[^<]*<de>/.test(text)) fail(id, `unbalanced <de> in "${text}"`);
-  for (const [, german] of text.matchAll(/<de>(.*?)<\/de>/gs)) vocabulary(id, german!);
-};
 const checkSheet = (id: string, sheet: StudySheet, named: 'topic' | 'rule' | false) => {
   if (named && (!sheet.de || !sheet.summary)) fail(id, 'a topic or rule needs a German name and a summary');
   // A rule's German name is the term from the course books ("Modalverben"), so only a topic's name is held to the word list.
@@ -293,7 +339,9 @@ for (const [rule, sheet] of Object.entries(ruleSheets)) checkSheet(`study gramma
 
 if (unknown.size > 0) {
   if (process.argv.includes('--list-unknown')) console.log([...unknown.keys()].sort((a, b) => a.localeCompare(b, 'de')).join(' '));
-  fail('lexicon', `${unknown.size} words are not on the A1 list. Simplify them or add them to content/a1/lexicon.json: ${[...unknown].slice(0, 15).map(([w, id]) => `${w} (${id})`).join(', ')}`);
+  // A draft names every word with its exercise, so each writer finds their own.
+  if (draft) for (const [id, word] of [...unknownAt].map((place) => place.split('\t'))) fail(id!, `the word "${word}" is not on the A1 list. Use a simpler word, or put it into your word file if every A1 course teaches it`);
+  else fail('lexicon', `${unknown.size} words are not on the A1 list. Simplify them or add them to content/a1/lexicon.json: ${[...unknown].slice(0, 15).map(([w, id]) => `${w} (${id})`).join(', ')}`);
 }
 
 // ---- Leben in Deutschland: 300 general questions and 10 about Berlin, each with exactly one answer.
@@ -327,9 +375,15 @@ if (existsSync(civicsPath)) {
 
 const counts = new Map<string, number>();
 for (const item of all) counts.set(item.examPart, (counts.get(item.examPart) ?? 0) + 1);
-if (errors.length > 0) {
-  console.error(`Content check failed with ${errors.length} problem(s):\n${errors.map((e) => `  - ${e}`).join('\n')}`);
+const shown = only ? errors.filter((e) => own.has(e.slice(0, e.indexOf(': ')))) : errors;
+if (shown.length > 0) {
+  console.error(`Content check failed with ${shown.length} problem(s)${only ? ` in ${only}` : ''}:\n${shown.map((e) => `  - ${e}`).join('\n')}`);
   process.exit(1);
 }
+if (only) {
+  console.log(`Draft OK: ${only} has ${own.size - 2} exercises and no problems. Recordings were not checked.`);
+  process.exit(0);
+}
+if (draft) console.log('Draft: recordings were not checked.');
 console.log(`Content OK: ${all.length} exercises (${[...counts].map(([part, n]) => `${part} ${n}`).join(', ')})`);
 console.log(civics.length > 0 ? `Leben in Deutschland OK: ${civics.length} questions` : 'Leben in Deutschland: no questions in content/lid, so the app shows only the facts about the test');

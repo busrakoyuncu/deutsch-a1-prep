@@ -47,6 +47,10 @@ describe('the word on the card', () => {
     expect(usesWord('was essen sie zum fruhstuck', ['frühstück'])).toBe(true);
     expect(usesWord('Was essen Sie zum Fruehstueck', ['frühstück'])).toBe(true);
     expect(usesWord('Machen Sie bitte die Haustür zu', ['tür'])).toBe(true);
+    // Heard by a speech program, which writes numbers as digits.
+    expect(usesWord('Können wir uns um halb 10 treffen?', ['zehn'])).toBe(true);
+    expect(usesWord('Kommen Sie bitte um 9:30 Uhr.', ['zehn', 'halb', 'dreißig'])).toBe(true);
+    expect(usesWord('Kommen Sie bitte um 8 Uhr.', ['zehn', 'halb', 'dreißig'])).toBe(false);
     expect(usesWord('Wann stehst du auf', ['aufsteh', 'stehe', 'stehst', 'steht'])).toBe(true);
   });
   it('is found with one slip', () => {

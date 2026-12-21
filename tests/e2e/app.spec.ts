@@ -1,14 +1,13 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
-import { answered, brokenWords, expectRight, pages, prepare, samples, withAnswers, withRound } from './helpers';
+import { answered, brokenWords, expectRight, inPart, pages, prepare, samples, withAnswers, withRound } from './helpers';
 
 const rowOf = (page: Page, name: string) => page.getByRole('link', { name: new RegExp(`^${name}`) });
 const row = (page: Page, name: string | RegExp) => page.getByRole('button', { name: typeof name === 'string' ? new RegExp(`^${name}`) : name });
 const title = (page: Page) => page.getByRole('heading', { level: 1 });
 const leave = (page: Page) => page.getByRole('link', { name: 'Leave exercise' }).click();
-const signs: { id: string; examPart: string }[] = (JSON.parse(readFileSync('content/a1/reading.json', 'utf8')) as { id: string; examPart: string }[]).filter((item) => item.examPart === 'L3');
+const signs = inPart('L3');
 
 test('the first visit shows every part of the exam and where to start', async ({ page }) => {
   await page.goto('/');
@@ -17,7 +16,7 @@ test('the first visit shows every part of the exam and where to start', async ({
   // Each skill is named in German first, then in English.
   for (const skill of ['Hören Listening', 'Lesen Reading', 'Schreiben Writing', 'Sprechen Speaking']) await expect(page.getByRole('heading', { name: skill, exact: true })).toBeVisible();
   for (const part of ['Everyday conversations', 'Read signs', 'Fill in a form', 'Write a short message', 'Introduce yourself', 'Ask and answer', 'Make a request', 'Vocabulary', 'Grammar']) await expect(rowOf(page, part)).toBeVisible();
-  await expect(rowOf(page, 'Read signs')).toContainText('0 right, 0 tried, 25 open');
+  await expect(rowOf(page, 'Read signs')).toContainText(`0 right, 0 tried, ${signs.length} open`);
   // Nothing was tried yet, so no bar is drawn: a page of empty tracks looks as if it were still loading.
   await expect(page.locator('.bar')).toHaveCount(0);
   const here = page.getByRole('region', { name: 'Start here' });
@@ -35,7 +34,7 @@ test('a part page explains its part and starts it with one click', async ({ page
   await expect(title(page)).toHaveText('Phone messages');
   await expect(page.getByText('Hören Teil 3')).toBeVisible();
   // An untouched part says how it stands in words and draws no empty bar.
-  await expect(page.getByText('25 open')).toBeVisible();
+  await expect(page.getByText(`${inPart('H3').length} open`)).toBeVisible();
   await expect(page.locator('.bar')).toHaveCount(0);
   await expect(page.getByRole('heading', { name: 'Notes' })).toBeVisible();
   await page.getByRole('button', { name: 'Start a round' }).click();
@@ -168,7 +167,7 @@ test('a round fills the bar, a mistake stays "tried", and the home page knows wh
   // The result is the headline. The bar counts the whole part and says so.
   await expect(title(page)).toHaveText('1 of 2 points');
   await expect(page.getByText('This part so far')).toBeVisible();
-  await expect(page.getByRole('img', { name: '1 right, 1 tried, 23 open' })).toBeVisible();
+  await expect(page.getByRole('img', { name: `1 right, 1 tried, ${signs.length - 2} open` })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'To repeat' })).toBeVisible();
   // One main way on and two quiet ones. The next part waits while there are mistakes.
   await expect(page.getByRole('button', { name: 'Practise the mistakes' })).toBeVisible();
@@ -183,7 +182,7 @@ test('a round fills the bar, a mistake stays "tried", and the home page knows wh
   await page.keyboard.press('Enter');
   await expect(title(page)).toHaveText('1 of 1 points');
   await expect(page.getByText('Everything was right.')).toBeVisible();
-  await expect(page.getByRole('img', { name: '2 right, 0 tried, 23 open' })).toBeVisible();
+  await expect(page.getByRole('img', { name: `2 right, 0 tried, ${signs.length - 2} open` })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Another round' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Next: Fill in a form' })).toBeVisible();
 
@@ -207,7 +206,7 @@ test('the last exercise completes a part and points to the next one', async ({ p
   await page.keyboard.press('Enter');
   await expect(title(page)).toHaveText('1 of 1 points');
   await expect(page.getByText('Everything was right. This part is complete.')).toBeVisible();
-  await expect(page.getByRole('img', { name: '25 right, 0 tried, 0 open' })).toBeVisible();
+  await expect(page.getByRole('img', { name: `${signs.length} right, 0 tried, 0 open` })).toBeVisible();
   await page.getByRole('button', { name: 'Next: Fill in a form' }).click();
   await expect(title(page)).toHaveText('Fill in a form');
 });
@@ -282,6 +281,25 @@ test('a message is checked, self-scored and saved', async ({ page }) => {
   await expect(title(page)).toHaveText('9.5 of 10 points');
 });
 
+test('the tip above a drill is the reason of its own rule', async ({ page }) => {
+  await withRound(page, ['num-uhr-12-30']);
+  await page.goto('/round');
+  await expect(page.getByText('The ones come before the tens')).toBeVisible();
+  await expect(page.getByText('In a normal sentence the verb is always in position 2.')).toHaveCount(0);
+});
+
+test('one right answer among more than a thousand exercises still shows on the bar', async ({ page }) => {
+  await withAnswers(page, [answered('l3-baeckerei', 'L3')]);
+  await page.goto('/');
+  await expectRight(page, 1);
+  const fill = page.getByRole('region', { name: 'Overall progress' }).locator('.bar-fill').first();
+  const [share, least] = await fill.evaluate((element) => [Number(getComputedStyle(element).getPropertyValue('--to')), getComputedStyle(element).getPropertyValue('--least')]);
+  // The share alone would be less than a pixel wide.
+  expect(share).toBeGreaterThan(0);
+  expect(share).toBeLessThan(0.002);
+  expect(least).toBe('0.75rem');
+});
+
 test('a round can be done with the keyboard alone', async ({ page }) => {
   await withRound(page, ['l3-baeckerei', 'choice-v2-freizeit']);
   await page.goto('/round');
@@ -344,10 +362,10 @@ test('an answer is kept when the page is closed while it is being saved', async 
   const answer = { id: 'late', deviceId: 'd', at: 1, track: 'a1', exerciseId: 'l3-baeckerei', examPart: 'L3', mode: 'practice', points: 1, maxPoints: 1, responses: 'falsch', errorTags: [], durationMs: 1, selfRated: false };
   await prepare(page, { 'a1.unsaved': { attempts: [answer], reviews: [] } });
   await page.goto('/');
-  await expect(rowOf(page, 'Read signs')).toContainText('1 right, 0 tried, 24 open');
+  await expect(rowOf(page, 'Read signs')).toContainText(`1 right, 0 tried, ${signs.length - 1} open`);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('a1.unsaved')!) as unknown)).toEqual({ attempts: [], reviews: [] });
   await page.reload();
-  await expect(rowOf(page, 'Read signs')).toContainText('1 right, 0 tried, 24 open');
+  await expect(rowOf(page, 'Read signs')).toContainText(`1 right, 0 tried, ${signs.length - 1} open`);
   await expectRight(page, 1);
 });
 

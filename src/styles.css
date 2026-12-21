@@ -386,7 +386,8 @@
   inset: 0;
   border-radius: 9999px;
   background: var(--hue);
-  clip-path: inset(0 calc(100% - var(--to, 0) * 100%) 0 0 round 9999px);
+  /* --least keeps a fill that stands for something wide enough to see. */
+  clip-path: inset(0 min(calc(100% - var(--to, 0) * 100%), calc(100% - var(--least, 0px))) 0 0 round 9999px);
   transition: clip-path 300ms var(--ease);
 }
 .bar-tried { background: color-mix(in oklab, var(--hue) 38%, transparent); }

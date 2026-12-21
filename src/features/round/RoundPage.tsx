@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Navigate } from 'react-router';
 import { exerciseById } from '@/content/loader';
-import { drillRules } from '@/content/schema';
 import type { VocabRating } from '@/core/types';
 import { recordResult, useProgress, type Progress, type Result } from '@/db/progress';
 import { Tip } from '@/features/trainers/Frame';
@@ -12,7 +11,7 @@ import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
 import type { Round } from './round';
 import { RoundFrame } from './RoundFrame';
-import { keyOf, roundStore } from './store';
+import { roundStore } from './store';
 import { Summary } from './Summary';
 
 function Runner({ round, progress }: { round: Round; progress: Progress }) {
@@ -49,7 +48,8 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
     recordResult(exercise, result, Date.now() - startedAt.current, round.mode).catch(() => setSaveFailed(true));
   };
 
-  const rule = drillRules.find((id) => keyOf(round) === `grammar:${id}`);
+  // The tip belongs to what is on the screen: a drill brings the reason of its own rule.
+  const rule = 'rule' in exercise ? exercise.rule : undefined;
   const tip = index > 0 || round.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
 
   return (

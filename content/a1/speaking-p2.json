@@ -1,0 +1,1999 @@
+[
+  {
+    "id": "p2-kochen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "essen",
+    "voice": "m2",
+    "theme": "Essen und Trinken",
+    "word": "kochen",
+    "meaning": {
+      "en": "to cook"
+    },
+    "stems": [
+      "koch"
+    ],
+    "questions": [
+      {
+        "de": "Kochst du gern?",
+        "meaning": {
+          "en": "Do you like cooking?"
+        }
+      },
+      {
+        "de": "Was kochen Sie am Wochenende?",
+        "meaning": {
+          "en": "What do you cook at the weekend?"
+        }
+      },
+      {
+        "de": "Wer kocht bei Ihnen zu Hause?",
+        "meaning": {
+          "en": "Who cooks in your home?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, sehr gern. Ich koche jeden Tag.",
+        "meaning": {
+          "en": "Yes, very much. I cook every day."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "Am Wochenende koche ich oft Suppe.",
+        "meaning": {
+          "en": "At the weekend I often cook soup."
+        }
+      },
+      {
+        "on": [
+          "wer"
+        ],
+        "de": "Bei uns kocht meine Frau. Sie kocht sehr gut.",
+        "meaning": {
+          "en": "My wife cooks in our home. She cooks very well."
+        }
+      },
+      {
+        "de": "Ich koche gern. Am Wochenende koche ich oft Suppe.",
+        "meaning": {
+          "en": "I like cooking. At the weekend I often cook soup."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Gemüse",
+      "meaning": {
+        "en": "vegetables"
+      },
+      "question": {
+        "de": "Welches Gemüse essen Sie gern?",
+        "meaning": {
+          "en": "Which vegetables do you like to eat?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich esse gern Tomaten und Kartoffeln.",
+          "meaning": {
+            "en": "I like eating tomatoes and potatoes."
+          }
+        },
+        {
+          "de": "Ich mag Kartoffeln sehr gern.",
+          "meaning": {
+            "en": "I like potatoes very much."
+          }
+        },
+        {
+          "de": "Salat und Tomaten.",
+          "meaning": {
+            "en": "Salad and tomatoes."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-regen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "w1",
+    "theme": "Wetter",
+    "word": "Regen",
+    "meaning": {
+      "en": "rain"
+    },
+    "stems": [
+      "regen",
+      "regn"
+    ],
+    "questions": [
+      {
+        "de": "Was machen Sie bei Regen?",
+        "meaning": {
+          "en": "What do you do when it rains?"
+        }
+      },
+      {
+        "de": "Magst du Regen?",
+        "meaning": {
+          "en": "Do you like rain?"
+        }
+      },
+      {
+        "de": "Wie oft regnet es in Ihrem Land?",
+        "meaning": {
+          "en": "How often does it rain in your country?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "was"
+        ],
+        "de": "Bei Regen bleibe ich zu Hause und lese.",
+        "meaning": {
+          "en": "When it rains I stay at home and read."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Hier regnet es oft, aber ich mag Regen nicht so gern.",
+        "meaning": {
+          "en": "It often rains here, but I don't really like rain."
+        }
+      },
+      {
+        "on": [
+          "wie-oft",
+          "wann"
+        ],
+        "de": "Im Herbst regnet es sehr oft.",
+        "meaning": {
+          "en": "In autumn it rains very often."
+        }
+      },
+      {
+        "de": "Ich mag keinen Regen. Dann bleibe ich zu Hause.",
+        "meaning": {
+          "en": "I don't like rain. Then I stay at home."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Sonne",
+      "meaning": {
+        "en": "sun"
+      },
+      "question": {
+        "de": "Liegen Sie gern in der Sonne?",
+        "meaning": {
+          "en": "Do you like lying in the sun?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, sehr gern. Im Sommer liege ich oft am See.",
+          "meaning": {
+            "en": "Yes, very much. In summer I often lie by the lake."
+          }
+        },
+        {
+          "de": "Nein, das ist mir zu heiß.",
+          "meaning": {
+            "en": "No, that's too hot for me."
+          }
+        },
+        {
+          "de": "Ja, aber nicht lange.",
+          "meaning": {
+            "en": "Yes, but not for long."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-park",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "w2",
+    "theme": "Stadt",
+    "word": "Park",
+    "meaning": {
+      "en": "park"
+    },
+    "stems": [
+      "park"
+    ],
+    "questions": [
+      {
+        "de": "Gibt es hier einen Park?",
+        "meaning": {
+          "en": "Is there a park here?"
+        }
+      },
+      {
+        "de": "Wie oft gehst du in den Park?",
+        "meaning": {
+          "en": "How often do you go to the park?"
+        }
+      },
+      {
+        "de": "Was machen Sie gern im Park?",
+        "meaning": {
+          "en": "What do you like doing in the park?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "wo"
+        ],
+        "de": "Der Park ist gleich hinter dem Bahnhof.",
+        "meaning": {
+          "en": "The park is just behind the station."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, hinter dem Bahnhof gibt es einen großen Park. Dort bin ich oft.",
+        "meaning": {
+          "en": "Yes, there is a big park behind the station. I'm often there."
+        }
+      },
+      {
+        "on": [
+          "wie-oft",
+          "wann"
+        ],
+        "de": "Ich gehe jeden Sonntag in den Park.",
+        "meaning": {
+          "en": "I go to the park every Sunday."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "Im Park spiele ich mit meinen Kindern.",
+        "meaning": {
+          "en": "In the park I play with my children."
+        }
+      },
+      {
+        "de": "Ich gehe gern in den Park. Dort spiele ich mit meinen Kindern.",
+        "meaning": {
+          "en": "I like going to the park. I play with my children there."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Schwimmbad",
+      "meaning": {
+        "en": "swimming pool"
+      },
+      "question": {
+        "de": "Gehen Sie oft ins Schwimmbad?",
+        "meaning": {
+          "en": "Do you often go to the swimming pool?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, jeden Samstag.",
+          "meaning": {
+            "en": "Yes, every Saturday."
+          }
+        },
+        {
+          "de": "Nein, ich schwimme nicht gern.",
+          "meaning": {
+            "en": "No, I don't like swimming."
+          }
+        },
+        {
+          "de": "Im Sommer gehe ich oft ins Schwimmbad.",
+          "meaning": {
+            "en": "In summer I often go to the swimming pool."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-geschaeft",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "einkaufen",
+    "voice": "m1",
+    "theme": "Einkaufen",
+    "word": "Geschäft",
+    "meaning": {
+      "en": "shop"
+    },
+    "stems": [
+      "geschäft"
+    ],
+    "questions": [
+      {
+        "de": "Wo ist hier ein gutes Geschäft für Schuhe?",
+        "meaning": {
+          "en": "Where is a good shoe shop here?"
+        }
+      },
+      {
+        "de": "Wann ist das Geschäft am Samstag offen?",
+        "meaning": {
+          "en": "When is the shop open on Saturday?"
+        }
+      },
+      {
+        "de": "Gehst du gern in kleine Geschäfte?",
+        "meaning": {
+          "en": "Do you like going to small shops?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "wo",
+          "welche"
+        ],
+        "de": "Am Markt gibt es ein gutes Geschäft.",
+        "meaning": {
+          "en": "There is a good shop at the market square."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-lange"
+        ],
+        "de": "Am Samstag ist es bis vierzehn Uhr offen.",
+        "meaning": {
+          "en": "On Saturday it is open until two in the afternoon."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, am Markt gibt es ein kleines Geschäft. Dort sind die Leute sehr nett.",
+        "meaning": {
+          "en": "Yes, there is a small shop at the market square. The people there are very nice."
+        }
+      },
+      {
+        "on": [
+          "was"
+        ],
+        "de": "Dort gibt es Schuhe und Kleidung.",
+        "meaning": {
+          "en": "They have shoes and clothes there."
+        }
+      },
+      {
+        "de": "Am Markt gibt es ein gutes Geschäft. Es ist nicht teuer.",
+        "meaning": {
+          "en": "There is a good shop at the market square. It isn't expensive."
+        }
+      }
+    ],
+    "partner": {
+      "word": "teuer",
+      "meaning": {
+        "en": "expensive"
+      },
+      "question": {
+        "de": "Was ist in Deutschland teuer?",
+        "meaning": {
+          "en": "What is expensive in Germany?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Die Miete ist sehr teuer.",
+          "meaning": {
+            "en": "The rent is very expensive."
+          }
+        },
+        {
+          "de": "Obst und Gemüse sind teuer.",
+          "meaning": {
+            "en": "Fruit and vegetables are expensive."
+          }
+        },
+        {
+          "de": "Ich finde Kleidung hier teuer.",
+          "meaning": {
+            "en": "I find clothes expensive here."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-balkon",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "w1",
+    "theme": "Wohnen",
+    "word": "Balkon",
+    "meaning": {
+      "en": "balcony"
+    },
+    "stems": [
+      "balkon"
+    ],
+    "questions": [
+      {
+        "de": "Hast du einen Balkon?",
+        "meaning": {
+          "en": "Do you have a balcony?"
+        }
+      },
+      {
+        "de": "Wie groß ist Ihr Balkon?",
+        "meaning": {
+          "en": "How big is your balcony?"
+        }
+      },
+      {
+        "de": "Was machen Sie auf dem Balkon?",
+        "meaning": {
+          "en": "What do you do on the balcony?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, aber er ist sehr klein.",
+        "meaning": {
+          "en": "Yes, but it is very small."
+        }
+      },
+      {
+        "on": [
+          "wie",
+          "wie-viel"
+        ],
+        "de": "Er ist klein. Dort stehen nur ein Tisch und zwei Stühle.",
+        "meaning": {
+          "en": "It is small. There is only a table and two chairs."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "wann"
+        ],
+        "de": "Im Sommer frühstücke ich auf dem Balkon.",
+        "meaning": {
+          "en": "In summer I have breakfast on the balcony."
+        }
+      },
+      {
+        "de": "Mein Balkon ist klein. Im Sommer frühstücke ich dort.",
+        "meaning": {
+          "en": "My balcony is small. In summer I have breakfast there."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Möbel",
+      "meaning": {
+        "en": "furniture"
+      },
+      "question": {
+        "de": "Sind Ihre Möbel neu?",
+        "meaning": {
+          "en": "Is your furniture new?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Nein, sie sind alt. Sie sind von meinen Eltern.",
+          "meaning": {
+            "en": "No, it is old. It is from my parents."
+          }
+        },
+        {
+          "de": "Ja, ich habe sie im Frühling gekauft.",
+          "meaning": {
+            "en": "Yes, I bought it in the spring."
+          }
+        },
+        {
+          "de": "Der Tisch ist neu, der Schrank ist alt.",
+          "meaning": {
+            "en": "The table is new, the wardrobe is old."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-tochter",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "familie",
+    "voice": "m2",
+    "theme": "Familie",
+    "word": "Tochter",
+    "meaning": {
+      "en": "daughter"
+    },
+    "stems": [
+      "tochter"
+    ],
+    "questions": [
+      {
+        "de": "Haben Sie eine Tochter?",
+        "meaning": {
+          "en": "Do you have a daughter?"
+        }
+      },
+      {
+        "de": "Wie alt ist deine Tochter?",
+        "meaning": {
+          "en": "How old is your daughter?"
+        }
+      },
+      {
+        "de": "Was macht Ihre Tochter gern?",
+        "meaning": {
+          "en": "What does your daughter like doing?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, ich habe eine Tochter und einen Sohn.",
+        "meaning": {
+          "en": "Yes, I have a daughter and a son."
+        }
+      },
+      {
+        "on": [
+          "wie"
+        ],
+        "de": "Sie heißt Lina und ist acht Jahre alt.",
+        "meaning": {
+          "en": "Her name is Lina and she is eight years old."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "Sie tanzt gern und spielt Fußball.",
+        "meaning": {
+          "en": "She likes dancing and plays football."
+        }
+      },
+      {
+        "de": "Meine Tochter ist acht Jahre alt. Sie tanzt gern.",
+        "meaning": {
+          "en": "My daughter is eight years old. She likes dancing."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Tante",
+      "meaning": {
+        "en": "aunt"
+      },
+      "question": {
+        "de": "Wo wohnt Ihre Tante?",
+        "meaning": {
+          "en": "Where does your aunt live?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Meine Tante wohnt in Polen.",
+          "meaning": {
+            "en": "My aunt lives in Poland."
+          }
+        },
+        {
+          "de": "Sie wohnt auch hier in Köln.",
+          "meaning": {
+            "en": "She lives here in Cologne too."
+          }
+        },
+        {
+          "de": "In Hamburg, bei ihrer Tochter.",
+          "meaning": {
+            "en": "In Hamburg, with her daughter."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-computer",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "arbeit",
+    "voice": "w2",
+    "theme": "Arbeit",
+    "word": "Computer",
+    "meaning": {
+      "en": "computer"
+    },
+    "stems": [
+      "computer"
+    ],
+    "questions": [
+      {
+        "de": "Arbeiten Sie viel am Computer?",
+        "meaning": {
+          "en": "Do you work a lot at the computer?"
+        }
+      },
+      {
+        "de": "Wie viele Stunden arbeitest du am Computer?",
+        "meaning": {
+          "en": "How many hours do you work at the computer?"
+        }
+      },
+      {
+        "de": "Was machen Sie am Computer?",
+        "meaning": {
+          "en": "What do you do on the computer?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, ich arbeite den ganzen Tag am Computer.",
+        "meaning": {
+          "en": "Yes, I work at the computer all day."
+        }
+      },
+      {
+        "on": [
+          "wie-viel",
+          "wie-lange"
+        ],
+        "de": "Jeden Tag sechs Stunden.",
+        "meaning": {
+          "en": "Six hours every day."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "Ich schreibe E-Mails und Rechnungen.",
+        "meaning": {
+          "en": "I write e-mails and invoices."
+        }
+      },
+      {
+        "de": "Ich arbeite viel am Computer. Ich schreibe E-Mails.",
+        "meaning": {
+          "en": "I work a lot at the computer. I write e-mails."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Termin",
+      "meaning": {
+        "en": "appointment"
+      },
+      "question": {
+        "de": "Haben Sie heute viele Termine?",
+        "meaning": {
+          "en": "Do you have many appointments today?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, ich habe heute drei Termine.",
+          "meaning": {
+            "en": "Yes, I have three appointments today."
+          }
+        },
+        {
+          "de": "Nein, heute habe ich nur einen Termin.",
+          "meaning": {
+            "en": "No, today I have only one appointment."
+          }
+        },
+        {
+          "de": "Nur einen, am Nachmittag um drei Uhr.",
+          "meaning": {
+            "en": "Only one, in the afternoon at three o'clock."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-fotos",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "freizeit",
+    "voice": "m1",
+    "theme": "Urlaub",
+    "word": "Fotos",
+    "meaning": {
+      "en": "photos"
+    },
+    "stems": [
+      "foto"
+    ],
+    "questions": [
+      {
+        "de": "Machst du im Urlaub viele Fotos?",
+        "meaning": {
+          "en": "Do you take a lot of photos on holiday?"
+        }
+      },
+      {
+        "de": "Welche Fotos machen Sie gern?",
+        "meaning": {
+          "en": "What kind of photos do you like taking?"
+        }
+      },
+      {
+        "de": "Wo machst du gern Fotos?",
+        "meaning": {
+          "en": "Where do you like taking photos?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, sehr viele. Ich mache Fotos mit dem Handy.",
+        "meaning": {
+          "en": "Yes, a lot. I take photos with my phone."
+        }
+      },
+      {
+        "on": [
+          "welche",
+          "was"
+        ],
+        "de": "Ich mache gern Fotos von meiner Familie.",
+        "meaning": {
+          "en": "I like taking photos of my family."
+        }
+      },
+      {
+        "on": [
+          "wo",
+          "wohin"
+        ],
+        "de": "Am Meer und in den Bergen.",
+        "meaning": {
+          "en": "By the sea and in the mountains."
+        }
+      },
+      {
+        "de": "Ich mache im Urlaub viele Fotos. Ich mache sie mit dem Handy.",
+        "meaning": {
+          "en": "I take a lot of photos on holiday. I take them with my phone."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Ausflug",
+      "meaning": {
+        "en": "trip"
+      },
+      "question": {
+        "de": "Wohin machen Sie gern einen Ausflug?",
+        "meaning": {
+          "en": "Where do you like going on a trip?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich fahre gern in die Berge.",
+          "meaning": {
+            "en": "I like going to the mountains."
+          }
+        },
+        {
+          "de": "Gern an einen See.",
+          "meaning": {
+            "en": "I like going to a lake."
+          }
+        },
+        {
+          "de": "Wir fahren oft nach Heidelberg.",
+          "meaning": {
+            "en": "We often go to Heidelberg."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-gesund",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "gesundheit",
+    "voice": "w1",
+    "theme": "Gesundheit",
+    "word": "gesund",
+    "meaning": {
+      "en": "healthy"
+    },
+    "stems": [
+      "gesund"
+    ],
+    "questions": [
+      {
+        "de": "Isst du gesund?",
+        "meaning": {
+          "en": "Do you eat healthily?"
+        }
+      },
+      {
+        "de": "Was machen Sie für Ihre Gesundheit?",
+        "meaning": {
+          "en": "What do you do for your health?"
+        }
+      },
+      {
+        "de": "Welches Obst ist gesund?",
+        "meaning": {
+          "en": "Which fruit is healthy?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, ich esse viel Obst und Gemüse.",
+        "meaning": {
+          "en": "Yes, I eat a lot of fruit and vegetables."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "wie"
+        ],
+        "de": "Ich esse viel Gemüse und fahre jeden Tag Fahrrad.",
+        "meaning": {
+          "en": "I eat a lot of vegetables and cycle every day."
+        }
+      },
+      {
+        "on": [
+          "welche"
+        ],
+        "de": "Äpfel und Bananen sind sehr gesund.",
+        "meaning": {
+          "en": "Apples and bananas are very healthy."
+        }
+      },
+      {
+        "de": "Ich esse viel Obst. Und ich fahre jeden Tag Fahrrad.",
+        "meaning": {
+          "en": "I eat a lot of fruit. And I ride my bike every day."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Kopfschmerzen",
+      "meaning": {
+        "en": "headache"
+      },
+      "question": {
+        "de": "Was machen Sie bei Kopfschmerzen?",
+        "meaning": {
+          "en": "What do you do when you have a headache?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich trinke viel Wasser.",
+          "meaning": {
+            "en": "I drink a lot of water."
+          }
+        },
+        {
+          "de": "Ich nehme eine Tablette.",
+          "meaning": {
+            "en": "I take a tablet."
+          }
+        },
+        {
+          "de": "Ich gehe früh ins Bett.",
+          "meaning": {
+            "en": "I go to bed early."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-sprechen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "lernen",
+    "voice": "m2",
+    "theme": "Deutsch lernen",
+    "word": "sprechen",
+    "meaning": {
+      "en": "to speak"
+    },
+    "stems": [
+      "sprech",
+      "sprich"
+    ],
+    "questions": [
+      {
+        "de": "Mit wem sprechen Sie Deutsch?",
+        "meaning": {
+          "en": "Who do you speak German with?"
+        }
+      },
+      {
+        "de": "Sprichst du zu Hause Deutsch?",
+        "meaning": {
+          "en": "Do you speak German at home?"
+        }
+      },
+      {
+        "de": "Wann sprechen Sie Deutsch?",
+        "meaning": {
+          "en": "When do you speak German?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "wer"
+        ],
+        "de": "Mit meinen Kollegen und mit den Nachbarn.",
+        "meaning": {
+          "en": "With my colleagues and with the neighbours."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Nein, zu Hause sprechen wir Spanisch.",
+        "meaning": {
+          "en": "No, at home we speak Spanish."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-oft"
+        ],
+        "de": "Jeden Tag bei der Arbeit.",
+        "meaning": {
+          "en": "Every day at work."
+        }
+      },
+      {
+        "de": "Ich spreche bei der Arbeit Deutsch. Zu Hause spreche ich Spanisch.",
+        "meaning": {
+          "en": "I speak German at work. At home I speak Spanish."
+        }
+      }
+    ],
+    "partner": {
+      "word": "lesen",
+      "meaning": {
+        "en": "to read"
+      },
+      "question": {
+        "de": "Was lesen Sie auf Deutsch?",
+        "meaning": {
+          "en": "What do you read in German?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich lese E-Mails und Briefe.",
+          "meaning": {
+            "en": "I read e-mails and letters."
+          }
+        },
+        {
+          "de": "Ich lese die Zeitung im Internet.",
+          "meaning": {
+            "en": "I read the newspaper on the internet."
+          }
+        },
+        {
+          "de": "Nur kurze Texte.",
+          "meaning": {
+            "en": "Only short texts."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-taxi",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "verkehr",
+    "voice": "w2",
+    "theme": "Unterwegs",
+    "word": "Taxi",
+    "meaning": {
+      "en": "taxi"
+    },
+    "stems": [
+      "taxi"
+    ],
+    "questions": [
+      {
+        "de": "Fährst du oft Taxi?",
+        "meaning": {
+          "en": "Do you often take a taxi?"
+        }
+      },
+      {
+        "de": "Wo finde ich hier ein Taxi?",
+        "meaning": {
+          "en": "Where can I find a taxi here?"
+        }
+      },
+      {
+        "de": "Wie viel kostet ein Taxi zum Bahnhof?",
+        "meaning": {
+          "en": "How much is a taxi to the station?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Nein, das ist zu teuer. Ich fahre mit dem Bus.",
+        "meaning": {
+          "en": "No, that's too expensive. I take the bus."
+        }
+      },
+      {
+        "on": [
+          "wo"
+        ],
+        "de": "Vor dem Bahnhof stehen immer Taxis.",
+        "meaning": {
+          "en": "There are always taxis in front of the station."
+        }
+      },
+      {
+        "on": [
+          "wie-viel"
+        ],
+        "de": "Ich glaube, zwanzig Euro.",
+        "meaning": {
+          "en": "I think twenty euros."
+        }
+      },
+      {
+        "de": "Ich fahre nicht oft Taxi. Das ist zu teuer.",
+        "meaning": {
+          "en": "I don't often take a taxi. It's too expensive."
+        }
+      }
+    ],
+    "partner": {
+      "word": "U-Bahn",
+      "meaning": {
+        "en": "underground"
+      },
+      "question": {
+        "de": "Fahren Sie mit der U-Bahn zur Arbeit?",
+        "meaning": {
+          "en": "Do you take the underground to work?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, jeden Tag.",
+          "meaning": {
+            "en": "Yes, every day."
+          }
+        },
+        {
+          "de": "Nein, ich fahre mit dem Fahrrad.",
+          "meaning": {
+            "en": "No, I go by bike."
+          }
+        },
+        {
+          "de": "Ja, die U-Bahn ist schnell.",
+          "meaning": {
+            "en": "Yes, the underground is fast."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-handy",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "m1",
+    "theme": "Alltag",
+    "word": "Handy",
+    "meaning": {
+      "en": "mobile phone"
+    },
+    "stems": [
+      "handy"
+    ],
+    "questions": [
+      {
+        "de": "Was machst du mit deinem Handy?",
+        "meaning": {
+          "en": "What do you do with your phone?"
+        }
+      },
+      {
+        "de": "Hast du ein neues Handy?",
+        "meaning": {
+          "en": "Do you have a new phone?"
+        }
+      },
+      {
+        "de": "Wann machen Sie Ihr Handy aus?",
+        "meaning": {
+          "en": "When do you switch your phone off?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "was"
+        ],
+        "de": "Ich telefoniere und mache Fotos.",
+        "meaning": {
+          "en": "I make calls and take photos."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Mein Handy ist schon alt. Ich habe es seit fünf Jahren.",
+        "meaning": {
+          "en": "My phone is quite old. I've had it for five years."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-oft"
+        ],
+        "de": "Am Abend, um zehn Uhr.",
+        "meaning": {
+          "en": "In the evening, at ten o'clock."
+        }
+      },
+      {
+        "de": "Mein Handy ist alt. Ich telefoniere und mache Fotos.",
+        "meaning": {
+          "en": "My phone is old. I make calls and take photos."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Zeitung",
+      "meaning": {
+        "en": "newspaper"
+      },
+      "question": {
+        "de": "Lesen Sie Zeitung?",
+        "meaning": {
+          "en": "Do you read the newspaper?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, jeden Morgen.",
+          "meaning": {
+            "en": "Yes, every morning."
+          }
+        },
+        {
+          "de": "Nein, ich lese alles im Internet.",
+          "meaning": {
+            "en": "No, I read everything on the internet."
+          }
+        },
+        {
+          "de": "Nur am Sonntag.",
+          "meaning": {
+            "en": "Only on Sunday."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-montag",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "w1",
+    "theme": "Alltag",
+    "word": "Montag",
+    "meaning": {
+      "en": "Monday"
+    },
+    "stems": [
+      "montag"
+    ],
+    "questions": [
+      {
+        "de": "Was machst du am Montag?",
+        "meaning": {
+          "en": "What are you doing on Monday?"
+        }
+      },
+      {
+        "de": "Arbeiten Sie am Montag?",
+        "meaning": {
+          "en": "Do you work on Monday?"
+        }
+      },
+      {
+        "de": "Wann stehen Sie am Montag auf?",
+        "meaning": {
+          "en": "When do you get up on Monday?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "was",
+          "wie"
+        ],
+        "de": "Am Montag gehe ich zum Deutschkurs.",
+        "meaning": {
+          "en": "On Monday I go to my German course."
+        }
+      },
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Am Montag arbeite ich bis siebzehn Uhr. Dann gehe ich zum Deutschkurs.",
+        "meaning": {
+          "en": "On Monday I work until five in the afternoon. Then I go to my German course."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-lange"
+        ],
+        "de": "Ich stehe um sechs Uhr auf und arbeite bis siebzehn Uhr.",
+        "meaning": {
+          "en": "I get up at six o'clock and work until five in the afternoon."
+        }
+      },
+      {
+        "de": "Am Montag arbeite ich. Am Abend gehe ich zum Deutschkurs.",
+        "meaning": {
+          "en": "On Monday I work. In the evening I go to my German course."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Nachmittag",
+      "meaning": {
+        "en": "afternoon"
+      },
+      "question": {
+        "de": "Was machen Sie am Nachmittag?",
+        "meaning": {
+          "en": "What do you do in the afternoon?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich hole meine Kinder von der Schule ab.",
+          "meaning": {
+            "en": "I pick up my children from school."
+          }
+        },
+        {
+          "de": "Am Nachmittag arbeite ich.",
+          "meaning": {
+            "en": "In the afternoon I work."
+          }
+        },
+        {
+          "de": "Ich gehe einkaufen.",
+          "meaning": {
+            "en": "I go shopping."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-party",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "termine",
+    "voice": "m2",
+    "theme": "Feiern",
+    "word": "Party",
+    "meaning": {
+      "en": "party"
+    },
+    "stems": [
+      "party"
+    ],
+    "questions": [
+      {
+        "de": "Gehst du gern auf Partys?",
+        "meaning": {
+          "en": "Do you like going to parties?"
+        }
+      },
+      {
+        "de": "Wann ist die Party?",
+        "meaning": {
+          "en": "When is the party?"
+        }
+      },
+      {
+        "de": "Wer kommt zu deiner Party?",
+        "meaning": {
+          "en": "Who is coming to your party?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, ich tanze sehr gern. Am Samstag mache ich eine Party.",
+        "meaning": {
+          "en": "Yes, I love dancing. On Saturday I'm having a party."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-lange"
+        ],
+        "de": "Die Party ist am Samstag um acht Uhr.",
+        "meaning": {
+          "en": "The party is on Saturday at eight o'clock."
+        }
+      },
+      {
+        "on": [
+          "wer"
+        ],
+        "de": "Meine Freunde und ein paar Kollegen.",
+        "meaning": {
+          "en": "My friends and a few colleagues."
+        }
+      },
+      {
+        "de": "Die Party ist am Samstag bei mir zu Hause. Ich lade meine Freunde ein.",
+        "meaning": {
+          "en": "The party is on Saturday at my place. I'm inviting my friends."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Kuchen",
+      "meaning": {
+        "en": "cake"
+      },
+      "question": {
+        "de": "Backen Sie gern Kuchen?",
+        "meaning": {
+          "en": "Do you like baking cakes?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, am Wochenende backe ich oft.",
+          "meaning": {
+            "en": "Yes, I often bake at the weekend."
+          }
+        },
+        {
+          "de": "Nein, ich kaufe Kuchen beim Bäcker.",
+          "meaning": {
+            "en": "No, I buy cake at the baker's."
+          }
+        },
+        {
+          "de": "Nein, das kann ich nicht.",
+          "meaning": {
+            "en": "No, I can't do that."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-einladen",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "termine",
+    "voice": "w2",
+    "theme": "Feiern",
+    "word": "einladen",
+    "meaning": {
+      "en": "to invite"
+    },
+    "stems": [
+      "lad",
+      "einlad",
+      "eingelad"
+    ],
+    "questions": [
+      {
+        "de": "Lädst du oft Freunde ein?",
+        "meaning": {
+          "en": "Do you often invite friends?"
+        }
+      },
+      {
+        "de": "Wann laden Sie Ihre Freunde ein?",
+        "meaning": {
+          "en": "When do you invite your friends?"
+        }
+      },
+      {
+        "de": "Wie viele Leute lädst du ein?",
+        "meaning": {
+          "en": "How many people are you inviting?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, sehr gern. Dann koche ich für alle.",
+        "meaning": {
+          "en": "Yes, I love to. Then I cook for everyone."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-oft"
+        ],
+        "de": "Oft am Samstag oder am Sonntag.",
+        "meaning": {
+          "en": "Often on Saturday or Sunday."
+        }
+      },
+      {
+        "on": [
+          "wie-viel"
+        ],
+        "de": "Zehn oder zwölf Leute.",
+        "meaning": {
+          "en": "Ten or twelve people."
+        }
+      },
+      {
+        "de": "Ich lade oft Freunde ein. Dann koche ich für alle.",
+        "meaning": {
+          "en": "I often invite friends. Then I cook for everyone."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Gäste",
+      "meaning": {
+        "en": "guests"
+      },
+      "question": {
+        "de": "Wie viele Gäste kommen zu Ihrer Feier?",
+        "meaning": {
+          "en": "How many guests are coming to your party?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Zwanzig Gäste.",
+          "meaning": {
+            "en": "Twenty guests."
+          }
+        },
+        {
+          "de": "Nur meine Familie.",
+          "meaning": {
+            "en": "Only my family."
+          }
+        },
+        {
+          "de": "Ich glaube, fünfzehn.",
+          "meaning": {
+            "en": "I think fifteen."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-winter",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "w2",
+    "theme": "Wetter",
+    "word": "Winter",
+    "meaning": {
+      "en": "winter"
+    },
+    "stems": [
+      "winter"
+    ],
+    "questions": [
+      {
+        "de": "Magst du den Winter?",
+        "meaning": {
+          "en": "Do you like winter?"
+        }
+      },
+      {
+        "de": "Wie ist der Winter in Ihrem Land?",
+        "meaning": {
+          "en": "What is winter like in your country?"
+        }
+      },
+      {
+        "de": "Was machen Sie im Winter?",
+        "meaning": {
+          "en": "What do you do in winter?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Nein, im Winter ist es mir zu kalt.",
+        "meaning": {
+          "en": "No, in winter it's too cold for me."
+        }
+      },
+      {
+        "on": [
+          "wie",
+          "welche"
+        ],
+        "de": "Er ist sehr kalt. Es gibt viel Schnee.",
+        "meaning": {
+          "en": "It is very cold. There is a lot of snow."
+        }
+      },
+      {
+        "on": [
+          "was"
+        ],
+        "de": "Im Winter bleibe ich viel zu Hause und lese.",
+        "meaning": {
+          "en": "In winter I stay at home a lot and read."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-lange"
+        ],
+        "de": "Von Dezember bis Februar.",
+        "meaning": {
+          "en": "From December to February."
+        }
+      },
+      {
+        "de": "Ich mag den Winter nicht so gern. Er ist zu kalt.",
+        "meaning": {
+          "en": "I don't like winter that much. It is too cold."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Frühling",
+      "meaning": {
+        "en": "spring"
+      },
+      "question": {
+        "de": "Was machen Sie gern im Frühling?",
+        "meaning": {
+          "en": "What do you like doing in spring?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ich arbeite gern im Garten.",
+          "meaning": {
+            "en": "I like working in the garden."
+          }
+        },
+        {
+          "de": "Ich gehe viel spazieren.",
+          "meaning": {
+            "en": "I go for a lot of walks."
+          }
+        },
+        {
+          "de": "Wir fahren oft Fahrrad.",
+          "meaning": {
+            "en": "We often go cycling."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-kalt",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "alltag",
+    "voice": "m1",
+    "theme": "Wetter",
+    "word": "kalt",
+    "meaning": {
+      "en": "cold"
+    },
+    "stems": [
+      "kalt"
+    ],
+    "questions": [
+      {
+        "de": "Ist es heute kalt?",
+        "meaning": {
+          "en": "Is it cold today?"
+        }
+      },
+      {
+        "de": "Wann ist es in Ihrem Land kalt?",
+        "meaning": {
+          "en": "When is it cold in your country?"
+        }
+      },
+      {
+        "de": "Was trinkst du an kalten Tagen?",
+        "meaning": {
+          "en": "What do you drink on cold days?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Ja, sehr. Es sind nur zwei Grad.",
+        "meaning": {
+          "en": "Yes, very. It's only two degrees."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-oft"
+        ],
+        "de": "Im Januar und im Februar ist es sehr kalt.",
+        "meaning": {
+          "en": "In January and February it is very cold."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "An kalten Tagen trinke ich viel Tee.",
+        "meaning": {
+          "en": "On cold days I drink a lot of tea."
+        }
+      },
+      {
+        "de": "Im Winter ist es hier sehr kalt. Dann trinke ich viel Tee.",
+        "meaning": {
+          "en": "In winter it is very cold here. Then I drink a lot of tea."
+        }
+      }
+    ],
+    "partner": {
+      "word": "warm",
+      "meaning": {
+        "en": "warm"
+      },
+      "question": {
+        "de": "Ist es in Ihrer Wohnung warm?",
+        "meaning": {
+          "en": "Is it warm in your flat?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, die Heizung ist gut.",
+          "meaning": {
+            "en": "Yes, the heating is good."
+          }
+        },
+        {
+          "de": "Nein, die Heizung ist kaputt.",
+          "meaning": {
+            "en": "No, the heating is broken."
+          }
+        },
+        {
+          "de": "Ja, sehr warm.",
+          "meaning": {
+            "en": "Yes, very warm."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-zentrum",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "w1",
+    "theme": "Stadt",
+    "word": "Zentrum",
+    "meaning": {
+      "en": "town centre"
+    },
+    "stems": [
+      "zentr"
+    ],
+    "questions": [
+      {
+        "de": "Wohnen Sie im Zentrum?",
+        "meaning": {
+          "en": "Do you live in the centre?"
+        }
+      },
+      {
+        "de": "Wie komme ich ins Zentrum?",
+        "meaning": {
+          "en": "How do I get to the centre?"
+        }
+      },
+      {
+        "de": "Was kann man im Zentrum machen?",
+        "meaning": {
+          "en": "What can you do in the centre?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "ja-nein"
+        ],
+        "de": "Nein, das Zentrum ist zu teuer.",
+        "meaning": {
+          "en": "No, the centre is too expensive."
+        }
+      },
+      {
+        "on": [
+          "wie"
+        ],
+        "de": "Mit der U-Bahn. Das dauert zehn Minuten.",
+        "meaning": {
+          "en": "By underground. It takes ten minutes."
+        }
+      },
+      {
+        "on": [
+          "was",
+          "welche"
+        ],
+        "de": "Dort gibt es viele Geschäfte und Restaurants.",
+        "meaning": {
+          "en": "There are a lot of shops and restaurants there."
+        }
+      },
+      {
+        "de": "Das Zentrum ist nicht weit. Dort gibt es viele Geschäfte.",
+        "meaning": {
+          "en": "The centre isn't far. There are a lot of shops there."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Museum",
+      "meaning": {
+        "en": "museum"
+      },
+      "question": {
+        "de": "Gehen Sie gern ins Museum?",
+        "meaning": {
+          "en": "Do you like going to museums?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, ich gehe oft am Sonntag.",
+          "meaning": {
+            "en": "Yes, I often go on Sunday."
+          }
+        },
+        {
+          "de": "Nein, das finde ich langweilig.",
+          "meaning": {
+            "en": "No, I find that boring."
+          }
+        },
+        {
+          "de": "Ja, mit meinen Kindern.",
+          "meaning": {
+            "en": "Yes, with my children."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p2-post",
+    "type": "speak_question",
+    "examPart": "P2",
+    "topic": "wohnen",
+    "voice": "m2",
+    "theme": "Stadt",
+    "word": "Post",
+    "meaning": {
+      "en": "post office"
+    },
+    "stems": [
+      "post"
+    ],
+    "questions": [
+      {
+        "de": "Wo ist hier die Post?",
+        "meaning": {
+          "en": "Where is the post office here?"
+        }
+      },
+      {
+        "de": "Wann ist die Post heute offen?",
+        "meaning": {
+          "en": "When is the post office open today?"
+        }
+      },
+      {
+        "de": "Gehst du oft zur Post?",
+        "meaning": {
+          "en": "Do you often go to the post office?"
+        }
+      }
+    ],
+    "replies": [
+      {
+        "on": [
+          "wo",
+          "wohin"
+        ],
+        "de": "Die Post ist neben dem Supermarkt.",
+        "meaning": {
+          "en": "The post office is next to the supermarket."
+        }
+      },
+      {
+        "on": [
+          "wann",
+          "wie-lange"
+        ],
+        "de": "Heute von neun bis achtzehn Uhr.",
+        "meaning": {
+          "en": "Today from nine to six."
+        }
+      },
+      {
+        "on": [
+          "ja-nein",
+          "wie-oft"
+        ],
+        "de": "Nicht oft, nur manchmal. Dann schicke ich ein Paket.",
+        "meaning": {
+          "en": "Not often, only sometimes. Then I send a parcel."
+        }
+      },
+      {
+        "de": "Die Post ist neben dem Supermarkt. Heute ist sie bis achtzehn Uhr offen.",
+        "meaning": {
+          "en": "The post office is next to the supermarket. Today it is open until six."
+        }
+      }
+    ],
+    "partner": {
+      "word": "Bibliothek",
+      "meaning": {
+        "en": "library"
+      },
+      "question": {
+        "de": "Gibt es in Ihrer Stadt eine Bibliothek?",
+        "meaning": {
+          "en": "Is there a library in your town?"
+        }
+      },
+      "answers": [
+        {
+          "de": "Ja, sie ist im Zentrum.",
+          "meaning": {
+            "en": "Yes, it is in the centre."
+          }
+        },
+        {
+          "de": "Ja, eine kleine Bibliothek.",
+          "meaning": {
+            "en": "Yes, a small library."
+          }
+        },
+        {
+          "de": "Ja, gleich neben der Schule.",
+          "meaning": {
+            "en": "Yes, right next to the school."
+          }
+        }
+      ]
+    }
+  }
+]

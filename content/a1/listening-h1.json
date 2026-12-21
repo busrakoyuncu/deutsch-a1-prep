@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "h1-adresse",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "person",
+    "difficulty": 2,
+    "question": "Wie ist die Adresse von Frau Kowalska?",
+    "lines": [
+      { "voice": "m2", "text": "Frau Kowalska, wie ist Ihre Adresse?" },
+      { "voice": "w1", "text": "Ich wohne in der Gartenstraße 12." },
+      { "voice": "m2", "text": "Gartenstraße 12? Hier steht aber Parkstraße 21." },
+      { "voice": "w1", "text": "Ja, das ist meine alte Adresse. Jetzt wohne ich in der Gartenstraße." },
+      { "voice": "m2", "text": "Und die Hausnummer ist 12, nicht 21?" },
+      { "voice": "w1", "text": "Richtig, 12." }
+    ],
+    "options": [
+      {
+        "text": "Parkstraße 21",
+        "meaning": { "en": "Park Street 21" },
+        "picture": { "kind": "sign", "text": "Parkstraße 21" }
+      },
+      {
+        "text": "Gartenstraße 21",
+        "meaning": { "en": "Garden Street 21" },
+        "picture": { "kind": "sign", "text": "Gartenstraße 21" }
+      },
+      {
+        "text": "Gartenstraße 12",
+        "meaning": { "en": "Garden Street 12" },
+        "picture": { "kind": "sign", "text": "Gartenstraße 12" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Ich wohne in der Gartenstraße 12.",
+    "explanation": { "en": "Parkstraße 21 is her \"alte Adresse\", her old address. Now she lives in the Gartenstraße, and the number is 12, \"nicht 21\"." }
+  },
+  {
+    "id": "h1-ausweis",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "person",
+    "difficulty": 1,
+    "question": "Was bringt die Frau morgen mit?",
+    "lines": [
+      { "voice": "w2", "text": "Guten Tag. Ich möchte mich für den Deutschkurs anmelden." },
+      { "voice": "m1", "text": "Gern. Haben Sie Ihren Ausweis?" },
+      { "voice": "w2", "text": "Ja, hier ist mein Ausweis." },
+      { "voice": "m1", "text": "Danke. Wir brauchen auch ein Foto von Ihnen." },
+      { "voice": "w2", "text": "Oh, ein Foto habe ich heute nicht. Kann ich es morgen mitbringen?" },
+      { "voice": "m1", "text": "Ja, das geht. Und hier ist ein Kugelschreiber für das Formular." }
+    ],
+    "options": [
+      {
+        "text": "ihren Ausweis",
+        "meaning": { "en": "her ID card" },
+        "picture": { "kind": "icon", "name": "idcard" }
+      },
+      {
+        "text": "ein Foto",
+        "meaning": { "en": "a photo" },
+        "picture": { "kind": "icon", "name": "camera" }
+      },
+      {
+        "text": "einen Kugelschreiber",
+        "meaning": { "en": "a pen" },
+        "picture": { "kind": "icon", "name": "pen" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "ein Foto habe ich heute nicht. Kann ich es morgen mitbringen?",
+    "explanation": { "en": "She shows her ID card today. She says \"ein Foto habe ich heute nicht\" and brings the photo tomorrow." }
+  },
+  {
+    "id": "h1-sohn",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "familie",
+    "difficulty": 1,
+    "question": "Wie alt ist Emre?",
+    "lines": [
+      { "voice": "w1", "text": "Herr Demir, sind das Ihre Kinder auf dem Foto?" },
+      { "voice": "m1", "text": "Ja, das ist meine Tochter Selin, und das ist mein Sohn Emre." },
+      { "voice": "w1", "text": "Wie alt ist Emre? Zwölf?" },
+      { "voice": "m1", "text": "Nein, Emre ist erst zehn. Im Juni wird er elf. Selin ist zwölf." }
+    ],
+    "options": [
+      {
+        "text": "zehn",
+        "meaning": { "en": "ten" },
+        "picture": { "kind": "sign", "text": "10" }
+      },
+      {
+        "text": "elf",
+        "meaning": { "en": "eleven" },
+        "picture": { "kind": "sign", "text": "11" }
+      },
+      {
+        "text": "zwölf",
+        "meaning": { "en": "twelve" },
+        "picture": { "kind": "sign", "text": "12" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Emre ist erst zehn",
+    "explanation": { "en": "\"Emre ist erst zehn\": he is ten now. He turns eleven in June, and his sister Selin is twelve." }
+  },
+  {
+    "id": "h1-eltern",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "familie",
+    "difficulty": 1,
+    "question": "Wann kommen die Eltern von Maria?",
+    "lines": [
+      { "voice": "m2", "text": "Maria, kommen deine Eltern im Juli zu Besuch?" },
+      { "voice": "w2", "text": "Ja, aber nicht am 2. Juli. Da muss mein Vater noch arbeiten." },
+      { "voice": "m2", "text": "Und wann kommen sie dann?" },
+      { "voice": "w2", "text": "Am 12. Juli. Sie bleiben bis zum 20. Juli." },
+      { "voice": "m2", "text": "Schön! Dann haben sie viel Zeit hier." }
+    ],
+    "options": [
+      {
+        "text": "am 2. Juli",
+        "meaning": { "en": "on 2 July" },
+        "picture": { "kind": "date", "top": "Juli", "main": "2" }
+      },
+      {
+        "text": "am 12. Juli",
+        "meaning": { "en": "on 12 July" },
+        "picture": { "kind": "date", "top": "Juli", "main": "12" }
+      },
+      {
+        "text": "am 20. Juli",
+        "meaning": { "en": "on 20 July" },
+        "picture": { "kind": "date", "top": "Juli", "main": "20" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Am 12. Juli.",
+    "explanation": { "en": "They do not come on 2 July, because her father works. They come \"am 12. Juli\" and stay until the 20th." }
+  },
+  {
+    "id": "h1-miete",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "question": "Wie viel kostet die neue Wohnung im Monat?",
+    "lines": [
+      { "voice": "m1", "text": "Ich habe eine neue Wohnung! Zwei Zimmer mit Balkon." },
+      { "voice": "w1", "text": "Toll! Und was kostet die Wohnung?" },
+      { "voice": "m1", "text": "Die Miete ist 540 Euro im Monat." },
+      { "voice": "w1", "text": "Das geht. Ich bezahle 650 Euro für meine Wohnung." },
+      { "voice": "m1", "text": "Meine alte Wohnung war billig, nur 450 Euro. Aber sie war sehr klein." }
+    ],
+    "options": [
+      {
+        "text": "450 Euro",
+        "meaning": { "en": "450 euros" },
+        "picture": { "kind": "price", "amount": "450 €" }
+      },
+      {
+        "text": "540 Euro",
+        "meaning": { "en": "540 euros" },
+        "picture": { "kind": "price", "amount": "540 €" }
+      },
+      {
+        "text": "650 Euro",
+        "meaning": { "en": "650 euros" },
+        "picture": { "kind": "price", "amount": "650 €" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Die Miete ist 540 Euro im Monat.",
+    "explanation": { "en": "The old flat cost 450 euros, the woman pays 650. The new flat: \"Die Miete ist 540 Euro im Monat.\"" }
+  },
+  {
+    "id": "h1-besichtigung",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "question": "Wann sieht die Frau die Wohnung an?",
+    "lines": [
+      { "voice": "w2", "text": "Guten Tag, hier ist Fatima Haddad. Ist die Wohnung in der Lindenstraße noch frei?" },
+      { "voice": "m2", "text": "Ja. Möchten Sie die Wohnung sehen? Heute um 17 Uhr?" },
+      { "voice": "w2", "text": "Um 17 Uhr arbeite ich noch. Geht es um 18.30 Uhr?" },
+      { "voice": "m2", "text": "Um 18.30 Uhr kommt schon eine Familie. Aber um 19 Uhr habe ich Zeit." },
+      { "voice": "w2", "text": "Gut, dann komme ich um 19 Uhr." }
+    ],
+    "options": [
+      {
+        "text": "um 17 Uhr",
+        "meaning": { "en": "at 5 p.m." },
+        "picture": { "kind": "clock", "time": "17:00" }
+      },
+      {
+        "text": "um 18.30 Uhr",
+        "meaning": { "en": "at 6.30 p.m." },
+        "picture": { "kind": "clock", "time": "18:30" }
+      },
+      {
+        "text": "um 19 Uhr",
+        "meaning": { "en": "at 7 p.m." },
+        "picture": { "kind": "clock", "time": "19:00" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "dann komme ich um 19 Uhr",
+    "explanation": { "en": "At 17 Uhr she works, at 18.30 Uhr a family comes. She says \"dann komme ich um 19 Uhr\"." }
+  },
+  {
+    "id": "h1-dusche",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "question": "Wann kommt Herr Krause?",
+    "lines": [
+      { "voice": "w1", "text": "Hallo Herr Krause, hier ist Frau López aus dem zweiten Stock. Meine Dusche ist kaputt." },
+      { "voice": "m2", "text": "Oh, das tut mir leid. Ich komme am Dienstag." },
+      { "voice": "w1", "text": "Am Dienstag bin ich den ganzen Tag bei der Arbeit. Geht es am Donnerstag?" },
+      { "voice": "m2", "text": "Am Donnerstag habe ich keine Zeit. Aber am Montag." },
+      { "voice": "w1", "text": "Montag ist gut. Da bin ich zu Hause." },
+      { "voice": "m2", "text": "Gut, dann komme ich am Montag um 9 Uhr." }
+    ],
+    "options": [
+      {
+        "text": "am Montag",
+        "meaning": { "en": "on Monday" },
+        "picture": { "kind": "date", "main": "Mo" }
+      },
+      {
+        "text": "am Dienstag",
+        "meaning": { "en": "on Tuesday" },
+        "picture": { "kind": "date", "main": "Di" }
+      },
+      {
+        "text": "am Donnerstag",
+        "meaning": { "en": "on Thursday" },
+        "picture": { "kind": "date", "main": "Do" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "dann komme ich am Montag um 9 Uhr",
+    "explanation": { "en": "On Tuesday she works, on Thursday he has no time. At the end he says \"dann komme ich am Montag\"." }
+  },
+  {
+    "id": "h1-orangen",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "question": "Was kostet ein Kilo Orangen?",
+    "lines": [
+      { "voice": "w2", "text": "Guten Tag. Was kosten die Äpfel?" },
+      { "voice": "m1", "text": "Ein Kilo kostet 2,49 Euro." },
+      { "voice": "w2", "text": "Hm. Und die Orangen?" },
+      { "voice": "m1", "text": "Die Orangen sind heute billig. Ein Kilo kostet nur 1,99 Euro." },
+      { "voice": "w2", "text": "Gut, dann nehme ich zwei Kilo Orangen." },
+      { "voice": "m1", "text": "Gern. Das macht dann 3,98 Euro." }
+    ],
+    "options": [
+      {
+        "text": "1,99 Euro",
+        "meaning": { "en": "1.99 euros" },
+        "picture": { "kind": "price", "amount": "1,99 €" }
+      },
+      {
+        "text": "2,49 Euro",
+        "meaning": { "en": "2.49 euros" },
+        "picture": { "kind": "price", "amount": "2,49 €" }
+      },
+      {
+        "text": "3,98 Euro",
+        "meaning": { "en": "3.98 euros" },
+        "picture": { "kind": "price", "amount": "3,98 €" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Ein Kilo kostet nur 1,99 Euro.",
+    "explanation": { "en": "A kilo of apples costs 2.49 euros. Oranges: \"Ein Kilo kostet nur 1,99 Euro\". 3.98 euros is the price for two kilos." }
+  },
+  {
+    "id": "h1-schuhgroesse",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "einkaufen",
+    "difficulty": 1,
+    "question": "Welche Größe kauft die Frau?",
+    "lines": [
+      { "voice": "w1", "text": "Entschuldigung, haben Sie diese Schuhe in Größe 38?" },
+      { "voice": "m2", "text": "Nein, leider nicht. Wir haben sie nur in 39 und 40." },
+      { "voice": "w1", "text": "Gut, dann zeigen Sie mir bitte Größe 39." },
+      { "voice": "m2", "text": "Natürlich. Bitte schön." },
+      { "voice": "w1", "text": "Sie sind ein bisschen groß. Aber sie passen gut. Ich nehme sie." }
+    ],
+    "options": [
+      {
+        "text": "38",
+        "meaning": { "en": "size 38" },
+        "picture": { "kind": "sign", "text": "38" }
+      },
+      {
+        "text": "39",
+        "meaning": { "en": "size 39" },
+        "picture": { "kind": "sign", "text": "39" }
+      },
+      {
+        "text": "40",
+        "meaning": { "en": "size 40" },
+        "picture": { "kind": "sign", "text": "40" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Aber sie passen gut. Ich nehme sie.",
+    "explanation": { "en": "The shop has no size 38. She tries size 39, and it fits: \"Aber sie passen gut. Ich nehme sie.\"" }
+  },
+  {
+    "id": "h1-kiosk",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "question": "Wie viel bezahlt der Mann zusammen?",
+    "lines": [
+      { "voice": "m1", "text": "Eine Zeitung und ein Wasser, bitte." },
+      { "voice": "w2", "text": "Das macht 3,20 Euro." },
+      { "voice": "m1", "text": "Ach, und ich brauche noch eine Briefmarke." },
+      { "voice": "w2", "text": "Eine Briefmarke kostet 1,10 Euro. Dann sind es zusammen 4,30 Euro." },
+      { "voice": "m1", "text": "Hier sind 5 Euro." }
+    ],
+    "options": [
+      {
+        "text": "1,10 Euro",
+        "meaning": { "en": "1.10 euros" },
+        "picture": { "kind": "price", "amount": "1,10 €" }
+      },
+      {
+        "text": "3,20 Euro",
+        "meaning": { "en": "3.20 euros" },
+        "picture": { "kind": "price", "amount": "3,20 €" }
+      },
+      {
+        "text": "4,30 Euro",
+        "meaning": { "en": "4.30 euros" },
+        "picture": { "kind": "price", "amount": "4,30 €" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Dann sind es zusammen 4,30 Euro.",
+    "explanation": { "en": "Newspaper and water cost 3.20 euros, the stamp 1.10. Together: \"zusammen 4,30 Euro\"." }
+  },
+  {
+    "id": "h1-eis",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "essen",
+    "difficulty": 1,
+    "question": "Was bekommt die Tochter?",
+    "lines": [
+      { "voice": "w1", "text": "Guten Tag. Was möchten Sie?" },
+      { "voice": "m1", "text": "Einen Kaffee für mich, bitte. Und für meine Tochter ein Eis." },
+      { "voice": "w1", "text": "Das tut mir leid, Eis haben wir heute nicht. Wir haben Kuchen und Orangensaft." },
+      { "voice": "m1", "text": "Saft möchte sie nicht. Dann nimmt sie ein Stück Kuchen." },
+      { "voice": "w1", "text": "Gern. Kommt sofort." }
+    ],
+    "options": [
+      {
+        "text": "ein Eis",
+        "meaning": { "en": "an ice cream" },
+        "picture": { "kind": "icon", "name": "icecream" }
+      },
+      {
+        "text": "einen Orangensaft",
+        "meaning": { "en": "an orange juice" },
+        "picture": { "kind": "icon", "name": "orange" }
+      },
+      {
+        "text": "ein Stück Kuchen",
+        "meaning": { "en": "a piece of cake" },
+        "picture": { "kind": "icon", "name": "cake" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Dann nimmt sie ein Stück Kuchen.",
+    "explanation": { "en": "The café has no ice cream today, and she does not want juice. \"Dann nimmt sie ein Stück Kuchen.\"" }
+  },
+  {
+    "id": "h1-kantine",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "essen",
+    "difficulty": 1,
+    "question": "Wie viel bezahlt die Frau?",
+    "lines": [
+      { "voice": "w2", "text": "Was gibt es heute zum Mittagessen?" },
+      { "voice": "m2", "text": "Fisch mit Kartoffeln. Der kostet 5,50 Euro, mit Salat 6,20 Euro." },
+      { "voice": "w2", "text": "Gibt es auch eine Suppe?" },
+      { "voice": "m2", "text": "Ja, die Suppe kostet 3,80 Euro." },
+      { "voice": "w2", "text": "Ich habe nicht so viel Hunger. Ich nehme die Suppe." }
+    ],
+    "options": [
+      {
+        "text": "3,80 Euro",
+        "meaning": { "en": "3.80 euros" },
+        "picture": { "kind": "price", "amount": "3,80 €" }
+      },
+      {
+        "text": "5,50 Euro",
+        "meaning": { "en": "5.50 euros" },
+        "picture": { "kind": "price", "amount": "5,50 €" }
+      },
+      {
+        "text": "6,20 Euro",
+        "meaning": { "en": "6.20 euros" },
+        "picture": { "kind": "price", "amount": "6,20 €" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Ich nehme die Suppe.",
+    "explanation": { "en": "The fish costs 5.50 euros, with salad 6.20. She is not very hungry: \"Ich nehme die Suppe\", and the soup costs 3.80." }
+  },
+  {
+    "id": "h1-gabel",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "essen",
+    "difficulty": 1,
+    "question": "Was bringt der Kellner der Frau?",
+    "lines": [
+      { "voice": "w1", "text": "Entschuldigung! Ich habe keine Gabel." },
+      { "voice": "m2", "text": "Oh, Entschuldigung. Ich bringe Ihnen sofort eine. Möchten Sie noch ein Glas Wein?" },
+      { "voice": "w1", "text": "Nein, danke. Ich habe noch Wein." },
+      { "voice": "m2", "text": "Und vielleicht ein Wasser?" },
+      { "voice": "w1", "text": "Nein, danke. Nur die Gabel, bitte." }
+    ],
+    "options": [
+      {
+        "text": "ein Glas Wein",
+        "meaning": { "en": "a glass of wine" },
+        "picture": { "kind": "icon", "name": "wine" }
+      },
+      {
+        "text": "eine Gabel",
+        "meaning": { "en": "a fork" },
+        "picture": { "kind": "icon", "name": "fork" }
+      },
+      {
+        "text": "ein Wasser",
+        "meaning": { "en": "a water" },
+        "picture": { "kind": "icon", "name": "water" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Nur die Gabel, bitte.",
+    "explanation": { "en": "She says no to wine and to water. She only wants a fork: \"Nur die Gabel, bitte.\"" }
+  },
+  {
+    "id": "h1-arbeitsbeginn",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "arbeit",
+    "difficulty": 1,
+    "question": "Wann beginnt die Arbeit morgen?",
+    "lines": [
+      { "voice": "m1", "text": "Frau Popescu, morgen beginnen wir nicht um 8 Uhr." },
+      { "voice": "w2", "text": "Nicht um 8 Uhr? Wann denn?" },
+      { "voice": "m1", "text": "Wir beginnen schon um 7 Uhr. Um 7.30 Uhr kommt ein Kunde." },
+      { "voice": "w2", "text": "Gut, dann bin ich um 7 Uhr da." }
+    ],
+    "options": [
+      {
+        "text": "um 7 Uhr",
+        "meaning": { "en": "at 7 o'clock" },
+        "picture": { "kind": "clock", "time": "7:00" }
+      },
+      {
+        "text": "um 7.30 Uhr",
+        "meaning": { "en": "at 7.30" },
+        "picture": { "kind": "clock", "time": "7:30" }
+      },
+      {
+        "text": "um 8 Uhr",
+        "meaning": { "en": "at 8 o'clock" },
+        "picture": { "kind": "clock", "time": "8:00" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Wir beginnen schon um 7 Uhr.",
+    "explanation": { "en": "Usually work starts at 8, but tomorrow \"Wir beginnen schon um 7 Uhr\". At 7.30 a customer comes." }
+  },
+  {
+    "id": "h1-kollegin",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "arbeit",
+    "difficulty": 1,
+    "question": "Warum ist Frau Petrova nicht im Büro?",
+    "lines": [
+      { "voice": "w1", "text": "Guten Morgen. Ist Frau Petrova heute im Büro?" },
+      { "voice": "w2", "text": "Nein, heute ist sie nicht da." },
+      { "voice": "w1", "text": "Arbeitet sie zu Hause? Oder ist sie krank?" },
+      { "voice": "w2", "text": "Nein, sie hat Urlaub. Sie fliegt heute nach Spanien." },
+      { "voice": "w1", "text": "Ach so. Dann rufe ich nächste Woche an." }
+    ],
+    "options": [
+      {
+        "text": "Sie arbeitet zu Hause.",
+        "meaning": { "en": "She works from home." },
+        "picture": { "kind": "icon", "name": "house" }
+      },
+      {
+        "text": "Sie ist krank.",
+        "meaning": { "en": "She is ill." },
+        "picture": { "kind": "icon", "name": "thermometer" }
+      },
+      {
+        "text": "Sie hat Urlaub.",
+        "meaning": { "en": "She is on holiday." },
+        "picture": { "kind": "icon", "name": "plane" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "sie hat Urlaub",
+    "explanation": { "en": "The colleague says no to \"zu Hause\" and \"krank\". \"Sie hat Urlaub\" and flies to Spain today." }
+  },
+  {
+    "id": "h1-schwimmbad",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "question": "Wie viel bezahlt der Mann?",
+    "lines": [
+      { "voice": "m2", "text": "Guten Tag. Was kostet eine Karte für Erwachsene?" },
+      { "voice": "w1", "text": "4,50 Euro. Kinder bezahlen 2,50 Euro." },
+      { "voice": "m2", "text": "Wir sind zwei Erwachsene und zwei Kinder. Gibt es eine Karte für die Familie?" },
+      { "voice": "w1", "text": "Ja, die Familienkarte kostet 11 Euro." },
+      { "voice": "m2", "text": "Super, dann nehme ich die Familienkarte." }
+    ],
+    "options": [
+      {
+        "text": "2,50 Euro",
+        "meaning": { "en": "2.50 euros" },
+        "picture": { "kind": "price", "amount": "2,50 €" }
+      },
+      {
+        "text": "4,50 Euro",
+        "meaning": { "en": "4.50 euros" },
+        "picture": { "kind": "price", "amount": "4,50 €" }
+      },
+      {
+        "text": "11 Euro",
+        "meaning": { "en": "11 euros" },
+        "picture": { "kind": "price", "amount": "11 €" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "die Familienkarte kostet 11 Euro",
+    "explanation": { "en": "One adult pays 4.50 euros, a child 2.50. He takes the family ticket: \"die Familienkarte kostet 11 Euro\"." }
+  },
+  {
+    "id": "h1-joggen",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "question": "Was machen Eva und Thomas am Samstag?",
+    "lines": [
+      { "voice": "w2", "text": "Thomas, spielen wir am Samstag Tennis?" },
+      { "voice": "m1", "text": "Tennis spiele ich nicht so gern. Fahren wir lieber Fahrrad?" },
+      { "voice": "w2", "text": "Mein Fahrrad ist leider kaputt. Gehen wir joggen?" },
+      { "voice": "m1", "text": "Gute Idee! Um 9 Uhr im Park?" },
+      { "voice": "w2", "text": "Ja, gut. Dann gehen wir joggen. Bis Samstag!" }
+    ],
+    "options": [
+      {
+        "text": "joggen",
+        "meaning": { "en": "go jogging" },
+        "picture": { "kind": "icon", "name": "run" }
+      },
+      {
+        "text": "Tennis spielen",
+        "meaning": { "en": "play tennis" },
+        "picture": { "kind": "icon", "name": "tennis" }
+      },
+      {
+        "text": "Fahrrad fahren",
+        "meaning": { "en": "go cycling" },
+        "picture": { "kind": "icon", "name": "bike" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Dann gehen wir joggen.",
+    "explanation": { "en": "Thomas does not like tennis, and Eva's bike is broken. So they go jogging: \"Dann gehen wir joggen.\"" }
+  },
+  {
+    "id": "h1-friseur",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "termine",
+    "difficulty": 1,
+    "question": "Wann geht Frau Gómez zum Friseur?",
+    "lines": [
+      { "voice": "w1", "text": "Friseur Schneider, guten Tag." },
+      { "voice": "w2", "text": "Guten Tag, hier ist Ana Gómez. Haben Sie morgen um 9 Uhr einen Termin frei?" },
+      { "voice": "w1", "text": "Um 9 Uhr leider nicht. Aber um 10.30 Uhr oder um 12 Uhr." },
+      { "voice": "w2", "text": "Um 12 Uhr muss ich bei der Arbeit sein. Dann komme ich um 10.30 Uhr." },
+      { "voice": "w1", "text": "Gut, Frau Gómez. Bis morgen!" }
+    ],
+    "options": [
+      {
+        "text": "um 9 Uhr",
+        "meaning": { "en": "at 9 o'clock" },
+        "picture": { "kind": "clock", "time": "9:00" }
+      },
+      {
+        "text": "um 10.30 Uhr",
+        "meaning": { "en": "at 10.30" },
+        "picture": { "kind": "clock", "time": "10:30" }
+      },
+      {
+        "text": "um 12 Uhr",
+        "meaning": { "en": "at 12 o'clock" },
+        "picture": { "kind": "clock", "time": "12:00" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Dann komme ich um 10.30 Uhr.",
+    "explanation": { "en": "At 9 there is no free time, at 12 she works. She says \"Dann komme ich um 10.30 Uhr.\"" }
+  },
+  {
+    "id": "h1-abholen",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "termine",
+    "difficulty": 2,
+    "question": "Wann ist der Mann am Bahnhof?",
+    "lines": [
+      { "voice": "m2", "text": "Hallo Sara, wann kommt dein Zug am Freitag an?" },
+      { "voice": "w1", "text": "Um 17.15 Uhr. Kannst du mich am Bahnhof abholen?" },
+      { "voice": "m2", "text": "Ja, aber ich arbeite bis 17.45 Uhr. Ich bin erst um 18.15 Uhr am Bahnhof." },
+      { "voice": "w1", "text": "Kein Problem. Dann trinke ich dort einen Kaffee." },
+      { "voice": "m2", "text": "Gut, bis Freitag!" }
+    ],
+    "options": [
+      {
+        "text": "um 17.15 Uhr",
+        "meaning": { "en": "at 5.15 p.m." },
+        "picture": { "kind": "clock", "time": "17:15" }
+      },
+      {
+        "text": "um 17.45 Uhr",
+        "meaning": { "en": "at 5.45 p.m." },
+        "picture": { "kind": "clock", "time": "17:45" }
+      },
+      {
+        "text": "um 18.15 Uhr",
+        "meaning": { "en": "at 6.15 p.m." },
+        "picture": { "kind": "clock", "time": "18:15" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Ich bin erst um 18.15 Uhr am Bahnhof.",
+    "explanation": { "en": "Her train comes at 17.15, and he works until 17.45. \"Ich bin erst um 18.15 Uhr am Bahnhof.\"" }
+  },
+  {
+    "id": "h1-gleis",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "question": "Von welchem Gleis fährt der Zug nach München?",
+    "lines": [
+      { "voice": "w2", "text": "Entschuldigung, fährt der Zug nach München von Gleis 7?" },
+      { "voice": "m1", "text": "Nein, heute nicht. Heute fährt er von Gleis 4." },
+      { "voice": "w2", "text": "Von Gleis 14?" },
+      { "voice": "m1", "text": "Nein, von Gleis 4. Gehen Sie hier geradeaus und dann links." },
+      { "voice": "w2", "text": "Danke schön!" }
+    ],
+    "options": [
+      {
+        "text": "Gleis 4",
+        "meaning": { "en": "platform 4" },
+        "picture": { "kind": "sign", "text": "Gleis 4" }
+      },
+      {
+        "text": "Gleis 7",
+        "meaning": { "en": "platform 7" },
+        "picture": { "kind": "sign", "text": "Gleis 7" }
+      },
+      {
+        "text": "Gleis 14",
+        "meaning": { "en": "platform 14" },
+        "picture": { "kind": "sign", "text": "Gleis 14" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Heute fährt er von Gleis 4.",
+    "explanation": { "en": "Not platform 7 today, and not 14. The man says twice: \"von Gleis 4\"." }
+  },
+  {
+    "id": "h1-umsteigen",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "question": "Wo muss der Mann umsteigen?",
+    "lines": [
+      { "voice": "m1", "text": "Entschuldigung, wie komme ich zum Museum?" },
+      { "voice": "w1", "text": "Nehmen Sie hier am Hauptbahnhof die Linie 5. Steigen Sie am Markt um." },
+      { "voice": "m1", "text": "Am Markt? Nicht am Rathaus?" },
+      { "voice": "w1", "text": "Nein, am Markt. Dort fährt der Bus 12 zum Museum." },
+      { "voice": "m1", "text": "Vielen Dank!" }
+    ],
+    "options": [
+      {
+        "text": "am Hauptbahnhof",
+        "meaning": { "en": "at the main station" },
+        "picture": { "kind": "sign", "text": "Hauptbahnhof" }
+      },
+      {
+        "text": "am Markt",
+        "meaning": { "en": "at the market" },
+        "picture": { "kind": "sign", "text": "Markt" }
+      },
+      {
+        "text": "am Rathaus",
+        "meaning": { "en": "at the town hall" },
+        "picture": { "kind": "sign", "text": "Rathaus" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Steigen Sie am Markt um.",
+    "explanation": { "en": "He gets on at the Hauptbahnhof. \"Steigen Sie am Markt um\": he changes there to bus 12, not at the Rathaus." }
+  },
+  {
+    "id": "h1-taxi",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "question": "Wie viel kostet die Fahrt?",
+    "lines": [
+      { "voice": "w2", "text": "Zum Hotel Sonne, bitte. Was kostet das?" },
+      { "voice": "m2", "text": "Ich glaube, 20 Euro." },
+      { "voice": "w2", "text": "Gut, danke." },
+      { "voice": "m2", "text": "So, wir sind da. Das macht 23 Euro." },
+      { "voice": "w2", "text": "Hier sind 25 Euro. Stimmt so." },
+      { "voice": "m2", "text": "Danke schön! Auf Wiedersehen!" }
+    ],
+    "options": [
+      {
+        "text": "20 Euro",
+        "meaning": { "en": "20 euros" },
+        "picture": { "kind": "price", "amount": "20 €" }
+      },
+      {
+        "text": "23 Euro",
+        "meaning": { "en": "23 euros" },
+        "picture": { "kind": "price", "amount": "23 €" }
+      },
+      {
+        "text": "25 Euro",
+        "meaning": { "en": "25 euros" },
+        "picture": { "kind": "price", "amount": "25 €" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Das macht 23 Euro.",
+    "explanation": { "en": "At the start the driver says 20 euros. At the hotel the driver says \"Das macht 23 Euro\". She gives 25 and he keeps the rest." }
+  },
+  {
+    "id": "h1-fieber",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "question": "Was soll der Mann machen?",
+    "lines": [
+      { "voice": "m1", "text": "Guten Tag, Frau Doktor. Ich habe Fieber und Kopfschmerzen." },
+      { "voice": "w2", "text": "Ja, Sie haben 39 Grad. Bleiben Sie drei Tage im Bett." },
+      { "voice": "m1", "text": "Und kann ich morgen arbeiten?" },
+      { "voice": "w2", "text": "Nein, Sie bleiben zu Hause im Bett." },
+      { "voice": "m1", "text": "Und am Mittwoch spiele ich Fußball." },
+      { "voice": "w2", "text": "Nein, diese Woche bitte keinen Sport." }
+    ],
+    "options": [
+      {
+        "text": "im Bett bleiben",
+        "meaning": { "en": "stay in bed" },
+        "picture": { "kind": "icon", "name": "bed" }
+      },
+      {
+        "text": "arbeiten",
+        "meaning": { "en": "work" },
+        "picture": { "kind": "icon", "name": "computer" }
+      },
+      {
+        "text": "Fußball spielen",
+        "meaning": { "en": "play football" },
+        "picture": { "kind": "icon", "name": "football" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Bleiben Sie drei Tage im Bett.",
+    "explanation": { "en": "The doctor says \"Bleiben Sie drei Tage im Bett\". No work and \"keinen Sport\" this week." }
+  },
+  {
+    "id": "h1-tabletten",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "question": "Wie viel bezahlt die Frau?",
+    "lines": [
+      { "voice": "w1", "text": "Guten Tag. Ich habe Halsschmerzen. Haben Sie Tabletten?" },
+      { "voice": "m2", "text": "Ja. Die kleine Packung kostet 4,95 Euro, die große Packung 8,50 Euro." },
+      { "voice": "w1", "text": "Ich nehme die große Packung." },
+      { "voice": "m2", "text": "Möchten Sie auch einen Tee für den Hals? Er kostet 3,60 Euro." },
+      { "voice": "w1", "text": "Nein, danke. Tee habe ich zu Hause." }
+    ],
+    "options": [
+      {
+        "text": "3,60 Euro",
+        "meaning": { "en": "3.60 euros" },
+        "picture": { "kind": "price", "amount": "3,60 €" }
+      },
+      {
+        "text": "4,95 Euro",
+        "meaning": { "en": "4.95 euros" },
+        "picture": { "kind": "price", "amount": "4,95 €" }
+      },
+      {
+        "text": "8,50 Euro",
+        "meaning": { "en": "8.50 euros" },
+        "picture": { "kind": "price", "amount": "8,50 €" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Ich nehme die große Packung.",
+    "explanation": { "en": "She takes \"die große Packung\", and the big pack costs 8.50 euros. She does not buy the tea." }
+  },
+  {
+    "id": "h1-pruefung",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "lernen",
+    "difficulty": 2,
+    "question": "Wann ist die Prüfung?",
+    "lines": [
+      { "voice": "m2", "text": "Frau Wagner, ist die Prüfung am 8. März?" },
+      { "voice": "w1", "text": "Nein. Am 8. März schreiben wir nur einen Test im Kurs." },
+      { "voice": "m2", "text": "Und wann ist die Prüfung?" },
+      { "voice": "w1", "text": "Eine Woche später, am 15. März. Bitte melden Sie sich bis zum 1. März an." },
+      { "voice": "m2", "text": "Gut, das mache ich heute. Danke!" }
+    ],
+    "options": [
+      {
+        "text": "am 1. März",
+        "meaning": { "en": "on 1 March" },
+        "picture": { "kind": "date", "top": "März", "main": "1" }
+      },
+      {
+        "text": "am 8. März",
+        "meaning": { "en": "on 8 March" },
+        "picture": { "kind": "date", "top": "März", "main": "8" }
+      },
+      {
+        "text": "am 15. März",
+        "meaning": { "en": "on 15 March" },
+        "picture": { "kind": "date", "top": "März", "main": "15" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Eine Woche später, am 15. März.",
+    "explanation": { "en": "On 8 March there is only a test in the course, and 1 March is the last day to sign up. The exam is \"am 15. März\"." }
+  },
+  {
+    "id": "h1-heft",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "lernen",
+    "difficulty": 1,
+    "question": "Was soll der Mann morgen mitbringen?",
+    "lines": [
+      { "voice": "m1", "text": "Frau Klein, brauchen wir morgen unser Buch?" },
+      { "voice": "w2", "text": "Nein, morgen brauchen Sie kein Buch. Wir arbeiten am Computer." },
+      { "voice": "m1", "text": "Muss ich meinen Computer mitbringen?" },
+      { "voice": "w2", "text": "Nein, die Schule hat Computer. Aber bringen Sie bitte ein Heft mit." },
+      { "voice": "m1", "text": "Gut, ein Heft. Bis morgen!" }
+    ],
+    "options": [
+      {
+        "text": "ein Heft",
+        "meaning": { "en": "an exercise book" },
+        "picture": { "kind": "icon", "name": "notebook" }
+      },
+      {
+        "text": "das Buch",
+        "meaning": { "en": "the book" },
+        "picture": { "kind": "icon", "name": "book" }
+      },
+      {
+        "text": "einen Computer",
+        "meaning": { "en": "a computer" },
+        "picture": { "kind": "icon", "name": "computer" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "Aber bringen Sie bitte ein Heft mit.",
+    "explanation": { "en": "No book tomorrow, and the school has computers. \"Aber bringen Sie bitte ein Heft mit.\"" }
+  },
+  {
+    "id": "h1-bibliothek",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "freizeit",
+    "difficulty": 3,
+    "question": "Wann muss die Frau den Film zurückgeben?",
+    "lines": [
+      { "voice": "w2", "text": "Guten Tag. Ich nehme diese zwei Bücher und den Film mit." },
+      { "voice": "m2", "text": "Gern. Heute ist der 3. Mai. Die Bücher bringen Sie bitte bis zum 24. Mai zurück." },
+      { "voice": "w2", "text": "Und den Film?" },
+      { "voice": "m2", "text": "Den Film haben Sie nur eine Woche, bis zum 10. Mai." },
+      { "voice": "w2", "text": "Gut, danke!" }
+    ],
+    "options": [
+      {
+        "text": "am 3. Mai",
+        "meaning": { "en": "on 3 May" },
+        "picture": { "kind": "date", "top": "Mai", "main": "3" }
+      },
+      {
+        "text": "am 10. Mai",
+        "meaning": { "en": "on 10 May" },
+        "picture": { "kind": "date", "top": "Mai", "main": "10" }
+      },
+      {
+        "text": "am 24. Mai",
+        "meaning": { "en": "on 24 May" },
+        "picture": { "kind": "date", "top": "Mai", "main": "24" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Den Film haben Sie nur eine Woche, bis zum 10. Mai.",
+    "explanation": { "en": "Today is 3 May and the books go back on 24 May. The question is about the film: \"nur eine Woche, bis zum 10. Mai\"." }
+  },
+  {
+    "id": "h1-paket",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "question": "Was kostet das Paket?",
+    "lines": [
+      { "voice": "w1", "text": "Guten Tag. Ich möchte das Paket nach Polen schicken." },
+      { "voice": "m1", "text": "Gern. Bis 2 Kilo kostet das 14,50 Euro." },
+      { "voice": "w1", "text": "Das Paket ist aber schwer." },
+      { "voice": "m1", "text": "Ja, das sind 3 Kilo. Bis 5 Kilo kostet es 16,50 Euro." },
+      { "voice": "w1", "text": "Gut. Hier sind 20 Euro." }
+    ],
+    "options": [
+      {
+        "text": "14,50 Euro",
+        "meaning": { "en": "14.50 euros" },
+        "picture": { "kind": "price", "amount": "14,50 €" }
+      },
+      {
+        "text": "16,50 Euro",
+        "meaning": { "en": "16.50 euros" },
+        "picture": { "kind": "price", "amount": "16,50 €" }
+      },
+      {
+        "text": "20 Euro",
+        "meaning": { "en": "20 euros" },
+        "picture": { "kind": "price", "amount": "20 €" }
+      }
+    ],
+    "correct": 1,
+    "evidence": "Bis 5 Kilo kostet es 16,50 Euro.",
+    "explanation": { "en": "The parcel has 3 kilos, so it is more than 2. \"Bis 5 Kilo kostet es 16,50 Euro.\" She pays with 20 euros." }
+  },
+  {
+    "id": "h1-regenschirm",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "question": "Was nimmt der Mann mit?",
+    "lines": [
+      { "voice": "w2", "text": "Gehst du jetzt in die Stadt? Nimmst du einen Pullover mit? Es ist kalt." },
+      { "voice": "m2", "text": "Nein, ich habe meine Jacke. Die ist warm." },
+      { "voice": "w2", "text": "Aber es regnet bald. Hier ist der Regenschirm. Und brauchst du deine Tasche?" },
+      { "voice": "m2", "text": "Danke, den Regenschirm nehme ich mit. Die Tasche brauche ich nicht." }
+    ],
+    "options": [
+      {
+        "text": "den Regenschirm",
+        "meaning": { "en": "the umbrella" },
+        "picture": { "kind": "icon", "name": "umbrella" }
+      },
+      {
+        "text": "einen Pullover",
+        "meaning": { "en": "a pullover" },
+        "picture": { "kind": "icon", "name": "pullover" }
+      },
+      {
+        "text": "die Tasche",
+        "meaning": { "en": "the bag" },
+        "picture": { "kind": "icon", "name": "bag" }
+      }
+    ],
+    "correct": 0,
+    "evidence": "den Regenschirm nehme ich mit",
+    "explanation": { "en": "He does not want a pullover because his jacket is warm. He says \"den Regenschirm nehme ich mit\". He does not need the bag." }
+  },
+  {
+    "id": "h1-bank",
+    "type": "audio_choice",
+    "examPart": "H1",
+    "topic": "alltag",
+    "difficulty": 1,
+    "question": "Wann macht die Bank heute zu?",
+    "lines": [
+      { "voice": "m1", "text": "Ist die Bank heute Nachmittag noch offen?" },
+      { "voice": "m2", "text": "Ich glaube, sie macht heute schon um 12 Uhr zu." },
+      { "voice": "m1", "text": "Nein, das ist am Freitag. Heute ist Donnerstag." },
+      { "voice": "m2", "text": "Ach ja, richtig. Am Donnerstag ist die Bank bis 18 Uhr offen. Von Montag bis Mittwoch nur bis 16 Uhr." },
+      { "voice": "m1", "text": "Super, dann gehe ich nach der Arbeit zur Bank." }
+    ],
+    "options": [
+      {
+        "text": "um 12 Uhr",
+        "meaning": { "en": "at 12 o'clock" },
+        "picture": { "kind": "clock", "time": "12:00" }
+      },
+      {
+        "text": "um 16 Uhr",
+        "meaning": { "en": "at 4 p.m." },
+        "picture": { "kind": "clock", "time": "16:00" }
+      },
+      {
+        "text": "um 18 Uhr",
+        "meaning": { "en": "at 6 p.m." },
+        "picture": { "kind": "clock", "time": "18:00" }
+      }
+    ],
+    "correct": 2,
+    "evidence": "Am Donnerstag ist die Bank bis 18 Uhr offen.",
+    "explanation": { "en": "The bank closes at 12 only on Friday. Today is Thursday: \"Am Donnerstag ist die Bank bis 18 Uhr offen.\"" }
+  }
+]

@@ -1,0 +1,745 @@
+[
+  {
+    "id": "l1-mail-tandem",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "person",
+    "format": "email",
+    "text": "Hallo Anna,\nich heiße Javier und komme aus Spanien. Ich bin 31 Jahre alt und wohne seit zwei Monaten in Leipzig. Ich bin Koch und arbeite in einem Restaurant am Markt. Ich spreche Spanisch und Englisch, aber mein Deutsch ist noch nicht so gut. Wir können uns gern am Dienstag treffen. Ich habe aber nur am Vormittag Zeit.\nViele Grüße\nJavier",
+    "statements": [
+      {
+        "text": "Javier wohnt schon lange in Leipzig.",
+        "correct": false,
+        "evidence": "wohne seit zwei Monaten in Leipzig",
+        "explanation": {
+          "en": "Not long: \"seit zwei Monaten\" means only for two months."
+        }
+      },
+      {
+        "text": "Javier arbeitet in einem Restaurant.",
+        "correct": true,
+        "evidence": "arbeite in einem Restaurant am Markt",
+        "explanation": {
+          "en": "He is a cook: \"arbeite in einem Restaurant am Markt\"."
+        }
+      },
+      {
+        "text": "Javier möchte Anna am Vormittag treffen.",
+        "correct": true,
+        "evidence": "Ich habe aber nur am Vormittag Zeit",
+        "explanation": {
+          "en": "On Tuesday he is only free in the morning: \"nur am Vormittag\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-notiz-einkauf",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "einkaufen",
+    "format": "note",
+    "text": "Hallo Paul,\nich bin bis Sonntag bei meinen Eltern in Köln. Kannst du bitte morgen einkaufen? Wir brauchen Milch, Eier, Käse und Kaffee. Brot haben wir noch genug. Das Geld liegt in der Küche neben dem Kühlschrank. Und bitte vergiss die Blumen auf dem Balkon nicht. Sie brauchen jeden Tag Wasser.\nDanke!\nSara",
+    "statements": [
+      {
+        "text": "Paul soll morgen Brot kaufen.",
+        "correct": false,
+        "evidence": "Brot haben wir noch genug",
+        "explanation": {
+          "en": "No bread: \"Brot haben wir noch genug\" means there is still enough at home."
+        }
+      },
+      {
+        "text": "Das Geld für den Einkauf ist in der Küche.",
+        "correct": true,
+        "evidence": "Das Geld liegt in der Küche",
+        "explanation": {
+          "en": "The money is in the kitchen, next to the fridge."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-brief-heizung",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "wohnen",
+    "format": "letter",
+    "difficulty": 2,
+    "text": "Sehr geehrte Frau Nowak,\nam Donnerstag, 12. Juni, kommt ein Techniker zu Ihnen. Er repariert die Heizung im Bad. Er kommt zwischen 10 und 12 Uhr. Haben Sie am Donnerstag keine Zeit? Dann rufen Sie bitte Frau Berger in unserem Büro an. Das Büro ist von Montag bis Freitag von 8 bis 16 Uhr geöffnet.\nMit freundlichen Grüßen\nThomas Weber, Ihr Vermieter",
+    "statements": [
+      {
+        "text": "Der Techniker kommt am Vormittag.",
+        "correct": true,
+        "evidence": "Er kommt zwischen 10 und 12 Uhr",
+        "explanation": {
+          "en": "Between 10 and 12 (\"zwischen 10 und 12 Uhr\") is in the morning."
+        }
+      },
+      {
+        "text": "Der Techniker repariert die Heizung in der Küche.",
+        "correct": false,
+        "evidence": "Er repariert die Heizung im Bad",
+        "explanation": {
+          "en": "The heating in the bathroom, not the kitchen: \"die Heizung im Bad\"."
+        }
+      },
+      {
+        "text": "Frau Nowak kann am Freitag um 15 Uhr im Büro anrufen.",
+        "correct": true,
+        "evidence": "von Montag bis Freitag von 8 bis 16 Uhr geöffnet",
+        "explanation": {
+          "en": "The office is open Monday to Friday until 4 pm, so Friday at 3 pm is fine."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-notiz-abendessen",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "essen",
+    "format": "note",
+    "text": "Hallo Jonas,\nheute Abend kommen Maria und Tom zum Essen. Ich koche Fisch mit Reis und Salat. Ich bin aber erst um 18.30 Uhr zu Hause. Kannst du bitte schon den Reis kochen? Getränke habe ich gestern gekauft. Aber das Brot ist alt. Kannst du bitte in der Bäckerei ein frisches Brot kaufen?\nDanke!\nLena",
+    "statements": [
+      {
+        "text": "Lena kocht heute Abend Fleisch.",
+        "correct": false,
+        "evidence": "Ich koche Fisch mit Reis und Salat",
+        "explanation": {
+          "en": "She is cooking fish, not meat: \"Fisch mit Reis und Salat\"."
+        }
+      },
+      {
+        "text": "Jonas soll Getränke kaufen.",
+        "correct": false,
+        "evidence": "Getränke habe ich gestern gekauft",
+        "explanation": {
+          "en": "Lena bought the drinks yesterday: \"habe ich gestern gekauft\"."
+        }
+      },
+      {
+        "text": "Jonas soll in die Bäckerei gehen.",
+        "correct": true,
+        "evidence": "Kannst du bitte in der Bäckerei ein frisches Brot kaufen?",
+        "explanation": {
+          "en": "The bread is old, so he should buy fresh bread at the bakery."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-brief-praxis",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "gesundheit",
+    "format": "letter",
+    "text": "Liebe Patienten,\nvom 14. bis 18. Oktober ist unsere Praxis geschlossen. Dr. Hoffmann macht Urlaub. In dieser Woche gehen Sie bitte zu Dr. Arslan in die Lindenstraße 8. Sie brauchen ein Rezept? Dann holen Sie es bitte bis Freitag, 11. Oktober, bei uns. Ab Montag, 21. Oktober, sind wir wieder für Sie da.\nIhre Praxis Dr. Hoffmann",
+    "statements": [
+      {
+        "text": "Die Praxis ist im Oktober eine Woche geschlossen.",
+        "correct": true,
+        "evidence": "vom 14. bis 18. Oktober ist unsere Praxis geschlossen",
+        "explanation": {
+          "en": "From Monday 14 to Friday 18 October the practice is closed (geschlossen)."
+        }
+      },
+      {
+        "text": "Dr. Arslan macht im Oktober Urlaub.",
+        "correct": false,
+        "evidence": "Dr. Hoffmann macht Urlaub",
+        "explanation": {
+          "en": "Dr. Hoffmann is on holiday. Dr. Arslan is the doctor you go to in that week."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-mail-bahnhof",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "verkehr",
+    "format": "email",
+    "text": "Hallo Thomas,\nich komme am Samstag nach Köln! Ich fahre mit dem Zug. Er kommt um 14.20 Uhr an. Kannst du mich am Bahnhof abholen? Ich habe einen großen Koffer. Ich warte am Ausgang. Am Sonntag fahre ich schon um 9 Uhr zurück, denn am Montag muss ich arbeiten.\nBis Samstag!\nOlga",
+    "statements": [
+      {
+        "text": "Olga fährt mit dem Auto nach Köln.",
+        "correct": false,
+        "evidence": "Ich fahre mit dem Zug",
+        "explanation": {
+          "en": "She is coming by train: \"Ich fahre mit dem Zug\"."
+        }
+      },
+      {
+        "text": "Thomas soll Olga am Bahnhof abholen.",
+        "correct": true,
+        "evidence": "Kannst du mich am Bahnhof abholen?",
+        "explanation": {
+          "en": "Olga asks him to pick her up at the station: \"am Bahnhof abholen\"."
+        }
+      },
+      {
+        "text": "Olga bleibt bis Montag in Köln.",
+        "correct": false,
+        "evidence": "Am Sonntag fahre ich schon um 9 Uhr zurück",
+        "explanation": {
+          "en": "She goes back on Sunday morning, because she works on Monday."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-brief-verein",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "freizeit",
+    "format": "letter",
+    "text": "Liebe Freunde,\nam Sonntag, 21. September, machen wir einen Ausflug mit dem Fahrrad. Wir treffen uns um 10 Uhr am Bahnhof und fahren zusammen in den Wald. Um 13 Uhr essen wir dort in einem Restaurant. Das Essen bezahlen wir. Ihr habt kein Fahrrad? Dann ruft bitte bis Freitag Herrn Becker an. Ihr bekommt ein Fahrrad von uns.\nViele Grüße vom Sportverein am See",
+    "statements": [
+      {
+        "text": "Im Restaurant bezahlt jeder sein Essen.",
+        "correct": false,
+        "evidence": "Das Essen bezahlen wir",
+        "explanation": {
+          "en": "The club pays for the meal: \"Das Essen bezahlen wir\"."
+        }
+      },
+      {
+        "text": "Auch Leute ohne Fahrrad können mitkommen.",
+        "correct": true,
+        "evidence": "Ihr bekommt ein Fahrrad von uns",
+        "explanation": {
+          "en": "No bike is no problem: \"Ihr bekommt ein Fahrrad von uns\", the club gives you one for the trip."
+        }
+      },
+      {
+        "text": "Alle sollen Herrn Becker anrufen.",
+        "correct": false,
+        "evidence": "Ihr habt kein Fahrrad? Dann ruft bitte bis Freitag Herrn Becker an",
+        "explanation": {
+          "en": "Only people without a bike call him: \"Ihr habt kein Fahrrad? Dann ruft bitte … Herrn Becker an\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-notiz-friseur",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "termine",
+    "format": "note",
+    "text": "Lieber Emre,\nder Friseur hat heute angerufen. Dein Termin ist nicht am Dienstag. Er ist jetzt am Mittwoch um 16 Uhr. Am Mittwoch hat Elif aber Fußball, das Training ist bis 17 Uhr. Kannst du sie danach abholen? Ich arbeite am Mittwoch bis 20 Uhr.\nLiebe Grüße\nAyşe",
+    "statements": [
+      {
+        "text": "Emre hat am Dienstag einen Termin beim Friseur.",
+        "correct": false,
+        "evidence": "Dein Termin ist nicht am Dienstag",
+        "explanation": {
+          "en": "The appointment was moved: \"Er ist jetzt am Mittwoch um 16 Uhr\"."
+        }
+      },
+      {
+        "text": "Emre soll Elif am Mittwoch vom Fußball abholen.",
+        "correct": true,
+        "evidence": "Kannst du sie danach abholen?",
+        "explanation": {
+          "en": "Ayşe works until 8 pm, so she asks Emre to pick Elif up after training."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-mail-mutter",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "familie",
+    "format": "email",
+    "text": "Hallo Karim,\nunsere Mutter hat am Sonntag Geburtstag. Sie wird 65! Ich kaufe eine Tasche für sie. Die Tasche kostet 80 Euro. Möchtest du auch etwas bezahlen? Am Sonntag essen wir um 13 Uhr bei Mama. Ich bringe einen Kuchen mit. Kannst du Blumen kaufen?\nBis Sonntag!\nDeine Schwester Amira",
+    "statements": [
+      {
+        "text": "Amira kauft Blumen für die Mutter.",
+        "correct": false,
+        "evidence": "Ich kaufe eine Tasche für sie",
+        "explanation": {
+          "en": "Amira buys a bag. She asks Karim to buy the flowers: \"Kannst du Blumen kaufen?\""
+        }
+      },
+      {
+        "text": "Die Familie isst am Sonntag bei der Mutter.",
+        "correct": true,
+        "evidence": "Am Sonntag essen wir um 13 Uhr bei Mama",
+        "explanation": {
+          "en": "They eat at their mother's at 1 pm: \"bei Mama\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l1-brief-schule",
+    "type": "text_truefalse",
+    "examPart": "L1",
+    "topic": "lernen",
+    "format": "letter",
+    "difficulty": 2,
+    "text": "Liebe Eltern,\nam Freitag, 20. September, haben die Kinder nur bis 11.30 Uhr Schule. Am Nachmittag haben alle Lehrerinnen und Lehrer ein Treffen. Kinder aus Klasse 1 und 2 können aber in der Schule bleiben. Sie bekommen hier ein Mittagessen und spielen bis 16 Uhr. Ihr Kind bleibt hier? Dann rufen Sie bitte bis Mittwoch im Büro an.\nViele Grüße\nIhre Schule am Park",
+    "statements": [
+      {
+        "text": "Am Freitag haben die Kinder keine Schule.",
+        "correct": false,
+        "evidence": "nur bis 11.30 Uhr Schule",
+        "explanation": {
+          "en": "There is school, but only until 11.30: \"nur bis 11.30 Uhr Schule\"."
+        }
+      },
+      {
+        "text": "Ein Kind aus Klasse 1 kann am Freitag in der Schule essen.",
+        "correct": true,
+        "evidence": "Kinder aus Klasse 1 und 2 können aber in der Schule bleiben",
+        "explanation": {
+          "en": "Children in years 1 and 2 can stay: they get lunch (\"ein Mittagessen\") and play until 4 pm."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l3-friseur",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "termine",
+    "difficulty": 2,
+    "place": "An der Tür vom Friseur",
+    "sign": [
+      "Friseur Demir",
+      "Dienstag bis Freitag: 9 bis 18 Uhr",
+      "Samstag: 8 bis 13 Uhr",
+      "Ohne Termin: nur Dienstag und Mittwoch, 9 bis 12 Uhr"
+    ],
+    "statement": "Sie haben keinen Termin. Sie können am Samstag um 10 Uhr kommen.",
+    "correct": false,
+    "explanation": {
+      "en": "Without an appointment (\"Ohne Termin\") only on Tuesday and Wednesday, 9 to 12."
+    }
+  },
+  {
+    "id": "l3-zahnarzt",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "gesundheit",
+    "place": "An der Tür vom Zahnarzt",
+    "sign": [
+      "Zahnarztpraxis Dr. Kaya",
+      "Montag, Dienstag, Donnerstag: 8 bis 12 Uhr und 14 bis 18 Uhr",
+      "Mittwoch und Freitag: 8 bis 12 Uhr"
+    ],
+    "statement": "Am Montag um 15 Uhr ist die Praxis geöffnet.",
+    "correct": true,
+    "explanation": {
+      "en": "On Monday the practice is also open in the afternoon, \"14 bis 18 Uhr\"."
+    }
+  },
+  {
+    "id": "l3-musik",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "wohnen",
+    "place": "Im Haus, an der Haustür",
+    "sign": [
+      "Liebe Nachbarn,",
+      "bitte keine laute Musik von 13 bis 15 Uhr und nach 22 Uhr.",
+      "Danke! Thomas Weber, Ihr Vermieter"
+    ],
+    "statement": "Um 14 Uhr dürfen Sie in Ihrer Wohnung laut Musik hören.",
+    "correct": false,
+    "explanation": {
+      "en": "2 pm is inside the quiet time: no loud music \"von 13 bis 15 Uhr\"."
+    }
+  },
+  {
+    "id": "l3-bank",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "alltag",
+    "place": "In der Bank",
+    "sign": [
+      "Am 24. und 31. Dezember ist unsere Bank geschlossen.",
+      "Geld bekommen Sie am Automaten.",
+      "Der Automat am Eingang ist jeden Tag von 5 bis 24 Uhr offen."
+    ],
+    "statement": "Am 31. Dezember können Sie hier Geld holen.",
+    "correct": true,
+    "explanation": {
+      "en": "The bank is closed, but the cash machine (\"Automat\") is open every day from 5 am to midnight."
+    }
+  },
+  {
+    "id": "l3-buergeramt",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "alltag",
+    "place": "Am Eingang vom Rathaus",
+    "sign": [
+      "Ohne Termin: Montag und Donnerstag, 8 bis 12 Uhr",
+      "Mit Termin: Dienstag, Mittwoch und Freitag, 8 bis 16 Uhr",
+      "Termine bekommen Sie im Internet oder am Telefon."
+    ],
+    "statement": "Einen Termin können Sie auch am Telefon bekommen.",
+    "correct": true,
+    "explanation": {
+      "en": "\"Termine bekommen Sie im Internet oder am Telefon\": you can get an appointment by phone."
+    }
+  },
+  {
+    "id": "l3-kindergarten",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "familie",
+    "place": "Im Kindergarten",
+    "sign": [
+      "Liebe Eltern,",
+      "bitte holen Sie Ihre Kinder bis 16.30 Uhr ab.",
+      "Am Freitag schließen wir schon um 14 Uhr.",
+      "Ihr Kindergarten Sonnenblume"
+    ],
+    "statement": "Am Freitag können Sie Ihr Kind um 15 Uhr abholen.",
+    "correct": false,
+    "explanation": {
+      "en": "On Friday the kindergarten closes at 2 pm (\"schon um 14 Uhr\"), so 3 pm is too late."
+    }
+  },
+  {
+    "id": "l3-tanzen",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "familie",
+    "place": "In der Musikschule",
+    "sign": [
+      "Tanzen für Kinder",
+      "Für Kinder von 4 bis 7 Jahren",
+      "Jeden Mittwoch, 16 bis 17 Uhr, Raum 2",
+      "Die Eltern warten bitte im Café im Erdgeschoss."
+    ],
+    "statement": "Ihre Tochter ist 5 Jahre alt. Sie kann hier tanzen.",
+    "correct": true,
+    "explanation": {
+      "en": "The class is for children from 4 to 7 (\"von 4 bis 7 Jahren\"), so a five-year-old can come."
+    }
+  },
+  {
+    "id": "l3-schulmarkt",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "place": "In der Schule am Park",
+    "sign": [
+      "Markt in der Schule",
+      "Sonntag, 10 bis 15 Uhr: Kleidung, Bücher und Spiele",
+      "Sie möchten etwas verkaufen? Ein Tisch kostet 5 Euro.",
+      "Bitte melden Sie sich bis Freitag im Büro an."
+    ],
+    "statement": "Sie möchten am Sonntag etwas verkaufen. Sie können sich noch am Samstag anmelden.",
+    "correct": false,
+    "explanation": {
+      "en": "You must register by Friday (\"bis Freitag\"), so Saturday is too late."
+    }
+  },
+  {
+    "id": "l3-billiger",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "place": "Im Kaufhaus",
+    "sign": [
+      "Nur diese Woche:",
+      "Alle Hosen und Jacken: 50 % billiger",
+      "Alle Schuhe: 20 % billiger"
+    ],
+    "statement": "Diese Woche sind die Hosen 20 % billiger.",
+    "correct": false,
+    "explanation": {
+      "en": "Trousers are 50 % cheaper (\"Alle Hosen und Jacken: 50 % billiger\"). The 20 % is for shoes."
+    }
+  },
+  {
+    "id": "l3-fitness",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "freizeit",
+    "place": "Am Eingang vom Fitnessstudio",
+    "sign": [
+      "Fitnessstudio Aktiv",
+      "Montag bis Freitag: 6 bis 23 Uhr",
+      "Samstag und Sonntag: 8 bis 20 Uhr"
+    ],
+    "statement": "Sie können am Samstag um 19 Uhr hier trainieren.",
+    "correct": true,
+    "explanation": {
+      "en": "At the weekend it is open from 8 am to 8 pm (\"8 bis 20 Uhr\"), so 7 pm on Saturday is fine."
+    }
+  },
+  {
+    "id": "l3-konzert",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "freizeit",
+    "place": "Im Park",
+    "sign": [
+      "Musik im Park",
+      "Samstag, 19 Uhr: Konzert",
+      "Der Eintritt ist frei.",
+      "Bei Regen: im Rathaus, Bahnhofstraße 3"
+    ],
+    "statement": "Bei Regen gibt es am Samstag kein Konzert.",
+    "correct": false,
+    "explanation": {
+      "en": "The concert still takes place when it rains, in the town hall: \"Bei Regen: im Rathaus\"."
+    }
+  },
+  {
+    "id": "l3-mittagessen",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "essen",
+    "place": "Vor dem Restaurant",
+    "sign": [
+      "Unser Mittagessen",
+      "Montag bis Freitag, 12 bis 14.30 Uhr",
+      "Suppe und Salat: 9,50 €",
+      "Am Wochenende: nur Abendessen ab 18 Uhr"
+    ],
+    "statement": "Am Sonntag um 19 Uhr können Sie hier essen.",
+    "correct": true,
+    "explanation": {
+      "en": "At the weekend there is dinner from 6 pm (\"nur Abendessen ab 18 Uhr\")."
+    }
+  },
+  {
+    "id": "l3-pizza",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "essen",
+    "place": "An der Tür von einem Restaurant",
+    "sign": [
+      "Pizza und Salat",
+      "Jeden Tag von 11 bis 22 Uhr",
+      "Wir bringen Ihr Essen auch nach Hause: von 17 bis 22 Uhr."
+    ],
+    "statement": "Um 20 Uhr bringt das Restaurant Ihnen eine Pizza nach Hause.",
+    "correct": true,
+    "explanation": {
+      "en": "They bring food home from 5 pm to 10 pm (\"von 17 bis 22 Uhr\"), so 8 pm is fine."
+    }
+  },
+  {
+    "id": "l3-kantine",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "arbeit",
+    "place": "In der Kantine",
+    "sign": [
+      "Heute in der Kantine:",
+      "Essen 1: Hähnchen mit Reis, 5,20 €",
+      "Essen 2: Suppe mit Gemüse und Brot, 3,80 €",
+      "Geöffnet von 11.30 bis 14 Uhr"
+    ],
+    "statement": "Heute gibt es in der Kantine ein Essen ohne Fleisch.",
+    "correct": true,
+    "explanation": {
+      "en": "Dish 2 is soup with vegetables and bread (\"Suppe mit Gemüse und Brot\"): no meat."
+    }
+  },
+  {
+    "id": "l3-firma",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "arbeit",
+    "place": "Am Eingang von einer Firma",
+    "sign": [
+      "Firma Schulz",
+      "Sie haben einen Termin? Bitte gehen Sie zuerst zur Information im Erdgeschoss.",
+      "Die Büros sind im 3. und 4. Stock."
+    ],
+    "statement": "Sie haben einen Termin bei der Firma. Sie gehen zuerst in den 3. Stock.",
+    "correct": false,
+    "explanation": {
+      "en": "With an appointment you go to the information desk on the ground floor first (\"zuerst zur Information im Erdgeschoss\")."
+    }
+  },
+  {
+    "id": "l3-automat",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "verkehr",
+    "place": "Im Bahnhof, an einem Automaten",
+    "sign": [
+      "Dieser Automat nimmt kein Bargeld.",
+      "Sie möchten bar bezahlen?",
+      "Dann gehen Sie bitte zum Automaten an Gleis 1."
+    ],
+    "statement": "Sie haben nur Bargeld. Sie können Ihre Fahrkarte an Gleis 1 kaufen.",
+    "correct": true,
+    "explanation": {
+      "en": "This machine takes no cash, but the machine at platform 1 does (\"bar bezahlen\" means pay in cash)."
+    }
+  },
+  {
+    "id": "l3-haltestelle",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "verkehr",
+    "difficulty": 2,
+    "place": "An der Haltestelle Rathaus",
+    "sign": [
+      "Bus 12: Rathaus – Bahnhof",
+      "Jeden Tag von 5 bis 20 Uhr: alle 10 Minuten",
+      "Ab 20 Uhr: alle 30 Minuten",
+      "Der letzte Bus fährt um 23.40 Uhr."
+    ],
+    "statement": "Nach 23 Uhr fährt hier noch ein Bus.",
+    "correct": true,
+    "explanation": {
+      "en": "The last bus leaves at 23.40 (\"Der letzte Bus fährt um 23.40 Uhr\"), so there is still a bus after 11 pm."
+    }
+  },
+  {
+    "id": "l3-fahrrad",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "verkehr",
+    "place": "Im Zug, an der Tür",
+    "sign": [
+      "Fahrräder im Zug:",
+      "Montag bis Freitag nicht von 6 bis 9 Uhr und nicht von 16 bis 18 Uhr.",
+      "Am Wochenende immer."
+    ],
+    "statement": "Sie dürfen am Samstag um 8 Uhr mit dem Fahrrad in den Zug.",
+    "correct": true,
+    "explanation": {
+      "en": "The times without bikes are only Monday to Friday. At the weekend bikes are always allowed (\"Am Wochenende immer\")."
+    }
+  },
+  {
+    "id": "l3-anmeldung-kurs",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "lernen",
+    "place": "In der Volkshochschule",
+    "sign": [
+      "Anmeldung für die Kurse im Herbst",
+      "ab 1. September",
+      "Montag bis Donnerstag, 9 bis 13 Uhr, Raum 5",
+      "oder im Internet"
+    ],
+    "statement": "Sie können sich am Freitag in Raum 5 anmelden.",
+    "correct": false,
+    "explanation": {
+      "en": "Room 5 is open for registration only Monday to Thursday (\"Montag bis Donnerstag\")."
+    }
+  },
+  {
+    "id": "l3-pruefung",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "lernen",
+    "place": "In der Sprachschule, an der Tür von Raum 4",
+    "sign": [
+      "Prüfung A1 am Samstag",
+      "Beginn: 9 Uhr",
+      "Bitte kommen Sie schon um 8.30 Uhr.",
+      "Bringen Sie Ihren Ausweis mit."
+    ],
+    "statement": "Sie sollen um 8.30 Uhr in der Sprachschule sein.",
+    "correct": true,
+    "explanation": {
+      "en": "The exam begins at 9, but you should come at 8.30: \"Bitte kommen Sie schon um 8.30 Uhr\"."
+    }
+  },
+  {
+    "id": "l3-passfoto",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "person",
+    "place": "Am Fenster von einem Geschäft",
+    "sign": [
+      "Fotos für Pass und Ausweis",
+      "4 Fotos: 12 €",
+      "Ohne Termin!",
+      "Ihre Fotos sind in 10 Minuten fertig."
+    ],
+    "statement": "Sie bekommen Ihre Fotos erst morgen.",
+    "correct": false,
+    "explanation": {
+      "en": "You get them at once: \"in 10 Minuten fertig\" means ready in ten minutes."
+    }
+  },
+  {
+    "id": "l3-anmeldung-adresse",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "person",
+    "place": "Im Rathaus",
+    "sign": [
+      "Neu in der Stadt?",
+      "Bitte melden Sie hier Ihre Adresse an.",
+      "Sie haben 14 Tage Zeit.",
+      "Bringen Sie Ihren Pass oder Ausweis mit."
+    ],
+    "statement": "Sie haben für die Anmeldung einen Monat Zeit.",
+    "correct": false,
+    "explanation": {
+      "en": "You have only 14 days (\"14 Tage Zeit\"), not a month."
+    }
+  },
+  {
+    "id": "l3-sprechstunde",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "termine",
+    "place": "In der Schule, an einer Tür",
+    "sign": [
+      "Termine bei Frau Schulz",
+      "Diese Woche nicht am Dienstag!",
+      "Am Donnerstag: 10 bis 11 Uhr"
+    ],
+    "statement": "Sie können Frau Schulz am Donnerstag um 10.30 Uhr sprechen.",
+    "correct": true,
+    "explanation": {
+      "en": "This week she is not there on Tuesday, but on Thursday from 10 to 11, so 10.30 is fine."
+    }
+  },
+  {
+    "id": "l3-anmeldung-praxis",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "gesundheit",
+    "place": "In der Arztpraxis, an der Anmeldung",
+    "sign": [
+      "Bitte zeigen Sie zuerst hier Ihre Karte von der Krankenkasse.",
+      "Dann nehmen Sie bitte im Wartezimmer Platz."
+    ],
+    "statement": "Sie gehen zuerst ins Wartezimmer.",
+    "correct": false,
+    "explanation": {
+      "en": "First you show your health insurance card at the desk (\"zuerst hier\"), then you go to the waiting room."
+    }
+  },
+  {
+    "id": "l3-klingel",
+    "type": "sign_truefalse",
+    "examPart": "L3",
+    "topic": "wohnen",
+    "place": "An der Haustür, an den Klingeln",
+    "sign": [
+      "Erdgeschoss: Praxis Dr. Kaya",
+      "1. Stock: Familie Yılmaz",
+      "2. Stock: S. Weber",
+      "3. Stock: Sprachschule Berger"
+    ],
+    "statement": "Familie Yılmaz wohnt im 2. Stock.",
+    "correct": false,
+    "explanation": {
+      "en": "The Yılmaz family lives on the 1st floor (\"1. Stock: Familie Yılmaz\"). S. Weber lives on the 2nd."
+    }
+  }
+]

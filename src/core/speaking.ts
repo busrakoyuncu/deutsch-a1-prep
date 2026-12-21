@@ -1,4 +1,5 @@
 import type { QuestionKind, Said, Speaking } from '@/content/schema';
+import { numberWord } from './german/spoken';
 import { editDistance, normalizeLoose } from './german/text';
 import { finiteForms } from './german/verbs';
 import { checkWordOrder, splitClauses, type OrderIssue } from './german/word-order';
@@ -109,7 +110,9 @@ const isStatement = (text: string): boolean => {
  * and for longer words also with one slip of the tongue or the keyboard.
  */
 export function usesWord(text: string, stems: string[]): boolean {
-  const words = plain(text).split(' ');
+  // A speech program writes numbers as digits ("halb 10", "9:30"). The card spells them, so the digits are spelled too.
+  const spelled = text.replace(/\d+/g, (digits) => (Number(digits) <= 9999 ? ` ${numberWord(Number(digits))} ` : digits));
+  const words = plain(spelled).split(' ');
   return stems.map(plain).some((stem) =>
     words.some((word) => word.startsWith(stem) || word.endsWith(stem) || (stem.length >= 5 && (word.includes(stem) || editDistance(word.slice(0, stem.length), stem) <= 1))),
   );

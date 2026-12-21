@@ -18,6 +18,12 @@ export function sharesOf(states: ExerciseState[]): { right: number; tried: numbe
 }
 
 /**
+ * A fill that stands for something is never too thin to see: one right answer among a thousand exercises still shows
+ * as a short pill. A share of nothing stays nothing.
+ */
+const fill = (share: number): CSSProperties => ({ '--to': Math.min(1, Math.max(0, share)), '--least': share > 0 ? '0.75rem' : '0px' }) as CSSProperties;
+
+/**
  * Progress as one solid bar: the skill colour for everything answered right, a pale tone of it for what was tried.
  * With `before`, the bar starts where it stood before the round and grows to where it stands now.
  * `className` sets its height.
@@ -31,7 +37,7 @@ export function Bar({ states, before, label, decor = false, className = 'h-1.5' 
   if (now.tried === 0) return decor || !label ? null : <span className="sr-only">{label}</span>;
   const layer = (kind: 'tried' | 'right') => {
     const grows = was !== undefined && was[kind] !== now[kind];
-    const style = { '--to': now[kind], ...(grows && { '--from': was[kind] }) } as CSSProperties;
+    const style = { ...fill(now[kind]), ...(grows && { '--from': was[kind] }) } as CSSProperties;
     return <span className={`bar-fill ${kind === 'tried' ? 'bar-tried' : ''}`} data-grow={grows ? '' : undefined} style={style} />;
   };
   return <span role={decor ? undefined : 'img'} aria-hidden={decor || undefined} aria-label={decor ? undefined : label} className={`bar ${className}`}>{layer('tried')}{layer('right')}</span>;
@@ -39,7 +45,7 @@ export function Bar({ states, before, label, decor = false, className = 'h-1.5' 
 
 /** A plain bar, filled to a share from 0 to 1. It is decoration: the same is always said in words next to it. */
 export const ShareBar = ({ share, className = 'h-1.5' }: { share: number; className?: string }) => (
-  <span aria-hidden className={`bar ${className}`}><span className="bar-fill" style={{ '--to': Math.min(1, Math.max(0, share)) } as CSSProperties} /></span>
+  <span aria-hidden className={`bar ${className}`}><span className="bar-fill" style={fill(share)} /></span>
 );
 
 /** How far an open round is: a short bar, and the same in words for a screen reader. */

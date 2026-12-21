@@ -1,0 +1,1209 @@
+[
+  {
+    "id": "p3-paket",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "alltag",
+    "voice": "w1",
+    "picture": {
+      "kind": "icon",
+      "name": "package"
+    },
+    "word": "das Paket",
+    "meaning": {
+      "en": "a parcel"
+    },
+    "stems": [
+      "paket"
+    ],
+    "requests": [
+      {
+        "de": "Können Sie bitte das Paket zur Post bringen?",
+        "meaning": {
+          "en": "Can you take the parcel to the post office, please?"
+        }
+      },
+      {
+        "de": "Bring bitte mein Paket zur Post.",
+        "meaning": {
+          "en": "Please take my parcel to the post office."
+        }
+      },
+      {
+        "de": "Holst du bitte mein Paket bei der Post ab?",
+        "meaning": {
+          "en": "Will you pick up my parcel at the post office, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Ich gehe heute noch zur Post.",
+      "meaning": {
+        "en": "Yes, gladly. I am going to the post office later today."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "trash"
+      },
+      "word": "der Müll",
+      "meaning": {
+        "en": "the rubbish"
+      },
+      "request": {
+        "de": "Nimm bitte den Müll mit.",
+        "meaning": {
+          "en": "Please take the rubbish with you."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, klar. Kein Problem.",
+          "meaning": {
+            "en": "Yes, sure. No problem."
+          }
+        },
+        {
+          "de": "Ja, mache ich.",
+          "meaning": {
+            "en": "Yes, I will."
+          }
+        },
+        {
+          "de": "Tut mir leid, ich habe jetzt keine Zeit.",
+          "meaning": {
+            "en": "Sorry, I have no time now."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-radio",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "familie",
+    "voice": "m1",
+    "picture": {
+      "kind": "icon",
+      "name": "radio"
+    },
+    "word": "das Radio",
+    "meaning": {
+      "en": "the radio"
+    },
+    "stems": [
+      "radio"
+    ],
+    "requests": [
+      {
+        "de": "Machen Sie bitte das Radio aus.",
+        "meaning": {
+          "en": "Please turn off the radio."
+        }
+      },
+      {
+        "de": "Machst du bitte das Radio an?",
+        "meaning": {
+          "en": "Will you turn on the radio, please?"
+        }
+      },
+      {
+        "de": "Kannst du das Radio bitte leiser machen?",
+        "meaning": {
+          "en": "Can you turn the radio down, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, sofort.",
+      "meaning": {
+        "en": "Yes, right away."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "baby"
+      },
+      "word": "das Baby",
+      "meaning": {
+        "en": "the baby"
+      },
+      "request": {
+        "de": "Sei bitte leise. Das Baby schläft.",
+        "meaning": {
+          "en": "Please be quiet. The baby is sleeping."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Oh, Entschuldigung. Natürlich.",
+          "meaning": {
+            "en": "Oh, sorry. Of course."
+          }
+        },
+        {
+          "de": "Ja, klar. Kein Problem.",
+          "meaning": {
+            "en": "Yes, sure. No problem."
+          }
+        },
+        {
+          "de": "Ja, gut. Ich mache die Musik aus.",
+          "meaning": {
+            "en": "Yes, all right. I will turn off the music."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-gabel",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "essen",
+    "voice": "w2",
+    "picture": {
+      "kind": "icon",
+      "name": "fork"
+    },
+    "word": "die Gabel",
+    "meaning": {
+      "en": "a fork"
+    },
+    "stems": [
+      "gabel"
+    ],
+    "requests": [
+      {
+        "de": "Bringen Sie mir bitte eine Gabel.",
+        "meaning": {
+          "en": "Please bring me a fork."
+        }
+      },
+      {
+        "de": "Kann ich bitte eine Gabel haben?",
+        "meaning": {
+          "en": "Can I have a fork, please?"
+        }
+      },
+      {
+        "de": "Ich brauche bitte noch eine Gabel.",
+        "meaning": {
+          "en": "I need another fork, please."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Oh, Entschuldigung. Hier, bitte.",
+      "meaning": {
+        "en": "Oh, sorry. Here you are."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "wine"
+      },
+      "word": "der Wein",
+      "meaning": {
+        "en": "a glass of wine"
+      },
+      "request": {
+        "de": "Ich hätte gern ein Glas Wein, bitte.",
+        "meaning": {
+          "en": "I would like a glass of wine, please."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Gern. Rot oder weiß?",
+          "meaning": {
+            "en": "Gladly. Red or white?"
+          }
+        },
+        {
+          "de": "Ja, sofort.",
+          "meaning": {
+            "en": "Yes, right away."
+          }
+        },
+        {
+          "de": "Tut mir leid, wir haben keinen Wein.",
+          "meaning": {
+            "en": "Sorry, we have no wine."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-karte",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "einkaufen",
+    "voice": "m2",
+    "picture": {
+      "kind": "icon",
+      "name": "card"
+    },
+    "word": "die Karte",
+    "meaning": {
+      "en": "a bank card"
+    },
+    "stems": [
+      "karte"
+    ],
+    "requests": [
+      {
+        "de": "Kann ich bitte mit Karte bezahlen?",
+        "meaning": {
+          "en": "Can I pay by card, please?"
+        }
+      },
+      {
+        "de": "Ich möchte bitte mit Karte zahlen.",
+        "meaning": {
+          "en": "I would like to pay by card, please."
+        }
+      },
+      {
+        "de": "Darf ich bitte mit Karte bezahlen?",
+        "meaning": {
+          "en": "May I pay by card, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Tut mir leid, hier nur bar.",
+      "meaning": {
+        "en": "Sorry, cash only here."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "price",
+        "amount": "2 €"
+      },
+      "word": "zwei Euro",
+      "meaning": {
+        "en": "two euros"
+      },
+      "request": {
+        "de": "Hast du bitte zwei Euro für mich?",
+        "meaning": {
+          "en": "Do you have two euros for me, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, klar. Hier, bitte.",
+          "meaning": {
+            "en": "Yes, sure. Here you are."
+          }
+        },
+        {
+          "de": "Ja, einen Moment, bitte.",
+          "meaning": {
+            "en": "Yes, one moment, please."
+          }
+        },
+        {
+          "de": "Tut mir leid, ich habe kein Geld dabei.",
+          "meaning": {
+            "en": "Sorry, I have no money with me."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-zahn",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "gesundheit",
+    "voice": "w1",
+    "picture": {
+      "kind": "icon",
+      "name": "tooth"
+    },
+    "word": "der Zahn",
+    "meaning": {
+      "en": "a tooth"
+    },
+    "stems": [
+      "zahn",
+      "zähne"
+    ],
+    "requests": [
+      {
+        "de": "Ich möchte bitte einen Termin beim Zahnarzt.",
+        "meaning": {
+          "en": "I would like an appointment with the dentist, please."
+        }
+      },
+      {
+        "de": "Kann ich bitte heute noch kommen? Mein Zahn tut sehr weh.",
+        "meaning": {
+          "en": "Can I come today, please? My tooth hurts a lot."
+        }
+      },
+      {
+        "de": "Haben Sie bitte heute noch einen Termin? Mein Zahn tut weh.",
+        "meaning": {
+          "en": "Do you have an appointment today, please? My tooth hurts."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, natürlich. Kommen Sie um elf Uhr.",
+      "meaning": {
+        "en": "Yes, of course. Come at eleven o'clock."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "pharmacy"
+      },
+      "word": "die Apotheke",
+      "meaning": {
+        "en": "the pharmacy"
+      },
+      "request": {
+        "de": "Kannst du bitte für mich zur Apotheke gehen?",
+        "meaning": {
+          "en": "Can you go to the pharmacy for me, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, klar. Was brauchst du?",
+          "meaning": {
+            "en": "Yes, sure. What do you need?"
+          }
+        },
+        {
+          "de": "Ja, gern. Ich gehe sofort.",
+          "meaning": {
+            "en": "Yes, gladly. I will go right away."
+          }
+        },
+        {
+          "de": "Tut mir leid, die Apotheke ist jetzt zu.",
+          "meaning": {
+            "en": "Sorry, the pharmacy is closed now."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-laden",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "einkaufen",
+    "voice": "m1",
+    "picture": {
+      "kind": "icon",
+      "name": "shop"
+    },
+    "word": "der Supermarkt",
+    "meaning": {
+      "en": "the supermarket"
+    },
+    "stems": [
+      "supermarkt",
+      "laden",
+      "geschäft"
+    ],
+    "requests": [
+      {
+        "de": "Kannst du bitte im Supermarkt Milch kaufen?",
+        "meaning": {
+          "en": "Can you buy milk at the supermarket, please?"
+        }
+      },
+      {
+        "de": "Geh bitte noch schnell in den Supermarkt.",
+        "meaning": {
+          "en": "Please quickly go to the supermarket."
+        }
+      },
+      {
+        "de": "Gehst du bitte noch in den Laden?",
+        "meaning": {
+          "en": "Will you go to the shop, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Brauchst du noch etwas?",
+      "meaning": {
+        "en": "Yes, gladly. Do you need anything else?"
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "carrot"
+      },
+      "word": "die Karotten",
+      "meaning": {
+        "en": "carrots"
+      },
+      "request": {
+        "de": "Ich hätte gern ein Kilo Karotten, bitte.",
+        "meaning": {
+          "en": "I would like a kilo of carrots, please."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Gern. Sonst noch etwas?",
+          "meaning": {
+            "en": "Gladly. Anything else?"
+          }
+        },
+        {
+          "de": "Ja, hier, bitte.",
+          "meaning": {
+            "en": "Yes, here you are."
+          }
+        },
+        {
+          "de": "Tut mir leid, heute haben wir keine Karotten.",
+          "meaning": {
+            "en": "Sorry, we have no carrots today."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-herd",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "wohnen",
+    "voice": "w2",
+    "picture": {
+      "kind": "icon",
+      "name": "oven"
+    },
+    "word": "der Herd",
+    "meaning": {
+      "en": "the cooker"
+    },
+    "stems": [
+      "herd"
+    ],
+    "requests": [
+      {
+        "de": "Machen Sie bitte den Herd an.",
+        "meaning": {
+          "en": "Please turn on the cooker."
+        }
+      },
+      {
+        "de": "Kannst du bitte den Herd anmachen?",
+        "meaning": {
+          "en": "Can you turn on the cooker, please?"
+        }
+      },
+      {
+        "de": "Darf ich bitte auf deinem Herd kochen?",
+        "meaning": {
+          "en": "May I cook on your cooker, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, natürlich. Kein Problem.",
+      "meaning": {
+        "en": "Yes, of course. No problem."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "sofa"
+      },
+      "word": "das Sofa",
+      "meaning": {
+        "en": "the sofa"
+      },
+      "request": {
+        "de": "Hilf mir bitte mit dem Sofa.",
+        "meaning": {
+          "en": "Please help me with the sofa."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Wohin?",
+          "meaning": {
+            "en": "Yes, gladly. Where to?"
+          }
+        },
+        {
+          "de": "Moment, ich komme sofort.",
+          "meaning": {
+            "en": "One moment, I am coming right away."
+          }
+        },
+        {
+          "de": "Tut mir leid, jetzt habe ich keine Zeit.",
+          "meaning": {
+            "en": "Sorry, I have no time now."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-flug",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "verkehr",
+    "voice": "m2",
+    "picture": {
+      "kind": "icon",
+      "name": "plane"
+    },
+    "word": "das Flugzeug",
+    "meaning": {
+      "en": "the plane"
+    },
+    "stems": [
+      "flug"
+    ],
+    "requests": [
+      {
+        "de": "Bringen Sie mich bitte zum Flughafen.",
+        "meaning": {
+          "en": "Please take me to the airport."
+        }
+      },
+      {
+        "de": "Kannst du mich bitte vom Flughafen abholen?",
+        "meaning": {
+          "en": "Can you pick me up from the airport, please?"
+        }
+      },
+      {
+        "de": "Fährst du mich bitte morgen zum Flughafen?",
+        "meaning": {
+          "en": "Will you drive me to the airport tomorrow, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Wann ist der Flug?",
+      "meaning": {
+        "en": "Yes, gladly. When is the flight?"
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "tram"
+      },
+      "word": "die Straßenbahn",
+      "meaning": {
+        "en": "the tram"
+      },
+      "request": {
+        "de": "Können wir bitte mit der Straßenbahn fahren?",
+        "meaning": {
+          "en": "Can we go by tram, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Die Haltestelle ist hier.",
+          "meaning": {
+            "en": "Yes, gladly. The stop is here."
+          }
+        },
+        {
+          "de": "Ja, kein Problem.",
+          "meaning": {
+            "en": "Yes, no problem."
+          }
+        },
+        {
+          "de": "Tut mir leid, ich gehe lieber zu Fuß.",
+          "meaning": {
+            "en": "Sorry, I would rather walk."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-tennis",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "freizeit",
+    "voice": "w1",
+    "picture": {
+      "kind": "icon",
+      "name": "tennis"
+    },
+    "word": "das Tennis",
+    "meaning": {
+      "en": "tennis"
+    },
+    "stems": [
+      "tennis"
+    ],
+    "requests": [
+      {
+        "de": "Kommst du bitte mit zum Tennis?",
+        "meaning": {
+          "en": "Will you come along to tennis, please?"
+        }
+      },
+      {
+        "de": "Kannst du bitte am Samstag mit mir Tennis spielen?",
+        "meaning": {
+          "en": "Can you play tennis with me on Saturday, please?"
+        }
+      },
+      {
+        "de": "Können wir bitte zusammen Tennis spielen?",
+        "meaning": {
+          "en": "Can we play tennis together, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Um wie viel Uhr?",
+      "meaning": {
+        "en": "Yes, gladly. At what time?"
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "cinema"
+      },
+      "word": "das Kino",
+      "meaning": {
+        "en": "the cinema"
+      },
+      "request": {
+        "de": "Komm doch bitte mit ins Kino.",
+        "meaning": {
+          "en": "Do come along to the cinema, please."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Welcher Film?",
+          "meaning": {
+            "en": "Yes, gladly. Which film?"
+          }
+        },
+        {
+          "de": "Klar, wann denn?",
+          "meaning": {
+            "en": "Sure, when?"
+          }
+        },
+        {
+          "de": "Tut mir leid, heute Abend habe ich keine Zeit.",
+          "meaning": {
+            "en": "Sorry, I have no time this evening."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-hund",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "alltag",
+    "voice": "m1",
+    "picture": {
+      "kind": "icon",
+      "name": "dog"
+    },
+    "word": "der Hund",
+    "meaning": {
+      "en": "the dog"
+    },
+    "stems": [
+      "hund"
+    ],
+    "requests": [
+      {
+        "de": "Geh bitte mit dem Hund spazieren.",
+        "meaning": {
+          "en": "Please take the dog for a walk."
+        }
+      },
+      {
+        "de": "Kannst du bitte am Wochenende meinen Hund nehmen?",
+        "meaning": {
+          "en": "Can you take my dog at the weekend, please?"
+        }
+      },
+      {
+        "de": "Gib dem Hund bitte Wasser.",
+        "meaning": {
+          "en": "Please give the dog some water."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, klar. Das mache ich gern.",
+      "meaning": {
+        "en": "Yes, sure. I am happy to do that."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "cat"
+      },
+      "word": "die Katze",
+      "meaning": {
+        "en": "the cat"
+      },
+      "request": {
+        "de": "Gib bitte der Katze etwas zu essen.",
+        "meaning": {
+          "en": "Please give the cat something to eat."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, sofort.",
+          "meaning": {
+            "en": "Yes, right away."
+          }
+        },
+        {
+          "de": "Ja, gern. Was bekommt sie?",
+          "meaning": {
+            "en": "Yes, gladly. What does she get?"
+          }
+        },
+        {
+          "de": "Moment, ich komme gleich.",
+          "meaning": {
+            "en": "One moment, I am coming."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-uhrzeit",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "termine",
+    "difficulty": 2,
+    "voice": "w2",
+    "picture": {
+      "kind": "clock",
+      "time": "9:30"
+    },
+    "word": "halb zehn",
+    "meaning": {
+      "en": "half past nine"
+    },
+    "stems": [
+      "zehn",
+      "halb",
+      "dreißig"
+    ],
+    "requests": [
+      {
+        "de": "Kommen Sie bitte um halb zehn.",
+        "meaning": {
+          "en": "Please come at half past nine."
+        }
+      },
+      {
+        "de": "Kannst du bitte um halb zehn hier sein?",
+        "meaning": {
+          "en": "Can you be here at half past nine, please?"
+        }
+      },
+      {
+        "de": "Können wir uns bitte um halb zehn treffen?",
+        "meaning": {
+          "en": "Can we meet at half past nine, please?"
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, das geht. Bis dann!",
+      "meaning": {
+        "en": "Yes, that works. See you then!"
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "date",
+        "main": "Freitag"
+      },
+      "word": "am Freitag",
+      "meaning": {
+        "en": "on Friday"
+      },
+      "request": {
+        "de": "Kommst du bitte am Freitag zu mir?",
+        "meaning": {
+          "en": "Will you come to my place on Friday, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Am Abend?",
+          "meaning": {
+            "en": "Yes, gladly. In the evening?"
+          }
+        },
+        {
+          "de": "Freitag? Ja, das geht.",
+          "meaning": {
+            "en": "Friday? Yes, that works."
+          }
+        },
+        {
+          "de": "Tut mir leid, am Freitag arbeite ich.",
+          "meaning": {
+            "en": "Sorry, I work on Friday."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-dusche",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "wohnen",
+    "voice": "m2",
+    "picture": {
+      "kind": "icon",
+      "name": "shower"
+    },
+    "word": "die Dusche",
+    "meaning": {
+      "en": "the shower"
+    },
+    "stems": [
+      "dusche"
+    ],
+    "requests": [
+      {
+        "de": "Können Sie bitte die Dusche reparieren?",
+        "meaning": {
+          "en": "Can you repair the shower, please?"
+        }
+      },
+      {
+        "de": "Kannst du bitte die Dusche putzen?",
+        "meaning": {
+          "en": "Can you clean the shower, please?"
+        }
+      },
+      {
+        "de": "Machen Sie bitte die Dusche sauber.",
+        "meaning": {
+          "en": "Please clean the shower."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, natürlich. Ich mache das heute noch.",
+      "meaning": {
+        "en": "Yes, of course. I will do it today."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "toilet"
+      },
+      "word": "die Toilette",
+      "meaning": {
+        "en": "the toilet"
+      },
+      "request": {
+        "de": "Darf ich bitte auf die Toilette gehen?",
+        "meaning": {
+          "en": "May I go to the toilet, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, natürlich. Die Tür links.",
+          "meaning": {
+            "en": "Yes, of course. The door on the left."
+          }
+        },
+        {
+          "de": "Ja, klar. Hier rechts.",
+          "meaning": {
+            "en": "Yes, sure. Here on the right."
+          }
+        },
+        {
+          "de": "Tut mir leid, die Toilette ist kaputt.",
+          "meaning": {
+            "en": "Sorry, the toilet is broken."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-kalender",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "arbeit",
+    "voice": "w1",
+    "picture": {
+      "kind": "icon",
+      "name": "calendar"
+    },
+    "word": "der Kalender",
+    "meaning": {
+      "en": "the calendar"
+    },
+    "stems": [
+      "kalender"
+    ],
+    "requests": [
+      {
+        "de": "Schreiben Sie bitte den Termin in den Kalender.",
+        "meaning": {
+          "en": "Please write the appointment in the calendar."
+        }
+      },
+      {
+        "de": "Kannst du bitte in deinen Kalender sehen?",
+        "meaning": {
+          "en": "Can you look in your calendar, please?"
+        }
+      },
+      {
+        "de": "Zeigen Sie mir bitte den Kalender.",
+        "meaning": {
+          "en": "Please show me the calendar."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Einen Moment, bitte.",
+      "meaning": {
+        "en": "Yes, gladly. One moment, please."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "lift"
+      },
+      "word": "der Aufzug",
+      "meaning": {
+        "en": "the lift"
+      },
+      "request": {
+        "de": "Können wir bitte den Aufzug nehmen?",
+        "meaning": {
+          "en": "Can we take the lift, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Wir müssen in den fünften Stock.",
+          "meaning": {
+            "en": "Yes, gladly. We have to go to the fifth floor."
+          }
+        },
+        {
+          "de": "Ja, natürlich.",
+          "meaning": {
+            "en": "Yes, of course."
+          }
+        },
+        {
+          "de": "Tut mir leid, der Aufzug ist kaputt.",
+          "meaning": {
+            "en": "Sorry, the lift is broken."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-lehrer",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "lernen",
+    "voice": "m1",
+    "picture": {
+      "kind": "icon",
+      "name": "teacher"
+    },
+    "word": "die Lehrerin",
+    "meaning": {
+      "en": "the teacher"
+    },
+    "stems": [
+      "lehrer"
+    ],
+    "requests": [
+      {
+        "de": "Fragen Sie bitte die Lehrerin.",
+        "meaning": {
+          "en": "Please ask the teacher."
+        }
+      },
+      {
+        "de": "Kannst du bitte den Lehrer fragen?",
+        "meaning": {
+          "en": "Can you ask the teacher, please?"
+        }
+      },
+      {
+        "de": "Bitte ruf die Lehrerin an.",
+        "meaning": {
+          "en": "Please call the teacher."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, mache ich. Gleich nach dem Kurs.",
+      "meaning": {
+        "en": "Yes, I will. Right after the class."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "pencil"
+      },
+      "word": "der Bleistift",
+      "meaning": {
+        "en": "a pencil"
+      },
+      "request": {
+        "de": "Gibst du mir bitte deinen Bleistift?",
+        "meaning": {
+          "en": "Will you give me your pencil, please?"
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, hier, bitte.",
+          "meaning": {
+            "en": "Yes, here you are."
+          }
+        },
+        {
+          "de": "Klar, kein Problem.",
+          "meaning": {
+            "en": "Sure, no problem."
+          }
+        },
+        {
+          "de": "Tut mir leid, ich habe nur einen Kugelschreiber.",
+          "meaning": {
+            "en": "Sorry, I only have a pen."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "p3-familie",
+    "type": "speak_request",
+    "examPart": "P3",
+    "topic": "person",
+    "difficulty": 2,
+    "voice": "w2",
+    "picture": {
+      "kind": "icon",
+      "name": "family"
+    },
+    "word": "die Familie",
+    "meaning": {
+      "en": "the family"
+    },
+    "stems": [
+      "familie"
+    ],
+    "requests": [
+      {
+        "de": "Zeigen Sie mir bitte ein Foto von Ihrer Familie.",
+        "meaning": {
+          "en": "Please show me a photo of your family."
+        }
+      },
+      {
+        "de": "Haben Sie bitte ein Foto von Ihrer Familie?",
+        "meaning": {
+          "en": "Do you have a photo of your family, please?"
+        }
+      },
+      {
+        "de": "Zeig mir bitte ein Bild von deiner Familie.",
+        "meaning": {
+          "en": "Please show me a picture of your family."
+        }
+      }
+    ],
+    "reply": {
+      "de": "Ja, gern. Das hier sind meine Eltern.",
+      "meaning": {
+        "en": "Yes, gladly. These are my parents."
+      }
+    },
+    "partner": {
+      "picture": {
+        "kind": "icon",
+        "name": "house"
+      },
+      "word": "das Haus",
+      "meaning": {
+        "en": "the house"
+      },
+      "request": {
+        "de": "Zeigen Sie mir bitte ein Foto von Ihrem Haus.",
+        "meaning": {
+          "en": "Please show me a photo of your house."
+        }
+      },
+      "reactions": [
+        {
+          "de": "Ja, gern. Hier, bitte.",
+          "meaning": {
+            "en": "Yes, gladly. Here you are."
+          }
+        },
+        {
+          "de": "Natürlich, einen Moment.",
+          "meaning": {
+            "en": "Of course, one moment."
+          }
+        },
+        {
+          "de": "Tut mir leid, ich habe kein Foto dabei.",
+          "meaning": {
+            "en": "Sorry, I don't have a photo with me."
+          }
+        }
+      ]
+    }
+  }
+]

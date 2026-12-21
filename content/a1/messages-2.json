@@ -1,0 +1,2831 @@
+[
+  {
+    "id": "msg-abendessen",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "essen",
+    "difficulty": 1,
+    "title": "Freunde zum Essen einladen",
+    "register": "du",
+    "situation": "Sie kochen am Freitag für Freunde. Schreiben Sie Ihrem Freund Tarek eine Nachricht.",
+    "situationHelp": {
+      "en": "You are cooking for friends on Friday. Write a message to your friend Tarek."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "einlad",
+            "koch",
+            "kommst",
+            "abendessen",
+            "zeit"
+          ]
+        ]
+      },
+      {
+        "text": "Wann beginnt das Essen?",
+        "help": {
+          "en": "When does the meal start?"
+        },
+        "cues": [
+          [
+            "uhr",
+            "halb",
+            "=abend",
+            "abends",
+            "freitagabend"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie: Was isst Tarek gern?",
+        "help": {
+          "en": "Ask what Tarek likes to eat."
+        },
+        "cues": [
+          [
+            "isst",
+            "magst",
+            "trinkst",
+            "du essen",
+            "du trinken"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Am Freitag koche ich für Freunde.",
+        "meaning": {
+          "en": "On Friday I am cooking for friends."
+        }
+      },
+      {
+        "de": "Ich möchte dich einladen.",
+        "meaning": {
+          "en": "I would like to invite you."
+        }
+      },
+      {
+        "de": "Wir essen um 19 Uhr bei mir.",
+        "meaning": {
+          "en": "We are eating at 7 pm at my place."
+        }
+      },
+      {
+        "de": "Was isst du gern?",
+        "meaning": {
+          "en": "What do you like to eat?"
+        }
+      },
+      {
+        "de": "Isst du Fleisch?",
+        "meaning": {
+          "en": "Do you eat meat?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Lieber Tarek,\nam Freitag koche ich für ein paar Freunde. Ich möchte dich auch einladen! Wir essen um 19 Uhr bei mir.\nWas isst du gern? Isst du Fleisch oder lieber Fisch?\nViele Grüße\nAnna",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Tarek,\nich koche Freitag für Freunde. Du kommst auch? Was du isst gern?\nBis Freitag\nAnna",
+        "note": {
+          "en": "There is no time: the second point gets 0. The question is understandable, but the verb comes second: Was isst du gern?"
+        }
+      }
+    ],
+    "explanation": {
+      "en": "In a question with a question word the verb comes second: Was isst du gern? Without a question word it comes first: Isst du Fleisch?"
+    }
+  },
+  {
+    "id": "msg-gartenfest",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "title": "Eine Party im Garten",
+    "register": "sie",
+    "situation": "Sie machen am Sonntag eine Party im Garten. Die Musik ist vielleicht laut. Schreiben Sie Ihren Nachbarn, Frau und Herrn Berger.",
+    "situationHelp": {
+      "en": "You are having a party in the garden on Sunday. The music may be loud. Write to your neighbours, Mrs and Mr Berger."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "fest",
+            "party",
+            "feier",
+            "grill"
+          ]
+        ]
+      },
+      {
+        "text": "Bis wann gibt es Musik?",
+        "help": {
+          "en": "Until when will there be music?"
+        },
+        "cues": [
+          [
+            "musik"
+          ],
+          [
+            "=bis",
+            "ruhig",
+            "=ende",
+            "zu ende",
+            "=aus",
+            "leise",
+            "schluss"
+          ]
+        ]
+      },
+      {
+        "text": "Laden Sie die Nachbarn ein.",
+        "help": {
+          "en": "Invite the neighbours."
+        },
+        "cues": [
+          [
+            "einlad",
+            "eingelad",
+            "kommen sie",
+            "sie auch",
+            "moechten sie",
+            "lust",
+            "willkommen",
+            "kommst",
+            "kommt ihr"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Am Sonntag machen wir eine Party im Garten.",
+        "meaning": {
+          "en": "On Sunday we are having a party in the garden."
+        }
+      },
+      {
+        "de": "Die Musik ist vielleicht ein bisschen laut.",
+        "meaning": {
+          "en": "The music may be a little loud."
+        }
+      },
+      {
+        "de": "Um 22 Uhr ist alles wieder ruhig.",
+        "meaning": {
+          "en": "At 10 pm everything is quiet again."
+        }
+      },
+      {
+        "de": "Möchten Sie auch kommen?",
+        "meaning": {
+          "en": "Would you like to come too?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Frau Berger, lieber Herr Berger,\nam Sonntag machen wir eine Party im Garten. Wir grillen und hören Musik. Die Musik ist vielleicht ein bisschen laut, aber um 22 Uhr ist alles wieder ruhig.\nMöchten Sie auch kommen? Wir freuen uns!\nViele Grüße\nMaria Rossi",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 9.5,
+        "text": "Liebe Frau Berger, lieber Herr Berger,\nam Sonntag wir machen eine Party im Garten. Die Musik ist laut, bis 22 Uhr. Kommst du auch?\nViele Grüße\nMaria",
+        "note": {
+          "en": "All points are there, but the neighbours get Sie: Kommen Sie auch? That costs half a point for the form. After \"am Sonntag\" the verb comes next: am Sonntag machen wir."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Neighbours you call Frau and Herr Berger get Sie, also with \"Liebe\". Two people in the greeting: Liebe Frau Berger, lieber Herr Berger."
+    }
+  },
+  {
+    "id": "msg-gute-besserung",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "title": "Gute Besserung",
+    "register": "du",
+    "situation": "Ihre Kollegin Lena ist krank und seit Montag zu Hause. Schreiben Sie ihr eine Nachricht.",
+    "situationHelp": {
+      "en": "Your colleague Lena is ill and has been at home since Monday. Write her a message."
+    },
+    "points": [
+      {
+        "text": "Wünschen Sie gute Besserung.",
+        "help": {
+          "en": "Wish her a quick recovery."
+        },
+        "cues": [
+          [
+            "besserung",
+            "gesund"
+          ]
+        ]
+      },
+      {
+        "text": "Was ist neu bei der Arbeit?",
+        "help": {
+          "en": "What is new at work?"
+        },
+        "cues": [
+          [
+            "arbeit",
+            "buero",
+            "chef",
+            "team",
+            "firma"
+          ]
+        ]
+      },
+      {
+        "text": "Was können Sie für Lena tun?",
+        "help": {
+          "en": "Offer help: what can you do for Lena?"
+        },
+        "cues": [
+          [
+            "helf",
+            "hilfe",
+            "einkauf",
+            "brauchst",
+            "bringe",
+            "ich kann",
+            "kann ich"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Gute Besserung!",
+        "meaning": {
+          "en": "Get well soon!"
+        }
+      },
+      {
+        "de": "Wie geht es dir?",
+        "meaning": {
+          "en": "How are you?"
+        }
+      },
+      {
+        "de": "Im Büro ist alles gut.",
+        "meaning": {
+          "en": "Everything is fine at the office."
+        }
+      },
+      {
+        "de": "Brauchst du etwas?",
+        "meaning": {
+          "en": "Do you need anything?"
+        }
+      },
+      {
+        "de": "Ich kann für dich einkaufen.",
+        "meaning": {
+          "en": "I can go shopping for you."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Lena,\nwie geht es dir? Ich wünsche dir gute Besserung!\nIm Büro ist alles gut, aber ohne dich ist es langweilig. Der Chef fragt jeden Tag nach dir.\nBrauchst du etwas? Ich kann gern für dich einkaufen.\nLiebe Grüße\nTomasz",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 6.5,
+        "text": "Hallo Lena,\ngute Besserung! Wie geht es Ihnen? Brauchst du Hilfe? Ich kann für dich einkaufen.\nLiebe Grüße\nTomasz",
+        "note": {
+          "en": "Nothing about work: the second point gets 0. Lena is du, so \"Wie geht es Ihnen?\" does not fit: Wie geht es dir? That costs half a point for the form."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Colleagues you know well usually get du. \"Gute Besserung!\" is the fixed phrase for someone who is ill."
+    }
+  },
+  {
+    "id": "msg-geschenk",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "familie",
+    "difficulty": 1,
+    "title": "Danke für das Geschenk",
+    "register": "du",
+    "situation": "Sie hatten Geburtstag und haben von Ihrer Tante Maria ein Buch bekommen. Schreiben Sie ihr eine Karte.",
+    "situationHelp": {
+      "en": "It was your birthday, and your aunt Maria gave you a book. Write her a card."
+    },
+    "points": [
+      {
+        "text": "Sagen Sie danke.",
+        "help": {
+          "en": "Say thank you."
+        },
+        "cues": [
+          [
+            "dank"
+          ]
+        ]
+      },
+      {
+        "text": "Wie finden Sie das Buch?",
+        "help": {
+          "en": "What do you think of the book?"
+        },
+        "cues": [
+          [
+            "gefaellt",
+            "interessant",
+            "toll",
+            "super",
+            "lese",
+            "buch ist",
+            "=schoen",
+            "lustig"
+          ]
+        ]
+      },
+      {
+        "text": "Wann sehen Sie Tante Maria?",
+        "help": {
+          "en": "When will you see Aunt Maria?"
+        },
+        "cues": [
+          [
+            "besuch",
+            "=komme",
+            "=kommst",
+            "sehen",
+            "treffen"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Vielen Dank für das Buch!",
+        "meaning": {
+          "en": "Thank you very much for the book!"
+        }
+      },
+      {
+        "de": "Es gefällt mir sehr gut.",
+        "meaning": {
+          "en": "I like it very much."
+        }
+      },
+      {
+        "de": "Das Buch ist toll!",
+        "meaning": {
+          "en": "The book is great!"
+        }
+      },
+      {
+        "de": "Im Mai besuche ich dich.",
+        "meaning": {
+          "en": "I will visit you in May."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Tante Maria,\nvielen Dank für das Buch! Ich lese jeden Abend ein bisschen, und es gefällt mir sehr gut.\nIm Mai komme ich nach München. Dann besuche ich dich!\nViele Grüße\nDein Deniz",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Liebe Tante Maria,\ndanke für das Buch. Ich lese jeden Abend. Das Buch ist toll.\nViele Grüße\nDeniz",
+        "note": {
+          "en": "Nothing about a visit: the third point gets 0. The rest is correct and clear."
+        }
+      },
+      {
+        "points": 6.5,
+        "text": "Hallo Tante Maria,\ndanke für Buch. Ich gefällt das Buch. Im Mai ich besuche du.\nDeniz",
+        "note": {
+          "en": "\"Ich gefällt das Buch\" is wrong: Das Buch gefällt mir. \"Im Mai ich besuche du\" should be: Im Mai besuche ich dich. Both points get half, and the closing is missing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "gefallen works the other way round: Das Buch gefällt mir. The thing you like is the subject."
+    }
+  },
+  {
+    "id": "msg-katze",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "wohnen",
+    "difficulty": 1,
+    "title": "Bitte um Hilfe mit der Katze",
+    "register": "du",
+    "situation": "Sie fahren eine Woche in Urlaub. Ihre Freundin Mia soll in dieser Zeit Ihrer Katze Essen geben. Schreiben Sie Mia eine Nachricht.",
+    "situationHelp": {
+      "en": "You are going on holiday for a week. Your friend Mia should feed your cat while you are away. Write Mia a message."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "urlaub",
+            "reise",
+            "fahre",
+            "fliege"
+          ]
+        ]
+      },
+      {
+        "text": "Was soll Mia machen?",
+        "help": {
+          "en": "What should Mia do?"
+        },
+        "cues": [
+          [
+            "katze"
+          ]
+        ]
+      },
+      {
+        "text": "Wann kommen Sie zurück?",
+        "help": {
+          "en": "When will you be back?"
+        },
+        "cues": [
+          [
+            "zurueck",
+            "wieder"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Am Samstag fahre ich in Urlaub.",
+        "meaning": {
+          "en": "On Saturday I am going on holiday."
+        }
+      },
+      {
+        "de": "Kannst du meiner Katze bitte Essen und Wasser geben?",
+        "meaning": {
+          "en": "Can you please give my cat food and water?"
+        }
+      },
+      {
+        "de": "Am 12. Mai bin ich wieder zu Hause.",
+        "meaning": {
+          "en": "I will be home again on 12 May."
+        }
+      },
+      {
+        "de": "Vielen Dank!",
+        "meaning": {
+          "en": "Thank you very much!"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Mia,\nam Samstag fahre ich für eine Woche nach Spanien. Kannst du bitte jeden Tag zu mir kommen und meiner Katze Essen und Wasser geben? Das Essen für die Katze steht in der Küche.\nAm 12. Mai bin ich wieder zu Hause. Vielen Dank!\nLiebe Grüße\nCarmen",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Mia,\nich fahre am Samstag nach Spanien. Kannst du meiner Katze Essen geben? Es steht in der Küche.\nLiebe Grüße\nCarmen",
+        "note": {
+          "en": "It does not say when you come back: the third point gets 0. The rest is correct."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "With a modal verb the second verb goes to the end: Kannst du meiner Katze bitte Essen geben?"
+    }
+  },
+  {
+    "id": "msg-regenschirm",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "alltag",
+    "difficulty": 2,
+    "title": "Regenschirm im Café vergessen",
+    "register": "sie",
+    "situation": "Sie waren gestern im Café Sonne. Sie haben dort Ihren Regenschirm vergessen. Schreiben Sie eine E-Mail an das Café.",
+    "situationHelp": {
+      "en": "You were at Café Sonne yesterday. You forgot your umbrella there. Write an email to the café."
+    },
+    "points": [
+      {
+        "text": "Wann waren Sie im Café?",
+        "help": {
+          "en": "When were you at the café?"
+        },
+        "cues": [
+          [
+            "gestern",
+            "=war",
+            "=waren",
+            "getrunken",
+            "gegessen"
+          ]
+        ]
+      },
+      {
+        "text": "Wie sieht der Regenschirm aus?",
+        "help": {
+          "en": "What does the umbrella look like?"
+        },
+        "cues": [
+          [
+            "rot",
+            "blau",
+            "gruen",
+            "gelb",
+            "schwarz",
+            "weiss",
+            "grau",
+            "braun",
+            "gross",
+            "klein",
+            "punkt"
+          ]
+        ]
+      },
+      {
+        "text": "Wann holen Sie den Regenschirm ab?",
+        "help": {
+          "en": "When will you collect the umbrella?"
+        },
+        "cues": [
+          [
+            "abhol",
+            "hole",
+            "vorbei",
+            "=komme",
+            "=kommen"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Gestern war ich bei Ihnen im Café.",
+        "meaning": {
+          "en": "Yesterday I was at your café."
+        }
+      },
+      {
+        "de": "Ich habe meinen Regenschirm vergessen.",
+        "meaning": {
+          "en": "I forgot my umbrella."
+        }
+      },
+      {
+        "de": "Er ist rot und gelb.",
+        "meaning": {
+          "en": "It is red and yellow."
+        }
+      },
+      {
+        "de": "Ich kann ihn morgen abholen.",
+        "meaning": {
+          "en": "I can collect it tomorrow."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\ngestern Nachmittag war ich bei Ihnen im Café. Ich habe dort meinen Regenschirm vergessen. Er ist rot und gelb.\nIch kann ihn morgen um 10 Uhr abholen. Ist das in Ordnung?\nMit freundlichen Grüßen\nOlga Petrova",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 5.5,
+        "text": "Guten Tag,\nich habe meinen Regenschirm vergessen in Ihrem Café. Er ist rot. Ich hole morgen.\nViele Grüße\nOlga",
+        "note": {
+          "en": "It does not say when you were there: the first point gets 0. \"Ich hole morgen\" is not complete: Ich hole ihn morgen ab. Half for the third point."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "In the Perfekt the second verb goes to the end: Ich habe meinen Regenschirm im Café vergessen."
+    }
+  },
+  {
+    "id": "msg-paket",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "title": "Das Paket ist nicht da",
+    "register": "sie",
+    "situation": "Sie haben vor zwei Wochen im Internet Schuhe bestellt. Das Paket ist noch nicht da. Schreiben Sie eine E-Mail an das Geschäft.",
+    "situationHelp": {
+      "en": "Two weeks ago you ordered shoes online. The parcel has not arrived yet. Write an email to the shop."
+    },
+    "points": [
+      {
+        "text": "Was haben Sie wann bestellt?",
+        "help": {
+          "en": "What did you order and when?"
+        },
+        "cues": [
+          [
+            "bestell",
+            "gekauft"
+          ],
+          [
+            "schuh"
+          ]
+        ]
+      },
+      {
+        "text": "Was ist das Problem?",
+        "help": {
+          "en": "What is the problem?"
+        },
+        "cues": [
+          [
+            "noch nicht",
+            "nicht da",
+            "nicht bekommen",
+            "nicht gekommen",
+            "nicht angekommen",
+            "kein",
+            "warte"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie: Wann kommt das Paket?",
+        "help": {
+          "en": "Ask when the parcel will come."
+        },
+        "cues": [
+          [
+            "wann",
+            "wo ist"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe vor zwei Wochen Schuhe bestellt.",
+        "meaning": {
+          "en": "I ordered shoes two weeks ago."
+        }
+      },
+      {
+        "de": "Leider habe ich das Paket noch nicht bekommen.",
+        "meaning": {
+          "en": "Unfortunately I have not received the parcel yet."
+        }
+      },
+      {
+        "de": "Wann kommt das Paket?",
+        "meaning": {
+          "en": "When will the parcel come?"
+        }
+      },
+      {
+        "de": "Bitte antworten Sie mir bald.",
+        "meaning": {
+          "en": "Please answer me soon."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\nich habe vor zwei Wochen bei Ihnen ein Paar Schuhe bestellt. Leider habe ich das Paket noch nicht bekommen.\nWann kommt das Paket? Bitte antworten Sie mir bald.\nMit freundlichen Grüßen\nAhmed Saleh",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 8.5,
+        "text": "Guten Tag,\nich habe bei Ihnen Schuhe bestellt. Ich habe das Paket noch nicht. Wann kommt es?\nMit freundlichen Grüßen\nAhmed Saleh",
+        "note": {
+          "en": "It does not say when you ordered: half for the first point. Everything else is clear."
+        }
+      },
+      {
+        "points": 4.5,
+        "text": "Hallo,\nich warte. Wann kommen meine Schuhe?\nAhmed",
+        "note": {
+          "en": "Much too short. Nothing about the order: the first point gets 0, and \"ich warte\" only gets half. \"Hallo\" is too casual for a shop, and the closing is missing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Write to a shop with Sie and \"Sehr geehrte Damen und Herren\". Say what, when and what the problem is."
+    }
+  },
+  {
+    "id": "msg-anmelden",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "termine",
+    "difficulty": 2,
+    "title": "Die neue Adresse anmelden",
+    "register": "sie",
+    "situation": "Sie haben eine neue Wohnung und möchten Ihre neue Adresse anmelden. Schreiben Sie eine E-Mail an das Rathaus.",
+    "situationHelp": {
+      "en": "You have a new flat and want to register your new address. Write an email to the town hall."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "adresse",
+            "wohnung",
+            "umgezogen",
+            "anmeld",
+            "wohne",
+            "strasse"
+          ]
+        ]
+      },
+      {
+        "text": "Bitten Sie um einen Termin.",
+        "help": {
+          "en": "Ask for an appointment."
+        },
+        "cues": [
+          [
+            "termin",
+            "wann kann ich",
+            "=kommen"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie: Was müssen Sie mitbringen?",
+        "help": {
+          "en": "Ask what you have to bring."
+        },
+        "cues": [
+          [
+            "mitbring",
+            "bringen",
+            "papier",
+            "dokument"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe eine neue Wohnung.",
+        "meaning": {
+          "en": "I have a new flat."
+        }
+      },
+      {
+        "de": "Ich möchte meine neue Adresse anmelden.",
+        "meaning": {
+          "en": "I would like to register my new address."
+        }
+      },
+      {
+        "de": "Kann ich bitte einen Termin haben?",
+        "meaning": {
+          "en": "Can I please have an appointment?"
+        }
+      },
+      {
+        "de": "Was muss ich mitbringen?",
+        "meaning": {
+          "en": "What do I have to bring?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\nich habe seit dem 1. März eine neue Wohnung in der Gartenstraße 12. Ich möchte meine neue Adresse anmelden.\nKann ich bitte einen Termin haben? Ich habe am Vormittag Zeit.\nWas muss ich mitbringen?\nMit freundlichen Grüßen\nKwame Mensah",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Guten Tag,\nich habe neue Wohnung. Ich brauche Termin. Ich habe am Vormittag Zeit.\nMit freundlichen Grüßen\nKwame Mensah",
+        "note": {
+          "en": "There is no question about what to bring: the third point gets 0. The articles are missing (eine neue Wohnung, einen Termin), but it is understandable."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"Was muss ich mitbringen?\" works for every office. mitbringen stays whole at the end after muss."
+    }
+  },
+  {
+    "id": "msg-kind-krank",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "familie",
+    "difficulty": 1,
+    "title": "Das Kind ist krank",
+    "register": "sie",
+    "situation": "Ihr Sohn Yusuf ist krank und kann heute nicht in die Schule gehen. Am Freitag macht die Klasse einen Ausflug. Schreiben Sie seiner Lehrerin, Frau Hoffmann.",
+    "situationHelp": {
+      "en": "Your son Yusuf is ill and cannot go to school today. On Friday the class is going on a trip. Write to his teacher, Frau Hoffmann."
+    },
+    "points": [
+      {
+        "text": "Was hat Yusuf?",
+        "help": {
+          "en": "What is wrong with Yusuf?"
+        },
+        "cues": [
+          [
+            "krank",
+            "fieber",
+            "schmerz",
+            "erkaelt",
+            "husten"
+          ]
+        ]
+      },
+      {
+        "text": "Wie lange bleibt er zu Hause?",
+        "help": {
+          "en": "How long will he stay at home?"
+        },
+        "cues": [
+          [
+            "=tage",
+            "einen tag",
+            "woche",
+            "wieder",
+            "=bis",
+            "=morgen"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach dem Ausflug.",
+        "help": {
+          "en": "Ask about the trip."
+        },
+        "cues": [
+          [
+            "ausflug",
+            "mitfahr",
+            "mitkomm"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Mein Sohn ist krank.",
+        "meaning": {
+          "en": "My son is ill."
+        }
+      },
+      {
+        "de": "Er hat Fieber.",
+        "meaning": {
+          "en": "He has a temperature."
+        }
+      },
+      {
+        "de": "Er bleibt bis Mittwoch zu Hause.",
+        "meaning": {
+          "en": "He will stay at home until Wednesday."
+        }
+      },
+      {
+        "de": "Kann er am Freitag mit zum Ausflug fahren?",
+        "meaning": {
+          "en": "Can he go on the trip on Friday?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Frau Hoffmann,\nmein Sohn Yusuf ist krank. Er hat Fieber und kann heute nicht in die Schule kommen. Er bleibt bis Mittwoch zu Hause.\nKann er am Freitag mit zum Ausflug fahren? Er möchte sehr gern mitkommen.\nMit freundlichen Grüßen\nFatma Arslan",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Liebe Frau Hoffmann,\nYusuf ist krank. Er kann nicht kommen in die Schule. Was ist mit dem Ausflug?\nViele Grüße\nFatma Arslan",
+        "note": {
+          "en": "It does not say how long he stays at home: the second point gets 0. With kann the verb goes to the end: Er kann nicht in die Schule kommen."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"bis\" + day says how long: Er bleibt bis Mittwoch zu Hause."
+    }
+  },
+  {
+    "id": "msg-verspaetung",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "verkehr",
+    "difficulty": 1,
+    "title": "Zu spät zur Arbeit",
+    "register": "sie",
+    "situation": "Ihr Zug hat Verspätung, und Sie kommen zu spät zur Arbeit. Schreiben Sie Ihrer Chefin, Frau Neumann, eine Nachricht.",
+    "situationHelp": {
+      "en": "Your train is late, and you will be late for work. Write a message to your boss, Frau Neumann."
+    },
+    "points": [
+      {
+        "text": "Warum kommen Sie zu spät?",
+        "help": {
+          "en": "Why are you late?"
+        },
+        "cues": [
+          [
+            "zug",
+            "bus",
+            "bahn",
+            "stau",
+            "verspaetung"
+          ]
+        ]
+      },
+      {
+        "text": "Wann sind Sie im Büro?",
+        "help": {
+          "en": "When will you be at the office?"
+        },
+        "cues": [
+          [
+            "uhr",
+            "halb",
+            "minuten spaeter",
+            "stunde spaeter",
+            "in einer stunde",
+            "minuten da"
+          ]
+        ]
+      },
+      {
+        "text": "Entschuldigen Sie sich.",
+        "help": {
+          "en": "Apologise."
+        },
+        "cues": [
+          [
+            "entschuldig",
+            "leid"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Mein Zug hat eine Stunde Verspätung.",
+        "meaning": {
+          "en": "My train is an hour late."
+        }
+      },
+      {
+        "de": "Ich komme leider erst um 10 Uhr.",
+        "meaning": {
+          "en": "Unfortunately I will not be there until 10."
+        }
+      },
+      {
+        "de": "Es tut mir sehr leid.",
+        "meaning": {
+          "en": "I am very sorry."
+        }
+      },
+      {
+        "de": "Entschuldigen Sie bitte.",
+        "meaning": {
+          "en": "Please excuse me."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Frau Neumann,\nich stehe am Bahnhof, und mein Zug hat eine Stunde Verspätung. Ich komme leider erst um 10 Uhr ins Büro.\nEs tut mir sehr leid! Am Abend arbeite ich dann eine Stunde mehr.\nMit freundlichen Grüßen\nLukas Brandt",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 6.5,
+        "text": "Hallo Frau Neumann,\nmein Zug hat Verspätung. Ich komme später. Sorry!\nLukas",
+        "note": {
+          "en": "\"Später\" does not say when: write a time, erst um 10 Uhr. \"Sorry\" is English: Es tut mir leid. Both points get half, and the closing is missing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"erst um 10 Uhr\" means later than planned. Write to your boss with Sie, unless you always say du at work."
+    }
+  },
+  {
+    "id": "msg-koffer",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "alltag",
+    "difficulty": 1,
+    "title": "Einen Koffer leihen",
+    "register": "du",
+    "situation": "Sie fliegen nächste Woche nach Portugal. Sie haben keinen großen Koffer. Schreiben Sie Ihrem Freund Mehmet.",
+    "situationHelp": {
+      "en": "You are flying to Portugal next week. You do not have a big suitcase. Write to your friend Mehmet."
+    },
+    "points": [
+      {
+        "text": "Was brauchen Sie?",
+        "help": {
+          "en": "What do you need?"
+        },
+        "cues": [
+          [
+            "koffer"
+          ]
+        ]
+      },
+      {
+        "text": "Warum brauchen Sie das?",
+        "help": {
+          "en": "Why do you need it?"
+        },
+        "cues": [
+          [
+            "flieg",
+            "reise",
+            "urlaub",
+            "fahr"
+          ]
+        ]
+      },
+      {
+        "text": "Wann holen Sie es ab und wann bringen Sie es zurück?",
+        "help": {
+          "en": "When will you collect it and when will you bring it back?"
+        },
+        "cues": [
+          [
+            "abhol",
+            "hole",
+            "vorbei",
+            "zu dir",
+            "bei dir"
+          ],
+          [
+            "zurueck",
+            "wieder"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Nächste Woche fliege ich nach Portugal.",
+        "meaning": {
+          "en": "Next week I am flying to Portugal."
+        }
+      },
+      {
+        "de": "Kannst du mir deinen Koffer leihen?",
+        "meaning": {
+          "en": "Can you lend me your suitcase?"
+        }
+      },
+      {
+        "de": "Ich hole ihn am Freitag ab.",
+        "meaning": {
+          "en": "I will collect it on Friday."
+        }
+      },
+      {
+        "de": "Ich bringe ihn am 20. Mai zurück.",
+        "meaning": {
+          "en": "I will bring it back on 20 May."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Lieber Mehmet,\nnächste Woche fliege ich nach Portugal, aber ich habe keinen großen Koffer. Kannst du mir deinen Koffer leihen?\nIch hole ihn am Freitag ab und bringe ihn am 20. Mai zurück. Danke!\nViele Grüße\nIrina",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 8.5,
+        "text": "Hallo Mehmet,\nich fliege nach Portugal. Ich brauche deinen Koffer. Ich bringe zurück am 20. Mai.\nViele Grüße\nIrina",
+        "note": {
+          "en": "It does not say when you collect it: half for the third point. \"Ich brauche deinen Koffer\" is clear, but it sounds rude: Kannst du mir deinen Koffer leihen? zurück goes to the end: Ich bringe ihn am 20. Mai zurück."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "abholen and zurückbringen split up: Ich hole ihn am Freitag ab. Ich bringe ihn am Montag zurück."
+    }
+  },
+  {
+    "id": "msg-ausflug",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "title": "Ausflug am Wochenende",
+    "register": "du",
+    "situation": "Sie möchten am Wochenende mit Ihrer Freundin Paula an einen See fahren. Schreiben Sie Paula eine Nachricht.",
+    "situationHelp": {
+      "en": "You would like to go to a lake with your friend Paula at the weekend. Write Paula a message."
+    },
+    "points": [
+      {
+        "text": "Wann und wohin fahren Sie?",
+        "help": {
+          "en": "When and where are you going?"
+        },
+        "cues": [
+          [
+            "see"
+          ],
+          [
+            "samstag",
+            "sonntag",
+            "wochenende"
+          ]
+        ]
+      },
+      {
+        "text": "Wie fahren Sie?",
+        "help": {
+          "en": "How will you get there?"
+        },
+        "cues": [
+          [
+            "fahrrad",
+            "=rad",
+            "zug",
+            "bus",
+            "auto",
+            "bahn",
+            "fuss"
+          ]
+        ]
+      },
+      {
+        "text": "Was soll Paula mitbringen?",
+        "help": {
+          "en": "What should Paula bring?"
+        },
+        "cues": [
+          [
+            "mitbring",
+            "bring"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Hast du am Samstag Zeit?",
+        "meaning": {
+          "en": "Are you free on Saturday?"
+        }
+      },
+      {
+        "de": "Ich möchte mit dir an den See fahren.",
+        "meaning": {
+          "en": "I would like to go to the lake with you."
+        }
+      },
+      {
+        "de": "Wir fahren mit dem Fahrrad.",
+        "meaning": {
+          "en": "We will go by bike."
+        }
+      },
+      {
+        "de": "Kannst du bitte Getränke mitbringen?",
+        "meaning": {
+          "en": "Can you please bring drinks?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Paula,\nhast du am Samstag Zeit? Ich möchte mit dir an den See fahren. Das Wetter ist im Moment so schön!\nWir fahren mit dem Fahrrad, das ist nicht weit.\nKannst du bitte Getränke mitbringen? Ich mache Brötchen.\nLiebe Grüße\nJan",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Paula,\nSamstag wir fahren zum See. Du bringst Getränke?\nTschüss\nJan",
+        "note": {
+          "en": "It does not say how you get there: the second point gets 0. \"Samstag wir fahren\" is wrong, but it is understandable: Am Samstag fahren wir."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Start with a question: Hast du am Samstag Zeit? Then say what you plan."
+    }
+  },
+  {
+    "id": "msg-wohnung",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "wohnen",
+    "difficulty": 2,
+    "title": "Frage zu einer Wohnung",
+    "register": "sie",
+    "situation": "Sie lesen in der Zeitung eine Anzeige: „2-Zimmer-Wohnung mit Balkon, 650 Euro“. Schreiben Sie dem Vermieter, Herrn Seidel.",
+    "situationHelp": {
+      "en": "In the newspaper you read an advert: „2-room flat with balcony, 650 euros“. Write to the landlord, Herr Seidel."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "anzeige",
+            "interess",
+            "noch frei",
+            "=suche",
+            "=suchen"
+          ]
+        ]
+      },
+      {
+        "text": "Mit wem wohnen Sie zusammen?",
+        "help": {
+          "en": "Who do you live with?"
+        },
+        "cues": [
+          [
+            "mann",
+            "frau",
+            "kind",
+            "tochter",
+            "sohn",
+            "allein",
+            "familie",
+            "personen",
+            "freund",
+            "partner"
+          ]
+        ]
+      },
+      {
+        "text": "Wann können Sie die Wohnung sehen?",
+        "help": {
+          "en": "When can you see the flat?"
+        },
+        "cues": [
+          [
+            "sehen",
+            "anschauen",
+            "besichtig",
+            "termin",
+            "=kommen"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe Ihre Anzeige in der Zeitung gelesen.",
+        "meaning": {
+          "en": "I read your advert in the newspaper."
+        }
+      },
+      {
+        "de": "Ist die Wohnung noch frei?",
+        "meaning": {
+          "en": "Is the flat still available?"
+        }
+      },
+      {
+        "de": "Ich wohne mit meiner Tochter zusammen.",
+        "meaning": {
+          "en": "I live with my daughter."
+        }
+      },
+      {
+        "de": "Wann kann ich die Wohnung sehen?",
+        "meaning": {
+          "en": "When can I see the flat?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrter Herr Seidel,\nich habe Ihre Anzeige in der Zeitung gelesen. Ist die Wohnung noch frei?\nIch wohne mit meiner Tochter zusammen. Sie ist sieben Jahre alt.\nWann kann ich die Wohnung sehen? Ich habe jeden Nachmittag Zeit.\nMit freundlichen Grüßen\nJoanna Kowalska",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 8.5,
+        "text": "Sehr geehrter Herr Seidel,\nich möchte Ihre Wohnung. Ich habe eine Tochter. Kann ich die Wohnung sehen?\nMit freundlichen Grüßen\nJoanna Kowalska",
+        "note": {
+          "en": "All points are there, but very short. \"Ich möchte Ihre Wohnung\" sounds too direct and does not say why you write: Ich habe Ihre Anzeige gelesen. Half for the first point."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Answering an advert, start with \"Ich habe Ihre Anzeige gelesen.\" The landlord always gets Sie."
+    }
+  },
+  {
+    "id": "msg-stelle",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "arbeit",
+    "difficulty": 2,
+    "title": "Antwort auf eine Stellenanzeige",
+    "register": "sie",
+    "situation": "Die Bäckerei Hansen sucht eine Verkäuferin oder einen Verkäufer. Schreiben Sie an Frau Hansen.",
+    "situationHelp": {
+      "en": "Bäckerei Hansen is looking for a shop assistant. Write to Frau Hansen."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "stelle",
+            "verkaeuf",
+            "anzeige",
+            "job",
+            "=arbeiten"
+          ]
+        ]
+      },
+      {
+        "text": "Wo haben Sie schon gearbeitet?",
+        "help": {
+          "en": "Where have you worked before?"
+        },
+        "cues": [
+          [
+            "gearbeitet",
+            "=war",
+            "erfahrung",
+            "jahre",
+            "=arbeite",
+            "beruf"
+          ]
+        ]
+      },
+      {
+        "text": "Ab wann können Sie arbeiten?",
+        "help": {
+          "en": "From when can you work?"
+        },
+        "cues": [
+          [
+            "anfang",
+            "beginn",
+            "=ab"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe Ihre Anzeige gelesen.",
+        "meaning": {
+          "en": "I read your advert."
+        }
+      },
+      {
+        "de": "Ich möchte gern als Verkäuferin arbeiten.",
+        "meaning": {
+          "en": "I would like to work as a shop assistant."
+        }
+      },
+      {
+        "de": "Ich habe zwei Jahre in einer Bäckerei gearbeitet.",
+        "meaning": {
+          "en": "I worked in a bakery for two years."
+        }
+      },
+      {
+        "de": "Ich kann ab dem 1. Juni anfangen.",
+        "meaning": {
+          "en": "I can start on 1 June."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Frau Hansen,\nich habe Ihre Anzeige gelesen und möchte gern bei Ihnen als Verkäuferin arbeiten.\nIch habe zwei Jahre in einer Bäckerei in Warschau gearbeitet. Ich spreche Polnisch, Englisch und ein bisschen Deutsch.\nIch kann ab dem 1. Juni anfangen.\nMit freundlichen Grüßen\nMagda Nowicka",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Sehr geehrte Frau Hansen,\nich möchte arbeiten in Ihre Bäckerei. Ich habe Zeit ab Juni.\nMit freundlichen Grüßen\nMagda Nowicka",
+        "note": {
+          "en": "Nothing about your work before: the second point gets 0. After möchte the verb goes to the end: Ich möchte in Ihrer Bäckerei arbeiten."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Say what you did before in the Perfekt: Ich habe zwei Jahre in einer Bäckerei gearbeitet."
+    }
+  },
+  {
+    "id": "msg-kino",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "freizeit",
+    "difficulty": 1,
+    "title": "Zusammen ins Kino",
+    "register": "du",
+    "situation": "Sie möchten am Donnerstag ins Kino gehen. Schreiben Sie Ihrem Freund Luca.",
+    "situationHelp": {
+      "en": "You would like to go to the cinema on Thursday. Write to your friend Luca."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "kino",
+            "film"
+          ]
+        ]
+      },
+      {
+        "text": "Wann und wo treffen Sie sich?",
+        "help": {
+          "en": "When and where will you meet?"
+        },
+        "cues": [
+          [
+            "uhr"
+          ],
+          [
+            "vor dem",
+            "am kino",
+            "uns im",
+            "uns in",
+            "uns an",
+            "uns vor",
+            "uns bei",
+            "bahnhof",
+            "eingang",
+            "bei mir",
+            "bei dir",
+            "cafe",
+            "haltestelle",
+            "kasse"
+          ]
+        ]
+      },
+      {
+        "text": "Kann Luca die Karten kaufen?",
+        "help": {
+          "en": "Ask Luca to buy the tickets."
+        },
+        "cues": [
+          [
+            "karte",
+            "ticket"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Kommst du mit ins Kino?",
+        "meaning": {
+          "en": "Are you coming to the cinema with me?"
+        }
+      },
+      {
+        "de": "Der Film beginnt um 20 Uhr.",
+        "meaning": {
+          "en": "The film starts at 8 pm."
+        }
+      },
+      {
+        "de": "Wir treffen uns vor dem Kino.",
+        "meaning": {
+          "en": "We meet in front of the cinema."
+        }
+      },
+      {
+        "de": "Kannst du bitte die Karten kaufen?",
+        "meaning": {
+          "en": "Can you please buy the tickets?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Hallo Luca,\nim Kino gibt es einen neuen Film aus Frankreich. Kommst du am Donnerstag mit? Der Film beginnt um 20 Uhr.\nWir treffen uns um 19:45 Uhr vor dem Kino. Kannst du bitte die Karten kaufen? Ich bezahle dann das Popcorn.\nBis Donnerstag!\nSofia",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 8,
+        "text": "Hallo Luca,\nich will Kino gehen am Donnerstag. Wir treffen um 20 Uhr. Du kaufst Karten?\nSofia",
+        "note": {
+          "en": "The place is missing: half for the second point. It is understandable, but the verb goes to the end: Ich möchte am Donnerstag ins Kino gehen. Wir treffen uns. There is no closing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"sich treffen\" needs uns: Wir treffen uns um 8 Uhr vor dem Kino."
+    }
+  },
+  {
+    "id": "msg-zahnarzt",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "gesundheit",
+    "difficulty": 1,
+    "title": "Einen Zahnarzt suchen",
+    "register": "du",
+    "situation": "Sie haben seit zwei Tagen Zahnschmerzen. Sie sind neu in der Stadt und kennen keinen Zahnarzt. Schreiben Sie Ihrer Kollegin Nina.",
+    "situationHelp": {
+      "en": "You have had toothache for two days. You are new in town and do not know a dentist. Write to your colleague Nina."
+    },
+    "points": [
+      {
+        "text": "Was ist Ihr Problem?",
+        "help": {
+          "en": "What is your problem?"
+        },
+        "cues": [
+          [
+            "schmerz",
+            "=weh",
+            "=tut",
+            "=zahn",
+            "=zaehne",
+            "problem"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach einem guten Zahnarzt.",
+        "help": {
+          "en": "Ask for a good dentist."
+        },
+        "cues": [
+          [
+            "arzt",
+            "zahnaerzt",
+            "praxis"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach Adresse oder Telefonnummer.",
+        "help": {
+          "en": "Ask for the address or the phone number."
+        },
+        "cues": [
+          [
+            "adresse",
+            "telefon",
+            "nummer",
+            "strasse",
+            "wo ist"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe seit zwei Tagen Zahnschmerzen.",
+        "meaning": {
+          "en": "I have had toothache for two days."
+        }
+      },
+      {
+        "de": "Mein Zahn tut weh.",
+        "meaning": {
+          "en": "My tooth hurts."
+        }
+      },
+      {
+        "de": "Kennst du einen guten Zahnarzt?",
+        "meaning": {
+          "en": "Do you know a good dentist?"
+        }
+      },
+      {
+        "de": "Hast du die Telefonnummer?",
+        "meaning": {
+          "en": "Do you have the phone number?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Nina,\nich habe seit zwei Tagen Zahnschmerzen. Ich kann nicht gut essen und nicht schlafen.\nKennst du einen guten Zahnarzt hier in der Stadt? Hast du die Telefonnummer oder die Adresse?\nDanke und liebe Grüße\nHana",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 6.5,
+        "text": "Hallo Nina,\nmein Zahn tut weh. Kennst du guter Zahnarzt?\nDanke\nHana",
+        "note": {
+          "en": "There is no question about the address or phone number: the third point gets 0. It should be \"einen guten Zahnarzt\". \"Danke\" alone is not a real closing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"seit\" + time: seit zwei Tagen, seit gestern. The verb stays in the present: Ich habe seit zwei Tagen Zahnschmerzen."
+    }
+  },
+  {
+    "id": "msg-adresse",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "person",
+    "difficulty": 1,
+    "title": "Die neue Adresse",
+    "register": "du",
+    "situation": "Sie sind umgezogen. Schreiben Sie Ihrer Freundin Ewa Ihre neue Adresse.",
+    "situationHelp": {
+      "en": "You have moved. Write your new address to your friend Ewa."
+    },
+    "points": [
+      {
+        "text": "Wo wohnen Sie jetzt?",
+        "help": {
+          "en": "Where do you live now?"
+        },
+        "cues": [
+          [
+            "strasse",
+            "weg",
+            "platz",
+            "adresse",
+            "wohne jetzt"
+          ]
+        ]
+      },
+      {
+        "text": "Wie ist die neue Wohnung?",
+        "help": {
+          "en": "What is the new flat like?"
+        },
+        "cues": [
+          [
+            "gross",
+            "klein",
+            "=schoen",
+            "hell",
+            "zimmer",
+            "balkon",
+            "=garten",
+            "ruhig",
+            "kueche",
+            "=bad",
+            "modern"
+          ]
+        ]
+      },
+      {
+        "text": "Laden Sie Ewa ein.",
+        "help": {
+          "en": "Invite Ewa."
+        },
+        "cues": [
+          [
+            "einlad",
+            "besuch",
+            "komm"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe eine neue Wohnung.",
+        "meaning": {
+          "en": "I have a new flat."
+        }
+      },
+      {
+        "de": "Meine Adresse ist jetzt …",
+        "meaning": {
+          "en": "My address is now …"
+        }
+      },
+      {
+        "de": "Die Wohnung hat drei Zimmer.",
+        "meaning": {
+          "en": "The flat has three rooms."
+        }
+      },
+      {
+        "de": "Besuch mich doch bald!",
+        "meaning": {
+          "en": "Come and visit me soon!"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Ewa,\nich habe eine neue Wohnung! Meine Adresse ist jetzt Lindenstraße 8, 50667 Köln.\nDie Wohnung hat drei Zimmer und einen großen Balkon. Sie ist sehr hell.\nBesuch mich doch bald! Am Wochenende habe ich immer Zeit.\nLiebe Grüße\nDiego",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Ewa,\nmeine neue Adresse ist Lindenstraße 8, Köln. Kommst du mich besuchen?\nLiebe Grüße\nDiego",
+        "note": {
+          "en": "Nothing about the flat: the second point gets 0. The address and the invitation are clear."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Write the address the German way: street and number, then postcode and town: Lindenstraße 8, 50667 Köln."
+    }
+  },
+  {
+    "id": "msg-baby",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "familie",
+    "difficulty": 1,
+    "title": "Glückwunsch zum Baby",
+    "register": "du",
+    "situation": "Ihre Freunde Leyla und Marco haben ein Baby bekommen. Schreiben Sie ihnen eine Karte.",
+    "situationHelp": {
+      "en": "Your friends Leyla and Marco have had a baby. Write them a card."
+    },
+    "points": [
+      {
+        "text": "Gratulieren Sie.",
+        "help": {
+          "en": "Congratulate them."
+        },
+        "cues": [
+          [
+            "gratulier",
+            "glueckwunsch"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach dem Baby.",
+        "help": {
+          "en": "Ask about the baby."
+        },
+        "cues": [
+          [
+            "heisst",
+            "name",
+            "junge",
+            "maedchen",
+            "dem baby",
+            "ist das baby",
+            "dem kleinen",
+            "der kleinen"
+          ]
+        ]
+      },
+      {
+        "text": "Wann möchten Sie die Familie besuchen?",
+        "help": {
+          "en": "When would you like to visit the family?"
+        },
+        "cues": [
+          [
+            "besuch",
+            "=komme",
+            "=kommen",
+            "vorbei",
+            "habt ihr"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Herzlichen Glückwunsch!",
+        "meaning": {
+          "en": "Congratulations!"
+        }
+      },
+      {
+        "de": "Ich freue mich sehr für euch.",
+        "meaning": {
+          "en": "I am very happy for you."
+        }
+      },
+      {
+        "de": "Wie heißt das Baby?",
+        "meaning": {
+          "en": "What is the baby's name?"
+        }
+      },
+      {
+        "de": "Habt ihr am Sonntag Zeit?",
+        "meaning": {
+          "en": "Are you free on Sunday?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Leyla, lieber Marco,\nherzlichen Glückwunsch zum Baby! Ich freue mich sehr für euch.\nIst es ein Junge oder ein Mädchen? Und wie heißt das Baby?\nIch möchte euch gern bald besuchen. Habt ihr am Sonntag Zeit?\nAlles Liebe\nNour",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 5.5,
+        "text": "Liebe Leyla, lieber Marco,\nherzlichen Glückwunsch! Ich komme am Sonntag besuchen.\nAlles Liebe\nNour",
+        "note": {
+          "en": "Too short. There is no question about the baby: the second point gets 0. \"Ich komme besuchen\" is half right: Ich besuche euch am Sonntag."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "For two friends use ihr and euch: Habt ihr Zeit? Ich besuche euch."
+    }
+  },
+  {
+    "id": "msg-neue-arbeit",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "arbeit",
+    "difficulty": 2,
+    "title": "Glückwunsch zur neuen Stelle",
+    "register": "du",
+    "situation": "Ihr Freund Kemal hat eine neue Stelle als Koch in einem Hotel. Schreiben Sie ihm.",
+    "situationHelp": {
+      "en": "Your friend Kemal has a new job as a cook in a hotel. Write to him."
+    },
+    "points": [
+      {
+        "text": "Gratulieren Sie.",
+        "help": {
+          "en": "Congratulate him."
+        },
+        "cues": [
+          [
+            "gratulier",
+            "glueckwunsch"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie: Wie sind die Kollegen?",
+        "help": {
+          "en": "Ask what his colleagues are like."
+        },
+        "cues": [
+          [
+            "kolleg",
+            "team",
+            "chef",
+            "leute"
+          ]
+        ]
+      },
+      {
+        "text": "Sie möchten zusammen feiern. Wann?",
+        "help": {
+          "en": "You would like to celebrate together. When?"
+        },
+        "cues": [
+          [
+            "feier",
+            "treff",
+            "einlad",
+            "lade dich",
+            "zeit",
+            "trinken"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Herzlichen Glückwunsch zu deiner neuen Stelle!",
+        "meaning": {
+          "en": "Congratulations on your new job!"
+        }
+      },
+      {
+        "de": "Wie sind deine Kollegen?",
+        "meaning": {
+          "en": "What are your colleagues like?"
+        }
+      },
+      {
+        "de": "Das müssen wir feiern!",
+        "meaning": {
+          "en": "We have to celebrate that!"
+        }
+      },
+      {
+        "de": "Ich lade dich zum Essen ein.",
+        "meaning": {
+          "en": "I will invite you for a meal."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Lieber Kemal,\nherzlichen Glückwunsch zu deiner neuen Stelle! Das ist toll.\nWie sind deine Kollegen? Ist der Chef nett?\nDas müssen wir feiern. Hast du am Samstag Zeit? Ich lade dich zum Essen ein.\nViele Grüße\nPablo",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Kemal,\nGlückwunsch zu neue Arbeit! Wir feiern am Samstag?\nViele Grüße\nPablo",
+        "note": {
+          "en": "There is no question about the colleagues: the second point gets 0. It should be \"zu deiner neuen Arbeit\", but it is understandable."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "After zu comes the dative: zu deiner neuen Stelle, zum Geburtstag."
+    }
+  },
+  {
+    "id": "msg-vergessen",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "termine",
+    "difficulty": 2,
+    "title": "Treffen vergessen",
+    "register": "du",
+    "situation": "Gestern um 16 Uhr hatten Sie ein Treffen mit Ihrer Freundin Tanja im Café. Sie haben es vergessen. Schreiben Sie Tanja.",
+    "situationHelp": {
+      "en": "Yesterday at 4 pm you were meeting your friend Tanja at a café. You forgot. Write to Tanja."
+    },
+    "points": [
+      {
+        "text": "Entschuldigen Sie sich.",
+        "help": {
+          "en": "Apologise."
+        },
+        "cues": [
+          [
+            "leid",
+            "entschuldig"
+          ]
+        ]
+      },
+      {
+        "text": "Warum haben Sie das Treffen vergessen?",
+        "help": {
+          "en": "Why did you forget the meeting?"
+        },
+        "cues": [
+          [
+            "arbeit",
+            "kind",
+            "krank",
+            "arzt",
+            "besuch",
+            "stress",
+            "muede",
+            "handy",
+            "viel"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach einem neuen Termin.",
+        "help": {
+          "en": "Ask for a new date."
+        },
+        "cues": [
+          [
+            "wann",
+            "=morgen",
+            "wochenende",
+            "naechste",
+            "montag",
+            "dienstag",
+            "mittwoch",
+            "donnerstag",
+            "freitag",
+            "samstag",
+            "sonntag"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Es tut mir so leid!",
+        "meaning": {
+          "en": "I am so sorry!"
+        }
+      },
+      {
+        "de": "Ich habe unser Treffen vergessen.",
+        "meaning": {
+          "en": "I forgot our meeting."
+        }
+      },
+      {
+        "de": "Ich hatte sehr viel Arbeit.",
+        "meaning": {
+          "en": "I had a lot of work."
+        }
+      },
+      {
+        "de": "Hast du am Samstag Zeit?",
+        "meaning": {
+          "en": "Are you free on Saturday?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Tanja,\nes tut mir so leid! Gestern habe ich unser Treffen im Café vergessen. Ich hatte sehr viel Arbeit und war erst um 19 Uhr zu Hause.\nHast du am Samstag Zeit? Ich lade dich zu Kaffee und Kuchen ein!\nLiebe Grüße\nAnke",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 6.5,
+        "text": "Hallo Tanja,\nEntschuldigung, ich habe gestern vergessen. Haben Sie am Samstag Zeit?\nBis bald\nAnke",
+        "note": {
+          "en": "There is no reason: the second point gets 0. Tanja is a friend, so write du: Hast du am Samstag Zeit? That costs half a point for the form."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "For the past, \"war\" and \"hatte\" are enough: Ich hatte viel Arbeit. Ich war erst um 19 Uhr zu Hause."
+    }
+  },
+  {
+    "id": "msg-passfoto",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "termine",
+    "difficulty": 1,
+    "title": "Fotos für den Pass",
+    "register": "sie",
+    "situation": "Sie brauchen neue Fotos für Ihren Pass. Schreiben Sie eine E-Mail an das Geschäft „Foto Klein“.",
+    "situationHelp": {
+      "en": "You need new photos for your passport. Write an email to the shop „Foto Klein“."
+    },
+    "points": [
+      {
+        "text": "Was brauchen Sie?",
+        "help": {
+          "en": "What do you need?"
+        },
+        "cues": [
+          [
+            "foto",
+            "bild"
+          ],
+          [
+            "pass",
+            "ausweis",
+            "visum"
+          ]
+        ]
+      },
+      {
+        "text": "Wann können Sie kommen?",
+        "help": {
+          "en": "When can you come?"
+        },
+        "cues": [
+          [
+            "uhr",
+            "heute",
+            "=morgen",
+            "woche",
+            "vormittag",
+            "nachmittag",
+            "abend",
+            "montag",
+            "dienstag",
+            "mittwoch",
+            "donnerstag",
+            "freitag",
+            "samstag",
+            "sonntag"
+          ]
+        ]
+      },
+      {
+        "text": "Fragen Sie nach dem Preis.",
+        "help": {
+          "en": "Ask about the price."
+        },
+        "cues": [
+          [
+            "kost",
+            "preis",
+            "euro",
+            "teuer",
+            "wie viel",
+            "bezahl"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich brauche neue Fotos für meinen Pass.",
+        "meaning": {
+          "en": "I need new photos for my passport."
+        }
+      },
+      {
+        "de": "Kann ich am Freitag um 16 Uhr kommen?",
+        "meaning": {
+          "en": "Can I come on Friday at 4 pm?"
+        }
+      },
+      {
+        "de": "Am Vormittag muss ich arbeiten.",
+        "meaning": {
+          "en": "In the morning I have to work."
+        }
+      },
+      {
+        "de": "Wie viel kosten die Fotos?",
+        "meaning": {
+          "en": "How much do the photos cost?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Guten Tag,\nich brauche neue Fotos für meinen Pass. Kann ich am Freitag um 16 Uhr zu Ihnen kommen? Am Vormittag muss ich leider arbeiten.\nWie viel kosten die Fotos? Und wie lange muss ich warten?\nViele Grüße\nNadia Benali",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 5,
+        "text": "Guten Tag,\nich möchte Termin am Freitag. Was kostet?\nNadia",
+        "note": {
+          "en": "Much too short. It does not say what you need: the first point gets 0. \"Was kostet?\" needs a subject: Wie viel kosten die Fotos? Half for the third point. The closing is missing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"Guten Tag\" and \"Viele Grüße\" fit every message, formal or not."
+    }
+  },
+  {
+    "id": "msg-bibliothek",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "lernen",
+    "difficulty": 2,
+    "title": "Mehr Zeit für die Bücher",
+    "register": "sie",
+    "situation": "Sie haben drei Bücher aus der Stadtbibliothek. Sie müssen die Bücher morgen zurückgeben, aber Sie brauchen sie noch. Schreiben Sie eine E-Mail an die Bibliothek.",
+    "situationHelp": {
+      "en": "You have three books from the town library. You have to return them tomorrow, but you still need them. Write an email to the library."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "zurueck",
+            "=morgen",
+            "abgeben",
+            "letzte tag"
+          ]
+        ]
+      },
+      {
+        "text": "Warum brauchen Sie die Bücher noch?",
+        "help": {
+          "en": "Why do you still need the books?"
+        },
+        "cues": [
+          [
+            "lern",
+            "pruefung",
+            "=lese",
+            "=lesen",
+            "fertig",
+            "kurs",
+            "schule",
+            "arbeit"
+          ]
+        ]
+      },
+      {
+        "text": "Bitten Sie um mehr Zeit.",
+        "help": {
+          "en": "Ask for more time."
+        },
+        "cues": [
+          [
+            "woche",
+            "laenger",
+            "mehr zeit",
+            "=bis",
+            "tage",
+            "verlaenger"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich muss die Bücher morgen zurückgeben.",
+        "meaning": {
+          "en": "I have to return the books tomorrow."
+        }
+      },
+      {
+        "de": "Ich lerne für eine Prüfung.",
+        "meaning": {
+          "en": "I am studying for an exam."
+        }
+      },
+      {
+        "de": "Ich brauche die Bücher noch.",
+        "meaning": {
+          "en": "I still need the books."
+        }
+      },
+      {
+        "de": "Kann ich die Bücher noch eine Woche haben?",
+        "meaning": {
+          "en": "Can I keep the books for one more week?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\nich habe drei Bücher von Ihnen, und ich muss sie morgen zurückgeben. Ich lerne für eine Prüfung und brauche die Bücher noch.\nKann ich sie bitte noch eine Woche haben?\nMit freundlichen Grüßen\nOmar Khalil",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 5.5,
+        "text": "Sehr geehrte Damen und Herren,\nich habe Ihre Bücher. Ich brauche noch eine Woche.\nMit freundlichen Grüßen\nOmar Khalil",
+        "note": {
+          "en": "It does not say why you need the books: the second point gets 0. It does not say when they must go back: half for the first point. Too short."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "\"noch\" means still: Ich brauche die Bücher noch. \"noch eine Woche\" means one more week."
+    }
+  },
+  {
+    "id": "msg-lernen",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "lernen",
+    "difficulty": 1,
+    "title": "Zusammen lernen",
+    "register": "du",
+    "situation": "Im Mai haben Sie eine Prüfung. Sie möchten mit Mei aus Ihrem Deutschkurs zusammen lernen. Schreiben Sie Mei.",
+    "situationHelp": {
+      "en": "In May you have an exam. You would like to study with Mei from your German course. Write to Mei."
+    },
+    "points": [
+      {
+        "text": "Warum schreiben Sie?",
+        "help": {
+          "en": "Why are you writing?"
+        },
+        "cues": [
+          [
+            "lern",
+            "pruefung"
+          ]
+        ]
+      },
+      {
+        "text": "Wann und wo lernen Sie?",
+        "help": {
+          "en": "When and where will you study?"
+        },
+        "cues": [
+          [
+            "uhr",
+            "nachmittag",
+            "abend",
+            "wochenende",
+            "montag",
+            "dienstag",
+            "mittwoch",
+            "donnerstag",
+            "freitag",
+            "samstag",
+            "sonntag"
+          ],
+          [
+            "bei mir",
+            "bei dir",
+            "bibliothek",
+            "cafe",
+            "zu hause",
+            "kurs",
+            "schule",
+            "park"
+          ]
+        ]
+      },
+      {
+        "text": "Was möchten Sie üben?",
+        "help": {
+          "en": "What would you like to practise?"
+        },
+        "cues": [
+          [
+            "=schreiben",
+            "briefe",
+            "hoer",
+            "sprech",
+            "=lesen",
+            "grammatik",
+            "woert",
+            "verb",
+            "artikel"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Möchtest du mit mir zusammen lernen?",
+        "meaning": {
+          "en": "Would you like to study with me?"
+        }
+      },
+      {
+        "de": "Wir können am Mittwoch bei mir lernen.",
+        "meaning": {
+          "en": "We can study at my place on Wednesday."
+        }
+      },
+      {
+        "de": "Ich möchte Sprechen und Schreiben üben.",
+        "meaning": {
+          "en": "I would like to practise speaking and writing."
+        }
+      },
+      {
+        "de": "Und du?",
+        "meaning": {
+          "en": "And you?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Liebe Mei,\nim Mai haben wir die Prüfung. Möchtest du mit mir zusammen lernen?\nWir können am Mittwoch um 17 Uhr bei mir lernen. Ich mache Tee und Kuchen!\nIch möchte gern Sprechen und Schreiben üben. Und du?\nViele Grüße\nAylin",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Hallo Mei,\nwir lernen zusammen? Am Mittwoch bei mir. Ich mache Tee.\nViele Grüße\nAylin",
+        "note": {
+          "en": "Nothing about what to practise: the third point gets 0. A question without a question word starts with the verb: Lernen wir zusammen?"
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Make a suggestion with können: Wir können am Mittwoch bei mir lernen. The second verb goes to the end."
+    }
+  },
+  {
+    "id": "msg-sprachpartner",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "person",
+    "difficulty": 2,
+    "title": "Zusammen Sprachen lernen",
+    "register": "sie",
+    "situation": "Sie lesen eine Anzeige: „Ich spreche Deutsch und lerne Spanisch. Wer möchte mit mir sprechen und üben? Thomas Becker“. Schreiben Sie Herrn Becker.",
+    "situationHelp": {
+      "en": "You read an advert: „I speak German and am learning Spanish. Who would like to talk and practise with me? Thomas Becker“. Write to Herr Becker."
+    },
+    "points": [
+      {
+        "text": "Wer sind Sie?",
+        "help": {
+          "en": "Say who you are."
+        },
+        "cues": [
+          [
+            "heisse",
+            "name ist",
+            "=aus",
+            "jahre alt",
+            "ich bin",
+            "wohne"
+          ]
+        ]
+      },
+      {
+        "text": "Welche Sprachen sprechen Sie?",
+        "help": {
+          "en": "Which languages do you speak?"
+        },
+        "cues": [
+          [
+            "=spreche",
+            "spanisch",
+            "englisch",
+            "arabisch",
+            "tuerkisch",
+            "polnisch",
+            "franzoesisch",
+            "russisch",
+            "italienisch",
+            "sprache"
+          ]
+        ]
+      },
+      {
+        "text": "Wann und wo treffen Sie sich?",
+        "help": {
+          "en": "When and where will you meet?"
+        },
+        "cues": [
+          [
+            "uhr",
+            "nachmittag",
+            "abend",
+            "wochenende",
+            "montag",
+            "dienstag",
+            "mittwoch",
+            "donnerstag",
+            "freitag",
+            "samstag",
+            "sonntag"
+          ],
+          [
+            "cafe",
+            "bibliothek",
+            "park",
+            "restaurant",
+            "bei mir",
+            "bei ihnen",
+            "uns im",
+            "uns in",
+            "uns an",
+            "uns vor"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich habe Ihre Anzeige gelesen.",
+        "meaning": {
+          "en": "I read your advert."
+        }
+      },
+      {
+        "de": "Mein Name ist …, ich komme aus Mexiko.",
+        "meaning": {
+          "en": "My name is …, I come from Mexico."
+        }
+      },
+      {
+        "de": "Ich spreche Spanisch und ein bisschen Deutsch.",
+        "meaning": {
+          "en": "I speak Spanish and a little German."
+        }
+      },
+      {
+        "de": "Wir können uns im Café treffen.",
+        "meaning": {
+          "en": "We can meet in a café."
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrter Herr Becker,\nich habe Ihre Anzeige gelesen. Ich heiße Lucía Torres und komme aus Mexiko.\nIch spreche Spanisch und Englisch. Jetzt lerne ich Deutsch.\nHaben Sie am Mittwoch um 18 Uhr Zeit? Wir können uns im Café treffen.\nMit freundlichen Grüßen\nLucía Torres",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 5.5,
+        "text": "Sehr geehrter Herr Becker,\nich bin Lucía aus Mexiko. Ich möchte Deutsch sprechen mit Sie. Wann haben Sie Zeit?\nMit freundlichen Grüßen\nLucía Torres",
+        "note": {
+          "en": "It does not say which languages you speak: the second point gets 0. There is no time and no place: half for the third point. After mit comes Ihnen: Ich möchte mit Ihnen Deutsch sprechen."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Introduce yourself in short sentences: Mein Name ist … Ich komme aus … Someone you only know from an advert gets Sie."
+    }
+  },
+  {
+    "id": "msg-umtausch",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "einkaufen",
+    "difficulty": 2,
+    "title": "Die Jacke ist zu klein",
+    "register": "sie",
+    "situation": "Sie haben gestern im Geschäft „Berg“ eine Jacke für Ihren Mann gekauft. Die Jacke ist zu klein. Schreiben Sie eine E-Mail an das Geschäft.",
+    "situationHelp": {
+      "en": "Yesterday you bought a jacket for your husband at the shop „Berg“. The jacket is too small. Write an email to the shop."
+    },
+    "points": [
+      {
+        "text": "Was haben Sie wann gekauft?",
+        "help": {
+          "en": "What did you buy and when?"
+        },
+        "cues": [
+          [
+            "jacke"
+          ],
+          [
+            "gekauft",
+            "gestern",
+            "letzte"
+          ]
+        ]
+      },
+      {
+        "text": "Was ist das Problem?",
+        "help": {
+          "en": "What is the problem?"
+        },
+        "cues": [
+          [
+            "klein",
+            "passt",
+            "=eng"
+          ]
+        ]
+      },
+      {
+        "text": "Was möchten Sie?",
+        "help": {
+          "en": "What would you like?"
+        },
+        "cues": [
+          [
+            "tausch",
+            "groess",
+            "geld",
+            "andere",
+            "nummer"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Gestern habe ich bei Ihnen eine Jacke gekauft.",
+        "meaning": {
+          "en": "Yesterday I bought a jacket from you."
+        }
+      },
+      {
+        "de": "Leider ist sie zu klein.",
+        "meaning": {
+          "en": "Unfortunately it is too small."
+        }
+      },
+      {
+        "de": "Dann bringe ich die Jacke mit.",
+        "meaning": {
+          "en": "Then I will bring the jacket."
+        }
+      },
+      {
+        "de": "Haben Sie die Jacke auch in Größe 54?",
+        "meaning": {
+          "en": "Do you have the jacket in size 54 too?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\ngestern habe ich bei Ihnen eine blaue Jacke für meinen Mann gekauft. Leider ist sie zu klein.\nHaben Sie die Jacke auch in Größe 54? Dann komme ich am Samstag und bringe sie mit.\nMit freundlichen Grüßen\nMarta Silva",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 8,
+        "text": "Guten Tag,\nich habe eine Jacke gekauft. Sie ist zu klein. Ich möchte eine andere Größe.\nMarta Silva",
+        "note": {
+          "en": "It does not say when you bought it: half for the first point. The closing (Mit freundlichen Grüßen) is missing."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "Say the problem with \"leider\" and the verb right after it: Leider ist sie zu klein."
+    }
+  },
+  {
+    "id": "msg-kuchen",
+    "type": "message",
+    "examPart": "S2",
+    "topic": "essen",
+    "difficulty": 2,
+    "title": "Einen Kuchen bestellen",
+    "register": "sie",
+    "situation": "Ihre Tochter hat am Samstag Geburtstag. Sie möchten bei der Bäckerei Schröder einen Kuchen bestellen. Schreiben Sie eine E-Mail.",
+    "situationHelp": {
+      "en": "Your daughter's birthday is on Saturday. You want to order a cake from Bäckerei Schröder. Write an email."
+    },
+    "points": [
+      {
+        "text": "Was für einen Kuchen möchten Sie?",
+        "help": {
+          "en": "What kind of cake would you like?"
+        },
+        "cues": [
+          [
+            "schoko",
+            "obst",
+            "frucht",
+            "erdbeer",
+            "kirsch",
+            "kaese",
+            "apfel",
+            "sahne",
+            "zitron",
+            "nuss",
+            "vanill",
+            "torte"
+          ]
+        ]
+      },
+      {
+        "text": "Für wie viele Personen?",
+        "help": {
+          "en": "For how many people?"
+        },
+        "cues": [
+          [
+            "person",
+            "kinder",
+            "leute",
+            "gaeste"
+          ]
+        ]
+      },
+      {
+        "text": "Wann holen Sie den Kuchen ab?",
+        "help": {
+          "en": "When will you collect the cake?"
+        },
+        "cues": [
+          [
+            "abhol",
+            "hole",
+            "=komme"
+          ]
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "de": "Ich möchte einen Kuchen bestellen.",
+        "meaning": {
+          "en": "I would like to order a cake."
+        }
+      },
+      {
+        "de": "Der Kuchen ist für zwölf Personen.",
+        "meaning": {
+          "en": "The cake is for twelve people."
+        }
+      },
+      {
+        "de": "Ich hole den Kuchen am Samstag um 10 Uhr ab.",
+        "meaning": {
+          "en": "I will collect the cake on Saturday at 10."
+        }
+      },
+      {
+        "de": "Geht das?",
+        "meaning": {
+          "en": "Is that possible?"
+        }
+      }
+    ],
+    "samples": [
+      {
+        "points": 10,
+        "text": "Sehr geehrte Damen und Herren,\nmeine Tochter hat am Samstag Geburtstag. Ich möchte bei Ihnen einen Kuchen mit Schokolade bestellen. Der Kuchen ist für zwölf Personen.\nIch hole ihn am Samstag um 10 Uhr ab. Geht das?\nMit freundlichen Grüßen\nSilvia Romero",
+        "note": {
+          "en": "All 3 points are there, greeting and closing are right."
+        }
+      },
+      {
+        "points": 7,
+        "text": "Guten Tag,\nich möchte einen Kuchen mit Schokolade. Für zwölf Kinder.\nMit freundlichen Grüßen\nSilvia Romero",
+        "note": {
+          "en": "It does not say when you collect the cake: the third point gets 0. \"Ich möchte einen Kuchen bestellen\" is clearer."
+        }
+      }
+    ],
+    "explanation": {
+      "en": "abholen splits up: Ich hole den Kuchen am Samstag ab. \"Geht das?\" is a short, polite question."
+    }
+  }
+]

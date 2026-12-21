@@ -16,7 +16,8 @@
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck && npm test",
     "content:check": "tsx scripts/check-content.ts",
-    "audio": "tsx scripts/build-audio.ts"
+    "audio": "tsx scripts/build-audio.ts",
+    "drills": "tsx scripts/generate-drills.ts"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",

@@ -1,0 +1,2501 @@
+[
+  {
+    "id": "v-land",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Land",
+    "article": "das",
+    "plural": "Länder",
+    "meaning": {
+      "en": "country"
+    },
+    "example": "Aus welchem Land kommen Sie?"
+  },
+  {
+    "id": "v-handynummer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Handynummer",
+    "article": "die",
+    "plural": "Handynummern",
+    "meaning": {
+      "en": "mobile number"
+    },
+    "example": "Wie ist Ihre Handynummer?"
+  },
+  {
+    "id": "v-postleitzahl",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Postleitzahl",
+    "article": "die",
+    "plural": "Postleitzahlen",
+    "meaning": {
+      "en": "postcode"
+    },
+    "example": "Die Postleitzahl ist 50667."
+  },
+  {
+    "id": "v-wohnort",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Wohnort",
+    "article": "der",
+    "plural": "Wohnorte",
+    "meaning": {
+      "en": "place of residence"
+    },
+    "example": "Mein Wohnort ist Köln."
+  },
+  {
+    "id": "v-hausnummer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Hausnummer",
+    "article": "die",
+    "plural": "Hausnummern",
+    "meaning": {
+      "en": "house number"
+    },
+    "example": "Die Hausnummer ist 12."
+  },
+  {
+    "id": "v-staatsangehorigkeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Staatsangehörigkeit",
+    "article": "die",
+    "plural": "Staatsangehörigkeiten",
+    "meaning": {
+      "en": "nationality"
+    },
+    "example": "Meine Staatsangehörigkeit ist türkisch."
+  },
+  {
+    "id": "v-geschlecht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Geschlecht",
+    "article": "das",
+    "plural": "Geschlechter",
+    "meaning": {
+      "en": "sex, gender (on a form)"
+    },
+    "example": "Im Formular steht: Geschlecht, weiblich oder männlich."
+  },
+  {
+    "id": "v-herr",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Herr",
+    "article": "der",
+    "plural": "Herren",
+    "meaning": {
+      "en": "Mr, gentleman"
+    },
+    "example": "Guten Tag, Herr Kaya."
+  },
+  {
+    "id": "v-mensch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Mensch",
+    "article": "der",
+    "plural": "Menschen",
+    "meaning": {
+      "en": "person, human being"
+    },
+    "example": "Hier wohnen viele Menschen."
+  },
+  {
+    "id": "v-madchen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Mädchen",
+    "article": "das",
+    "plural": "Mädchen",
+    "meaning": {
+      "en": "girl"
+    },
+    "example": "Das Mädchen heißt Lena."
+  },
+  {
+    "id": "v-junge",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Junge",
+    "article": "der",
+    "plural": "Jungen",
+    "meaning": {
+      "en": "boy"
+    },
+    "example": "Der Junge ist acht Jahre alt."
+  },
+  {
+    "id": "v-deutschland",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Deutschland",
+    "meaning": {
+      "en": "Germany"
+    },
+    "example": "Ich wohne in Deutschland."
+  },
+  {
+    "id": "v-osterreich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Österreich",
+    "meaning": {
+      "en": "Austria"
+    },
+    "example": "Er kommt aus Österreich."
+  },
+  {
+    "id": "v-schweiz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Schweiz",
+    "article": "die",
+    "meaning": {
+      "en": "Switzerland"
+    },
+    "example": "Sie kommt aus der Schweiz."
+  },
+  {
+    "id": "v-turkei",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Türkei",
+    "article": "die",
+    "meaning": {
+      "en": "Turkey"
+    },
+    "example": "Meine Eltern leben in der Türkei."
+  },
+  {
+    "id": "v-italien",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Italien",
+    "meaning": {
+      "en": "Italy"
+    },
+    "example": "Er kommt aus Italien."
+  },
+  {
+    "id": "v-spanien",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Spanien",
+    "meaning": {
+      "en": "Spain"
+    },
+    "example": "Sie wohnt in Spanien."
+  },
+  {
+    "id": "v-polen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Polen",
+    "meaning": {
+      "en": "Poland"
+    },
+    "example": "Ich komme aus Polen."
+  },
+  {
+    "id": "v-englisch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Englisch",
+    "meaning": {
+      "en": "English (language)"
+    },
+    "example": "Sie spricht gut Englisch."
+  },
+  {
+    "id": "v-leben",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "leben",
+    "meaning": {
+      "en": "to live"
+    },
+    "example": "Meine Familie lebt in Syrien."
+  },
+  {
+    "id": "v-jung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "jung",
+    "meaning": {
+      "en": "young"
+    },
+    "example": "Meine Schwester ist noch jung."
+  },
+  {
+    "id": "v-alt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "alt",
+    "meaning": {
+      "en": "old"
+    },
+    "example": "Mein Opa ist 80 Jahre alt."
+  },
+  {
+    "id": "v-gross",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "groß",
+    "meaning": {
+      "en": "tall, big"
+    },
+    "example": "Mein Bruder ist sehr groß."
+  },
+  {
+    "id": "v-klein",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "klein",
+    "meaning": {
+      "en": "small, short"
+    },
+    "example": "Meine Tochter ist noch klein."
+  },
+  {
+    "id": "v-nett",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "nett",
+    "meaning": {
+      "en": "nice"
+    },
+    "example": "Die Lehrerin ist sehr nett."
+  },
+  {
+    "id": "v-freundlich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "freundlich",
+    "meaning": {
+      "en": "friendly"
+    },
+    "example": "Der Nachbar ist immer freundlich."
+  },
+  {
+    "id": "v-geschieden",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "geschieden",
+    "meaning": {
+      "en": "divorced"
+    },
+    "example": "Sie ist geschieden."
+  },
+  {
+    "id": "v-wie-geht-es-ihnen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Wie geht es Ihnen?",
+    "meaning": {
+      "en": "How are you? (formal)"
+    },
+    "example": "Guten Tag, Frau Kaya. Wie geht es Ihnen?"
+  },
+  {
+    "id": "v-weiblich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "weiblich",
+    "meaning": {
+      "en": "female (on a form)"
+    },
+    "example": "Sie ist eine Frau, also weiblich."
+  },
+  {
+    "id": "v-mannlich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "männlich",
+    "meaning": {
+      "en": "male (on a form)"
+    },
+    "example": "Er ist ein Mann, also männlich."
+  },
+  {
+    "id": "v-syrien",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Syrien",
+    "meaning": {
+      "en": "Syria"
+    },
+    "example": "Er kommt aus Syrien."
+  },
+  {
+    "id": "v-frankreich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Frankreich",
+    "meaning": {
+      "en": "France"
+    },
+    "example": "Sie wohnt in Frankreich."
+  },
+  {
+    "id": "v-ort",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Ort",
+    "article": "der",
+    "plural": "Orte",
+    "meaning": {
+      "en": "place, town"
+    },
+    "example": "Mein Wohnort ist ein kleiner Ort."
+  },
+  {
+    "id": "v-fleissig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "fleißig",
+    "meaning": {
+      "en": "hard-working"
+    },
+    "example": "Meine Kollegin ist sehr fleißig."
+  },
+  {
+    "id": "v-russland",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "person",
+    "de": "Russland",
+    "meaning": {
+      "en": "Russia"
+    },
+    "example": "Sie kommt aus Russland."
+  },
+  {
+    "id": "v-oma",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Oma",
+    "article": "die",
+    "plural": "Omas",
+    "meaning": {
+      "en": "grandma"
+    },
+    "example": "Meine Oma kocht sehr gut."
+  },
+  {
+    "id": "v-opa",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Opa",
+    "article": "der",
+    "plural": "Opas",
+    "meaning": {
+      "en": "grandpa"
+    },
+    "example": "Mein Opa wohnt in der Türkei."
+  },
+  {
+    "id": "v-grossmutter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Großmutter",
+    "article": "die",
+    "plural": "Großmütter",
+    "meaning": {
+      "en": "grandmother"
+    },
+    "example": "Meine Großmutter ist 78 Jahre alt."
+  },
+  {
+    "id": "v-grossvater",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Großvater",
+    "article": "der",
+    "plural": "Großväter",
+    "meaning": {
+      "en": "grandfather"
+    },
+    "example": "Mein Großvater liest viel."
+  },
+  {
+    "id": "v-onkel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Onkel",
+    "article": "der",
+    "plural": "Onkel",
+    "meaning": {
+      "en": "uncle"
+    },
+    "example": "Mein Onkel arbeitet in Berlin."
+  },
+  {
+    "id": "v-tante",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Tante",
+    "article": "die",
+    "plural": "Tanten",
+    "meaning": {
+      "en": "aunt"
+    },
+    "example": "Meine Tante hat zwei Kinder."
+  },
+  {
+    "id": "v-cousin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Cousin",
+    "article": "der",
+    "plural": "Cousins",
+    "meaning": {
+      "en": "cousin (male)"
+    },
+    "example": "Mein Cousin wohnt in Hamburg."
+  },
+  {
+    "id": "v-cousine",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Cousine",
+    "article": "die",
+    "plural": "Cousinen",
+    "meaning": {
+      "en": "cousin (female)"
+    },
+    "example": "Meine Cousine ist Ärztin."
+  },
+  {
+    "id": "v-mama",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Mama",
+    "article": "die",
+    "plural": "Mamas",
+    "meaning": {
+      "en": "mum"
+    },
+    "example": "Mama, kommst du bitte?"
+  },
+  {
+    "id": "v-papa",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Papa",
+    "article": "der",
+    "plural": "Papas",
+    "meaning": {
+      "en": "dad"
+    },
+    "example": "Papa kocht heute Abend."
+  },
+  {
+    "id": "v-ehemann",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Ehemann",
+    "article": "der",
+    "plural": "Ehemänner",
+    "meaning": {
+      "en": "husband"
+    },
+    "example": "Mein Ehemann arbeitet bei einer Firma."
+  },
+  {
+    "id": "v-ehefrau",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Ehefrau",
+    "article": "die",
+    "plural": "Ehefrauen",
+    "meaning": {
+      "en": "wife"
+    },
+    "example": "Seine Ehefrau heißt Anna."
+  },
+  {
+    "id": "v-partner",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Partner",
+    "article": "der",
+    "plural": "Partner",
+    "meaning": {
+      "en": "partner (male)"
+    },
+    "example": "Mein Partner kocht gern."
+  },
+  {
+    "id": "v-partnerin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Partnerin",
+    "article": "die",
+    "plural": "Partnerinnen",
+    "meaning": {
+      "en": "partner (female)"
+    },
+    "example": "Meine Partnerin arbeitet im Krankenhaus."
+  },
+  {
+    "id": "v-baby",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Baby",
+    "article": "das",
+    "plural": "Babys",
+    "meaning": {
+      "en": "baby"
+    },
+    "example": "Das Baby schläft."
+  },
+  {
+    "id": "v-enkel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Enkel",
+    "article": "der",
+    "plural": "Enkel",
+    "meaning": {
+      "en": "grandson"
+    },
+    "example": "Mein Enkel ist fünf Jahre alt."
+  },
+  {
+    "id": "v-hochzeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Hochzeit",
+    "article": "die",
+    "plural": "Hochzeiten",
+    "meaning": {
+      "en": "wedding"
+    },
+    "example": "Am Samstag ist die Hochzeit von meiner Schwester."
+  },
+  {
+    "id": "v-feier",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Feier",
+    "article": "die",
+    "plural": "Feiern",
+    "meaning": {
+      "en": "party, celebration"
+    },
+    "example": "Die Feier ist bei uns zu Hause."
+  },
+  {
+    "id": "v-gast",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Gast",
+    "article": "der",
+    "plural": "Gäste",
+    "meaning": {
+      "en": "guest"
+    },
+    "example": "Wir haben heute Gäste."
+  },
+  {
+    "id": "v-geschenk",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Geschenk",
+    "article": "das",
+    "plural": "Geschenke",
+    "meaning": {
+      "en": "present"
+    },
+    "example": "Das Geschenk ist für meine Mutter."
+  },
+  {
+    "id": "v-blume",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Blume",
+    "article": "die",
+    "plural": "Blumen",
+    "meaning": {
+      "en": "flower"
+    },
+    "example": "Ich kaufe Blumen für meine Tante."
+  },
+  {
+    "id": "v-hund",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Hund",
+    "article": "der",
+    "plural": "Hunde",
+    "meaning": {
+      "en": "dog"
+    },
+    "example": "Wir haben einen Hund."
+  },
+  {
+    "id": "v-katze",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Katze",
+    "article": "die",
+    "plural": "Katzen",
+    "meaning": {
+      "en": "cat"
+    },
+    "example": "Die Katze schläft auf dem Sofa."
+  },
+  {
+    "id": "v-tier",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Tier",
+    "article": "das",
+    "plural": "Tiere",
+    "meaning": {
+      "en": "animal"
+    },
+    "example": "Mein Sohn mag Tiere."
+  },
+  {
+    "id": "v-paar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Paar",
+    "article": "das",
+    "plural": "Paare",
+    "meaning": {
+      "en": "couple"
+    },
+    "example": "Das Paar hat ein Kind."
+  },
+  {
+    "id": "v-heiraten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "heiraten",
+    "meaning": {
+      "en": "to marry"
+    },
+    "example": "Meine Schwester heiratet im Mai."
+  },
+  {
+    "id": "v-feiern",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "feiern",
+    "meaning": {
+      "en": "to celebrate"
+    },
+    "example": "Wir feiern Geburtstag."
+  },
+  {
+    "id": "v-schenken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "schenken",
+    "meaning": {
+      "en": "to give (as a present)"
+    },
+    "example": "Ich schenke meiner Mutter Blumen."
+  },
+  {
+    "id": "v-gratulieren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "gratulieren",
+    "meaning": {
+      "en": "to congratulate"
+    },
+    "example": "Ich gratuliere dir zum Geburtstag."
+  },
+  {
+    "id": "v-herzlichen-gluckwunsch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Herzlichen Glückwunsch!",
+    "meaning": {
+      "en": "Congratulations!"
+    },
+    "example": "Herzlichen Glückwunsch zum Geburtstag!"
+  },
+  {
+    "id": "v-allein",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "allein",
+    "meaning": {
+      "en": "alone"
+    },
+    "example": "Mein Opa lebt allein."
+  },
+  {
+    "id": "v-zwillinge",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Zwillinge",
+    "article": "die",
+    "meaning": {
+      "en": "twins"
+    },
+    "example": "Meine Kinder sind Zwillinge."
+  },
+  {
+    "id": "v-kindergarten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "familie",
+    "de": "Kindergarten",
+    "article": "der",
+    "plural": "Kindergärten",
+    "meaning": {
+      "en": "nursery school"
+    },
+    "example": "Mein Sohn geht in den Kindergarten."
+  },
+  {
+    "id": "v-wohnen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "wohnen",
+    "meaning": {
+      "en": "to live (in a place)"
+    },
+    "example": "Wir wohnen in einer Wohnung."
+  },
+  {
+    "id": "v-balkon",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Balkon",
+    "article": "der",
+    "plural": "Balkone",
+    "meaning": {
+      "en": "balcony"
+    },
+    "example": "Die Wohnung hat einen Balkon."
+  },
+  {
+    "id": "v-tur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Tür",
+    "article": "die",
+    "plural": "Türen",
+    "meaning": {
+      "en": "door"
+    },
+    "example": "Bitte mach die Tür zu."
+  },
+  {
+    "id": "v-wohnzimmer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Wohnzimmer",
+    "article": "das",
+    "plural": "Wohnzimmer",
+    "meaning": {
+      "en": "living room"
+    },
+    "example": "Das Wohnzimmer ist groß und hell."
+  },
+  {
+    "id": "v-kinderzimmer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Kinderzimmer",
+    "article": "das",
+    "plural": "Kinderzimmer",
+    "meaning": {
+      "en": "children's room"
+    },
+    "example": "Das Kinderzimmer ist klein."
+  },
+  {
+    "id": "v-flur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Flur",
+    "article": "der",
+    "plural": "Flure",
+    "meaning": {
+      "en": "hall"
+    },
+    "example": "Im Flur ist ein Schrank."
+  },
+  {
+    "id": "v-keller",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Keller",
+    "article": "der",
+    "plural": "Keller",
+    "meaning": {
+      "en": "cellar"
+    },
+    "example": "Das Fahrrad steht im Keller."
+  },
+  {
+    "id": "v-erdgeschoss",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Erdgeschoss",
+    "article": "das",
+    "plural": "Erdgeschosse",
+    "meaning": {
+      "en": "ground floor"
+    },
+    "example": "Wir wohnen im Erdgeschoss."
+  },
+  {
+    "id": "v-treppe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Treppe",
+    "article": "die",
+    "plural": "Treppen",
+    "meaning": {
+      "en": "stairs"
+    },
+    "example": "Der Aufzug ist kaputt, wir nehmen die Treppe."
+  },
+  {
+    "id": "v-lampe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Lampe",
+    "article": "die",
+    "plural": "Lampen",
+    "meaning": {
+      "en": "lamp"
+    },
+    "example": "Die Lampe steht auf dem Tisch."
+  },
+  {
+    "id": "v-sofa",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Sofa",
+    "article": "das",
+    "plural": "Sofas",
+    "meaning": {
+      "en": "sofa"
+    },
+    "example": "Das Sofa ist neu."
+  },
+  {
+    "id": "v-regal",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Regal",
+    "article": "das",
+    "plural": "Regale",
+    "meaning": {
+      "en": "shelf"
+    },
+    "example": "Die Bücher stehen im Regal."
+  },
+  {
+    "id": "v-dusche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Dusche",
+    "article": "die",
+    "plural": "Duschen",
+    "meaning": {
+      "en": "shower"
+    },
+    "example": "Die Dusche ist im Bad."
+  },
+  {
+    "id": "v-toilette",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Toilette",
+    "article": "die",
+    "plural": "Toiletten",
+    "meaning": {
+      "en": "toilet"
+    },
+    "example": "Die Toilette ist links."
+  },
+  {
+    "id": "v-waschmaschine",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Waschmaschine",
+    "article": "die",
+    "plural": "Waschmaschinen",
+    "meaning": {
+      "en": "washing machine"
+    },
+    "example": "Die Waschmaschine ist im Keller."
+  },
+  {
+    "id": "v-kuhlschrank",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Kühlschrank",
+    "article": "der",
+    "plural": "Kühlschränke",
+    "meaning": {
+      "en": "fridge"
+    },
+    "example": "Die Milch ist im Kühlschrank."
+  },
+  {
+    "id": "v-herd",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Herd",
+    "article": "der",
+    "plural": "Herde",
+    "meaning": {
+      "en": "cooker"
+    },
+    "example": "Auf dem Herd steht eine Suppe."
+  },
+  {
+    "id": "v-teppich",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Teppich",
+    "article": "der",
+    "plural": "Teppiche",
+    "meaning": {
+      "en": "carpet"
+    },
+    "example": "Der Teppich ist blau."
+  },
+  {
+    "id": "v-wand",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Wand",
+    "article": "die",
+    "plural": "Wände",
+    "meaning": {
+      "en": "wall"
+    },
+    "example": "Die Wand ist weiß."
+  },
+  {
+    "id": "v-nebenkosten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Nebenkosten",
+    "article": "die",
+    "meaning": {
+      "en": "extra costs, utilities"
+    },
+    "example": "Die Nebenkosten sind 120 Euro."
+  },
+  {
+    "id": "v-kaution",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Kaution",
+    "article": "die",
+    "plural": "Kautionen",
+    "meaning": {
+      "en": "deposit"
+    },
+    "example": "Die Kaution ist 900 Euro."
+  },
+  {
+    "id": "v-quadratmeter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Quadratmeter",
+    "article": "der",
+    "plural": "Quadratmeter",
+    "meaning": {
+      "en": "square metre"
+    },
+    "example": "Die Wohnung hat 60 Quadratmeter."
+  },
+  {
+    "id": "v-hausmeister",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Hausmeister",
+    "article": "der",
+    "plural": "Hausmeister",
+    "meaning": {
+      "en": "caretaker"
+    },
+    "example": "Der Hausmeister hilft uns."
+  },
+  {
+    "id": "v-zentrum",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Zentrum",
+    "article": "das",
+    "plural": "Zentren",
+    "meaning": {
+      "en": "centre"
+    },
+    "example": "Die Wohnung ist im Zentrum."
+  },
+  {
+    "id": "v-mieten",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "mieten",
+    "meaning": {
+      "en": "to rent"
+    },
+    "example": "Wir mieten eine Wohnung."
+  },
+  {
+    "id": "v-umziehen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "umziehen",
+    "meaning": {
+      "en": "to move (house)"
+    },
+    "example": "Wir ziehen nächste Woche um."
+  },
+  {
+    "id": "v-einziehen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "einziehen",
+    "meaning": {
+      "en": "to move in"
+    },
+    "example": "Am Montag ziehen wir ein."
+  },
+  {
+    "id": "v-ruhig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "ruhig",
+    "meaning": {
+      "en": "quiet"
+    },
+    "example": "Die Wohnung ist ruhig."
+  },
+  {
+    "id": "v-hell",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "hell",
+    "meaning": {
+      "en": "bright"
+    },
+    "example": "Das Zimmer ist schön hell."
+  },
+  {
+    "id": "v-laut",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "laut",
+    "meaning": {
+      "en": "loud"
+    },
+    "example": "Die Straße ist sehr laut."
+  },
+  {
+    "id": "v-bild",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Bild",
+    "article": "das",
+    "plural": "Bilder",
+    "meaning": {
+      "en": "picture"
+    },
+    "example": "Das Bild im Wohnzimmer ist schön."
+  },
+  {
+    "id": "v-mieter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Mieter",
+    "article": "der",
+    "plural": "Mieter",
+    "meaning": {
+      "en": "tenant"
+    },
+    "example": "Der Mieter zahlt die Miete."
+  },
+  {
+    "id": "v-haustur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "wohnen",
+    "de": "Haustür",
+    "article": "die",
+    "plural": "Haustüren",
+    "meaning": {
+      "en": "front door"
+    },
+    "example": "Die Haustür ist offen."
+  },
+  {
+    "id": "v-euro",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Euro",
+    "article": "der",
+    "plural": "Euro",
+    "meaning": {
+      "en": "euro"
+    },
+    "example": "Das Brot kostet zwei Euro."
+  },
+  {
+    "id": "v-cent",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Cent",
+    "article": "der",
+    "plural": "Cent",
+    "meaning": {
+      "en": "cent"
+    },
+    "example": "Das Wasser kostet 80 Cent."
+  },
+  {
+    "id": "v-markt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Markt",
+    "article": "der",
+    "plural": "Märkte",
+    "meaning": {
+      "en": "market"
+    },
+    "example": "Ich kaufe Obst auf dem Markt."
+  },
+  {
+    "id": "v-backerei",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Bäckerei",
+    "article": "die",
+    "plural": "Bäckereien",
+    "meaning": {
+      "en": "bakery"
+    },
+    "example": "In der Bäckerei kaufe ich Brot."
+  },
+  {
+    "id": "v-kaufhaus",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kaufhaus",
+    "article": "das",
+    "plural": "Kaufhäuser",
+    "meaning": {
+      "en": "department store"
+    },
+    "example": "Im Kaufhaus gibt es Kleidung."
+  },
+  {
+    "id": "v-verkaufer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Verkäufer",
+    "article": "der",
+    "plural": "Verkäufer",
+    "meaning": {
+      "en": "shop assistant (male)"
+    },
+    "example": "Der Verkäufer ist freundlich."
+  },
+  {
+    "id": "v-verkauferin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Verkäuferin",
+    "article": "die",
+    "plural": "Verkäuferinnen",
+    "meaning": {
+      "en": "shop assistant (female)"
+    },
+    "example": "Die Verkäuferin hilft mir."
+  },
+  {
+    "id": "v-kunde",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kunde",
+    "article": "der",
+    "plural": "Kunden",
+    "meaning": {
+      "en": "customer (male)"
+    },
+    "example": "Der Kunde zahlt an der Kasse."
+  },
+  {
+    "id": "v-kundin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kundin",
+    "article": "die",
+    "plural": "Kundinnen",
+    "meaning": {
+      "en": "customer (female)"
+    },
+    "example": "Die Kundin sucht eine Jacke."
+  },
+  {
+    "id": "v-einkaufsliste",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Einkaufsliste",
+    "article": "die",
+    "plural": "Einkaufslisten",
+    "meaning": {
+      "en": "shopping list"
+    },
+    "example": "Auf der Einkaufsliste steht Milch."
+  },
+  {
+    "id": "v-tute",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Tüte",
+    "article": "die",
+    "plural": "Tüten",
+    "meaning": {
+      "en": "bag"
+    },
+    "example": "Ich brauche eine Tüte."
+  },
+  {
+    "id": "v-quittung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Quittung",
+    "article": "die",
+    "plural": "Quittungen",
+    "meaning": {
+      "en": "receipt"
+    },
+    "example": "Kann ich bitte eine Quittung haben?"
+  },
+  {
+    "id": "v-kreditkarte",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kreditkarte",
+    "article": "die",
+    "plural": "Kreditkarten",
+    "meaning": {
+      "en": "credit card"
+    },
+    "example": "Ich zahle mit Kreditkarte."
+  },
+  {
+    "id": "v-packung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Packung",
+    "article": "die",
+    "plural": "Packungen",
+    "meaning": {
+      "en": "pack"
+    },
+    "example": "Ich nehme zwei Packungen Nudeln."
+  },
+  {
+    "id": "v-kilo",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kilo",
+    "article": "das",
+    "plural": "Kilos",
+    "meaning": {
+      "en": "kilo"
+    },
+    "example": "Ich möchte ein Kilo Äpfel."
+  },
+  {
+    "id": "v-hose",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Hose",
+    "article": "die",
+    "plural": "Hosen",
+    "meaning": {
+      "en": "trousers"
+    },
+    "example": "Die Hose ist zu klein."
+  },
+  {
+    "id": "v-jacke",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Jacke",
+    "article": "die",
+    "plural": "Jacken",
+    "meaning": {
+      "en": "jacket"
+    },
+    "example": "Die Jacke ist sehr schön."
+  },
+  {
+    "id": "v-schuh",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Schuh",
+    "article": "der",
+    "plural": "Schuhe",
+    "meaning": {
+      "en": "shoe"
+    },
+    "example": "Ich brauche neue Schuhe."
+  },
+  {
+    "id": "v-hemd",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Hemd",
+    "article": "das",
+    "plural": "Hemden",
+    "meaning": {
+      "en": "shirt"
+    },
+    "example": "Das Hemd kostet 25 Euro."
+  },
+  {
+    "id": "v-kleid",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Kleid",
+    "article": "das",
+    "plural": "Kleider",
+    "meaning": {
+      "en": "dress"
+    },
+    "example": "Das Kleid ist blau."
+  },
+  {
+    "id": "v-pullover",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Pullover",
+    "article": "der",
+    "plural": "Pullover",
+    "meaning": {
+      "en": "jumper"
+    },
+    "example": "Der Pullover ist warm."
+  },
+  {
+    "id": "v-t-shirt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "T-Shirt",
+    "article": "das",
+    "plural": "T-Shirts",
+    "meaning": {
+      "en": "T-shirt"
+    },
+    "example": "Ich kaufe ein T-Shirt."
+  },
+  {
+    "id": "v-brauchen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "brauchen",
+    "meaning": {
+      "en": "to need"
+    },
+    "example": "Ich brauche Brot und Milch."
+  },
+  {
+    "id": "v-nehmen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "nehmen",
+    "meaning": {
+      "en": "to take"
+    },
+    "example": "Ich nehme die Jacke."
+  },
+  {
+    "id": "v-verkaufen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "verkaufen",
+    "meaning": {
+      "en": "to sell"
+    },
+    "example": "Der Laden verkauft Obst."
+  },
+  {
+    "id": "v-anprobieren",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "anprobieren",
+    "meaning": {
+      "en": "to try on"
+    },
+    "example": "Ich möchte die Hose anprobieren."
+  },
+  {
+    "id": "v-passen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "passen",
+    "meaning": {
+      "en": "to fit"
+    },
+    "example": "Die Jacke passt gut."
+  },
+  {
+    "id": "v-bar",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "bar",
+    "meaning": {
+      "en": "in cash"
+    },
+    "example": "Ich zahle bar."
+  },
+  {
+    "id": "v-gunstig",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "günstig",
+    "meaning": {
+      "en": "cheap, good value"
+    },
+    "example": "Das Brot ist heute günstig."
+  },
+  {
+    "id": "v-neu",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "neu",
+    "meaning": {
+      "en": "new"
+    },
+    "example": "Ich kaufe ein neues Handy."
+  },
+  {
+    "id": "v-wie-viel-kostet-das",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Wie viel kostet das?",
+    "meaning": {
+      "en": "How much is that?"
+    },
+    "example": "Entschuldigung, wie viel kostet das?"
+  },
+  {
+    "id": "v-sonst-noch-etwas",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Sonst noch etwas?",
+    "meaning": {
+      "en": "Anything else?"
+    },
+    "example": "Sonst noch etwas? – Nein, danke."
+  },
+  {
+    "id": "v-das-macht",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "einkaufen",
+    "de": "Das macht …",
+    "meaning": {
+      "en": "That comes to …"
+    },
+    "example": "Das macht fünf Euro."
+  },
+  {
+    "id": "v-essen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "essen",
+    "meaning": {
+      "en": "to eat"
+    },
+    "example": "Wir essen um 12 Uhr."
+  },
+  {
+    "id": "v-schmecken",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "schmecken",
+    "meaning": {
+      "en": "to taste"
+    },
+    "example": "Die Suppe schmeckt gut."
+  },
+  {
+    "id": "v-apfel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Apfel",
+    "article": "der",
+    "plural": "Äpfel",
+    "meaning": {
+      "en": "apple"
+    },
+    "example": "Ich esse einen Apfel."
+  },
+  {
+    "id": "v-banane",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Banane",
+    "article": "die",
+    "plural": "Bananen",
+    "meaning": {
+      "en": "banana"
+    },
+    "example": "Die Banane ist gelb."
+  },
+  {
+    "id": "v-tomate",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Tomate",
+    "article": "die",
+    "plural": "Tomaten",
+    "meaning": {
+      "en": "tomato"
+    },
+    "example": "Ich kaufe Tomaten."
+  },
+  {
+    "id": "v-salat",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Salat",
+    "article": "der",
+    "plural": "Salate",
+    "meaning": {
+      "en": "salad"
+    },
+    "example": "Ich esse einen Salat."
+  },
+  {
+    "id": "v-wurst",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Wurst",
+    "article": "die",
+    "plural": "Würste",
+    "meaning": {
+      "en": "sausage"
+    },
+    "example": "Die Wurst ist lecker."
+  },
+  {
+    "id": "v-butter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Butter",
+    "article": "die",
+    "meaning": {
+      "en": "butter"
+    },
+    "example": "Ich nehme Butter und Brot."
+  },
+  {
+    "id": "v-zucker",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Zucker",
+    "article": "der",
+    "meaning": {
+      "en": "sugar"
+    },
+    "example": "Ich trinke Kaffee ohne Zucker."
+  },
+  {
+    "id": "v-salz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Salz",
+    "article": "das",
+    "meaning": {
+      "en": "salt"
+    },
+    "example": "Hier ist das Salz."
+  },
+  {
+    "id": "v-nudeln",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Nudeln",
+    "article": "die",
+    "meaning": {
+      "en": "pasta, noodles"
+    },
+    "example": "Ich koche heute Nudeln."
+  },
+  {
+    "id": "v-suppe",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Suppe",
+    "article": "die",
+    "plural": "Suppen",
+    "meaning": {
+      "en": "soup"
+    },
+    "example": "Die Suppe ist heiß."
+  },
+  {
+    "id": "v-pizza",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Pizza",
+    "article": "die",
+    "plural": "Pizzen",
+    "meaning": {
+      "en": "pizza"
+    },
+    "example": "Wir bestellen eine Pizza."
+  },
+  {
+    "id": "v-fisch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Fisch",
+    "article": "der",
+    "plural": "Fische",
+    "meaning": {
+      "en": "fish"
+    },
+    "example": "Ich esse gern Fisch."
+  },
+  {
+    "id": "v-joghurt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Joghurt",
+    "article": "der",
+    "plural": "Joghurts",
+    "meaning": {
+      "en": "yoghurt"
+    },
+    "example": "Zum Frühstück esse ich Joghurt."
+  },
+  {
+    "id": "v-schokolade",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Schokolade",
+    "article": "die",
+    "plural": "Schokoladen",
+    "meaning": {
+      "en": "chocolate"
+    },
+    "example": "Die Kinder essen gern Schokolade."
+  },
+  {
+    "id": "v-eis",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Eis",
+    "article": "das",
+    "meaning": {
+      "en": "ice cream"
+    },
+    "example": "Im Sommer essen wir Eis."
+  },
+  {
+    "id": "v-tee",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Tee",
+    "article": "der",
+    "plural": "Tees",
+    "meaning": {
+      "en": "tea"
+    },
+    "example": "Ich trinke einen Tee."
+  },
+  {
+    "id": "v-saft",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Saft",
+    "article": "der",
+    "plural": "Säfte",
+    "meaning": {
+      "en": "juice"
+    },
+    "example": "Ich trinke einen Saft."
+  },
+  {
+    "id": "v-bier",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Bier",
+    "article": "das",
+    "plural": "Biere",
+    "meaning": {
+      "en": "beer"
+    },
+    "example": "Er trinkt ein Bier."
+  },
+  {
+    "id": "v-wein",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Wein",
+    "article": "der",
+    "plural": "Weine",
+    "meaning": {
+      "en": "wine"
+    },
+    "example": "Sie trinkt ein Glas Wein."
+  },
+  {
+    "id": "v-mittagessen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Mittagessen",
+    "article": "das",
+    "plural": "Mittagessen",
+    "meaning": {
+      "en": "lunch"
+    },
+    "example": "Das Mittagessen ist um 13 Uhr."
+  },
+  {
+    "id": "v-abendessen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Abendessen",
+    "article": "das",
+    "plural": "Abendessen",
+    "meaning": {
+      "en": "dinner"
+    },
+    "example": "Um 19 Uhr gibt es Abendessen."
+  },
+  {
+    "id": "v-restaurant",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Restaurant",
+    "article": "das",
+    "plural": "Restaurants",
+    "meaning": {
+      "en": "restaurant"
+    },
+    "example": "Wir essen im Restaurant."
+  },
+  {
+    "id": "v-speisekarte",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Speisekarte",
+    "article": "die",
+    "plural": "Speisekarten",
+    "meaning": {
+      "en": "menu"
+    },
+    "example": "Die Speisekarte, bitte."
+  },
+  {
+    "id": "v-teller",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Teller",
+    "article": "der",
+    "plural": "Teller",
+    "meaning": {
+      "en": "plate"
+    },
+    "example": "Der Teller ist sehr heiß."
+  },
+  {
+    "id": "v-glas",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Glas",
+    "article": "das",
+    "plural": "Gläser",
+    "meaning": {
+      "en": "glass"
+    },
+    "example": "Ich möchte ein Glas Wasser."
+  },
+  {
+    "id": "v-tasse",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Tasse",
+    "article": "die",
+    "plural": "Tassen",
+    "meaning": {
+      "en": "cup"
+    },
+    "example": "Eine Tasse Tee, bitte."
+  },
+  {
+    "id": "v-loffel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Löffel",
+    "article": "der",
+    "plural": "Löffel",
+    "meaning": {
+      "en": "spoon"
+    },
+    "example": "Ich brauche einen Löffel."
+  },
+  {
+    "id": "v-gabel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Gabel",
+    "article": "die",
+    "plural": "Gabeln",
+    "meaning": {
+      "en": "fork"
+    },
+    "example": "Die Gabel liegt links."
+  },
+  {
+    "id": "v-flasche",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Flasche",
+    "article": "die",
+    "plural": "Flaschen",
+    "meaning": {
+      "en": "bottle"
+    },
+    "example": "Eine Flasche Wasser, bitte."
+  },
+  {
+    "id": "v-guten-appetit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Guten Appetit!",
+    "meaning": {
+      "en": "Enjoy your meal!"
+    },
+    "example": "Guten Appetit! – Danke, Ihnen auch."
+  },
+  {
+    "id": "v-orange",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Orange",
+    "article": "die",
+    "plural": "Orangen",
+    "meaning": {
+      "en": "orange"
+    },
+    "example": "Ich esse eine Orange."
+  },
+  {
+    "id": "v-zwiebel",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "essen",
+    "de": "Zwiebel",
+    "article": "die",
+    "plural": "Zwiebeln",
+    "meaning": {
+      "en": "onion"
+    },
+    "example": "Ich brauche eine Zwiebel."
+  },
+  {
+    "id": "v-job",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Job",
+    "article": "der",
+    "plural": "Jobs",
+    "meaning": {
+      "en": "job"
+    },
+    "example": "Ich habe einen neuen Job."
+  },
+  {
+    "id": "v-arbeitsplatz",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Arbeitsplatz",
+    "article": "der",
+    "plural": "Arbeitsplätze",
+    "meaning": {
+      "en": "workplace"
+    },
+    "example": "Mein Arbeitsplatz ist im Büro."
+  },
+  {
+    "id": "v-gehalt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Gehalt",
+    "article": "das",
+    "plural": "Gehälter",
+    "meaning": {
+      "en": "salary"
+    },
+    "example": "Das Gehalt ist gut."
+  },
+  {
+    "id": "v-vertrag",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Vertrag",
+    "article": "der",
+    "plural": "Verträge",
+    "meaning": {
+      "en": "contract"
+    },
+    "example": "Der Vertrag ist für ein Jahr."
+  },
+  {
+    "id": "v-besprechung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Besprechung",
+    "article": "die",
+    "plural": "Besprechungen",
+    "meaning": {
+      "en": "meeting"
+    },
+    "example": "Die Besprechung beginnt um 9 Uhr."
+  },
+  {
+    "id": "v-mitarbeiter",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Mitarbeiter",
+    "article": "der",
+    "plural": "Mitarbeiter",
+    "meaning": {
+      "en": "employee (male)"
+    },
+    "example": "Er ist Mitarbeiter bei einer Firma."
+  },
+  {
+    "id": "v-mitarbeiterin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Mitarbeiterin",
+    "article": "die",
+    "plural": "Mitarbeiterinnen",
+    "meaning": {
+      "en": "employee (female)"
+    },
+    "example": "Sie ist Mitarbeiterin bei einer Bank."
+  },
+  {
+    "id": "v-praktikum",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Praktikum",
+    "article": "das",
+    "plural": "Praktika",
+    "meaning": {
+      "en": "internship"
+    },
+    "example": "Ich mache ein Praktikum."
+  },
+  {
+    "id": "v-ausbildung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Ausbildung",
+    "article": "die",
+    "plural": "Ausbildungen",
+    "meaning": {
+      "en": "apprenticeship, training"
+    },
+    "example": "Meine Tochter macht eine Ausbildung."
+  },
+  {
+    "id": "v-bewerbung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Bewerbung",
+    "article": "die",
+    "plural": "Bewerbungen",
+    "meaning": {
+      "en": "job application"
+    },
+    "example": "Ich schreibe eine Bewerbung."
+  },
+  {
+    "id": "v-lebenslauf",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Lebenslauf",
+    "article": "der",
+    "plural": "Lebensläufe",
+    "meaning": {
+      "en": "CV"
+    },
+    "example": "Mein Lebenslauf ist fertig."
+  },
+  {
+    "id": "v-erfahrung",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Erfahrung",
+    "article": "die",
+    "plural": "Erfahrungen",
+    "meaning": {
+      "en": "experience"
+    },
+    "example": "Ich habe viel Erfahrung."
+  },
+  {
+    "id": "v-feierabend",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Feierabend",
+    "article": "der",
+    "meaning": {
+      "en": "end of the working day"
+    },
+    "example": "Um 17 Uhr ist Feierabend."
+  },
+  {
+    "id": "v-kantine",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Kantine",
+    "article": "die",
+    "plural": "Kantinen",
+    "meaning": {
+      "en": "canteen"
+    },
+    "example": "Wir essen in der Kantine."
+  },
+  {
+    "id": "v-fabrik",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Fabrik",
+    "article": "die",
+    "plural": "Fabriken",
+    "meaning": {
+      "en": "factory"
+    },
+    "example": "Er arbeitet in einer Fabrik."
+  },
+  {
+    "id": "v-werkstatt",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Werkstatt",
+    "article": "die",
+    "plural": "Werkstätten",
+    "meaning": {
+      "en": "workshop, garage"
+    },
+    "example": "Mein Mann arbeitet in einer Werkstatt."
+  },
+  {
+    "id": "v-koch",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Koch",
+    "article": "der",
+    "plural": "Köche",
+    "meaning": {
+      "en": "cook (male)"
+    },
+    "example": "Er ist Koch im Restaurant."
+  },
+  {
+    "id": "v-kochin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Köchin",
+    "article": "die",
+    "plural": "Köchinnen",
+    "meaning": {
+      "en": "cook (female)"
+    },
+    "example": "Sie ist Köchin."
+  },
+  {
+    "id": "v-friseur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Friseur",
+    "article": "der",
+    "plural": "Friseure",
+    "meaning": {
+      "en": "hairdresser"
+    },
+    "example": "Der Friseur ist nett."
+  },
+  {
+    "id": "v-kellner",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Kellner",
+    "article": "der",
+    "plural": "Kellner",
+    "meaning": {
+      "en": "waiter"
+    },
+    "example": "Der Kellner bringt das Essen."
+  },
+  {
+    "id": "v-kellnerin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Kellnerin",
+    "article": "die",
+    "plural": "Kellnerinnen",
+    "meaning": {
+      "en": "waitress"
+    },
+    "example": "Sie arbeitet als Kellnerin."
+  },
+  {
+    "id": "v-ingenieur",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Ingenieur",
+    "article": "der",
+    "plural": "Ingenieure",
+    "meaning": {
+      "en": "engineer (male)"
+    },
+    "example": "Er arbeitet als Ingenieur."
+  },
+  {
+    "id": "v-mechaniker",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Mechaniker",
+    "article": "der",
+    "plural": "Mechaniker",
+    "meaning": {
+      "en": "mechanic"
+    },
+    "example": "Der Mechaniker repariert das Auto."
+  },
+  {
+    "id": "v-krankenschwester",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Krankenschwester",
+    "article": "die",
+    "plural": "Krankenschwestern",
+    "meaning": {
+      "en": "nurse (female)"
+    },
+    "example": "Sie ist Krankenschwester im Krankenhaus."
+  },
+  {
+    "id": "v-verdienen",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "verdienen",
+    "meaning": {
+      "en": "to earn"
+    },
+    "example": "Ich verdiene 2000 Euro im Monat."
+  },
+  {
+    "id": "v-arbeitslos",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "arbeitslos",
+    "meaning": {
+      "en": "unemployed"
+    },
+    "example": "Er ist leider arbeitslos."
+  },
+  {
+    "id": "v-vollzeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Vollzeit",
+    "article": "die",
+    "meaning": {
+      "en": "full-time"
+    },
+    "example": "Ich arbeite in Vollzeit."
+  },
+  {
+    "id": "v-teilzeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Teilzeit",
+    "article": "die",
+    "meaning": {
+      "en": "part-time"
+    },
+    "example": "Sie arbeitet in Teilzeit."
+  },
+  {
+    "id": "v-was-sind-sie-von-beruf",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Was sind Sie von Beruf?",
+    "meaning": {
+      "en": "What do you do for a living?"
+    },
+    "example": "Was sind Sie von Beruf? – Ich bin Koch."
+  },
+  {
+    "id": "v-backer",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Bäcker",
+    "article": "der",
+    "plural": "Bäcker",
+    "meaning": {
+      "en": "baker"
+    },
+    "example": "Der Bäcker arbeitet früh."
+  },
+  {
+    "id": "v-arbeitszeit",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Arbeitszeit",
+    "article": "die",
+    "plural": "Arbeitszeiten",
+    "meaning": {
+      "en": "working hours"
+    },
+    "example": "Meine Arbeitszeit ist von 8 bis 16 Uhr."
+  },
+  {
+    "id": "v-sekretarin",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Sekretärin",
+    "article": "die",
+    "plural": "Sekretärinnen",
+    "meaning": {
+      "en": "secretary"
+    },
+    "example": "Sie ist Sekretärin in einer Firma."
+  },
+  {
+    "id": "v-hausfrau",
+    "type": "vocab",
+    "examPart": "vocab",
+    "topic": "arbeit",
+    "de": "Hausfrau",
+    "article": "die",
+    "plural": "Hausfrauen",
+    "meaning": {
+      "en": "housewife"
+    },
+    "example": "Meine Mutter ist Hausfrau."
+  }
+]

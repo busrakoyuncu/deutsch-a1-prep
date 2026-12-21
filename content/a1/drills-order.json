@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "order-beruf-koechin",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I am a cook by profession."
+    },
+    "tiles": [
+      "Ich",
+      "bin",
+      "von Beruf",
+      "Köchin"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-eltern-warschau",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My parents live in Berlin."
+    },
+    "tiles": [
+      "Meine Eltern",
+      "wohnen",
+      "in Berlin"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-supermarkt-oeffnet",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "The supermarket opens at seven o'clock."
+    },
+    "tiles": [
+      "Der Supermarkt",
+      "öffnet",
+      "um sieben Uhr"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-frau-suppe",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My wife is cooking soup today."
+    },
+    "tiles": [
+      "Meine Frau",
+      "kocht",
+      "heute",
+      "Suppe"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-chef-zuhause",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My boss is working at home today."
+    },
+    "tiles": [
+      "Mein Chef",
+      "arbeitet",
+      "heute",
+      "zu Hause"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-fussball-sonntag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "We play football on Sunday."
+    },
+    "tiles": [
+      "Wir",
+      "spielen",
+      "am Sonntag",
+      "Fußball"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-kurs-montag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "statement",
+    "difficulty": 2,
+    "meaning": {
+      "en": "The course starts on Monday at nine o'clock."
+    },
+    "tiles": [
+      "Der Kurs",
+      "beginnt",
+      "am Montag",
+      "um neun Uhr"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-auto-haus",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "statement",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My car is parked in front of the house."
+    },
+    "tiles": [
+      "Mein Auto",
+      "steht",
+      "vor dem Haus"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-sohn-fieber",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "statement",
+    "difficulty": 2,
+    "meaning": {
+      "en": "My son has had a fever since Monday."
+    },
+    "tiles": [
+      "Mein Sohn",
+      "hat",
+      "seit Montag",
+      "Fieber"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "choice-st-wohnung",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "statement",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wir eine neue Wohnung suchen.",
+      "Wir suchen eine neue Wohnung.",
+      "Eine neue Wohnung wir suchen."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The verb suchen is in position 2, right after wir."
+    }
+  },
+  {
+    "id": "choice-st-nicht",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "statement",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich nicht komme heute.",
+      "Ich komme heute nicht."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The verb komme is second, and nicht comes after it."
+    }
+  },
+  {
+    "id": "choice-st-denn",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "statement",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich bleibe zu Hause, denn ich bin müde.",
+      "Ich bleibe zu Hause, denn ich müde bin.",
+      "Ich bleibe zu Hause, denn bin ich müde."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "After denn the word order stays normal: ich bin, with the verb second."
+    }
+  },
+  {
+    "id": "choice-st-lehrerin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "statement",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Die Lehrerin die Aufgabe erklärt.",
+      "Die Aufgabe die Lehrerin erklärt.",
+      "Die Lehrerin erklärt die Aufgabe."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The verb erklärt must be in position 2, after die Lehrerin."
+    }
+  },
+  {
+    "id": "order-gibt-supermarkt",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Is there a supermarket here?"
+    },
+    "tiles": [
+      "Gibt",
+      "es",
+      "hier",
+      "einen Supermarkt"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-praxis-offen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Is the doctor's office open on Friday?"
+    },
+    "tiles": [
+      "Ist",
+      "die Praxis",
+      "am Freitag",
+      "offen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "order-lernst-sprachschule",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Do you learn German at the language school?"
+    },
+    "tiles": [
+      "Lernst",
+      "du",
+      "Deutsch",
+      "in der Sprachschule"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "order-wohnst-allein",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Do you live alone?"
+    },
+    "tiles": [
+      "Wohnst",
+      "du",
+      "allein"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-faehrt-bahnhof",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Does this bus go to the station?"
+    },
+    "tiles": [
+      "Fährt",
+      "dieser Bus",
+      "zum Bahnhof"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-schmeckt-suppe",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Do you like the soup?"
+    },
+    "tiles": [
+      "Schmeckt",
+      "dir",
+      "die Suppe"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-hast-bruder",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Do you have a brother?"
+    },
+    "tiles": [
+      "Hast",
+      "du",
+      "einen Bruder"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-spielt-gitarre",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Does your wife play the guitar?"
+    },
+    "tiles": [
+      "Spielt",
+      "deine Frau",
+      "Gitarre"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "choice-yn-termin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Frau Weber hat heute einen Termin?",
+      "Hat Frau Weber heute einen Termin?"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A yes/no question starts with the verb: Hat."
+    }
+  },
+  {
+    "id": "choice-yn-arbeitet",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ihr Mann arbeitet auch bei der Post?",
+      "Arbeitet auch bei der Post Ihr Mann?",
+      "Arbeitet Ihr Mann auch bei der Post?"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The verb Arbeitet comes first, then the person Ihr Mann."
+    }
+  },
+  {
+    "id": "choice-yn-doch",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "yes-no",
+    "difficulty": 2,
+    "prompt": {
+      "en": "You do have time. How do you answer \"Hast du heute keine Zeit?\""
+    },
+    "options": [
+      "Ja, ich habe keine Zeit.",
+      "Nein, ich habe Zeit.",
+      "Doch, ich habe Zeit."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "After a question with keine, yes is doch."
+    }
+  },
+  {
+    "id": "choice-yn-sind",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "yes-no",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\n… Sie Frau Kaya?"
+    },
+    "options": [
+      "Woher",
+      "Sind",
+      "Wo"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "A yes/no question starts with the verb: Sind Sie Frau Kaya?"
+    }
+  },
+  {
+    "id": "order-koennen-jacke",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "request",
+    "difficulty": 2,
+    "meaning": {
+      "en": "Can you show me the jacket, please?"
+    },
+    "tiles": [
+      "Können",
+      "Sie",
+      "mir",
+      "bitte",
+      "die Jacke",
+      "zeigen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "id": "order-kannst-abholen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Can you pick me up at five o'clock?"
+    },
+    "tiles": [
+      "Kannst",
+      "du",
+      "mich",
+      "um fünf Uhr",
+      "abholen"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-warten-moment",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Please wait a moment!"
+    },
+    "tiles": [
+      "Warten",
+      "Sie",
+      "bitte",
+      "einen Moment"
+    ],
+    "verb": 0,
+    "end": "!",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "order-rufen-morgen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "request",
+    "difficulty": 2,
+    "meaning": {
+      "en": "Please call me tomorrow!"
+    },
+    "tiles": [
+      "Rufen",
+      "Sie",
+      "mich",
+      "bitte",
+      "morgen",
+      "an"
+    ],
+    "verb": 0,
+    "end": "!",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "id": "order-buchstabieren-namen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Can you spell your name, please?"
+    },
+    "tiles": [
+      "Können",
+      "Sie",
+      "Ihren Namen",
+      "bitte",
+      "buchstabieren"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-haette-broetchen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I would like two bread rolls."
+    },
+    "tiles": [
+      "Ich",
+      "hätte",
+      "gern",
+      "zwei Brötchen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-oeffnen-mund",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "request",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Please open your mouth!"
+    },
+    "tiles": [
+      "Öffnen",
+      "Sie",
+      "bitte",
+      "den Mund"
+    ],
+    "verb": 0,
+    "end": "!",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "choice-req-erklaeren",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which one is a polite request to your teacher?"
+    },
+    "options": [
+      "Erklär das Wort!",
+      "Können Sie das Wort bitte erklären?",
+      "Sie erklären das Wort."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Können Sie … bitte … erklären is the polite request, with erklären at the end."
+    }
+  },
+  {
+    "id": "choice-req-komm",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "en": "You ask your sister to come tomorrow. Which one is right?"
+    },
+    "options": [
+      "Komm bitte morgen!",
+      "Kommen bitte morgen!",
+      "Kommst bitte morgen!"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "To a friend or family member, use the verb stem without du and without -st: Komm."
+    }
+  },
+  {
+    "id": "choice-req-leise",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "request",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Your neighbour is too loud. How do you ask politely?"
+    },
+    "options": [
+      "Sie können leise sein bitte?",
+      "Können Sie bitte sein leise?",
+      "Können Sie bitte leise sein?"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Können comes first, bitte in the middle, and sein goes to the end: Können Sie bitte leise sein?"
+    }
+  },
+  {
+    "id": "choice-req-nein",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "request",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Someone asks you for something, and it is not possible. What do you say?"
+    },
+    "options": [
+      "Ja, gern, danke.",
+      "Hier, bitte.",
+      "Tut mir leid, das geht nicht."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Tut mir leid, das geht nicht is a polite way to say no."
+    }
+  },
+  {
+    "id": "order-mann-kochen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My husband can cook very well."
+    },
+    "tiles": [
+      "Mein Mann",
+      "kann",
+      "sehr gut",
+      "kochen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-muss-arzt",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I have to go to the doctor tomorrow."
+    },
+    "tiles": [
+      "Ich",
+      "muss",
+      "morgen",
+      "zum Arzt",
+      "gehen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-moechte-termin-montag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I would like to make an appointment for Monday."
+    },
+    "tiles": [
+      "Ich",
+      "möchte",
+      "einen Termin",
+      "für Montag",
+      "machen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-wollen-wohnung",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "modal",
+    "difficulty": 2,
+    "meaning": {
+      "en": "We want to rent a new flat."
+    },
+    "tiles": [
+      "Wir",
+      "wollen",
+      "eine neue Wohnung",
+      "mieten"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-bus-essen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "modal",
+    "difficulty": 2,
+    "meaning": {
+      "en": "You may not eat on the bus."
+    },
+    "tiles": [
+      "Im Bus",
+      "darf",
+      "man",
+      "nicht",
+      "essen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": false,
+    "alternatives": [
+      [
+        2,
+        1,
+        0,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        3,
+        0,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-soll-wasser",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I am supposed to drink a lot of water."
+    },
+    "tiles": [
+      "Ich",
+      "soll",
+      "viel Wasser",
+      "trinken"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-muessen-woerter",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "modal",
+    "difficulty": 1,
+    "meaning": {
+      "en": "We have to learn many words today."
+    },
+    "tiles": [
+      "Wir",
+      "müssen",
+      "heute",
+      "viele Wörter",
+      "lernen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "choice-modal-chef",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Mein Chef will sprechen am Montag mit mir.",
+      "Mein Chef will am Montag mit mir sprechen.",
+      "Mein Chef sprechen will am Montag mit mir."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "will is second, sprechen goes to the end."
+    }
+  },
+  {
+    "id": "choice-modal-tochter",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word fits the gap?\nMeine Tochter … schon lesen."
+    },
+    "options": [
+      "kann",
+      "können",
+      "kannst"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With meine Tochter (she) the form is kann."
+    }
+  },
+  {
+    "id": "choice-modal-aepfel",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "modal",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wir möchten kaufen zwei Kilo Äpfel.",
+      "Wir möchten zwei Kilo Äpfel kaufen."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "möchten is second, kaufen goes to the end."
+    }
+  },
+  {
+    "id": "choice-modal-ihr",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "modal",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Which word fits the gap?\nIhr … morgen früh aufstehen."
+    },
+    "options": [
+      "müsst",
+      "musst",
+      "müssen"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "With ihr the form is müsst. aufstehen stays together at the end."
+    }
+  },
+  {
+    "id": "order-abfahren-gleis",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "The train leaves from platform three."
+    },
+    "tiles": [
+      "Der Zug",
+      "fährt",
+      "von Gleis drei",
+      "ab"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-abholen-tochter",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "separable",
+    "difficulty": 2,
+    "meaning": {
+      "en": "I pick up my daughter at four o'clock."
+    },
+    "tiles": [
+      "Ich",
+      "hole",
+      "meine Tochter",
+      "um vier Uhr",
+      "ab"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-aufmachen-laden",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "The shop opens at nine o'clock."
+    },
+    "tiles": [
+      "Der Laden",
+      "macht",
+      "um neun Uhr",
+      "auf"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-ausgehen-freitag",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "We go out on Friday evening."
+    },
+    "tiles": [
+      "Wir",
+      "gehen",
+      "am Freitagabend",
+      "aus"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-kennenlernen-kurs",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "separable",
+    "difficulty": 2,
+    "meaning": {
+      "en": "I meet many people in the course."
+    },
+    "tiles": [
+      "Ich",
+      "lerne",
+      "im Kurs",
+      "viele Leute",
+      "kennen"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": [
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "order-mitnehmen-broetchen",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "Are you taking a bread roll with you?"
+    },
+    "tiles": [
+      "Nimmst",
+      "du",
+      "ein Brötchen",
+      "mit"
+    ],
+    "verb": 0,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "order-zumachen-fenster",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My neighbour is closing the window."
+    },
+    "tiles": [
+      "Mein Nachbar",
+      "macht",
+      "das Fenster",
+      "zu"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-zurueck-zehn",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "I am coming back at ten o'clock."
+    },
+    "tiles": [
+      "Ich",
+      "komme",
+      "um zehn Uhr",
+      "zurück"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "order-kollegin-kunden",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "separable",
+    "difficulty": 1,
+    "meaning": {
+      "en": "My colleague is calling the customer."
+    },
+    "tiles": [
+      "Meine Kollegin",
+      "ruft",
+      "den Kunden",
+      "an"
+    ],
+    "verb": 1,
+    "end": ".",
+    "fixedStart": true,
+    "alternatives": []
+  },
+  {
+    "id": "choice-sep-arztin",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Die Ärztin Sie morgen ruft an.",
+      "Die Ärztin anruft Sie morgen.",
+      "Die Ärztin ruft Sie morgen an."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "ruft is second, an goes to the end."
+    }
+  },
+  {
+    "id": "choice-sep-mit",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which word goes at the end?\nMein Kollege bringt heute Kuchen …"
+    },
+    "options": [
+      "bringt",
+      "mit",
+      "heute"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "mitbringen splits: bringt is second, mit goes to the end."
+    }
+  },
+  {
+    "id": "choice-sep-aussteigen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich steige am Markt aus.",
+      "Ich aussteige am Markt.",
+      "Ich steige aus am Markt."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "steige is second, aus goes to the end."
+    }
+  },
+  {
+    "id": "choice-sep-anziehen",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "separable",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Ich ziehe eine neue Jacke an.",
+      "Ich ziehe an eine neue Jacke.",
+      "Ich anziehe eine neue Jacke."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "ziehe is second, an goes to the end."
+    }
+  },
+  {
+    "id": "order-wann-zug-koeln",
+    "type": "drill_order",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "w-question",
+    "difficulty": 2,
+    "meaning": {
+      "en": "When does the next train to Cologne leave?"
+    },
+    "tiles": [
+      "Wann",
+      "fährt",
+      "der nächste Zug",
+      "nach Köln"
+    ],
+    "verb": 1,
+    "end": "?",
+    "fixedStart": false,
+    "alternatives": []
+  },
+  {
+    "id": "choice-w-praxis",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "w-question",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which sentence is correct?"
+    },
+    "options": [
+      "Wann die Praxis öffnet?",
+      "Wann öffnet die Praxis?",
+      "Wann die Praxis hat auf?"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "After the question word comes the verb: Wann öffnet die Praxis?"
+    }
+  }
+]

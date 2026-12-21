@@ -4,7 +4,7 @@ import type { TextTrueFalse } from '@/content/schema';
 import { useLanguage } from '@/i18n';
 import { Button } from '@/ui/Button';
 import { Choices } from '@/ui/Choice';
-import { Highlighted } from '@/ui/German';
+import { German, Highlighted } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { useKeys } from '@/ui/useKeys';
 import { textDraft } from './drafts';
@@ -57,7 +57,7 @@ export function TextTrainer({ exercise, draft, onDraft, onResult, next }: Traine
                 <p lang="de" className="mb-2.5 text-lg">{statement.text}</p>
                 <Choices
                   name={`${exercise.id}-${i}`}
-                  label={statement.text}
+                  label={<German>{statement.text}</German>}
                   direction="row"
                   options={trueFalse}
                   value={answers[i] ?? undefined}

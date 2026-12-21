@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "num-24",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 24?"
+    },
+    "options": [
+      "vierundzwanzig",
+      "zweiundvierzig",
+      "vierunddreißig"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The ones come first: vier-und-zwanzig."
+    }
+  },
+  {
+    "id": "num-36",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nsechsunddreißig"
+    },
+    "options": [
+      "63",
+      "36",
+      "46"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The ones come first: sechs-und-dreißig is 36."
+    }
+  },
+  {
+    "id": "num-47",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 47?"
+    },
+    "options": [
+      "vierundsiebzig",
+      "siebenundfünfzig",
+      "siebenundvierzig"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The ones come first: sieben-und-vierzig."
+    }
+  },
+  {
+    "id": "num-58",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nachtundfünfzig"
+    },
+    "options": [
+      "58",
+      "85",
+      "68"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The ones come first: acht-und-fünfzig is 58."
+    }
+  },
+  {
+    "id": "num-62",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 62?"
+    },
+    "options": [
+      "sechsundzwanzig",
+      "zweiundsechzig",
+      "zweiundfünfzig"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The ones come first: zwei-und-sechzig."
+    }
+  },
+  {
+    "id": "num-73",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\ndreiundsiebzig"
+    },
+    "options": [
+      "37",
+      "63",
+      "73"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The ones come first: drei-und-siebzig is 73."
+    }
+  },
+  {
+    "id": "num-81",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 81?"
+    },
+    "options": [
+      "einundachtzig",
+      "achtzehn",
+      "einundsiebzig"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The ones come first: ein-und-achtzig."
+    }
+  },
+  {
+    "id": "num-95",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "person",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nfünfundneunzig"
+    },
+    "options": [
+      "59",
+      "95",
+      "85"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The ones come first: fünf-und-neunzig is 95."
+    }
+  },
+  {
+    "id": "num-29",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "wohnen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 29?"
+    },
+    "options": [
+      "zweiundneunzig",
+      "neununddreißig",
+      "neunundzwanzig"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The ones come first: neun-und-zwanzig."
+    }
+  },
+  {
+    "id": "num-68",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nachtundsechzig"
+    },
+    "options": [
+      "68",
+      "86",
+      "58"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The ones come first: acht-und-sechzig is 68."
+    }
+  },
+  {
+    "id": "num-14",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 14?"
+    },
+    "options": [
+      "vierzig",
+      "vierzehn",
+      "vierundzehn"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "14 ends in -zehn: vierzehn. 40 ends in -zig: vierzig."
+    }
+  },
+  {
+    "id": "num-50",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nfünfzig"
+    },
+    "options": [
+      "15",
+      "60",
+      "50"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "-zig is the ten: fünfzig is 50. fünfzehn is 15."
+    }
+  },
+  {
+    "id": "num-16",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 16?"
+    },
+    "options": [
+      "sechzehn",
+      "sechzig",
+      "sechszehn"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "16 ends in -zehn: sechzehn. 60 ends in -zig: sechzig. It is sechzehn, not sechszehn."
+    }
+  },
+  {
+    "id": "num-70",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nsiebzig"
+    },
+    "options": [
+      "17",
+      "70",
+      "80"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "-zig is the ten: siebzig is 70. siebzehn is 17."
+    }
+  },
+  {
+    "id": "num-18",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "alltag",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is 18?"
+    },
+    "options": [
+      "achtzig",
+      "achtundzehn",
+      "achtzehn"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "18 ends in -zehn: achtzehn. 80 ends in -zig: achtzig."
+    }
+  },
+  {
+    "id": "num-90",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Which number is this?\nneunzig"
+    },
+    "options": [
+      "90",
+      "19",
+      "80"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "-zig is the ten: neunzig is 90. neunzehn is 19."
+    }
+  },
+  {
+    "id": "num-uhr-3-30",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "It is 3:30. Which sentence is right?"
+    },
+    "options": [
+      "Es ist halb fünf.",
+      "Es ist halb vier.",
+      "Es ist Viertel nach drei."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "halb vier is half an hour before four."
+    }
+  },
+  {
+    "id": "num-uhr-12-30",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What time is it?\nEs ist halb eins."
+    },
+    "options": [
+      "1:30",
+      "12:15",
+      "12:30"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "halb eins is half an hour before one."
+    }
+  },
+  {
+    "id": "num-uhr-6-15",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "It is 6:15. Which sentence is right?"
+    },
+    "options": [
+      "Es ist Viertel nach sechs.",
+      "Es ist Viertel vor sechs.",
+      "Es ist halb sieben."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Viertel nach sechs is a quarter of an hour after six."
+    }
+  },
+  {
+    "id": "num-uhr-1-15",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What time is it?\nEs ist Viertel nach eins."
+    },
+    "options": [
+      "12:45",
+      "1:15",
+      "1:30"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Viertel nach eins is a quarter of an hour after one."
+    }
+  },
+  {
+    "id": "num-uhr-8-45",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "It is 8:45. Which sentence is right?"
+    },
+    "options": [
+      "Es ist Viertel nach neun.",
+      "Es ist Viertel vor acht.",
+      "Es ist Viertel vor neun."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Viertel vor neun is a quarter of an hour before nine."
+    }
+  },
+  {
+    "id": "num-uhr-10-45",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What time is it?\nEs ist Viertel vor elf."
+    },
+    "options": [
+      "10:45",
+      "11:15",
+      "9:45"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Viertel vor elf is a quarter of an hour before eleven."
+    }
+  },
+  {
+    "id": "num-uhr-4-10",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "It is 4:10. Which sentence is right?"
+    },
+    "options": [
+      "Es ist zehn vor vier.",
+      "Es ist zehn nach vier.",
+      "Es ist zehn nach fünf."
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "nach means after: zehn nach vier is 10 minutes after four."
+    }
+  },
+  {
+    "id": "num-uhr-7-50",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "What time is it?\nEs ist zehn vor acht."
+    },
+    "options": [
+      "8:10",
+      "8:50",
+      "7:50"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "vor means before: zehn vor acht is 10 minutes before eight."
+    }
+  },
+  {
+    "id": "num-uhr-5-5",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "It is 5:05. Which sentence is right?"
+    },
+    "options": [
+      "Es ist fünf nach fünf.",
+      "Es ist fünf vor fünf.",
+      "Es ist fünf nach sechs."
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "nach means after: fünf nach fünf is 5 minutes after five."
+    }
+  },
+  {
+    "id": "num-uhr-10-55",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "What time is it?\nEs ist fünf vor elf."
+    },
+    "options": [
+      "11:05",
+      "10:55",
+      "11:55"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "vor means before: fünf vor elf is 5 minutes before eleven."
+    }
+  },
+  {
+    "id": "num-uhr-9-20",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "It is 9:20. Which sentence is right?"
+    },
+    "options": [
+      "Es ist zwanzig vor neun.",
+      "Es ist zwanzig nach zehn.",
+      "Es ist zwanzig nach neun."
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "nach means after: zwanzig nach neun is 20 minutes after nine."
+    }
+  },
+  {
+    "id": "num-uhr-2-40",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "What time is it?\nEs ist zwanzig vor drei."
+    },
+    "options": [
+      "2:40",
+      "3:20",
+      "3:40"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "vor means before: zwanzig vor drei is 20 minutes before three."
+    }
+  },
+  {
+    "id": "num-zeit-14-35",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The train leaves at 14:35. What do you hear?"
+    },
+    "options": [
+      "vier Uhr fünfunddreißig",
+      "vierzehn Uhr fünfunddreißig",
+      "vierzehn Uhr dreiundfünfzig"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: vierzehn Uhr fünfunddreißig is 14:35."
+    }
+  },
+  {
+    "id": "num-zeit-17-12",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "When is it?\nsiebzehn Uhr zwölf"
+    },
+    "options": [
+      "7:12",
+      "17:21",
+      "17:12"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: siebzehn Uhr zwölf is 17:12."
+    }
+  },
+  {
+    "id": "num-zeit-21-45",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The film starts at 21:45. What do you hear?"
+    },
+    "options": [
+      "einundzwanzig Uhr fünfundvierzig",
+      "elf Uhr fünfundvierzig",
+      "einundzwanzig Uhr vierundfünfzig"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: einundzwanzig Uhr fünfundvierzig is 21:45."
+    }
+  },
+  {
+    "id": "num-zeit-13-25",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "When is it?\ndreizehn Uhr fünfundzwanzig"
+    },
+    "options": [
+      "3:25",
+      "13:25",
+      "13:52"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: dreizehn Uhr fünfundzwanzig is 13:25."
+    }
+  },
+  {
+    "id": "num-zeit-15-50",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The practice opens at 15:50. What do you hear?"
+    },
+    "options": [
+      "fünf Uhr fünfzig",
+      "fünfzehn Uhr fünf",
+      "fünfzehn Uhr fünfzig"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: fünfzehn Uhr fünfzig is 15:50."
+    }
+  },
+  {
+    "id": "num-zeit-19-15",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "When is it?\nneunzehn Uhr fünfzehn"
+    },
+    "options": [
+      "19:15",
+      "9:15",
+      "19:51"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: neunzehn Uhr fünfzehn is 19:15."
+    }
+  },
+  {
+    "id": "num-zeit-18-40",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The train arrives at 18:40. What do you hear?"
+    },
+    "options": [
+      "acht Uhr vierzig",
+      "achtzehn Uhr vierzig",
+      "achtzehn Uhr vier"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: achtzehn Uhr vierzig is 18:40."
+    }
+  },
+  {
+    "id": "num-zeit-20-30",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "freizeit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "When is it?\nzwanzig Uhr dreißig"
+    },
+    "options": [
+      "10:30",
+      "20:03",
+      "20:30"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Announcements and timetables use the 24-hour clock: zwanzig Uhr dreißig is 20:30."
+    }
+  },
+  {
+    "id": "num-datum-1",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "lernen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "The course starts on 1 March. Which word fits the gap?\nDer Kurs beginnt am … März."
+    },
+    "options": [
+      "ersten",
+      "eins",
+      "einsten"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "erste is one of four special forms: erste, dritte, siebte, achte. After am it is am ersten."
+    }
+  },
+  {
+    "id": "num-datum-3",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "I have time on 3 May. Which word fits the gap?\nIch habe am … Mai Zeit."
+    },
+    "options": [
+      "drei",
+      "dritten",
+      "dreiten"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "dritte is one of four special forms: erste, dritte, siebte, achte. After am it is am dritten."
+    }
+  },
+  {
+    "id": "num-datum-7",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Today is 7 June. Which word fits the gap?\nHeute ist der … Juni."
+    },
+    "options": [
+      "sieben",
+      "siebste",
+      "siebte"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "siebte is one of four special forms: erste, dritte, siebte, achte. After der it is der siebte."
+    }
+  },
+  {
+    "id": "num-datum-8",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "verkehr",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "We are going to Hamburg on 8 August. Which word fits the gap?\nWir fahren am … August nach Hamburg."
+    },
+    "options": [
+      "achten",
+      "acht",
+      "achtsten"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "achte is one of four special forms: erste, dritte, siebte, achte. After am it is am achten."
+    }
+  },
+  {
+    "id": "num-datum-12",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Tomorrow is 12 April. Which word fits the gap?\nMorgen ist der … April."
+    },
+    "options": [
+      "zwölf",
+      "zwölfte",
+      "zwölfste"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Up to 19 the date ends in -te. After der it is der zwölfte."
+    }
+  },
+  {
+    "id": "num-datum-16",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "gesundheit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The appointment is on 16 July. Which word fits the gap?\nDer Termin ist am … Juli."
+    },
+    "options": [
+      "sechzehn",
+      "sechzehnsten",
+      "sechzehnten"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Up to 19 the date ends in -te. After am it is am sechzehnten."
+    }
+  },
+  {
+    "id": "num-datum-20",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "familie",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "My mother has her birthday on 20 January. Which word fits the gap?\nMeine Mutter hat am … Januar Geburtstag."
+    },
+    "options": [
+      "zwanzigsten",
+      "zwanzig",
+      "zwanzigten"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "From 20 on the date ends in -ste. After am it is am zwanzigsten."
+    }
+  },
+  {
+    "id": "num-datum-25",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "Today is 25 October. Which word fits the gap?\nHeute ist der … Oktober."
+    },
+    "options": [
+      "fünfundzwanzig",
+      "fünfundzwanzigste",
+      "fünfundzwanzigte"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "From 20 on the date ends in -ste. After der it is der fünfundzwanzigste."
+    }
+  },
+  {
+    "id": "num-datum-31",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "arbeit",
+    "rule": "numbers",
+    "difficulty": 2,
+    "prompt": {
+      "en": "The office is closed on 31 December. Which word fits the gap?\nDas Büro ist am … Dezember geschlossen."
+    },
+    "options": [
+      "einunddreißig",
+      "einunddreißigten",
+      "einunddreißigsten"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "From 20 on the date ends in -ste. After am it is am einunddreißigsten."
+    }
+  },
+  {
+    "id": "num-datum-2",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "termine",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "Today is Monday, 2 February. Which word fits the gap?\nHeute ist Montag, der … Februar."
+    },
+    "options": [
+      "zweite",
+      "zwei",
+      "zweiste"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Up to 19 the date ends in -te. After der it is der zweite."
+    }
+  },
+  {
+    "id": "num-preis-2-50",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "The bread costs €2.50. What do you hear?"
+    },
+    "options": [
+      "zwei Euro fünfzehn",
+      "zwei Euro fünfzig",
+      "zwölf Euro fünfzig"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Euros first, then the cents: zwei Euro fünfzig. fünfzig is 50, fünfzehn is 15."
+    }
+  },
+  {
+    "id": "num-preis-12-80",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What is the price?\nzwölf Euro achtzig"
+    },
+    "options": [
+      "12,18 €",
+      "22,80 €",
+      "12,80 €"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Euros first, then the cents: zwölf Euro achtzig. achtzig is 80, achtzehn is 18."
+    }
+  },
+  {
+    "id": "num-preis-3-90",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "The coffee costs €3.90. What do you hear?"
+    },
+    "options": [
+      "drei Euro neunzig",
+      "drei Euro neunzehn",
+      "dreizehn Euro neunzig"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Euros first, then the cents: drei Euro neunzig. neunzig is 90, neunzehn is 19."
+    }
+  },
+  {
+    "id": "num-preis-17-40",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What is the price?\nsiebzehn Euro vierzig"
+    },
+    "options": [
+      "17,14 €",
+      "17,40 €",
+      "71,40 €"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Euros first, then the cents: siebzehn Euro vierzig. vierzig is 40, vierzehn is 14."
+    }
+  },
+  {
+    "id": "num-preis-9-60",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "The pizza costs €9.60. What do you hear?"
+    },
+    "options": [
+      "neun Euro sechzehn",
+      "neunzehn Euro sechzig",
+      "neun Euro sechzig"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Euros first, then the cents: neun Euro sechzig. sechzig is 60, sechzehn is 16."
+    }
+  },
+  {
+    "id": "num-preis-49-90",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What is the price?\nneunundvierzig Euro neunzig"
+    },
+    "options": [
+      "49,90 €",
+      "49,19 €",
+      "94,90 €"
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Euros first, then the cents: neunundvierzig Euro neunzig. neunzig is 90, neunzehn is 19."
+    }
+  },
+  {
+    "id": "num-preis-4-70",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "einkaufen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "The cheese costs €4.70. What do you hear?"
+    },
+    "options": [
+      "vier Euro siebzehn",
+      "vier Euro siebzig",
+      "vierzehn Euro siebzig"
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Euros first, then the cents: vier Euro siebzig. siebzig is 70, siebzehn is 17."
+    }
+  },
+  {
+    "id": "num-preis-38-50",
+    "type": "drill_choice",
+    "examPart": "grammar",
+    "topic": "essen",
+    "rule": "numbers",
+    "difficulty": 1,
+    "prompt": {
+      "en": "What is the price?\nachtunddreißig Euro fünfzig"
+    },
+    "options": [
+      "38,15 €",
+      "83,50 €",
+      "38,50 €"
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "Euros first, then the cents: achtunddreißig Euro fünfzig. fünfzig is 50, fünfzehn is 15."
+    }
+  }
+]

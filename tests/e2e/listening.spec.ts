@@ -1,6 +1,6 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { prepare, withRound } from './helpers';
+import { inPart, prepare, withRound } from './helpers';
 
 const play = (page: Page) => page.getByRole('button', { name: 'Play', exact: true });
 /** Gives the test access to the audio element, which is not part of the page. */
@@ -129,7 +129,7 @@ test('the level check leads to a first estimate', async ({ page }) => {
   await page.getByRole('link', { name: 'See my estimate' }).click();
   await expect(page.getByText(/^Estimate today: .* of the 10 points you have practised\. The exam has 60 points, and you pass with 36\.$/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'How the exam works' })).toBeVisible();
-  await expect(page.getByRole('link', { name: /^Read signs\b.*\d right, \d tried, 22 open/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: new RegExp(`^Read signs\\b.*\\d right, \\d tried, ${inPart('L3').length - 3} open`) })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Start the level check' })).toBeHidden();
   // A level check goes across the parts, so it does not say where you were working.
   await expect(page.getByText('Start here')).toBeVisible();

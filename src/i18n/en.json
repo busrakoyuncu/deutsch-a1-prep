@@ -221,7 +221,12 @@
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.", "importNotKept": "The file is fine, but this browser could not store what is in it. Private windows often block storage.", "exportFailed": "Your progress could not be read in this browser, so no file was made.", "exportPartial": "The database of this browser could not be read. The file holds the answers that were kept outside it.",
     "speech": "Speaking with the microphone",
     "speechText": "In the speaking exercises your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text, on this device. You can always type instead.",
-    "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed)."
+    "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed).",
+    "offline": "Without internet",
+    "offlineText": "Once the app has been opened here, it also starts without internet. A recording stays on this device after you have heard it once.",
+    "offlineKeep": "Keep all recordings", "offlineSize": "About {{size}} MB.", "offlineKeeping": "Fetching the recordings …", "offlineKept": "All recordings are on this device.",
+    "offlineCount": "{{kept}} of {{total}} recordings are on this device.", "offlineFailed": "Not all recordings arrived. Check the connection and try again.",
+    "offlineNot": "Not possible at this address. It works in the built app, at an address that starts with https or on localhost."
   },
   "notFound": { "title": "This page does not exist" },
   "error": { "title": "Something went wrong here", "text": "Loading the page again usually helps. Your earlier answers are not touched by this.", "reload": "Load the page again" }

@@ -1,4 +1,13 @@
 import { expect, type Locator, type Page } from '@playwright/test';
+import { readdirSync, readFileSync } from 'node:fs';
+
+type Listed = { id: string; examPart: string; pool?: string };
+const exercises = readdirSync('content/a1')
+  .filter((file) => file.endsWith('.json') && file !== 'lexicon.json')
+  .flatMap((file) => JSON.parse(readFileSync(`content/a1/${file}`, 'utf8')) as Listed[]);
+
+/** The practice exercises of one exam part. The tests count with the content, so a new exercise breaks none of them. */
+export const inPart = (part: string) => exercises.filter((item) => item.examPart === part && item.pool !== 'mock');
 
 export const pages = ['/', '/part/H1', '/part/L3', '/part/S1', '/part/S2', '/part/P1', '/part/P2', '/part/P3', '/part/vocab', '/part/vocab/person', '/part/grammar', '/part/grammar/numbers', '/mock/mock-1', '/lid', '/guide', '/settings', '/nowhere'];
 

@@ -18,12 +18,13 @@ Then open http://localhost:5173.
 | `npm test` | Content check and unit tests |
 | `npm run test:e2e` | Browser tests on laptop and phone size, with accessibility checks. Uses the installed Chrome. |
 | `npm run audio` | Makes the recordings for new and changed listening exercises and speaking partners, see below |
+| `npm run drills` | Makes the drills for numbers, times, dates and prices again (`content/a1/drills-numbers.json`) from `scripts/generate-drills.ts` |
 | `npm run build` | Content check, type check and production build in `dist/` |
 
 ## Where things are
 
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
-- `content/a1/`: exercises as JSON. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
+- `content/a1/`: exercises as JSON. Every `.json` file in this folder is loaded, so a new file needs no entry anywhere; the file names only sort the content (`listening-h1.json`, `vocab-2.json`, `mock-3.json`). `lexicon.json` is the list of words the check accepts besides the vocabulary cards. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
@@ -56,13 +57,15 @@ Storage: everything read from the browser's storage is checked against its shape
 
 - All exercises are original. They copy the format of the exam, never its texts.
 - A mock exam is a whole exam of its own. Its exercises are in `content/a1/mock-1.json` and so on, marked `"pool": "mock"`, and never come up in practice. `content/mocks.json` lists them part by part, and the check makes sure every part is worth exactly its points. To add one: write the file, add an entry to `mocks.json`, run `npm run audio`.
+- New content is written in its own file and checked alone, before its words are on the list and before it has recordings: `CONTENT_DRAFT=<folder> CONTENT_ONLY=<file>.json npm run content:check`. Every `.txt` file in the folder is a list of extra words to accept, one per line, and a `mocks.json` there adds mock exams. Problems come with the id of their exercise. When the file is clean: read the German again, move the words that belong to A1 into `content/a1/lexicon.json` (small letters, sorted), run `npm run audio`, then `npm test` without the two settings.
+- The drills for numbers, clock times, dates and prices follow fixed patterns, so `scripts/generate-drills.ts` works them out with the same code that reads numbers aloud in the recordings. Change the lists there and run `npm run drills`, never the file itself. A test compares the two.
 - The official "Leben in Deutschland" questions are not in this repository. They stay in `content/lid/`, which git ignores, until their reuse is cleared.
 
 ## Recordings
 
-The listening exercises are in `content/a1/listening.json`, their recordings in `content/a1/audio/`. The partner in the speaking exercises (`content/a1/speaking.json`) has one short recording for every line, named after the card: `p2-bus.r0.mp3` for a reply, `p2-bus.q.mp3` for the partner's own turn. The exercises of the mock exams (`content/a1/mock-1.json` and so on) get their recordings the same way. The recordings are in git, so you only need this section to change or add some.
+The listening exercises are in `content/a1/listening.json` and the other `listening-….json` files, their recordings in `content/a1/audio/`. The partner in the speaking exercises (`content/a1/speaking.json` and the other `speaking-….json` files) has one short recording for every line, named after the card: `p2-bus.r0.mp3` for a reply, `p2-bus.q.mp3` for the partner's own turn. The exercises of the mock exams (`content/a1/mock-1.json` and so on) get their recordings the same way. The recordings are in git, so you only need this section to change or add some.
 
-1. Edit `content/a1/listening.json`, `content/a1/speaking.json` or the file of a mock exam.
+1. Edit a listening file, a speaking file or the file of a mock exam.
 2. Run `npm run audio`. It makes only new and changed recordings, and removes the ones no exercise uses any more.
 3. Run `npm test`. It fails when a recording is missing or older than its text.
 
@@ -81,6 +84,15 @@ python3 -m venv .audio/venv
 | `w1`, `w2` | Kerstin | CC0 |
 | `m1`, `m2` | Thorsten | CC0 |
 | `w3`, `m3` | Multilingual LibriSpeech, speakers 3244 and 13494 | CC BY 4.0, credited in the settings |
+
+## Without internet
+
+The built app works without a connection once it has been opened: `npm run build` adds a service worker (`dist/sw.js`, made from `scripts/service-worker.js` by `scripts/offline-plugin.ts`) that keeps the pages, scripts, fonts and content on the device. A recording is kept when it is first heard, and "Keep all recordings" in the settings fetches them all at once.
+
+- It needs an address that starts with `https`, or `localhost`. `npm run dev` has no service worker, so that the pages never come from an old copy while you work; the settings say so there.
+- Every build gets a version from its files. A new version is fetched in the background and takes over at the next start of the app, never in the middle of an exercise. Recordings that no exercise uses any more are removed then.
+- `tests/e2e/offline.spec.ts` builds the app, keeps the recordings, cuts the connection and plays one. All other browser tests run without the service worker.
+- The app icons in `public/` are drawn from `public/icon.svg`: `npx tsx scripts/make-icons.ts`.
 
 ## Speaking with the microphone
 
