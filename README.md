@@ -10,7 +10,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open http://localhost:5174. The port is fixed, because progress is stored per address.
 
 | Command | What it does |
 |---|---|
@@ -29,7 +29,7 @@ With laptop and phone in the same Wi-Fi at home:
 npm run dev -- --host
 ```
 
-Vite then prints a "Network" address such as `http://192.168.1.23:5173`. Open that address on the phone.
+Vite then prints a "Network" address such as `http://192.168.1.23:5174`. Open that address on the phone.
 
 - The phone keeps its own progress. Settings can export the progress of one device and import it on the other.
 - The microphone and the offline mode do not work this way: browsers allow both only on `localhost` or over HTTPS. Everything else works, and speaking answers can be typed.

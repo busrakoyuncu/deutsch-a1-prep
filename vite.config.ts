@@ -8,5 +8,7 @@ export default defineConfig({
   plugins: [react(), tailwindcss(), offline()],
   define: { __RECORDINGS_MB__: recordingsSize() },
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
+  // One fixed address: progress is stored per address, so the port must not move.
+  server: { port: 5174, strictPort: true },
   test: { include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'] },
 });
