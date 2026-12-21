@@ -11,10 +11,15 @@ vi.stubGlobal('localStorage', {
     if (refuse) throw new Error('refused');
     kept.set(key, value);
   },
+  removeItem: (key: string) => void kept.delete(key),
+  key: (index: number) => [...kept.keys()][index] ?? null,
+  get length() {
+    return kept.size;
+  },
 });
 // Settings from an older version: one field of the introduction, the others not there yet.
 kept.set('a1.settings', JSON.stringify({ provider: 'goethe', introduction: { name: 'Elif', age: 7 } }));
-const { createStore, emptyIntroduction, settingsStore } = await import('./local');
+const { createStore, emptyIntroduction, forgetProgress, settingsStore } = await import('./local');
 
 const round = z.object({ id: z.string(), items: z.array(z.string()) });
 
@@ -70,5 +75,36 @@ describe('a small stored value', () => {
 
   it('keeps the good fields of settings when others are missing or damaged', () => {
     expect(settingsStore.get()).toEqual({ provider: 'goethe', introduction: { ...emptyIntroduction, name: 'Elif' }, micUsed: false });
+  });
+});
+
+describe('starting from zero', () => {
+  it('forgets what was begun, on this page and in storage, and keeps how the app is set up', () => {
+    const begun = createStore<string[]>('a1.session', [], z.array(z.string()));
+    const shown = createStore('a1.lid-translation', false, z.boolean());
+    begun.set(['x']);
+    shown.set(true);
+    // A part of the app that was not opened on this page: its value is in storage, and no store was made for it.
+    kept.set('a1.mock', '[{"id":"m"}]');
+    kept.set('a1.device', '"this one"');
+    kept.set('another app', '"theirs"');
+    const settings = kept.get('a1.settings');
+
+    forgetProgress();
+    expect(begun.get()).toEqual([]);
+    expect(shown.get()).toBe(true);
+    expect([...kept.keys()].filter((key) => key.startsWith('a1.')).sort()).toEqual(['a1.device', 'a1.lid-translation', 'a1.settings']);
+    expect(kept.get('a1.settings')).toBe(settings);
+    expect(kept.get('another app')).toBe('"theirs"');
+  });
+
+  it('still empties this page when the browser has switched storage off', () => {
+    const begun = createStore<string[]>('a1.sessions-waiting', [], z.array(z.string()));
+    begun.set(['x']);
+    vi.spyOn(localStorage, 'key').mockImplementationOnce(() => {
+      throw new Error('switched off');
+    });
+    forgetProgress();
+    expect(begun.get()).toEqual([]);
   });
 });

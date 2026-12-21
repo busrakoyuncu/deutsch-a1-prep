@@ -181,7 +181,7 @@
     "examPart": "H1",
     "topic": "wohnen",
     "difficulty": 1,
-    "question": "Wann sieht die Frau die Wohnung an?",
+    "question": "Wann sieht sich die Frau die Wohnung an?",
     "lines": [
       { "voice": "w2", "text": "Guten Tag, hier ist Fatima Haddad. Ist die Wohnung in der Lindenstraße noch frei?" },
       { "voice": "m2", "text": "Ja. Möchten Sie die Wohnung sehen? Heute um 17 Uhr?" },
@@ -294,7 +294,7 @@
       { "voice": "m2", "text": "Nein, leider nicht. Wir haben sie nur in 39 und 40." },
       { "voice": "w1", "text": "Gut, dann zeigen Sie mir bitte Größe 39." },
       { "voice": "m2", "text": "Natürlich. Bitte schön." },
-      { "voice": "w1", "text": "Sie sind ein bisschen groß. Aber sie passen gut. Ich nehme sie." }
+      { "voice": "w1", "text": "Sie passen gut. Ich nehme sie." }
     ],
     "options": [
       {
@@ -314,8 +314,8 @@
       }
     ],
     "correct": 1,
-    "evidence": "Aber sie passen gut. Ich nehme sie.",
-    "explanation": { "en": "The shop has no size 38. She tries size 39, and it fits: \"Aber sie passen gut. Ich nehme sie.\"" }
+    "evidence": "dann zeigen Sie mir bitte Größe 39",
+    "explanation": { "en": "The shop has no size 38. She asks for size 39, and it fits: \"Sie passen gut. Ich nehme sie.\"" }
   },
   {
     "id": "h1-kiosk",
@@ -419,7 +419,7 @@
       }
     ],
     "correct": 0,
-    "evidence": "Ich nehme die Suppe.",
+    "evidence": "die Suppe kostet 3,80 Euro",
     "explanation": { "en": "The fish costs 5.50 euros, with salad 6.20. She is not very hungry: \"Ich nehme die Suppe\", and the soup costs 3.80." }
   },
   {
@@ -840,7 +840,7 @@
       }
     ],
     "correct": 2,
-    "evidence": "Ich nehme die große Packung.",
+    "evidence": "die große Packung 8,50 Euro",
     "explanation": { "en": "She takes \"die große Packung\", and the big pack costs 8.50 euros. She does not buy the tea." }
   },
   {

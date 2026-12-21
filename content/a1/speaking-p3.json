@@ -11,7 +11,7 @@
     },
     "word": "das Paket",
     "meaning": {
-      "en": "a parcel"
+      "en": "the parcel"
     },
     "stems": [
       "paket"
@@ -171,7 +171,7 @@
     },
     "word": "die Gabel",
     "meaning": {
-      "en": "a fork"
+      "en": "the fork"
     },
     "stems": [
       "gabel"
@@ -251,7 +251,7 @@
     },
     "word": "die Karte",
     "meaning": {
-      "en": "a bank card"
+      "en": "the bank card"
     },
     "stems": [
       "karte"
@@ -331,7 +331,7 @@
     },
     "word": "der Zahn",
     "meaning": {
-      "en": "a tooth"
+      "en": "the tooth"
     },
     "stems": [
       "zahn",
@@ -572,9 +572,9 @@
       "kind": "icon",
       "name": "plane"
     },
-    "word": "das Flugzeug",
+    "word": "der Flughafen",
     "meaning": {
-      "en": "the plane"
+      "en": "the airport"
     },
     "stems": [
       "flug"
@@ -1070,7 +1070,7 @@
         }
       },
       {
-        "de": "Kannst du bitte den Lehrer fragen?",
+        "de": "Kannst du bitte die Lehrerin fragen?",
         "meaning": {
           "en": "Can you ask the teacher, please?"
         }
@@ -1095,7 +1095,7 @@
       },
       "word": "der Bleistift",
       "meaning": {
-        "en": "a pencil"
+        "en": "the pencil"
       },
       "request": {
         "de": "Gibst du mir bitte deinen Bleistift?",

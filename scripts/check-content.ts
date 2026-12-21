@@ -2,7 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { blueprint, civicsAnswer, civicsTopics, drillRules, exercise, mockExam, notes, studyFile, topics, type Blueprint, type CivicsQuestion, type Exercise, type StudySheet } from '../src/content/schema';
+import { blueprint, civicsAnswer, civicsTopics, drillRules, exercise, formPools, mockExam, notes, studyFile, topics, type Blueprint, type CivicsQuestion, type Exercise, type FormExercise, type FormPools, type StudySheet } from '../src/content/schema';
 import { joinCivics } from '../src/core/civics';
 import { choiceSentence } from '../src/core/drill';
 import { checkForm } from '../src/core/form';
@@ -12,6 +12,7 @@ import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkMessage } from '../src/core/message';
 import { maxPointsOf } from '../src/core/mock';
 import { checkTurn, isReaction, isRequest, questionKind, replyTo, turnsOf } from '../src/core/speaking';
+import { answersChanged, singleChanges, variantOf, variantProblems } from '../src/core/variants';
 import { jobOf, partnerJobs } from './audio-jobs';
 
 const root = join(import.meta.dirname, '..', 'content');
@@ -64,41 +65,45 @@ const smallStarts = new Set('wer was wo woher wohin wann wie warum welche welche
 const audioIndexPath = join(root, 'a1', 'audio', 'index.json');
 const audioIndex = existsSync(audioIndexPath) ? z.record(z.string(), z.string()).parse(readJson(audioIndexPath)) : {};
 
+/** What every form must keep, as it was written and in every changed text: five fields to fill in, each answer found in the text and marked right. */
+const formRules = (item: FormExercise, fail: (message: string) => void) => {
+  const open = item.fields.filter((f) => f.accepted);
+  if (open.length !== 5) fail(`has ${open.length} open fields, the exam has 5`);
+  for (const f of item.fields) {
+    if (Boolean(f.accepted) === Boolean(f.given)) fail(`field "${f.id}" needs either given or accepted`);
+    if (f.accepted && !f.evidence) fail(`field "${f.id}" has no evidence`);
+    if (f.evidence && !item.situation.includes(f.evidence)) fail(`evidence "${f.evidence}" is not in the situation`);
+    if (f.kind === 'choice' && f.accepted?.some((a) => !f.options?.includes(a))) fail(`field "${f.id}": answer is not an option`);
+  }
+  // The marking must accept every answer the file calls correct.
+  for (const f of open) {
+    for (const answer of f.accepted ?? []) {
+      const result = checkForm(item, { [f.id]: answer }).find((r) => r.fieldId === f.id);
+      if (!result?.correct) fail(`marking rejects "${answer}" in "${f.id}" (${result?.tag})`);
+    }
+  }
+  // And it must say no: to what belongs in another field, and to a number that is one off.
+  const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+  for (const f of open.filter((field) => field.kind !== 'choice')) {
+    const own = f.accepted ?? [];
+    const others = open.filter((other) => other !== f).flatMap((other) => other.accepted ?? []);
+    const oneOff = f.kind === 'number' ? own.filter((answer) => /^\d+$/.test(answer)).flatMap((answer) => [String(Number(answer) + 1), String(Number(answer) - 1)]) : [];
+    for (const wrong of [...others, ...oneOff].filter((answer) => !own.some((right) => same(right, answer)))) {
+      const result = checkForm(item, { [f.id]: wrong }).find((r) => r.fieldId === f.id);
+      if (result?.correct) fail(`marking accepts "${wrong}" in "${f.id}"`);
+    }
+  }
+};
+
 const ids = new Set<string>();
 for (const item of all) {
   if (ids.has(item.id)) fail(item.id, 'duplicate id');
   ids.add(item.id);
 
   switch (item.type) {
-    case 'form': {
-      const open = item.fields.filter((f) => f.accepted);
-      if (open.length !== 5) fail(item.id, `has ${open.length} open fields, the exam has 5`);
-      for (const f of item.fields) {
-        if (Boolean(f.accepted) === Boolean(f.given)) fail(item.id, `field "${f.id}" needs either given or accepted`);
-        if (f.accepted && !f.evidence) fail(item.id, `field "${f.id}" has no evidence`);
-        if (f.evidence && !item.situation.includes(f.evidence)) fail(item.id, `evidence "${f.evidence}" is not in the situation`);
-        if (f.kind === 'choice' && f.accepted?.some((a) => !f.options?.includes(a))) fail(item.id, `field "${f.id}": answer is not an option`);
-      }
-      // The marking must accept every answer the file calls correct.
-      for (const f of open) {
-        for (const answer of f.accepted ?? []) {
-          const result = checkForm(item, { [f.id]: answer }).find((r) => r.fieldId === f.id);
-          if (!result?.correct) fail(item.id, `marking rejects "${answer}" in "${f.id}" (${result?.tag})`);
-        }
-      }
-      // And it must say no: to what belongs in another field, and to a number that is one off.
-      const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
-      for (const f of open.filter((field) => field.kind !== 'choice')) {
-        const own = f.accepted ?? [];
-        const others = open.filter((other) => other !== f).flatMap((other) => other.accepted ?? []);
-        const oneOff = f.kind === 'number' ? own.filter((answer) => /^\d+$/.test(answer)).flatMap((answer) => [String(Number(answer) + 1), String(Number(answer) - 1)]) : [];
-        for (const wrong of [...others, ...oneOff].filter((answer) => !own.some((right) => same(right, answer)))) {
-          const result = checkForm(item, { [f.id]: wrong }).find((r) => r.fieldId === f.id);
-          if (result?.correct) fail(item.id, `marking accepts "${wrong}" in "${f.id}"`);
-        }
-      }
+    case 'form':
+      formRules(item, (message) => fail(item.id, message));
       break;
-    }
     case 'message': {
       const best = item.samples.find((s) => s.points === 10);
       if (!best) fail(item.id, 'needs a 10-point sample');
@@ -233,6 +238,46 @@ const checkGerman = (id: string, text: string) => {
   vocabulary(id, text);
 };
 for (const item of all) for (const text of germanOf(item)) checkGerman(item.id, text);
+
+// ---- Forms that come back with other details: every text that can come out is held to the same rules as the first one.
+const poolFile = formPools.safeParse(readJson(join(root, 'form-pools.json')));
+if (!poolFile.success) fail('form-pools.json', z.prettifyError(poolFile.error));
+const pools: FormPools = poolFile.success ? poolFile.data : {};
+/** How many forms can change, and how many changed texts were read. */
+const changing = { forms: 0, texts: 0 };
+/** `--variants form-hotel` prints some changed texts of that form, to read them. */
+const wanted = process.argv.includes('--variants') ? process.argv[process.argv.indexOf('--variants') + 1] : undefined;
+for (const item of all) {
+  if (item.type !== 'form' || !item.vary) continue;
+  if (item.pool === 'mock') fail(item.id, 'a form of a mock exam stays as it is');
+  const problems = variantProblems(item, pools);
+  for (const problem of problems) fail(item.id, `vary: ${problem}`);
+  if (problems.length > 0) continue;
+  changing.forms += 1;
+  // Each change on its own, then forty times as the app would show it.
+  const singles = singleChanges(item, pools);
+  const shown = Array.from({ length: 40 }, (_, i) => ({ what: `time ${i + 1}`, form: variantOf(item, i + 1, pools) }));
+  const answersOf = (form: FormExercise) => form.fields.filter((f) => f.accepted).map((f) => f.accepted!.join('|'));
+  const first = answersOf(item);
+  const moved = new Set<number>();
+  for (const { what, form } of [...singles, ...shown]) {
+    changing.texts += 1;
+    formRules(form, (message) => fail(item.id, `changed (${what}): ${message}`));
+    checkGerman(item.id, form.situation);
+    for (const text of Object.values(form.explanation)) if (/[{}]/.test(text)) fail(item.id, `changed (${what}): the explanation still has a gap: "${text}"`);
+    answersOf(form).forEach((answer, i) => answer !== first[i] && moved.add(i));
+  }
+  if (shown.some(({ form }) => form === item)) fail(item.id, 'vary: found no changed text that works');
+  // Answers that stay could be written from memory.
+  for (const { what, form } of shown) if (form !== item && answersChanged(item, form) < 2) fail(item.id, `changed (${what}): fewer than two answers are new`);
+  if (moved.size < 3) fail(item.id, `vary: only ${moved.size} of the 5 answers ever change`);
+  if (wanted === item.id || wanted === 'all') {
+    // Names are quick to read. The changes worth reading are the ones with a sentence in them.
+    for (const { what, form } of [...singles.filter(({ what: name }) => /→ ".* /.test(name)), ...shown.slice(0, wanted === 'all' ? 2 : 6)]) {
+      console.log(`\n== ${item.id}, ${what}\n${form.situation}\n${form.fields.map((f) => `   ${f.accepted ? '?' : '='} ${f.label}: ${(f.accepted ?? [f.given]).join(' | ')}${f.evidence ? `   [${f.evidence}]` : ''}`).join('\n')}\n   ${form.explanation.en}`);
+    }
+  }
+}
 
 // ---- Mock exams: each is a whole exam, part by part, made of exercises that practice never shows.
 const draftMocks = draftFolder ? join(draftFolder, 'mocks.json') : '';
@@ -386,4 +431,5 @@ if (only) {
 }
 if (draft) console.log('Draft: recordings were not checked.');
 console.log(`Content OK: ${all.length} exercises (${[...counts].map(([part, n]) => `${part} ${n}`).join(', ')})`);
+console.log(`Forms OK: ${changing.forms} change when they come back, ${changing.texts} changed texts read`);
 console.log(civics.length > 0 ? `Leben in Deutschland OK: ${civics.length} questions` : 'Leben in Deutschland: no questions in content/lid, so the app shows only the facts about the test');

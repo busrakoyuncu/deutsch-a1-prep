@@ -57,9 +57,9 @@
         "on": [
           "wer"
         ],
-        "de": "Bei uns kocht meine Frau. Sie kocht sehr gut.",
+        "de": "Bei uns koche ich. Meine Frau kocht nicht gern.",
         "meaning": {
-          "en": "My wife cooks in our home. She cooks very well."
+          "en": "I do the cooking in our home. My wife does not like cooking."
         }
       },
       {
@@ -869,9 +869,9 @@
         }
       },
       {
-        "de": "Was machen Sie für Ihre Gesundheit?",
+        "de": "Wie bleiben Sie gesund?",
         "meaning": {
-          "en": "What do you do for your health?"
+          "en": "How do you stay healthy?"
         }
       },
       {
@@ -1214,9 +1214,9 @@
           "wann",
           "wie-oft"
         ],
-        "de": "Am Abend, um zehn Uhr.",
+        "de": "Jeden Abend um zehn Uhr.",
         "meaning": {
-          "en": "In the evening, at ten o'clock."
+          "en": "Every evening at ten o'clock."
         }
       },
       {
@@ -1412,9 +1412,9 @@
           "wann",
           "wie-lange"
         ],
-        "de": "Die Party ist am Samstag um acht Uhr.",
+        "de": "Die Party ist am Samstag von acht bis zwölf Uhr.",
         "meaning": {
-          "en": "The party is on Saturday at eight o'clock."
+          "en": "The party is on Saturday from eight to twelve."
         }
       },
       {

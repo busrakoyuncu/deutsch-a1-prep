@@ -255,7 +255,7 @@
     "lines": [
       { "voice": "m1", "text": "Oma hat am Samstag Geburtstag. Was kaufen wir?" },
       { "voice": "w2", "text": "Vielleicht ein Buch? Sie liest so gern." },
-      { "voice": "m1", "text": "Ein Buch hat sie schon von Papa bekommen." },
+      { "voice": "m1", "text": "Ein Buch bekommt sie schon von Papa." },
       { "voice": "w2", "text": "Dann kaufen wir Blumen. Den Kuchen macht Mama." },
       { "voice": "m1", "text": "Gute Idee!" }
     ],
@@ -278,7 +278,7 @@
     ],
     "correct": 0,
     "evidence": "Dann kaufen wir Blumen",
-    "explanation": { "en": "Dad already gave her a book and Mum is making the cake. They buy flowers." }
+    "explanation": { "en": "Dad is already giving her a book and Mum is making the cake. They buy flowers." }
   },
   {
     "id": "h1-restaurant",
@@ -461,7 +461,7 @@
     "question": "Was tut der Frau weh?",
     "lines": [
       { "voice": "m1", "text": "Guten Tag, Frau Haddad. Was fehlt Ihnen? Haben Sie wieder Zahnschmerzen?" },
-      { "voice": "w1", "text": "Nein, meine Zähne sind gut. Aber mein Ohr tut weh." },
+      { "voice": "w1", "text": "Nein, die Zähne tun nicht weh. Aber mein Ohr tut weh." },
       { "voice": "m1", "text": "Seit wann?" },
       { "voice": "w1", "text": "Seit gestern Abend." },
       { "voice": "m1", "text": "Gut, dann sehe ich mir das Ohr an." }
@@ -982,17 +982,17 @@
     "options": [
       {
         "text": "1,80 Euro",
-        "meaning": { "en": "1,80 euros" },
+        "meaning": { "en": "1.80 euros" },
         "picture": { "kind": "price", "amount": "1,80 €" }
       },
       {
         "text": "3,50 Euro",
-        "meaning": { "en": "3,50 euros" },
+        "meaning": { "en": "3.50 euros" },
         "picture": { "kind": "price", "amount": "3,50 €" }
       },
       {
         "text": "5,30 Euro",
-        "meaning": { "en": "5,30 euros" },
+        "meaning": { "en": "5.30 euros" },
         "picture": { "kind": "price", "amount": "5,30 €" }
       }
     ],
@@ -1224,7 +1224,7 @@
     "topic": "verkehr",
     "difficulty": 1,
     "lines": [
-      { "voice": "w2", "text": "Ein wichtiger Hinweis für alle Reisenden: Bitte bleiben Sie immer bei Ihrem Koffer und bei Ihrer Tasche. Vielen Dank!" }
+      { "voice": "w2", "text": "Achtung, liebe Fahrgäste: Bitte bleiben Sie immer bei Ihrem Koffer und bei Ihrer Tasche. Vielen Dank!" }
     ],
     "statement": "Sie sollen Ihren Koffer nicht allein lassen.",
     "correct": true,
@@ -1268,7 +1268,7 @@
     "lines": [
       { "voice": "w1", "text": "Willkommen im Bus! Unsere Fahrt durch die Stadt dauert zwei Stunden. Nach einer Stunde machen wir eine Pause. Dann können Sie Kaffee trinken und Fotos machen." }
     ],
-    "statement": "Die Fahrt hat eine Pause.",
+    "statement": "Auf der Fahrt gibt es eine Pause.",
     "correct": true,
     "evidence": "Nach einer Stunde machen wir eine Pause",
     "explanation": { "en": "There is a break (Pause) after one hour." }
@@ -1296,7 +1296,7 @@
     "lines": [
       { "voice": "m2", "text": "Die Bibliothek schließt in zehn Minuten. Sie möchten noch Bücher zurückgeben? Das geht auch am Abend, am Automaten neben der Tür." }
     ],
-    "statement": "Nach zehn Minuten können Sie keine Bücher mehr zurückgeben.",
+    "statement": "Heute Abend können Sie keine Bücher mehr zurückgeben.",
     "correct": false,
     "evidence": "Das geht auch am Abend",
     "explanation": { "en": "You can return books in the evening, too, at the machine next to the door." }
@@ -1380,7 +1380,7 @@
     "difficulty": 2,
     "question": "Wie ist die neue Nummer?",
     "lines": [
-      { "voice": "w2", "text": "Hallo Papa, hier ist Aylin. Ich habe ein neues Handy und eine neue Nummer. Schreib bitte mit: 0151 30 72 64. Ruf mich heute Abend an, ja? Tschüs!" }
+      { "voice": "w2", "text": "Hallo Papa, hier ist Aylin. Ich habe ein neues Handy und eine neue Nummer. Schreib bitte mit: 0151 30 72 64. Ruf mich heute Abend an, ja? Tschüs!", "say": "Hallo Papa, hier ist Aylin. Ich habe ein neues Handy und eine neue Nummer. Schreib bitte mit: Null eins fünf eins, drei null, sieben zwei, sechs vier. Ruf mich heute Abend an, ja? Tschüs!" }
     ],
     "options": [
       { "text": "0151 30 27 64" },
@@ -1627,7 +1627,7 @@
     "difficulty": 2,
     "question": "Wann kann Frau Lind den Computer abholen?",
     "lines": [
-      { "voice": "m1", "text": "Guten Tag, Frau Lind, hier ist die PC-Hilfe. Ihr Computer ist noch nicht fertig. Wir brauchen noch zwei Tage. Sie können den Computer ab Mittwoch abholen. Es kostet 60 Euro. Auf Wiederhören!" }
+      { "voice": "m1", "text": "Guten Tag, Frau Lind, hier ist die PC-Hilfe. Ihr Computer ist noch nicht fertig. Wir brauchen noch zwei Tage. Sie können den Computer ab Mittwoch abholen. Das kostet 60 Euro. Auf Wiederhören!" }
     ],
     "options": [
       { "text": "Heute." },

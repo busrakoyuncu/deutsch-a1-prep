@@ -67,6 +67,21 @@ function sameWord(typed: string, target: string, others: string[]): boolean {
  * The same words in another order are the same answer, and so are words written together or apart.
  */
 function matchesText(input: string, accepted: string[], distractors: string[]): 'exact' | 'spelling' | false {
+  const match = matchesWords(input, accepted, distractors);
+  if (match !== false) return match;
+  // The answer with the words around it, as the text has it: "in Damaskus" for Damaskus, "Frau Saleh" for Saleh, "Lindenstraße Nr. 24" for Lindenstraße 24.
+  const bare = input.replace(smallWordInFront, '').replace(titleInFront, '').replace(numberSign, '');
+  return bare !== input && matchesWords(bare, accepted, distractors) !== false ? 'spelling' : false;
+}
+
+/** A preposition, with or without an article, that a learner copies from the text together with the answer. */
+const smallWordInFront = /^(?:in|im|aus|bei|von|vom|am|um|ab|nach|zu|zum|zur)(?:\s+(?:der|die|das|dem|den))?\s+(?=\S)/i;
+/** "Herr" or "Frau" in front of a name. */
+const titleInFront = /^(?:herrn?|frau|hr\.?|fr\.?|familie)\s+(?=\S)/i;
+/** "Nr." or "Nummer" in front of a number. */
+const numberSign = /\b(?:nr\.?|nummer)\s*(?=\d)/gi;
+
+function matchesWords(input: string, accepted: string[], distractors: string[]): 'exact' | 'spelling' | false {
   const typed = normalize(input);
   const targets = accepted.map(normalize);
   if (targets.includes(typed)) return 'exact';

@@ -95,6 +95,18 @@
         "evidence": "am 1. Februar"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Elif", "from": "tr-f" },
+        { "swap": "Kaya", "from": "tr-last" },
+        { "date": "5.3.1994", "years": 4 },
+        { "swap": ["Lindenstraße", "Lindenstr."], "from": "strasse" },
+        { "count": 24, "min": 2, "max": 98, "at": ["Lindenstraße 24"], "fields": {"strasse": 0} },
+        { "swap": ["Berlin", "10969"], "from": "city" },
+        { "date": "1.2." },
+        { "swap": ["bis 17 Uhr und kann nur abends", "nur abends"], "with": [{"to": ["ab 14 Uhr und kann nur morgens", "nur morgens"], "set": {"zeit": ["morgens"]}}, {"to": ["am Vormittag und am Abend und kann nur mittags", "nur mittags"], "set": {"zeit": ["mittags"]}}] }
+      ]
+    },
     "explanation": {
       "en": "There are two dates in the text: date of birth and start date. Read the field name first, then write the date."
     }
@@ -107,7 +119,7 @@
     "difficulty": 1,
     "tags": [],
     "title": "Ausweis für die Bibliothek",
-    "formTitle": "Stadtbibliothek · Antrag für einen Bibliotheksausweis",
+    "formTitle": "Stadtbibliothek · Antrag auf einen Bibliotheksausweis",
     "situation": "Ihr Nachbar Can Demir braucht einen Ausweis für die Bibliothek. Er kommt aus Bursa und wohnt jetzt in Hamburg, Marktstraße 8. Die Postleitzahl ist 20357. Can ist Koch von Beruf. Seine Handynummer ist 0151 2345678.",
     "fields": [
       {
@@ -189,6 +201,17 @@
         "evidence": "0151 2345678"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Can", "from": "tr-m" },
+        { "swap": "Demir", "from": "tr-last" },
+        { "swap": ["Hamburg", "20357"], "from": "city" },
+        { "swap": "Marktstraße", "from": "strasse" },
+        { "count": 8, "min": 2, "max": 98, "at": ["Marktstraße 8"] },
+        { "swap": "Koch", "with": ["Fahrer", "Kellner", "Verkäufer", "Friseur", "Lehrer", "Bäcker"] },
+        { "phone": "0151 2345678" }
+      ]
+    },
     "explanation": {
       "en": "Wohnort is the city where someone lives now. The city he comes from (Bursa) does not belong here."
     }
@@ -289,6 +312,17 @@
         "evidence": "mit Kreditkarte"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Olga", "from": "slav-f" },
+        { "id": "name", "swap": "Petrowa", "with": ["Iwanowa", "Smirnowa", "Popowa", "Orlowa", "Sokolowa", "Koslowa"] },
+        { "id": "kinder", "count": 2, "min": 2, "max": 4, "at": ["ihren zwei Kindern"], "fields": {"personen": 2} },
+        { "date": ["12.7.", "16.7."] },
+        { "swap": "München", "from": "city" },
+        { "swap": ["mit Kreditkarte bezahlen", "mit Kreditkarte"], "with": [{"to": ["bar bezahlen", "bar bezahlen"], "set": {"zahlung": ["bar"]}}] }
+      ],
+      "explanation": { "en": "You have to work out the number of people: Frau {name} + husband + {kinder} children = {=personen}. Anreise is arrival, Abreise is departure." }
+    },
     "explanation": {
       "en": "You have to work out the number of people: Frau Petrowa + husband + two children = 4. Anreise is arrival, Abreise is departure."
     }
@@ -388,6 +422,15 @@
         "evidence": "nur am Nachmittag"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Priya", "from": "in-f" },
+        { "swap": "Sharma", "from": "in-last" },
+        { "swap": "Mumbai", "with": ["Delhi", "Jaipur", "Agra", "Lucknow"] },
+        { "swap": "Berlin", "from": "city" },
+        { "swap": ["am Vormittag. Sie hat nur am Nachmittag", "nur am Nachmittag"], "with": [{"to": ["am Nachmittag. Sie hat nur am Vormittag", "nur am Vormittag"], "set": {"zeit": ["Vormittag"]}}, {"to": ["am Vormittag und am Nachmittag. Sie hat nur am Abend", "nur am Abend"], "set": {"zeit": ["Abend"]}}] }
+      ]
+    },
     "explanation": {
       "en": "Watch the difference between Familienname and Vorname. Muttersprache is the first language, spoken at home."
     }
@@ -485,6 +528,17 @@
         "evidence": "hat sie Kopfschmerzen"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Amira", "from": "ar-f" },
+        { "swap": "Haddad", "from": "ar-last" },
+        { "date": "21.11.1989", "years": 4 },
+        { "swap": ["Sie ist verheiratet"], "with": [{"to": "Sie ist ledig", "set": {"stand": ["ledig"]}}, {"to": "Sie ist geschieden", "set": {"stand": ["geschieden"]}}] },
+        { "swap": "Lehrerin", "with": ["Verkäuferin", "Köchin", "Friseurin", "Kellnerin", "Fahrerin"] },
+        { "swap": "AOK", "with": ["TK", "DAK", "Barmer"] },
+        { "swap": "Kopfschmerzen", "with": ["Bauchschmerzen", "Halsschmerzen", "Rückenschmerzen", "Ohrenschmerzen"] }
+      ]
+    },
     "explanation": {
       "en": "Familienstand: ledig (single), verheiratet (married), geschieden (divorced). Children do not belong here."
     }
@@ -583,6 +637,16 @@
         "given": "kein Fleisch"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Emre", "from": "tr-m" },
+        { "swap": "Yıldız", "from": "tr-last" },
+        { "swap": "Defne", "from": "tr-f" },
+        { "date": "9.8.2023", "years": 1 },
+        { "swap": ["Berlin", null, "030"], "from": "city" },
+        { "phone": "030 4567812" }
+      ]
+    },
     "explanation": {
       "en": "There are two people in this form: the child and the father. Check who each field asks about."
     }
@@ -689,6 +753,19 @@
         "evidence": "bezahlt bar"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Marco", "from": "it-m" },
+        { "swap": "Rossi", "from": "it-last" },
+        { "swap": ["Bergstraße", "Bergstr."], "from": "strasse" },
+        { "count": 15, "min": 2, "max": 98, "at": ["Bergstraße 15"], "fields": {"strasse": 0} },
+        { "swap": ["Köln", "50667"], "from": "city" },
+        { "count": 4, "min": 2, "max": 8, "at": ["vier Stühle"], "fields": {"stuehle": 0} },
+        { "swap": ["von Montag bis Freitag. Die Möbel sollen am Samstag", "am Samstag"], "with": [{"to": ["von Dienstag bis Samstag. Die Möbel sollen am Montag", "am Montag"], "set": {"tag": ["Montag", "am Montag"]}}, {"to": ["von Montag bis Donnerstag. Die Möbel sollen am Freitag", "am Freitag"], "set": {"tag": ["Freitag", "am Freitag"]}}] },
+        { "swap": ["Er bezahlt bar", "bezahlt bar"], "with": [{"to": ["Er bezahlt mit Karte", "bezahlt mit Karte"], "set": {"zahlung": ["Karte"]}}] }
+      ],
+      "explanation": { "en": "The text names his working days and the day the furniture arrives. The form asks only for the second: Liefertag." }
+    },
     "explanation": {
       "en": "Monday to Friday are his working days. The form asks for the day the furniture arrives: Liefertag."
     }
@@ -788,6 +865,16 @@
         "given": "maria.santos@mail.de"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Lucas", "with": ["Pedro", "Tiago", "Rafael", "Gabriel", "Bruno", "Mateus"] },
+        { "swap": ["zehn Jahre alt und geht in die vierte Klasse", "zehn Jahre alt"], "with": [{"to": ["neun Jahre alt und geht in die dritte Klasse", "neun Jahre alt"], "set": {"alter": ["9", "neun", "neun Jahre"]}}, {"to": ["elf Jahre alt und geht in die fünfte Klasse", "elf Jahre alt"], "set": {"alter": ["11", "elf", "elf Jahre"]}}, {"to": ["acht Jahre alt und geht in die zweite Klasse", "acht Jahre alt"], "set": {"alter": ["8", "acht", "acht Jahre"]}}] },
+        { "swap": "Fußball", "with": ["Handball", "Basketball", "Tennis", "Volleyball"] },
+        { "swap": ["am Mittwoch"], "with": [{"to": "am Montag", "set": {"tag": ["Montag", "am Montag"]}}, {"to": "am Dienstag", "set": {"tag": ["Dienstag", "am Dienstag"]}}, {"to": "am Donnerstag", "set": {"tag": ["Donnerstag", "am Donnerstag"]}}, {"to": "am Freitag", "set": {"tag": ["Freitag", "am Freitag"]}}] },
+        { "swap": ["16.30", "16:30"], "with": [["15.30", "15:30"], ["17.30", "17:30"], ["16.15", "16:15"], ["17.15", "17:15"]] }
+      ],
+      "explanation": { "en": "Numbers can get mixed up: the text gives the age and the school year (Klasse). Alter asks only for the age." }
+    },
     "explanation": {
       "en": "Numbers can get mixed up: zehn is the age, vierte Klasse is the school year. Alter asks only for the age."
     }
@@ -883,6 +970,17 @@
         "evidence": "seit 2015"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Tomasz", "from": "pl-m" },
+        { "swap": "Nowak", "from": "pl-last" },
+        { "swap": ["Hauptstraße", "Hauptstr."], "from": "strasse" },
+        { "count": 101, "min": 2, "max": 150, "at": ["Hauptstraße 101"], "fields": {"strasse": 0} },
+        { "swap": ["Leipzig", "04109"], "from": "city" },
+        { "date": ["8.5.", "10.5."] },
+        { "count": 2015, "min": 2008, "max": 2021, "at": ["seit 2015"], "fields": {"seit": 0} }
+      ]
+    },
     "explanation": {
       "en": "-beginn means start, -ende means end. You will see both in many forms."
     }
@@ -982,8 +1080,19 @@
         "evidence": "0421 998877"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Leila", "from": "fa-f" },
+        { "swap": "Rahimi", "from": "fa-last" },
+        { "date": "30.1.1997", "years": 4 },
+        { "swap": ["Bremen", null, "0421"], "from": "city" },
+        { "swap": ["nicht verheiratet"], "with": [{"to": "verheiratet", "set": {"stand": ["verheiratet"]}}, {"to": "geschieden", "set": {"stand": ["geschieden"]}}] },
+        { "phone": "0421 998877" }
+      ],
+      "explanation": { "en": "Familienstand: ledig (single, \"nicht verheiratet\"), verheiratet (married), geschieden (divorced)." }
+    },
     "explanation": {
-      "en": "\"Nicht verheiratet\" appears as ledig on forms."
+      "en": "\"Nicht verheiratet\", and nothing about an earlier marriage: that is ledig (single) on forms. Geschieden means divorced."
     }
   },
   {
@@ -1082,6 +1191,17 @@
         "given": "Italienisch kochen"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Nina", "from": "de-f" },
+        { "swap": "Berger", "from": "de-last" },
+        { "count": 210, "min": 101, "max": 499, "at": ["K 210"], "fields": {"nummer": 0} },
+        { "date": "14.10." },
+        { "count": 45, "min": 25, "max": 60, "step": 5, "at": ["kostet 45 Euro"], "fields": {"preis": 0} },
+        { "swap": ["mit einer Freundin"], "with": [{"to": "mit zwei Freundinnen", "set": {"personen": ["3", "drei"]}}, {"to": "mit drei Freundinnen", "set": {"personen": ["4", "vier"]}}, {"to": "mit ihrem Mann"}] },
+        { "swap": ["keinen Fisch", "Fisch"], "with": [["kein Fleisch", "Fleisch"], ["keinen Käse", "Käse"], ["keine Eier", "Eier"]] }
+      ]
+    },
     "explanation": {
       "en": "There are many numbers in the text: price, course number, time. Read the field first, then look for the right number."
     }
@@ -1183,6 +1303,20 @@
         "evidence": "Er wohnt dort allein"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Deniz", "from": "tr-m" },
+        { "swap": "Aydın", "from": "tr-last" },
+        { "swap": ["Schulstraße", "Schulstr."], "from": "strasse" },
+        { "count": 3, "min": 3, "max": 98, "at": ["Schulstraße 3"], "fields": {"alt": 0} },
+        { "swap": ["Seestraße", "Seestr."], "from": "strasse" },
+        { "count": 40, "min": 3, "max": 98, "at": ["Seestraße 40"], "fields": {"neu": 0} },
+        { "swap": "12247", "with": ["12161", "12203", "12165", "12249"] },
+        { "swap": "13353", "with": ["13347", "13349", "13359", "13407"] },
+        { "date": "15.4." },
+        { "swap": ["Er wohnt dort allein"], "with": [{"to": "Er wohnt dort mit seiner Frau", "set": {"personen": ["2", "zwei"]}}, {"to": "Er wohnt dort mit einem Freund", "set": {"personen": ["2", "zwei"]}}] }
+      ]
+    },
     "explanation": {
       "en": "Old and new address are on the same form. alt = old, neu = new, ab = starting from."
     }

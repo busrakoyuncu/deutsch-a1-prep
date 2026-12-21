@@ -85,7 +85,7 @@
         }
       },
       {
-        "text": "Frau Nowak kann am Freitag um 15 Uhr im Büro anrufen.",
+        "text": "Das Büro ist am Freitag um 15 Uhr geöffnet.",
         "correct": true,
         "evidence": "von Montag bis Freitag von 8 bis 16 Uhr geöffnet",
         "explanation": {
@@ -259,7 +259,7 @@
       {
         "text": "Amira kauft Blumen für die Mutter.",
         "correct": false,
-        "evidence": "Ich kaufe eine Tasche für sie",
+        "evidence": "Kannst du Blumen kaufen?",
         "explanation": {
           "en": "Amira buys a bag. She asks Karim to buy the flowers: \"Kannst du Blumen kaufen?\""
         }
@@ -346,7 +346,7 @@
     "sign": [
       "Liebe Nachbarn,",
       "bitte keine laute Musik von 13 bis 15 Uhr und nach 22 Uhr.",
-      "Danke! Thomas Weber, Ihr Vermieter"
+      "Danke! Ihre Nachbarn"
     ],
     "statement": "Um 14 Uhr dürfen Sie in Ihrer Wohnung laut Musik hören.",
     "correct": false,
@@ -681,7 +681,7 @@
     "place": "Im Rathaus",
     "sign": [
       "Neu in der Stadt?",
-      "Bitte melden Sie hier Ihre Adresse an.",
+      "Bitte melden Sie sich hier an.",
       "Sie haben 14 Tage Zeit.",
       "Bringen Sie Ihren Pass oder Ausweis mit."
     ],

@@ -1094,8 +1094,8 @@
             }
           },
           {
-            "wrong": "Ich möchte zahlen bitte.",
-            "right": "Ich möchte bitte zahlen.",
+            "wrong": "Ich möchte trinken einen Kaffee.",
+            "right": "Ich möchte einen Kaffee trinken.",
             "why": {
               "en": "The second verb goes to the very end."
             }
@@ -1380,7 +1380,7 @@
           "en": "<de>gern</de>, <de>lieber</de>, <de>am liebsten</de>"
         },
         "text": {
-          "en": "These words come straight after the verb."
+          "en": "These words come after the verb. <de>Am liebsten</de> can also start the sentence, and then the verb comes next."
         },
         "table": {
           "head": [
@@ -1545,7 +1545,7 @@
   "termine": {
     "de": "Zeit und Termine",
     "summary": {
-      "en": "Days, months, clock times and appointments. Almost every listening task asks for a day or a time, so these words win many points."
+      "en": "Days, months, clock times and appointments. Many listening tasks ask for a day or a time, so these words win many points."
     },
     "sections": [
       {
@@ -1949,7 +1949,7 @@
             "wrong": "Ich fahre mit Bus.",
             "right": "Ich fahre mit dem Bus.",
             "why": {
-              "en": "<de>mit</de> needs the article."
+              "en": "With a bus, a train or a car, <de>mit</de> takes the article: <de>mit dem Bus</de>."
             }
           },
           {
@@ -2204,7 +2204,7 @@
           {
             "de": "Hören Sie den Text zweimal.",
             "meaning": {
-              "en": "You hear the text twice."
+              "en": "Listen to the text twice."
             }
           },
           {

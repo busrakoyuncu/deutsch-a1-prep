@@ -21,6 +21,19 @@ Then open http://localhost:5173.
 | `npm run drills` | Makes the drills for numbers, times, dates and prices again (`content/a1/drills-numbers.json`) from `scripts/generate-drills.ts` |
 | `npm run build` | Content check, type check and production build in `dist/` |
 
+### On the phone, before the app is hosted
+
+With laptop and phone in the same Wi-Fi at home:
+
+```bash
+npm run dev -- --host
+```
+
+Vite then prints a "Network" address such as `http://192.168.1.23:5173`. Open that address on the phone.
+
+- The phone keeps its own progress. Settings can export the progress of one device and import it on the other.
+- The microphone and the offline mode do not work this way: browsers allow both only on `localhost` or over HTTPS. Everything else works, and speaking answers can be typed.
+
 ## Where things are
 
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
@@ -58,6 +71,7 @@ Storage: everything read from the browser's storage is checked against its shape
 - All exercises are original. They copy the format of the exam, never its texts.
 - A mock exam is a whole exam of its own. Its exercises are in `content/a1/mock-1.json` and so on, marked `"pool": "mock"`, and never come up in practice. `content/mocks.json` lists them part by part, and the check makes sure every part is worth exactly its points. To add one: write the file, add an entry to `mocks.json`, run `npm run audio`.
 - New content is written in its own file and checked alone, before its words are on the list and before it has recordings: `CONTENT_DRAFT=<folder> CONTENT_ONLY=<file>.json npm run content:check`. Every `.txt` file in the folder is a list of extra words to accept, one per line, and a `mocks.json` there adds mock exams. Problems come with the id of their exercise. When the file is clean: read the German again, move the words that belong to A1 into `content/a1/lexicon.json` (small letters, sorted), run `npm run audio`, then `npm test` without the two settings.
+- A practice form comes back with other details, so that it cannot be answered from memory. The first time it is shown as written. After that `src/core/variants.ts` makes its text from the number of earlier answers: the same number always gives the same text, and the exercise keeps its id, so progress counts it as before. What may change stands in the form's `vary` part: names, streets and towns from the lists in `content/form-pools.json`, dates, numbers, phone numbers, and whole sentences that give a field another answer. When the explanation names a detail that changes, `vary` has an explanation of its own with gaps for the new details. The check reads every change on its own and forty texts of each form, and holds them to the rules of the first text: five fields, every answer found in the text and marked right, no answer right in two fields, at least two new answers, only known words. To read them yourself: `npm run content:check -- --variants form-hotel` (or `all`). Forms of a mock exam never change.
 - The drills for numbers, clock times, dates and prices follow fixed patterns, so `scripts/generate-drills.ts` works them out with the same code that reads numbers aloud in the recordings. Change the lists there and run `npm run drills`, never the file itself. A test compares the two.
 - The official "Leben in Deutschland" questions are not in this repository. They stay in `content/lid/`, which git ignores, until their reuse is cleared.
 

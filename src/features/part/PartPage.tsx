@@ -118,7 +118,7 @@ function Part({ part, progress }: { part: ExamPart; progress: Progress }) {
       {round && round.total > 1 ? (
         <span className="flex items-center"><RoundBar done={round.done} total={round.total} /></span>
       ) : (
-        <span className="text-sm text-muted">{t('partPage.round', { count: size.items, minutes: size.minutes })}</span>
+        <span className="text-sm text-muted">{t(part === 'vocab' ? 'partPage.words' : 'partPage.round', { count: size.items, minutes: size.minutes })}</span>
       )}
     </div>
   );

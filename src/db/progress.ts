@@ -6,7 +6,7 @@ import type { Attempt, CivicsAttempt, Mode, Review, VocabRating } from '@/core/t
 import { joined, readAll, toBackup, type Backup } from './backup';
 import { db, type AppDatabase } from './db';
 import { newId } from './id';
-import { createStore, deviceId } from './local';
+import { createStore, deviceId, forgetProgress } from './local';
 import { attempt, review, validOnly, type Entries } from './records';
 
 export interface Result {
@@ -101,11 +101,27 @@ export async function backupOf(): Promise<{ backup: Backup; complete: boolean }>
   return { backup: toBackup(everything(kept, unsaved.get())), complete: kept.readable };
 }
 
-export async function recordResult(exercise: Exercise, result: Result, durationMs: number, mode: Mode = 'practice'): Promise<void> {
+/**
+ * Starts this device from zero: every answer goes, and with it every round, test and mock exam that was begun.
+ * How the app is set up stays. The database is emptied first. When that fails, this fails and nothing else is touched,
+ * so progress is never half gone.
+ */
+export async function eraseProgress(): Promise<void> {
+  await reopened(db);
+  await db.transaction('rw', db.attempts, db.reviews, async () => {
+    await db.attempts.clear();
+    await db.reviews.clear();
+  });
+  sinceOpened = { attempts: [], reviews: [] };
+  forgetProgress();
+}
+
+/** `variant` says which text of a form was answered, when it was not the first one. */
+export async function recordResult(exercise: Exercise, result: Result, durationMs: number, mode: Mode = 'practice', variant?: number): Promise<void> {
   const shared = { deviceId: deviceId(), at: Date.now(), exerciseId: exercise.id };
   const { points, maxPoints, responses, errorTags = [], selfRated = false, rating } = result;
   await save({
-    attempts: [{ ...shared, id: newId(), track: exercise.track, examPart: exercise.examPart, mode, points, maxPoints, responses, errorTags, durationMs, selfRated }],
+    attempts: [{ ...shared, id: newId(), track: exercise.track, examPart: exercise.examPart, mode, points, maxPoints, responses, errorTags, durationMs, selfRated, ...(variant !== undefined && { variant }) }],
     reviews: rating ? [{ ...shared, id: newId(), rating }] : [],
   });
 }

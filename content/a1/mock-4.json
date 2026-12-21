@@ -187,7 +187,7 @@
     "lines": [
       { "voice": "m2", "text": "Entschuldigung, was kosten die blauen Schuhe hier?" },
       { "voice": "w2", "text": "Die kosten 89 Euro." },
-      { "voice": "m2", "text": "Oh, das ist zu teuer. Haben Sie auch billige Schuhe?" },
+      { "voice": "m2", "text": "Oh, das ist zu teuer. Haben Sie auch billigere Schuhe?" },
       { "voice": "w2", "text": "Ja, die schwarzen hier kosten 69 Euro, und die weißen kosten nur 59 Euro." },
       { "voice": "m2", "text": "Die weißen gefallen mir. Die nehme ich." }
     ],
@@ -592,7 +592,7 @@
     "topic": "wohnen",
     "place": "Am Eingang von Ihrem Haus",
     "sign": [
-      "Liebe Nachbarn,",
+      "Liebe Mieter,",
       "am Donnerstag ist die Heizung von 9 bis 12 Uhr aus.",
       "Ihr Vermieter"
     ],
@@ -949,7 +949,7 @@
     "replies": [
       { "on": ["was", "welche"], "de": "Ich kaufe dort Tabletten oder Tee.", "meaning": { "en": "I buy tablets or tea there." } },
       { "on": ["wo", "wohin"], "de": "Die Apotheke ist neben dem Supermarkt.", "meaning": { "en": "The pharmacy is next to the supermarket." } },
-      { "on": ["wann", "wie-oft"], "de": "Ich gehe heute nach der Arbeit in die Apotheke.", "meaning": { "en": "I am going to the pharmacy today after work." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich gehe nicht oft in die Apotheke. Heute gehe ich nach der Arbeit.", "meaning": { "en": "I do not go to the pharmacy often. Today I am going after work." } },
       { "on": ["ja-nein"], "de": "Ja, hier gibt es eine Apotheke.", "meaning": { "en": "Yes, there is a pharmacy here." } },
       { "de": "Die Apotheke ist neben dem Supermarkt. Dort kaufe ich oft Tee.", "meaning": { "en": "The pharmacy is next to the supermarket. I often buy tea there." } }
     ],
@@ -973,7 +973,7 @@
     "voice": "w2",
     "picture": { "kind": "icon", "name": "mobile" },
     "word": "das Handy",
-    "meaning": { "en": "a mobile phone" },
+    "meaning": { "en": "the mobile phone" },
     "stems": ["handy"],
     "requests": [
       { "de": "Kann ich bitte dein Handy haben?", "meaning": { "en": "Can I have your mobile, please?" } },
@@ -1002,7 +1002,7 @@
     "voice": "m2",
     "picture": { "kind": "icon", "name": "gift" },
     "word": "das Geschenk",
-    "meaning": { "en": "a present" },
+    "meaning": { "en": "the present" },
     "stems": ["geschenk"],
     "requests": [
       { "de": "Kannst du bitte ein Geschenk für Oma kaufen?", "meaning": { "en": "Can you buy a present for Grandma, please?" } },

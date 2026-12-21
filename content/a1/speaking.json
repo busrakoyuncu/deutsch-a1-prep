@@ -16,7 +16,7 @@
     ],
     "replies": [
       { "on": ["was", "welche"], "de": "Zum Frühstück esse ich Brot mit Käse.", "meaning": { "en": "For breakfast I eat bread with cheese." } },
-      { "on": ["wann", "wie-oft", "wie-lange"], "de": "Ich frühstücke um sieben Uhr.", "meaning": { "en": "I have breakfast at seven o'clock." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich frühstücke jeden Tag um sieben Uhr.", "meaning": { "en": "I have breakfast at seven o'clock every day." } },
       { "on": ["ja-nein"], "de": "Ja. Ich esse Brot und trinke Kaffee.", "meaning": { "en": "Yes. I eat bread and drink coffee." } },
       { "de": "Ich frühstücke um sieben Uhr. Ich esse Brot mit Käse.", "meaning": { "en": "I have breakfast at seven. I eat bread with cheese." } }
     ],
@@ -49,7 +49,7 @@
     "replies": [
       { "on": ["ja-nein"], "de": "Nein, nicht oft. Ich koche lieber zu Hause.", "meaning": { "en": "No, not often. I prefer to cook at home." } },
       { "on": ["wie-oft", "wann"], "de": "Ich gehe einmal im Monat ins Restaurant.", "meaning": { "en": "I go to a restaurant once a month." } },
-      { "on": ["wo", "welche", "was"], "de": "Das Restaurant am Bahnhof ist sehr gut.", "meaning": { "en": "The restaurant at the station is very good." } },
+      { "on": ["wo", "welche"], "de": "Das Restaurant am Bahnhof ist sehr gut.", "meaning": { "en": "The restaurant at the station is very good." } },
       { "de": "Ich gehe nicht oft ins Restaurant. Ich koche gern zu Hause.", "meaning": { "en": "I don't often go to a restaurant. I like cooking at home." } }
     ],
     "partner": {
@@ -80,7 +80,7 @@
     ],
     "replies": [
       { "on": ["wo", "wohin"], "de": "Der Supermarkt ist neben der Post.", "meaning": { "en": "The supermarket is next to the post office." } },
-      { "on": ["wann", "wie-oft"], "de": "Ich gehe am Samstag in den Supermarkt.", "meaning": { "en": "I go to the supermarket on Saturday." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich gehe jeden Samstag in den Supermarkt.", "meaning": { "en": "I go to the supermarket every Saturday." } },
       { "on": ["was", "welche"], "de": "Ich kaufe Brot, Milch und Obst.", "meaning": { "en": "I buy bread, milk and fruit." } },
       { "on": ["ja-nein"], "de": "Ja, ich kaufe oft im Supermarkt ein.", "meaning": { "en": "Yes, I often shop at the supermarket." } },
       { "de": "Ich gehe am Samstag in den Supermarkt. Ich kaufe Brot und Obst.", "meaning": { "en": "I go to the supermarket on Saturday. I buy bread and fruit." } }
@@ -176,8 +176,8 @@
       { "de": "Sind deine Nachbarn nett?", "meaning": { "en": "Are your neighbours nice?" } }
     ],
     "replies": [
-      { "on": ["wie", "was", "wer"], "de": "Meine Nachbarn sind sehr nett.", "meaning": { "en": "My neighbours are very nice." } },
-      { "on": ["ja-nein"], "de": "Ja, meine Nachbarn sind nett. Wir sprechen oft.", "meaning": { "en": "Yes, my neighbours are nice. We often talk." } },
+      { "on": ["wie", "was"], "de": "Meine Nachbarn sind sehr nett.", "meaning": { "en": "My neighbours are very nice." } },
+      { "on": ["ja-nein"], "de": "Ja, meine Nachbarn sind nett. Wir sprechen oft zusammen.", "meaning": { "en": "Yes, my neighbours are nice. We often talk." } },
       { "de": "Meine Nachbarn sind nett. Sie kommen aus Italien.", "meaning": { "en": "My neighbours are nice. They come from Italy." } }
     ],
     "partner": {
@@ -208,7 +208,7 @@
     ],
     "replies": [
       { "on": ["ja-nein"], "de": "Ja, ich habe zwei Kinder.", "meaning": { "en": "Yes, I have two children." } },
-      { "on": ["wie"], "de": "Meine Kinder sind vier und sieben Jahre alt.", "meaning": { "en": "My children are four and seven years old." } },
+      { "on": ["wie"], "de": "Meine Kinder sind sieben und neun Jahre alt.", "meaning": { "en": "My children are seven and nine years old." } },
       { "on": ["wie-viel"], "de": "Ich habe zwei Kinder, einen Sohn und eine Tochter.", "meaning": { "en": "I have two children, a son and a daughter." } },
       { "de": "Ich habe einen Sohn und eine Tochter. Sie gehen in die Schule.", "meaning": { "en": "I have a son and a daughter. They go to school." } }
     ],
@@ -336,7 +336,7 @@
     "replies": [
       { "on": ["welche", "was"], "de": "Ich höre gern Musik aus Spanien.", "meaning": { "en": "I like listening to music from Spain." } },
       { "on": ["ja-nein"], "de": "Ja, ich höre jeden Tag Musik.", "meaning": { "en": "Yes, I listen to music every day." } },
-      { "on": ["wann", "wo", "wie-oft"], "de": "Ich höre am Abend Musik.", "meaning": { "en": "I listen to music in the evening." } },
+      { "on": ["wann", "wo", "wie-oft"], "de": "Ich höre jeden Abend zu Hause Musik.", "meaning": { "en": "I listen to music at home every evening." } },
       { "de": "Ich höre gern Musik, am Abend und am Wochenende.", "meaning": { "en": "I like listening to music, in the evening and at the weekend." } }
     ],
     "partner": {
@@ -463,7 +463,7 @@
     "replies": [
       { "on": ["ja-nein"], "de": "Ja, ich liebe das Meer.", "meaning": { "en": "Yes, I love the sea." } },
       { "on": ["wo", "wohin"], "de": "In Spanien ist das Meer sehr schön.", "meaning": { "en": "In Spain the sea is very nice." } },
-      { "on": ["wann", "wie-oft"], "de": "Ich fahre im August ans Meer.", "meaning": { "en": "I go to the sea in August." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich fahre jeden Sommer ans Meer.", "meaning": { "en": "I go to the sea every summer." } },
       { "de": "Ich fahre gern ans Meer. Ich schwimme viel.", "meaning": { "en": "I like going to the sea. I swim a lot." } }
     ],
     "partner": {
@@ -495,7 +495,7 @@
     "replies": [
       { "on": ["wo", "wohin"], "de": "Mein Arzt ist im Zentrum, neben der Apotheke.", "meaning": { "en": "My doctor is in the centre, next to the pharmacy." } },
       { "on": ["ja-nein"], "de": "Ja, mein Arzt ist sehr gut.", "meaning": { "en": "Yes, my doctor is very good." } },
-      { "on": ["wann", "wie-oft"], "de": "Ich gehe am Montag zum Arzt. Ich habe einen Termin.", "meaning": { "en": "I am going to the doctor on Monday. I have an appointment." } },
+      { "on": ["wann", "wie-oft"], "de": "Ich gehe nicht oft zum Arzt. Aber am Montag habe ich einen Termin.", "meaning": { "en": "I do not go to the doctor often. But on Monday I have an appointment." } },
       { "de": "Mein Arzt ist sehr gut. Die Praxis ist im Zentrum.", "meaning": { "en": "My doctor is very good. The practice is in the centre." } }
     ],
     "partner": {
@@ -651,9 +651,9 @@
       { "de": "Wo fährt der Bus ab?", "meaning": { "en": "Where does the bus leave from?" } }
     ],
     "replies": [
-      { "on": ["wann", "wie-oft"], "de": "Mein Bus fährt um halb acht.", "meaning": { "en": "My bus leaves at half past seven." } },
+      { "on": ["wann"], "de": "Mein Bus fährt um halb acht.", "meaning": { "en": "My bus leaves at half past seven." } },
       { "on": ["ja-nein"], "de": "Ja, ich fahre jeden Tag mit dem Bus.", "meaning": { "en": "Yes, I go by bus every day." } },
-      { "on": ["wo", "wohin"], "de": "Der Bus fährt am Bahnhof ab.", "meaning": { "en": "The bus leaves from the station." } },
+      { "on": ["wo", "wohin"], "de": "Der Bus fährt vom Bahnhof ins Zentrum.", "meaning": { "en": "The bus goes from the station to the centre." } },
       { "de": "Ich fahre jeden Tag mit dem Bus. Er fährt um halb acht.", "meaning": { "en": "I go by bus every day. It leaves at half past seven." } }
     ],
     "partner": {
@@ -715,7 +715,7 @@
     ],
     "replies": [
       { "on": ["wann"], "de": "Ich habe im Mai Geburtstag.", "meaning": { "en": "My birthday is in May." } },
-      { "on": ["wie", "was", "wo"], "de": "Ich feiere mit meiner Familie. Wir essen Kuchen.", "meaning": { "en": "I celebrate with my family. We eat cake." } },
+      { "on": ["wie", "was", "wo"], "de": "Ich feiere zu Hause mit meiner Familie. Wir essen Kuchen.", "meaning": { "en": "I celebrate at home with my family. We eat cake." } },
       { "on": ["ja-nein"], "de": "Ja, ich mache immer eine Party.", "meaning": { "en": "Yes, I always have a party." } },
       { "de": "Ich habe im Mai Geburtstag. Ich feiere mit meiner Familie.", "meaning": { "en": "My birthday is in May. I celebrate with my family." } }
     ],
@@ -726,7 +726,7 @@
       "answers": [
         { "de": "Ein Buch ist immer gut.", "meaning": { "en": "A book is always good." } },
         { "de": "Blumen sind immer schön.", "meaning": { "en": "Flowers are always nice." } },
-        { "de": "Ich kaufe gern Bücher.", "meaning": { "en": "I like buying books." } }
+        { "de": "Schokolade ist ein gutes Geschenk.", "meaning": { "en": "Chocolate is a good present." } }
       ]
     }
   },
@@ -738,7 +738,7 @@
     "voice": "w1",
     "picture": { "kind": "icon", "name": "pen" },
     "word": "der Kugelschreiber",
-    "meaning": { "en": "a pen" },
+    "meaning": { "en": "the pen" },
     "stems": ["kugelschreiber", "stift", "kuli"],
     "requests": [
       { "de": "Geben Sie mir bitte den Kugelschreiber.", "meaning": { "en": "Please give me the pen." } },
@@ -749,7 +749,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "book" },
       "word": "das Buch",
-      "meaning": { "en": "a book" },
+      "meaning": { "en": "the book" },
       "request": { "de": "Geben Sie mir bitte das Buch.", "meaning": { "en": "Please give me the book." } },
       "reactions": [
         { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },
@@ -777,7 +777,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "coffee" },
       "word": "der Kaffee",
-      "meaning": { "en": "a coffee" },
+      "meaning": { "en": "the coffee" },
       "request": { "de": "Machen Sie mir bitte einen Kaffee.", "meaning": { "en": "Please make me a coffee." } },
       "reactions": [
         { "de": "Ja, gern. Mit Milch?", "meaning": { "en": "Yes, gladly. With milk?" } },
@@ -850,7 +850,7 @@
     "voice": "w1",
     "picture": { "kind": "icon", "name": "taxi" },
     "word": "das Taxi",
-    "meaning": { "en": "a taxi" },
+    "meaning": { "en": "the taxi" },
     "stems": ["taxi"],
     "requests": [
       { "de": "Rufen Sie bitte ein Taxi.", "meaning": { "en": "Please call a taxi." } },
@@ -861,7 +861,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "phone" },
       "word": "das Telefon",
-      "meaning": { "en": "a phone" },
+      "meaning": { "en": "the phone" },
       "request": { "de": "Rufen Sie mich bitte morgen an.", "meaning": { "en": "Please call me tomorrow." } },
       "reactions": [
         { "de": "Ja, das mache ich.", "meaning": { "en": "Yes, I will do that." } },
@@ -878,7 +878,7 @@
     "voice": "m1",
     "picture": { "kind": "icon", "name": "camera" },
     "word": "das Foto",
-    "meaning": { "en": "a photo" },
+    "meaning": { "en": "the photo" },
     "stems": ["foto"],
     "requests": [
       { "de": "Machen Sie bitte ein Foto von uns.", "meaning": { "en": "Please take a photo of us." } },
@@ -889,7 +889,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "suitcase" },
       "word": "der Koffer",
-      "meaning": { "en": "a suitcase" },
+      "meaning": { "en": "the suitcase" },
       "request": { "de": "Helfen Sie mir bitte mit dem Koffer.", "meaning": { "en": "Please help me with the suitcase." } },
       "reactions": [
         { "de": "Ja, natürlich. Ich helfe Ihnen.", "meaning": { "en": "Yes, of course. I will help you." } },
@@ -934,7 +934,7 @@
     "voice": "m2",
     "picture": { "kind": "icon", "name": "key" },
     "word": "der Schlüssel",
-    "meaning": { "en": "a key" },
+    "meaning": { "en": "the key" },
     "stems": ["schlüssel"],
     "requests": [
       { "de": "Geben Sie mir bitte den Schlüssel.", "meaning": { "en": "Please give me the key." } },
@@ -945,7 +945,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "bag" },
       "word": "die Tasche",
-      "meaning": { "en": "a bag" },
+      "meaning": { "en": "the bag" },
       "request": { "de": "Nehmen Sie bitte meine Tasche.", "meaning": { "en": "Please take my bag." } },
       "reactions": [
         { "de": "Ja, gern.", "meaning": { "en": "Yes, gladly." } },
@@ -962,7 +962,7 @@
     "voice": "w1",
     "picture": { "kind": "icon", "name": "newspaper" },
     "word": "die Zeitung",
-    "meaning": { "en": "a newspaper" },
+    "meaning": { "en": "the newspaper" },
     "stems": ["zeitung"],
     "requests": [
       { "de": "Geben Sie mir bitte die Zeitung.", "meaning": { "en": "Please give me the newspaper." } },
@@ -990,7 +990,7 @@
     "voice": "m1",
     "picture": { "kind": "icon", "name": "ticket" },
     "word": "die Fahrkarte",
-    "meaning": { "en": "a ticket" },
+    "meaning": { "en": "the ticket" },
     "stems": ["fahrkarte", "ticket", "karte"],
     "requests": [
       { "de": "Eine Fahrkarte nach Hamburg, bitte.", "meaning": { "en": "A ticket to Hamburg, please." } },
@@ -1018,7 +1018,7 @@
     "voice": "w2",
     "picture": { "kind": "icon", "name": "chair" },
     "word": "der Stuhl",
-    "meaning": { "en": "a chair" },
+    "meaning": { "en": "the chair" },
     "stems": ["stuhl"],
     "requests": [
       { "de": "Bringen Sie mir bitte einen Stuhl.", "meaning": { "en": "Please bring me a chair." } },
@@ -1029,7 +1029,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "table" },
       "word": "der Tisch",
-      "meaning": { "en": "a table" },
+      "meaning": { "en": "the table" },
       "request": { "de": "Ich möchte bitte einen Tisch für zwei Personen.", "meaning": { "en": "I would like a table for two, please." } },
       "reactions": [
         { "de": "Ja, gern. Der Tisch am Fenster ist frei.", "meaning": { "en": "Yes, gladly. The table by the window is free." } },
@@ -1046,7 +1046,7 @@
     "voice": "m2",
     "picture": { "kind": "icon", "name": "tea" },
     "word": "der Tee",
-    "meaning": { "en": "a tea" },
+    "meaning": { "en": "the tea" },
     "stems": ["tee"],
     "requests": [
       { "de": "Ich möchte bitte einen Tee.", "meaning": { "en": "I would like a tea, please." } },
@@ -1074,7 +1074,7 @@
     "voice": "w1",
     "picture": { "kind": "icon", "name": "computer" },
     "word": "der Computer",
-    "meaning": { "en": "a computer" },
+    "meaning": { "en": "the computer" },
     "stems": ["computer", "laptop"],
     "requests": [
       { "de": "Machen Sie bitte den Computer an.", "meaning": { "en": "Please turn on the computer." } },
@@ -1085,7 +1085,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "post" },
       "word": "der Brief",
-      "meaning": { "en": "a letter" },
+      "meaning": { "en": "the letter" },
       "request": { "de": "Bringen Sie bitte den Brief zur Post.", "meaning": { "en": "Please take the letter to the post office." } },
       "reactions": [
         { "de": "Ja, das mache ich.", "meaning": { "en": "Yes, I will do that." } },
@@ -1102,7 +1102,7 @@
     "voice": "m1",
     "picture": { "kind": "icon", "name": "bike" },
     "word": "das Fahrrad",
-    "meaning": { "en": "a bicycle" },
+    "meaning": { "en": "the bicycle" },
     "stems": ["fahrrad"],
     "requests": [
       { "de": "Kann ich bitte dein Fahrrad nehmen?", "meaning": { "en": "Can I take your bike, please?" } },
@@ -1113,7 +1113,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "car" },
       "word": "das Auto",
-      "meaning": { "en": "a car" },
+      "meaning": { "en": "the car" },
       "request": { "de": "Fahren Sie bitte langsam.", "meaning": { "en": "Please drive slowly." } },
       "reactions": [
         { "de": "Ja, natürlich.", "meaning": { "en": "Yes, of course." } },
@@ -1130,7 +1130,7 @@
     "voice": "w2",
     "picture": { "kind": "icon", "name": "pizza" },
     "word": "die Pizza",
-    "meaning": { "en": "a pizza" },
+    "meaning": { "en": "the pizza" },
     "stems": ["pizza"],
     "requests": [
       { "de": "Ich möchte bitte eine Pizza.", "meaning": { "en": "I would like a pizza, please." } },
@@ -1141,7 +1141,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "drinks" },
       "word": "die Flasche",
-      "meaning": { "en": "a bottle" },
+      "meaning": { "en": "the bottle" },
       "request": { "de": "Geben Sie mir bitte die Flasche.", "meaning": { "en": "Please give me the bottle." } },
       "reactions": [
         { "de": "Ja, gern. Hier, bitte.", "meaning": { "en": "Yes, gladly. Here you are." } },

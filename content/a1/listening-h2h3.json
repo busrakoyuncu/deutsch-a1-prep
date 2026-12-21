@@ -46,14 +46,14 @@
     "lines": [
       {
         "voice": "m3",
-        "text": "Liebe Fahrgäste, die Seestraße ist heute geschlossen. Dieser Bus fährt heute über die Bergstraße. Die Haltestelle „See“ ist heute in der Bergstraße, vor dem Kino."
+        "text": "Liebe Fahrgäste, heute fahren in der Seestraße keine Busse. Dieser Bus fährt heute über die Bergstraße. Die Haltestelle „See“ ist heute in der Bergstraße, vor dem Kino."
       }
     ],
     "statement": "Der Bus fährt heute durch die Seestraße.",
     "correct": false,
     "evidence": "Dieser Bus fährt heute über die Bergstraße",
     "explanation": {
-      "en": "The Seestraße is closed (\"geschlossen\"). Today the bus goes \"über die Bergstraße\"."
+      "en": "No buses run in the Seestraße today (\"keine Busse\"). This bus goes \"über die Bergstraße\"."
     }
   },
   {
@@ -199,14 +199,14 @@
     "lines": [
       {
         "voice": "w3",
-        "text": "Heute feiert unsere Stadt! Ab 14 Uhr gibt es Musik und Essen auf dem Markt. Die Straßen im Zentrum sind heute bis 24 Uhr für Autos geschlossen. Bitte kommen Sie mit dem Bus oder mit dem Fahrrad."
+        "text": "Heute feiert unsere Stadt! Ab 14 Uhr gibt es Musik und Essen auf dem Markt. Im Zentrum dürfen heute bis 24 Uhr keine Autos fahren. Bitte kommen Sie mit dem Bus oder mit dem Fahrrad."
       }
     ],
     "statement": "Heute kann man im Zentrum nicht mit dem Auto fahren.",
     "correct": true,
-    "evidence": "Die Straßen im Zentrum sind heute bis 24 Uhr für Autos geschlossen",
+    "evidence": "Im Zentrum dürfen heute bis 24 Uhr keine Autos fahren",
     "explanation": {
-      "en": "\"für Autos geschlossen\": the streets in the centre are closed to cars today."
+      "en": "\"keine Autos\": no cars may drive in the centre today."
     }
   },
   {

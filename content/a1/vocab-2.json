@@ -239,7 +239,7 @@
     "topic": "person",
     "de": "leben",
     "meaning": {
-      "en": "to live"
+      "en": "to live (be alive, spend your life)"
     },
     "example": "Meine Familie lebt in Syrien."
   },
@@ -340,7 +340,7 @@
     "meaning": {
       "en": "female (on a form)"
     },
-    "example": "Sie ist eine Frau, also weiblich."
+    "example": "Frau Kaya kreuzt „weiblich“ an."
   },
   {
     "id": "v-mannlich",
@@ -351,7 +351,7 @@
     "meaning": {
       "en": "male (on a form)"
     },
-    "example": "Er ist ein Mann, also männlich."
+    "example": "Herr Kaya kreuzt „männlich“ an."
   },
   {
     "id": "v-syrien",
@@ -549,7 +549,7 @@
     "article": "der",
     "plural": "Ehemänner",
     "meaning": {
-      "en": "husband"
+      "en": "husband (on forms)"
     },
     "example": "Mein Ehemann arbeitet bei einer Firma."
   },
@@ -562,7 +562,7 @@
     "article": "die",
     "plural": "Ehefrauen",
     "meaning": {
-      "en": "wife"
+      "en": "wife (on forms)"
     },
     "example": "Seine Ehefrau heißt Anna."
   },
@@ -833,7 +833,7 @@
     "topic": "wohnen",
     "de": "wohnen",
     "meaning": {
-      "en": "to live (in a place)"
+      "en": "to live (have your home)"
     },
     "example": "Wir wohnen in einer Wohnung."
   },
@@ -1079,7 +1079,7 @@
     "de": "Nebenkosten",
     "article": "die",
     "meaning": {
-      "en": "extra costs, utilities"
+      "en": "extra costs, utilities (plural word)"
     },
     "example": "Die Nebenkosten sind 120 Euro."
   },
@@ -1379,7 +1379,7 @@
     "article": "die",
     "plural": "Tüten",
     "meaning": {
-      "en": "bag"
+      "en": "carrier bag (paper or plastic)"
     },
     "example": "Ich brauche eine Tüte."
   },
@@ -1599,7 +1599,7 @@
     "topic": "einkaufen",
     "de": "günstig",
     "meaning": {
-      "en": "cheap, good value"
+      "en": "good value, inexpensive"
     },
     "example": "Das Brot ist heute günstig."
   },
@@ -1778,7 +1778,7 @@
     "de": "Nudeln",
     "article": "die",
     "meaning": {
-      "en": "pasta, noodles"
+      "en": "pasta, noodles (plural word)"
     },
     "example": "Ich koche heute Nudeln."
   },

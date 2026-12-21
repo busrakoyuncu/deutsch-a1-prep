@@ -15,6 +15,27 @@ export interface Store<T> {
   use: () => T;
 }
 
+/** How the app is set up on this device. Starting from zero leaves these alone. */
+const SETUP: readonly string[] = ['a1.settings', 'a1.device', 'a1.lid-translation'];
+const isProgress = (key: string) => key.startsWith('a1.') && !SETUP.includes(key);
+
+/** Every store that this page has made, each with the way to put it back to its first value. */
+const made: { key: string; forget: () => void }[] = [];
+
+/**
+ * Forgets what was begun and what was noted: rounds, tests, mock exams and answers on their way into the database.
+ * A part of the app that was not opened yet has made no store on this page, so storage is emptied by name as well.
+ */
+export function forgetProgress(): void {
+  try {
+    const keys = Array.from({ length: localStorage.length }, (_, index) => localStorage.key(index) ?? '');
+    keys.filter(isProgress).forEach((key) => localStorage.removeItem(key));
+  } catch {
+    // Storage is switched off, so nothing is kept there.
+  }
+  made.filter(({ key }) => isProgress(key)).forEach(({ forget }) => forget());
+}
+
 /**
  * A small value in localStorage. It is written at once, so closing the tab never loses a half-written answer.
  * `shape` says what a stored value must look like. Anything else, such as an entry from an older version or a damaged one,
@@ -40,6 +61,13 @@ export function createStore<T>(key: string, initial: T, shape: z.ZodType<T>): St
     if (event.key !== key) return;
     value = read();
     notify();
+  });
+  made.push({
+    key,
+    forget: () => {
+      value = initial;
+      notify();
+    },
   });
 
   const get = () => value;

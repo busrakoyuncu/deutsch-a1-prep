@@ -16,6 +16,8 @@ interface Answered {
   selfRated: boolean;
   /** Mock exam only: the sitting this answer belongs to. Its three sections are saved at different moments. */
   run?: string;
+  /** Forms only: which text was answered, when the form came back with other details. See `src/core/variants.ts`. */
+  variant?: number;
 }
 
 /** One answered exercise. Attempts are only ever added, never changed, so two devices can be merged safely. */

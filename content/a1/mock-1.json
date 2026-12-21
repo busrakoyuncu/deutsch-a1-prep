@@ -900,8 +900,8 @@
     ],
     "replies": [
       { "on": ["was", "welche"], "de": "Am Abend esse ich gern Suppe oder Salat.", "meaning": { "en": "In the evening I like to eat soup or salad." } },
-      { "on": ["wann", "wie-oft", "wie-lange"], "de": "Wir essen um sieben Uhr.", "meaning": { "en": "We eat at seven o'clock." } },
-      { "on": ["wer"], "de": "Mein Mann kocht das Abendessen.", "meaning": { "en": "My husband cooks dinner." } },
+      { "on": ["wann", "wie-oft"], "de": "Wir essen jeden Abend um sieben Uhr.", "meaning": { "en": "We eat at seven o'clock every evening." } },
+      { "on": ["wer"], "de": "Ich koche das Abendessen.", "meaning": { "en": "I cook dinner." } },
       { "on": ["ja-nein"], "de": "Ja, ich koche jeden Abend.", "meaning": { "en": "Yes, I cook every evening." } },
       { "de": "Wir essen um sieben Uhr. Ich koche oft Suppe.", "meaning": { "en": "We eat at seven. I often make soup." } }
     ],
@@ -959,7 +959,7 @@
     "voice": "w2",
     "picture": { "kind": "icon", "name": "soup" },
     "word": "die Suppe",
-    "meaning": { "en": "a soup" },
+    "meaning": { "en": "the soup" },
     "stems": ["suppe"],
     "requests": [
       { "de": "Ich möchte bitte eine Suppe.", "meaning": { "en": "I would like a soup, please." } },
@@ -988,7 +988,7 @@
     "voice": "m2",
     "picture": { "kind": "icon", "name": "doctor" },
     "word": "der Arzt",
-    "meaning": { "en": "a doctor" },
+    "meaning": { "en": "the doctor" },
     "stems": ["arzt", "ärztin", "doktor"],
     "requests": [
       { "de": "Rufen Sie bitte einen Arzt.", "meaning": { "en": "Please call a doctor." } },

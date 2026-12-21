@@ -39,7 +39,7 @@
     "examPart": "L1",
     "topic": "arbeit",
     "format": "note",
-    "text": "Liebe Frau Yılmaz,\nich bin heute nur bis 12 Uhr im Büro. Am Nachmittag habe ich einen Termin beim Zahnarzt. Bitte rufen Sie Herrn Brandt an. Er möchte seinen Besuch von Mittwoch auf Donnerstag ändern. Seine Nummer liegt auf meinem Tisch.\nBis morgen\nK. Seidel",
+    "text": "Liebe Frau Yılmaz,\nich bin heute nur bis 12 Uhr im Büro. Am Nachmittag habe ich einen Termin beim Zahnarzt. Bitte rufen Sie Herrn Brandt an. Er möchte seinen Termin von Mittwoch auf Donnerstag ändern. Seine Nummer liegt auf meinem Tisch.\nBis morgen\nAnna Seidel",
     "statements": [
       {
         "text": "Frau Seidel arbeitet heute Nachmittag nicht.",
@@ -406,7 +406,7 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A Freibad is outdoors and closed in winter. A Hallenbad is indoors and open all year."
+      "en": "Website A is an outdoor pool (Freibad), only open from May to September. Website B is an indoor pool (Hallenbad) and open all year."
     }
   },
   {
@@ -468,10 +468,10 @@
       "Der Kurs A1 von Frau Roth ist heute in Raum 12.",
       "Beginn: 18.15 Uhr"
     ],
-    "statement": "Der Kurs von Frau Roth fällt heute aus.",
+    "statement": "Heute gibt es keinen Kurs bei Frau Roth.",
     "correct": false,
     "explanation": {
-      "en": "The course is not cancelled, it is simply in room 12."
+      "en": "There is a course today: it is in room 12 and begins at 6.15 pm."
     }
   },
   {
@@ -1253,10 +1253,10 @@
       "Kasse 3",
       "Hier nur mit Karte bezahlen!"
     ],
-    "statement": "An Kasse 3 können Sie mit Bargeld bezahlen.",
+    "statement": "An Kasse 3 können Sie bar bezahlen.",
     "correct": false,
     "explanation": {
-      "en": "\"nur mit Karte\" means card only. No cash (Bargeld)."
+      "en": "\"nur mit Karte\" means card only. Paying in cash is \"bar bezahlen\"."
     }
   },
   {

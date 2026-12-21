@@ -94,6 +94,52 @@ export const formField = z
   })
   .strict();
 
+const slotId = z.string().regex(/^[a-z][a-z0-9]*$/).optional();
+/** One or more texts that change together. In a slot's `swap`, `null` leaves out a column of the pool. */
+const texts = z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]);
+
+/**
+ * What may change when a form comes back, so that it cannot be answered from memory. See `src/core/variants.ts`.
+ * Every slot names texts of the form as they stand, and what may take their place.
+ */
+export const formSlot = z.union([
+  /** These texts, wherever they stand as whole words, for one of the others: a name, a town with its postcode, a whole sentence. */
+  z.object({
+    id: slotId,
+    swap: z.union([z.string().min(1), z.array(z.string().min(1).nullable()).min(1)]),
+    /** A list in `content/form-pools.json`. */
+    from: z.string().optional(),
+    /** `set` gives fields a new list of right answers, when the new text changes what is right. */
+    with: z.array(z.union([texts, z.object({ to: texts, set: z.record(z.string(), z.array(z.string().min(1)).min(1)).optional() }).strict()])).min(1).optional(),
+  }).strict().refine((slot) => Boolean(slot.from) !== Boolean(slot.with), 'needs either "from" or "with"'),
+  /** A date, written `5.3.1994` or `1.2.`. Several dates keep their distance. */
+  z.object({
+    id: slotId,
+    date: z.union([z.string(), z.array(z.string()).min(2)]),
+    /** How far the year may move, up or down. */
+    years: z.number().int().positive().optional(),
+    /** `false` keeps the month, when the text says something about it. */
+    month: z.literal(false).optional(),
+    /** `false` keeps the day, when only one day makes sense: a tenancy starts on the first. */
+    day: z.literal(false).optional(),
+  }).strict(),
+  /** A number, as digits or as a word. `at` are the places in the text, each with the number in it. */
+  z.object({
+    id: slotId,
+    count: z.number().int().min(0),
+    min: z.number().int().min(0),
+    max: z.number().int(),
+    step: z.number().int().positive().optional(),
+    at: z.array(z.string().min(1)).min(1),
+    /** Fields whose answer is this number plus something: two children, the mother and the father are `{ personen: 2 }`. */
+    fields: z.record(z.string(), z.number().int()).optional(),
+  }).strict(),
+  /** A phone number. The digits after the area code change. */
+  z.object({ id: slotId, phone: z.string().regex(/^0\d+ \d{4,}$/) }).strict(),
+]);
+
+export const formPools = z.record(z.string(), z.array(z.union([z.string().min(1), z.array(z.string().min(1)).min(2)])).min(2));
+
 export const formExercise = z
   .object({
     ...base,
@@ -104,6 +150,14 @@ export const formExercise = z
     situation: z.string(),
     fields: z.array(formField),
     explanation: translated,
+    vary: z
+      .object({
+        slots: z.array(formSlot).min(1),
+        /** Said instead of `explanation` when the details have changed. `{id}` is a slot's new text, `{=field}` a field's first right answer. */
+        explanation: translated.optional(),
+      })
+      .strict()
+      .optional(),
   })
   .strict();
 
@@ -444,6 +498,8 @@ export type Exercise = z.infer<typeof exercise>;
 export type ExerciseType = Exercise['type'];
 export type FormExercise = z.infer<typeof formExercise>;
 export type FormField = z.infer<typeof formField>;
+export type FormSlot = z.infer<typeof formSlot>;
+export type FormPools = z.infer<typeof formPools>;
 export type MessageExercise = z.infer<typeof messageExercise>;
 export type TextTrueFalse = z.infer<typeof textTrueFalse>;
 export type AdChoice = z.infer<typeof adChoice>;

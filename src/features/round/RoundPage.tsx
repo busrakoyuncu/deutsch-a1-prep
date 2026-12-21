@@ -11,7 +11,7 @@ import { Note } from '@/ui/Note';
 import { usePageTitle } from '@/ui/Page';
 import type { Round } from './round';
 import { RoundFrame } from './RoundFrame';
-import { roundStore } from './store';
+import { roundStore, shownIn } from './store';
 import { Summary } from './Summary';
 
 function Runner({ round, progress }: { round: Round; progress: Progress }) {
@@ -20,7 +20,10 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
   const [saveFailed, setSaveFailed] = useState(false);
   const startedAt = useRef(0);
   const total = round.items.length;
-  const exercise = exerciseById(round.items[index] ?? '');
+  const id = round.items[index] ?? '';
+  const exercise = shownIn(round, id);
+  /** A form that came back with other details. */
+  const changed = exercise !== exerciseById(id);
   usePageTitle(exercise ? t(`parts.${exercise.examPart}.name`) : t('summary.title'));
 
   // Read once when the word appears, so that rating it does not change the question.
@@ -45,12 +48,12 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
   const save = (result: Result) => {
     const { points, maxPoints } = result;
     if (here) roundStore.set({ ...round, draft: null, results: [...round.results, { exerciseId: exercise.id, points, maxPoints }] });
-    recordResult(exercise, result, Date.now() - startedAt.current, round.mode).catch(() => setSaveFailed(true));
+    recordResult(exercise, result, Date.now() - startedAt.current, round.mode, changed ? round.times?.[id] : undefined).catch(() => setSaveFailed(true));
   };
 
   // The tip belongs to what is on the screen: a drill brings the reason of its own rule.
   const rule = 'rule' in exercise ? exercise.rule : undefined;
-  const tip = index > 0 || round.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
+  const tip = changed ? t('form.changed') : index > 0 || round.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
 
   return (
     <RoundFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/" index={index} total={total}>

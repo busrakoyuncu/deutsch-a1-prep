@@ -30,7 +30,7 @@ export function ProgressRow({ name, states, current = false, aside, to, go, barC
   const inner = (
     <>
       <span className="min-w-0 flex-1">
-        <span className="block leading-snug font-semibold">{name}<span className="sr-only">{current && `. ${t('home.leftOff')}`}. {text(states)}.</span></span>
+        <span className="block leading-snug font-semibold">{name}<span className="sr-only">{current && `, ${t('home.current')}`}. {text(states)}.</span></span>
         {aside && <span className="block text-sm text-muted">{aside}</span>}
       </span>
       {current && <span aria-hidden className={`shrink-0 rounded-full bg-ink px-2.5 py-1 text-xs leading-none font-semibold text-paper ${narrowHidden}`}>{t('home.current')}</span>}

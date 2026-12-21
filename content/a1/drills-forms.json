@@ -1356,7 +1356,7 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "With Sie, the word is Ihr. das Buch as the subject has no ending: Ihr Buch."
+      "en": "With Sie, the word is Ihr. A das word takes no ending here: Ihr Buch."
     }
   },
   {
@@ -1476,7 +1476,7 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Parts of the day take am: am Morgen, am Abend."
+      "en": "Parts of the day take am: am Morgen, am Abend. Only the night is different: in der Nacht."
     }
   },
   {
@@ -1510,7 +1510,7 @@
       "en": "Which word fits the gap?\nWir fahren … dem Fahrrad zur Schule."
     },
     "options": [
-      "auf",
+      "in",
       "bei",
       "mit"
     ],

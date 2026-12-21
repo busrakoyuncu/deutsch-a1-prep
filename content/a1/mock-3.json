@@ -106,7 +106,7 @@
     ],
     "correct": 0,
     "evidence": "Nehmen Sie bitte zwei Tabletten, aber nur einmal am Tag, am Abend.",
-    "explanation": { "en": "Three times a day is \"nicht so oft\": too often. He takes two tablets at a time, but only once a day: \"nur einmal am Tag, am Abend\"." }
+    "explanation": { "en": "Not three times a day: \"Nein, nicht so oft\" means not that often. He takes two tablets at a time, but only once a day: \"nur einmal am Tag, am Abend\"." }
   },
   {
     "id": "m3-h1-4",
@@ -973,7 +973,7 @@
     "voice": "w1",
     "picture": { "kind": "icon", "name": "umbrella" },
     "word": "der Regenschirm",
-    "meaning": { "en": "an umbrella" },
+    "meaning": { "en": "the umbrella" },
     "stems": ["regenschirm", "schirm"],
     "requests": [
       { "de": "Kann ich bitte Ihren Regenschirm haben?", "meaning": { "en": "Can I have your umbrella, please?" } },
@@ -1002,7 +1002,7 @@
     "voice": "m1",
     "picture": { "kind": "icon", "name": "map" },
     "word": "der Stadtplan",
-    "meaning": { "en": "a city map" },
+    "meaning": { "en": "the city map" },
     "stems": ["stadtplan"],
     "requests": [
       { "de": "Haben Sie bitte einen Stadtplan für mich?", "meaning": { "en": "Do you have a city map for me, please?" } },
@@ -1013,7 +1013,7 @@
     "partner": {
       "picture": { "kind": "icon", "name": "stamp" },
       "word": "die Briefmarke",
-      "meaning": { "en": "a stamp" },
+      "meaning": { "en": "the stamp" },
       "request": { "de": "Ich hätte gern eine Briefmarke, bitte.", "meaning": { "en": "I would like a stamp, please." } },
       "reactions": [
         { "de": "Ja, hier bitte.", "meaning": { "en": "Yes, here you are." } },

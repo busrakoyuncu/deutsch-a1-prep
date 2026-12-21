@@ -258,6 +258,42 @@ test('extra letters are typed where the cursor is', async ({ page }) => {
   await expect(street).toBeFocused();
 });
 
+test('a form that comes back has other details, and the round keeps them', async ({ page }) => {
+  await withRound(page, ['form-fitness']);
+  await page.goto('/round');
+  const text = page.getByText(/^Ihre Freundin .* möchte im Fitnessstudio trainieren\./);
+  const notice = page.getByText('You know this form, but this time the details are new.');
+  const fill = async () => {
+    await page.getByLabel('abends').check();
+    await page.getByLabel('Geburtsdatum').fill('5.3.1994');
+    await page.getByLabel('Straße, Hausnummer').fill('Lindenstraße 24');
+    await page.getByLabel('Postleitzahl').fill('10996');
+    await page.getByLabel('Beginn').fill('1.2.');
+    await page.getByRole('button', { name: 'Check' }).click();
+  };
+  await expect(text).toContainText('Sie ist am 5. März 1994 in Ankara geboren.');
+  await expect(notice).toHaveCount(0);
+  await fill();
+  await expect(page.getByText('4 of 5 right')).toBeVisible();
+  await page.getByRole('button', { name: 'Finish' }).click();
+  await page.getByRole('button', { name: 'Practise the mistakes' }).click();
+
+  // The same form again, with other dates at least: what was right a minute ago is not right now.
+  await expect(notice).toBeVisible();
+  await expect(text).toBeVisible();
+  await expect(text).not.toContainText('am 5. März 1994');
+  await expect(text).not.toContainText('am 1. Februar beginnen');
+  const again = await text.innerText();
+  expect(await page.evaluate(() => (JSON.parse(localStorage.getItem('a1.session') ?? '{}') as { times?: unknown }).times)).toEqual({ 'form-fitness': 1 });
+
+  // Left and opened again, the round reads the same.
+  await page.reload();
+  await expect(text).toHaveText(again);
+  await expect(notice).toBeVisible();
+  await fill();
+  await expect(page.getByText(/^[0-2] of 5 right$/)).toBeVisible();
+});
+
 test('a message is checked, self-scored and saved', async ({ page }) => {
   await withRound(page, ['msg-geburtstag']);
   await page.goto('/round');
@@ -389,6 +425,39 @@ test('progress moves to another device through a file', async ({ browser, page }
   await expect(other.getByText('Everything in this file was already here.')).toBeVisible();
   await input.setInputFiles({ name: 'wrong.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
   await expect(other.getByText('This file could not be read.')).toBeVisible();
+});
+
+test('starting from zero asks once, deletes the progress and keeps the settings', async ({ page }) => {
+  await prepare(page, { 'a1.session': { id: 'test', items: ['l3-baeckerei', 'l3-kasse'], results: [], draft: null }, 'a1.settings': { provider: 'goethe' } });
+  await page.goto('/round');
+  await expect(page.getByRole('heading', { name: 'Read signs' })).toBeVisible();
+  await page.keyboard.press('2');
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('Right', { exact: true }).last()).toBeVisible();
+  await page.goto('/');
+  await expectRight(page, 1);
+  await expect(page.getByRole('region', { name: 'Where you left off' })).toBeVisible();
+
+  await page.goto('/settings');
+  const start = page.getByRole('button', { name: 'Delete my progress' });
+  await start.click();
+  // The safe answer has the focus, and it changes nothing.
+  await expect(page.getByRole('button', { name: 'Keep them' })).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(start).toBeFocused();
+  await start.click();
+  await page.getByRole('button', { name: 'Yes, delete them' }).click();
+  await expect(page.getByText('Done. This device starts from zero.')).toBeVisible();
+
+  // The app knows at once, without being loaded anew, and nothing comes back when it is.
+  await page.getByRole('link', { name: 'A1 exam', exact: true }).click();
+  await expectRight(page, 0);
+  await expect(page.getByRole('region', { name: 'Start here' })).toBeVisible();
+  await page.reload();
+  await expectRight(page, 0);
+  await expect(page.getByRole('region', { name: 'Start here' })).toBeVisible();
+  await page.goto('/settings');
+  await expect(page.getByRole('radio', { name: 'Goethe-Zertifikat A1' })).toBeChecked();
 });
 
 test('very long input does not break a narrow phone', async ({ page }) => {

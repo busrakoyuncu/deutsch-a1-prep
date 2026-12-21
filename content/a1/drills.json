@@ -808,15 +808,7 @@
     ],
     "verb": 0,
     "end": "?",
-    "fixedStart": false,
-    "alternatives": [
-      [
-        0,
-        2,
-        1,
-        3
-      ]
-    ]
+    "fixedStart": false
   },
   {
     "id": "order-hast-zeit",
@@ -944,16 +936,7 @@
     ],
     "verb": 1,
     "end": ".",
-    "fixedStart": true,
-    "alternatives": [
-      [
-        0,
-        1,
-        3,
-        2,
-        4
-      ]
-    ]
+    "fixedStart": true
   },
   {
     "id": "order-moechte-bezahlen",
@@ -963,7 +946,7 @@
     "rule": "modal",
     "difficulty": 1,
     "meaning": {
-      "en": "I would like to pay."
+      "en": "I would like to pay, please."
     },
     "tiles": [
       "Ich",
@@ -991,7 +974,7 @@
     "rule": "request",
     "difficulty": 1,
     "meaning": {
-      "en": "Can you help me?"
+      "en": "Can you help me, please?"
     },
     "tiles": [
       "Können",
@@ -1004,13 +987,6 @@
     "end": "?",
     "fixedStart": false,
     "alternatives": [
-      [
-        0,
-        1,
-        3,
-        2,
-        4
-      ],
       [
         3,
         0,
@@ -1137,13 +1113,6 @@
     "fixedStart": false,
     "alternatives": [
       [
-        0,
-        1,
-        3,
-        2,
-        4
-      ],
-      [
         3,
         0,
         1,
@@ -1198,15 +1167,7 @@
     ],
     "verb": 1,
     "end": ".",
-    "fixedStart": true,
-    "alternatives": [
-      [
-        0,
-        1,
-        3,
-        2
-      ]
-    ]
+    "fixedStart": true
   },
   {
     "id": "order-einkaufen",
@@ -1468,7 +1429,7 @@
     "options": [
       "Wo du wohnst?",
       "Wo wohnst du?",
-      "Du wohnst wo?"
+      "Wohnst wo du?"
     ],
     "correct": 1,
     "explanation": {
@@ -1624,7 +1585,7 @@
       "en": "Which sentence is correct?"
     },
     "options": [
-      "Sie haben Brot?",
+      "Sie Brot haben?",
       "Haben Sie Brot?"
     ],
     "correct": 1,
@@ -1644,7 +1605,7 @@
     },
     "options": [
       "Sprechen Sie Englisch?",
-      "Sie sprechen Englisch?"
+      "Englisch Sie sprechen?"
     ],
     "correct": 0,
     "explanation": {
@@ -2802,7 +2763,7 @@
     "options": [
       "haben",
       "sind",
-      "waren"
+      "seid"
     ],
     "correct": 1,
     "explanation": {

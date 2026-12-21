@@ -245,11 +245,11 @@
     "topic": "verkehr",
     "difficulty": 1,
     "lines": [
-      { "voice": "w1", "text": "Achtung an Gleis 3: Der Zug nach Rostock fährt heute nicht. Bitte nehmen Sie den Bus. Er fährt in zehn Minuten vor dem Bahnhof ab." }
+      { "voice": "w1", "text": "Achtung an Gleis 3: Der Zug nach Rostock fährt heute nicht. Bitte nehmen Sie den Bus nach Rostock. Er fährt in zehn Minuten vor dem Bahnhof ab." }
     ],
     "statement": "Heute fährt ein Bus nach Rostock.",
     "correct": true,
-    "evidence": "Bitte nehmen Sie den Bus.",
+    "evidence": "Bitte nehmen Sie den Bus nach Rostock.",
     "explanation": { "en": "There is no train to Rostock today. People take the bus in front of the station." }
   },
   {
@@ -658,10 +658,10 @@
       "Brot von gestern:",
       "nur 1 Euro"
     ],
-    "statement": "Das Brot von heute kostet 1 Euro.",
+    "statement": "Das Brot von gestern kostet 2 Euro.",
     "correct": false,
     "explanation": {
-      "en": "Only yesterday's bread (von gestern) costs 1 euro."
+      "en": "Yesterday's bread (von gestern) costs only 1 euro: \"nur 1 Euro\"."
     }
   },
   {
@@ -852,7 +852,7 @@
         "points": 7,
         "text": "Guten Tag,\nich möchte am Samstag kommen. Wir sind sechs Personen. Ich esse kein Fleisch.\nMit freundlichen Grüßen\nSara Haddad",
         "note": {
-          "en": "The third point should be a question: \"Gibt es Essen ohne Fleisch?\". The time is missing too, but it is understandable."
+          "en": "The third point is not a question, so it gets 0: write \"Gibt es auch Essen ohne Fleisch?\". A time (um 19 Uhr) would be better, but \"am Samstag\" answers the first point."
         }
       }
     ],
@@ -877,7 +877,7 @@
       { "de": "Ist deine Küche groß?", "meaning": { "en": "Is your kitchen big?" } }
     ],
     "replies": [
-      { "on": ["wie", "wie-viel"], "de": "Meine Küche ist klein, aber schön.", "meaning": { "en": "My kitchen is small but nice." } },
+      { "on": ["wie"], "de": "Meine Küche ist klein, aber schön.", "meaning": { "en": "My kitchen is small but nice." } },
       { "on": ["was", "welche"], "de": "Ich koche gern. In der Küche frühstücken wir auch.", "meaning": { "en": "I like cooking. We have breakfast in the kitchen too." } },
       { "on": ["ja-nein"], "de": "Nein, meine Küche ist klein.", "meaning": { "en": "No, my kitchen is small." } },
       { "de": "Meine Küche ist klein. Ich koche dort jeden Tag.", "meaning": { "en": "My kitchen is small. I cook there every day." } }
@@ -911,7 +911,7 @@
     ],
     "replies": [
       { "on": ["wohin", "wo"], "de": "Ich fahre gern ans Meer.", "meaning": { "en": "I like going to the sea." } },
-      { "on": ["wann", "wie-oft"], "de": "Im Sommer fahre ich in die Türkei.", "meaning": { "en": "In summer I am going to Turkey." } },
+      { "on": ["wann", "wie-oft"], "de": "Jeden Sommer fahre ich in die Türkei.", "meaning": { "en": "Every summer I go to Turkey." } },
       { "on": ["ja-nein"], "de": "Ja, ich reise sehr gern.", "meaning": { "en": "Yes, I like travelling very much." } },
       { "de": "Im Sommer fahre ich ans Meer. Ich reise sehr gern.", "meaning": { "en": "In summer I am going to the sea. I like travelling very much." } }
     ],
@@ -969,7 +969,7 @@
     "requests": [
       { "de": "Bringen Sie bitte Blumen mit.", "meaning": { "en": "Please bring flowers." } },
       { "de": "Kaufst du bitte Blumen?", "meaning": { "en": "Will you buy flowers, please?" } },
-      { "de": "Ich möchte bitte Blumen kaufen.", "meaning": { "en": "I would like to buy flowers, please." } }
+      { "de": "Kannst du bitte Blumen mitbringen?", "meaning": { "en": "Can you bring flowers, please?" } }
     ],
     "reply": { "de": "Ja, gern. Das mache ich.", "meaning": { "en": "Yes, gladly. I will do that." } },
     "partner": {

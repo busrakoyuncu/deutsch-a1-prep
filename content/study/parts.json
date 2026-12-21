@@ -64,7 +64,7 @@
           {
             "de": "Lieber Tee. Keinen Kaffee, danke.",
             "meaning": {
-              "en": "Tea, please. No coffee, thanks."
+              "en": "I'd rather have tea. No coffee, thanks."
             }
           },
           {
@@ -1579,7 +1579,7 @@
                 "en": "V"
               },
               {
-                "en": "fow"
+                "en": "fow, like how"
               }
             ],
             [
@@ -2019,10 +2019,10 @@
             }
           },
           {
-            "wrong": "Wie viel Kinder haben Sie?",
-            "right": "Wie viele Kinder haben Sie?",
+            "wrong": "Wie viele kostet die Fahrkarte?",
+            "right": "Wie viel kostet die Fahrkarte?",
             "why": {
-              "en": "Things you can count take <de>wie viele</de>."
+              "en": "A price or an amount takes <de>wie viel</de>. Things you can count take <de>wie viele</de>: <de>Wie viele Kinder haben Sie?</de>"
             }
           }
         ]

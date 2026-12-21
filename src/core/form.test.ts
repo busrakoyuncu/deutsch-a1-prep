@@ -37,6 +37,20 @@ describe('form marking', () => {
     expect(one('tag', value).correct).toBe(false);
   });
 
+  it.each([['geburtsort', 'in Izmir'], ['geburtsort', 'aus Izmir'], ['strasse', 'in der Gartenstraße 12'], ['strasse', 'Gartenstraße Nr. 12'], ['strasse', 'Gartenstr. Nr 12'], ['tag', 'am Donnerstag'], ['nachname', 'Herr Aydın'], ['nachname', 'von Herrn Aydin'], ['nachname', 'Hr. Aydin']])(
+    'accepts the answer of %s with the small words around it: "%s"',
+    (id, value) => {
+      expect(one(id, value)).toMatchObject({ correct: true, spelling: true });
+    },
+  );
+
+  it.each([['geburtsort', 'in Berlin'], ['geburtsort', 'in'], ['strasse', 'Gartenstraße Nr. 21'], ['tag', 'am Dienstag'], ['nachname', 'von Deniz'], ['nachname', 'Herr Deniz'], ['nachname', 'Frau'], ['tag', 'Fr.']])(
+    'small words around it do not make a wrong answer of %s right: "%s"',
+    (id, value) => {
+      expect(one(id, value).correct).toBe(false);
+    },
+  );
+
   it('accepts names typed without Turkish or German letters', () => {
     expect(one('nachname', 'Aydin').correct).toBe(true);
     expect(one('strasse', 'Gartenstrasse 12').correct).toBe(true);

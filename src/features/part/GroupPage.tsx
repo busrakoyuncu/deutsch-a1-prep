@@ -66,7 +66,7 @@ function Group({ part, group, progress }: { part: Trainer; group: string; progre
                 {round && round.total > 1 ? (
                   <span className="flex items-center"><RoundBar done={round.done} total={round.total} /></span>
                 ) : (
-                  <span className="text-sm text-muted">{t('partPage.round', { count: items, minutes: Math.max(1, Math.round((size.minutes * items) / size.items)) })}</span>
+                  <span className="text-sm text-muted">{t(part === 'vocab' ? 'partPage.words' : 'partPage.round', { count: items, minutes: Math.max(1, Math.round((size.minutes * items) / size.items)) })}</span>
                 )}
               </div>
             </>

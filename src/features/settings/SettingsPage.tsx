@@ -1,11 +1,11 @@
-import { DownloadSimpleIcon, UploadSimpleIcon } from '@phosphor-icons/react';
+import { DownloadSimpleIcon, TrashIcon, UploadSimpleIcon } from '@phosphor-icons/react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { recordingUrls } from '@/content/audio';
 import { mergeBackup, NotABackup } from '@/db/backup';
 import { db } from '@/db/db';
 import { settingsStore, updateSettings, type Settings } from '@/db/local';
-import { backupOf } from '@/db/progress';
+import { backupOf, eraseProgress } from '@/db/progress';
 import { keepRecordings, keptRecordings, offlineAvailable } from '@/providers/offline';
 import { ShareBar } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
@@ -46,6 +46,46 @@ function Offline() {
         {all ? <Note tone="right">{t('settings.offlineKept')}</Note> : state === 'busy' ? <p className="text-aside text-muted">{t('settings.offlineKeeping')}</p> : state === 'failed' && <Note tone="error" boxed>{t('settings.offlineFailed')}</Note>}
       </div>
       {kept > 0 && !all && <p className="sr-only">{t('settings.offlineCount', { kept, total })}</p>}
+    </Card>
+  );
+}
+
+/** Deletes the progress of this device. It asks once, because nothing brings the answers back. */
+function StartOver() {
+  const { t } = useTranslation();
+  const [state, setState] = useState<'idle' | 'asking' | 'busy' | 'done' | 'failed'>('idle');
+  const start = useRef<HTMLButtonElement>(null);
+  const keep = useRef<HTMLButtonElement>(null);
+  const asking = state === 'asking' || state === 'busy';
+  const asked = useRef(false);
+  // The button that was pressed goes away, so the focus moves on: to the safe answer, and afterwards back.
+  useEffect(() => {
+    if (asking) keep.current?.focus();
+    else if (asked.current) start.current?.focus();
+    asked.current = asking;
+  }, [asking]);
+
+  const erase = async () => {
+    setState('busy');
+    setState(await eraseProgress().then(() => 'done' as const, () => 'failed' as const));
+  };
+  return (
+    <Card label={t('settings.zero')}>
+      <p>{t('settings.zeroText')}</p>
+      {asking ? (
+        <div role="group" aria-labelledby="zero-ask" className="reveal mt-4">
+          <p id="zero-ask" className="font-semibold">{t('settings.zeroAsk')}</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Button ref={keep} onClick={() => setState('idle')} disabled={state === 'busy'}>{t('settings.zeroNo')}</Button>
+            <Button onClick={() => void erase()} disabled={state === 'busy'}><TrashIcon size={20} aria-hidden />{t('settings.zeroYes')}</Button>
+          </div>
+        </div>
+      ) : (
+        <div className="mt-4"><Button ref={start} onClick={() => setState('asking')}><TrashIcon size={20} aria-hidden />{t('settings.zeroStart')}</Button></div>
+      )}
+      <div aria-live="polite" className="mt-4 empty:hidden">
+        {state === 'done' ? <Note tone="right" boxed>{t('settings.zeroDone')}</Note> : state === 'failed' && <Note tone="error" boxed>{t('settings.zeroFailed')}</Note>}
+      </div>
     </Card>
   );
 }
@@ -110,6 +150,7 @@ export function SettingsPage() {
         </div>
         <div aria-live="polite" className="mt-4 empty:hidden">{message && <Note tone={message.tone} boxed>{message.text}</Note>}</div>
       </Card>
+      <StartOver />
       <Offline />
       <Card label={t('settings.speech')}>
         <p className="text-muted">{t('settings.speechText')}</p>

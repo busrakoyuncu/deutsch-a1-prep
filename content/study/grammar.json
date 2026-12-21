@@ -10,7 +10,7 @@
           "en": "Regular verbs"
         },
         "text": {
-          "en": "Take the infinitive, drop <de>-en</de>, add the ending. After a <de>t</de> or <de>d</de> an <de>e</de> comes in between: <de>du arbeitest</de>."
+          "en": "Take the infinitive, drop <de>-en</de>, add the ending. After a <de>t</de> or <de>d</de> an <de>e</de> comes in between: <de>du arbeitest</de>. After <de>s</de>, <de>ß</de> or <de>z</de> the <de>du</de> form only adds <de>-t</de>: <de>du heißt</de>, <de>du tanzt</de>."
         },
         "table": {
           "head": [
@@ -1409,9 +1409,9 @@
             }
           },
           {
-            "de": "Die Kinder spielen mit ihrem Hund.",
+            "de": "Die Kinder besuchen ihre Oma.",
             "meaning": {
-              "en": "The children are playing with their dog."
+              "en": "The children are visiting their grandma."
             }
           }
         ]
@@ -1532,7 +1532,7 @@
           "en": "The forms"
         },
         "text": {
-          "en": "<de>ich</de> and <de>er, sie, es</de> have the same form, with no ending."
+          "en": "<de>ich</de> and <de>er, sie, es</de> have the same form: <de>er</de> gets no <de>-t</de>."
         },
         "table": {
           "head": [
@@ -1649,7 +1649,7 @@
             "wrong": "Er kannt gut kochen.",
             "right": "Er kann gut kochen.",
             "why": {
-              "en": "<de>er</de> has no ending with a modal verb."
+              "en": "<de>er</de> gets no <de>-t</de> with a modal verb."
             }
           }
         ]
@@ -1878,7 +1878,7 @@
           "en": "Requests as instructions"
         },
         "text": {
-          "en": "To someone you say <de>Sie</de> to: verb first, then <de>Sie</de>. To a friend: the verb without <de>du</de> and without <de>-st</de>."
+          "en": "To someone you say <de>Sie</de> to: verb first, then <de>Sie</de>. To a friend: the <de>du</de> form without <de>du</de> and without <de>-st</de>: <de>du kommst</de>, so <de>Komm!</de> An <de>ä</de> goes back to <de>a</de>: <de>du fährst</de>, <de>Fahr!</de> After <de>s</de> or <de>ß</de> only the <de>-t</de> goes: <de>du liest</de>, <de>Lies!</de> And <de>sein</de> has a form of its own: <de>Sei!</de>"
         },
         "table": {
           "head": [
@@ -2184,7 +2184,7 @@
             "wrong": "Ich fahre mit Bus.",
             "right": "Ich fahre mit dem Bus.",
             "why": {
-              "en": "<de>mit</de> needs the article: <de>mit dem Bus</de>, <de>mit der U-Bahn</de>."
+              "en": "With a bus, a train or a car, <de>mit</de> needs the article: <de>mit dem Bus</de>, <de>mit der U-Bahn</de>."
             }
           }
         ]
@@ -2353,7 +2353,7 @@
           "en": "Dates"
         },
         "text": {
-          "en": "For dates German uses ordinals: <de>erste</de>, <de>zweite</de>, <de>dritte</de>, then the number with <de>-te</de> up to 19 and <de>-ste</de> from 20. Written, a point follows the number."
+          "en": "For dates German uses ordinals: <de>erste</de>, <de>zweite</de>, <de>dritte</de>, then the number with <de>-te</de> up to 19 (but <de>siebte</de> and <de>achte</de>) and <de>-ste</de> from 20. Written, a point follows the number."
         },
         "lines": [
           {
@@ -2472,7 +2472,7 @@
           "en": "<de>haben</de> or <de>sein</de>, then the past form"
         },
         "text": {
-          "en": "<de>haben</de> or <de>sein</de> is in position 2, the past form goes to the end. Most verbs take <de>haben</de>. Going somewhere and staying take <de>sein</de>."
+          "en": "<de>haben</de> or <de>sein</de> is in position 2, the past form goes to the end. Most verbs take <de>haben</de>. Going somewhere, a change such as getting up, and staying take <de>sein</de>."
         },
         "lines": [
           {
@@ -2502,7 +2502,7 @@
           {
             "de": "Er ist um sieben Uhr aufgestanden.",
             "meaning": {
-              "en": "He got up at seven."
+              "en": "He got up at seven. A change: <de>sein</de>."
             }
           },
           {

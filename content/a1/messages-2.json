@@ -524,7 +524,7 @@
     "samples": [
       {
         "points": 10,
-        "text": "Liebe Mia,\nam Samstag fahre ich für eine Woche nach Spanien. Kannst du bitte jeden Tag zu mir kommen und meiner Katze Essen und Wasser geben? Das Essen für die Katze steht in der Küche.\nAm 12. Mai bin ich wieder zu Hause. Vielen Dank!\nLiebe Grüße\nCarmen",
+        "text": "Liebe Mia,\nam Samstag fahre ich für eine Woche nach Spanien. Kannst du bitte jeden Tag zu mir kommen und meiner Katze Essen und Wasser geben?\nAm 12. Mai bin ich wieder zu Hause. Vielen Dank!\nLiebe Grüße\nCarmen",
         "note": {
           "en": "All 3 points are there, greeting and closing are right."
         }
@@ -1112,9 +1112,9 @@
         ]
       },
       {
-        "text": "Wann holen Sie es ab und wann bringen Sie es zurück?",
+        "text": "Wann holen Sie den Koffer ab und wann bringen Sie ihn zurück?",
         "help": {
-          "en": "When will you collect it and when will you bring it back?"
+          "en": "When will you collect the suitcase and when will you bring it back?"
         },
         "cues": [
           [
@@ -1382,7 +1382,7 @@
       },
       {
         "points": 8.5,
-        "text": "Sehr geehrter Herr Seidel,\nich möchte Ihre Wohnung. Ich habe eine Tochter. Kann ich die Wohnung sehen?\nMit freundlichen Grüßen\nJoanna Kowalska",
+        "text": "Sehr geehrter Herr Seidel,\nich möchte Ihre Wohnung. Ich habe eine Tochter. Kann ich die Wohnung am Samstag sehen?\nMit freundlichen Grüßen\nJoanna Kowalska",
         "note": {
           "en": "All points are there, but very short. \"Ich möchte Ihre Wohnung\" sounds too direct and does not say why you write: Ich habe Ihre Anzeige gelesen. Half for the first point."
         }
@@ -1590,7 +1590,7 @@
     "samples": [
       {
         "points": 10,
-        "text": "Hallo Luca,\nim Kino gibt es einen neuen Film aus Frankreich. Kommst du am Donnerstag mit? Der Film beginnt um 20 Uhr.\nWir treffen uns um 19:45 Uhr vor dem Kino. Kannst du bitte die Karten kaufen? Ich bezahle dann das Popcorn.\nBis Donnerstag!\nSofia",
+        "text": "Hallo Luca,\nim Kino gibt es einen neuen Film aus Frankreich. Kommst du am Donnerstag mit? Der Film beginnt um 20 Uhr.\nWir treffen uns um 19:45 Uhr vor dem Kino. Kannst du bitte die Karten kaufen?\nBis Donnerstag!\nSofia",
         "note": {
           "en": "All 3 points are there, greeting and closing are right."
         }

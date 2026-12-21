@@ -11,9 +11,14 @@ vi.stubGlobal('localStorage', {
     if (refuse) throw new Error('refused');
     kept.set(key, value);
   },
+  removeItem: (key: string) => void kept.delete(key),
+  key: (index: number) => [...kept.keys()][index] ?? null,
+  get length() {
+    return kept.size;
+  },
 });
 const { db } = await import('./db');
-const { backupOf, recordCivics, recordMock } = await import('./progress');
+const { backupOf, eraseProgress, recordCivics, recordMock, recordResult } = await import('./progress');
 
 const answer = (questionId: string) => [{ questionId, right: true, response: 1, durationMs: 10 }];
 const noted = () => (JSON.parse(kept.get('a1.unsaved') ?? '{"attempts":[]}') as { attempts: { exerciseId: string }[] }).attempts.map((one) => one.exerciseId);
@@ -76,6 +81,17 @@ describe('saving an answer', () => {
     await db.attempts.bulkDelete(saved.map((one) => one.id));
   });
 
+  it('notes which text of a form was answered when it came back with other details, and only then', async () => {
+    const form = { id: 'form-kept', track: 'a1', examPart: 'S1' } as Parameters<typeof recordResult>[0];
+    const result = { points: 4, maxPoints: 5, responses: { plz: '10969' } };
+    await recordResult(form, result, 10, 'practice', 2);
+    await recordResult({ ...form, id: 'form-first' }, result, 10);
+    const { backup } = await backupOf();
+    expect(backup.attempts.find((one) => one.exerciseId === 'form-kept')).toMatchObject({ variant: 2, points: 4 });
+    expect(backup.attempts.find((one) => one.exerciseId === 'form-first')).not.toHaveProperty('variant');
+    await db.attempts.bulkDelete(backup.attempts.filter((one) => one.exerciseId.startsWith('form-')).map((one) => one.id));
+  });
+
   it('fails only when the answer could be kept nowhere', async () => {
     refuse = true;
     withoutDatabase();
@@ -101,5 +117,40 @@ describe('saving an answer', () => {
     await recordCivics(answer('after a bad moment'), 'practice');
     expect(await inDatabase()).toContain('after a bad moment');
     expect(noted()).toEqual([]);
+  });
+});
+
+describe('starting from zero', () => {
+  it('changes nothing when the database cannot be emptied', async () => {
+    await recordCivics(answer('kept-1'), 'practice');
+    kept.set('a1.session', '{"id":"round"}');
+    withoutDatabase();
+    await expect(eraseProgress()).rejects.toThrow('no database');
+    vi.restoreAllMocks();
+    expect(await inDatabase()).toContain('kept-1');
+    expect(kept.get('a1.session')).toBe('{"id":"round"}');
+    expect((await backupOf()).backup.attempts.map((one) => one.exerciseId)).toContain('kept-1');
+  });
+
+  it('deletes every answer wherever it is, and what was begun, and keeps the settings', async () => {
+    await recordCivics(answer('gone-1'), 'practice');
+    // One answer that only reached the note.
+    const database = withoutDatabase();
+    await recordCivics(answer('gone-2'), 'practice');
+    database.mockRestore();
+    expect(noted()).toContain('gone-2');
+    kept.set('a1.session', '{"id":"round"}');
+    kept.set('a1.mock', '[{"id":"run"}]');
+    kept.set('a1.settings', '{"provider":"goethe"}');
+
+    await eraseProgress();
+    expect(await inDatabase()).toEqual([]);
+    expect(await db.reviews.count()).toBe(0);
+    expect(await backupOf()).toEqual({ backup: expect.objectContaining({ attempts: [], reviews: [] }), complete: true });
+    expect([...kept.keys()].filter((key) => key.startsWith('a1.')).sort()).toEqual(['a1.device', 'a1.settings']);
+    expect(kept.get('a1.settings')).toBe('{"provider":"goethe"}');
+    // The next answer counts again, from one.
+    await recordCivics(answer('new-1'), 'practice');
+    expect((await backupOf()).backup.attempts.map((one) => one.exerciseId)).toEqual(['new-1']);
   });
 });

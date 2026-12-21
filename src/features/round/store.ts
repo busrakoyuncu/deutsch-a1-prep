@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router';
-import { exerciseById, practiceItems } from '@/content/loader';
+import { exerciseById, exerciseShown, practiceItems } from '@/content/loader';
 import type { ExamPart, Exercise } from '@/content/schema';
 import { switchRound } from '@/core/rounds';
 import { levelCheck } from '@/core/suggest';
@@ -56,6 +56,22 @@ function itemsFor(key: string, progress: Progress): string[] {
   return build([{ part }], () => practiceItems(part).filter((item) => item.topic === choice || ('rule' in item && item.rule === choice)));
 }
 
+/** The exercise of a round as the round shows it. */
+export const shownIn = (round: Round, id: string) => exerciseShown(id, round.times?.[id]);
+
+/**
+ * How often the forms of a new round were answered before. It is settled when the round starts,
+ * so a round that is left and continued shows the same text.
+ */
+function timesFor(items: string[], progress: Progress): Pick<Round, 'times'> {
+  const times: Record<string, number> = {};
+  for (const id of items) {
+    const seen = exerciseById(id)?.type === 'form' ? progress.attempts.filter((attempt) => attempt.exerciseId === id).length : 0;
+    if (seen > 0) times[id] = seen;
+  }
+  return Object.keys(times).length > 0 ? { times } : {};
+}
+
 /** Continues the round with this key where it was left, or starts a new one. With `items` it always starts again, with exactly those. */
 export function useStartRound(progress: Progress | undefined) {
   const navigate = useNavigate();
@@ -64,7 +80,10 @@ export function useStartRound(progress: Progress | undefined) {
     if (!progress) return;
     let key = wanted;
     if (isSingle(wanted as ExamPart)) key = roundOf(rounds, wanted as ExamPart)?.key ?? `${wanted}:${itemsFor(wanted, progress)[0]}`;
-    const create = (): Round => ({ id: newId(), key, mode: key === 'check' ? 'check' : 'practice', items: again?.items ?? itemsFor(key, progress), results: [], draft: null });
+    const create = (): Round => {
+      const items = again?.items ?? itemsFor(key, progress);
+      return { id: newId(), key, mode: key === 'check' ? 'check' : 'practice', items, ...timesFor(items, progress), results: [], draft: null };
+    };
     const desk = switchRound({ current: roundStore.get(), waiting: waitingStore.get() }, key, create, { keyOf, worthKeeping: isBegun }, again !== undefined);
     if (!desk.current?.items.length) return;
     waitingStore.set(desk.waiting);

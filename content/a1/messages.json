@@ -756,7 +756,7 @@
         "points": 8.5,
         "text": "Hallo Sara,\nich habe eine neue Wohnung. Kannst du helfen mir am Samstag um 9 Uhr? Wohnung ist Seestraße 40.\nViele Grüße\nDeniz",
         "note": {
-          "en": "The word order mistake (helfen goes to the end) and the missing article barely affect understanding."
+          "en": "All 3 points are there. The word order in the request is wrong (Kannst du mir … helfen?): half for the second point. The missing article barely affects understanding."
         }
       }
     ],
@@ -961,9 +961,9 @@
         }
       },
       {
-        "de": "Können Sie bitte meine Post nehmen?",
+        "de": "Können Sie bitte meine Post holen?",
         "meaning": {
-          "en": "Can you please take in my post?"
+          "en": "Can you please collect my post?"
         }
       },
       {
@@ -976,14 +976,14 @@
     "samples": [
       {
         "points": 10,
-        "text": "Liebe Frau Lange,\nam Freitag fliege ich für zwei Wochen in die Türkei. Können Sie bitte meine Blumen gießen und meine Post nehmen?\nDer Schlüssel ist bei Herrn Wolf im ersten Stock. Vielen Dank!\nViele Grüße\nElif Kaya",
+        "text": "Liebe Frau Lange,\nam Freitag fliege ich für zwei Wochen in die Türkei. Können Sie bitte meine Blumen gießen und meine Post holen?\nDer Schlüssel ist bei Herrn Wolf im ersten Stock. Vielen Dank!\nViele Grüße\nElif Kaya",
         "note": {
           "en": "All 3 points are there, greeting and closing are right."
         }
       },
       {
         "points": 8.5,
-        "text": "Liebe Frau Lange,\nich fahre in die Türkei zwei Wochen. Bitte Blumen gießen und Post nehmen. Der Schlüssel ist bei Herr Wolf.\nViele Grüße\nElif Kaya",
+        "text": "Liebe Frau Lange,\nich fahre am Freitag in die Türkei zwei Wochen. Bitte Blumen gießen und Post holen. Der Schlüssel ist bei Herr Wolf.\nViele Grüße\nElif Kaya",
         "note": {
           "en": "\"Bitte Blumen gießen\" is understandable but not a full sentence: half. Können Sie …? is more polite."
         }

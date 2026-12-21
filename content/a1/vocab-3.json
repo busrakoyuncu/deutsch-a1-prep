@@ -91,7 +91,7 @@
     "article": "die",
     "plural": "Reisen",
     "meaning": {
-      "en": "trip"
+      "en": "journey, trip (travel)"
     },
     "example": "Die Reise nach Wien dauert fünf Stunden."
   },
@@ -299,8 +299,9 @@
     "difficulty": 1,
     "de": "Besuch",
     "article": "der",
+    "plural": "Besuche",
     "meaning": {
-      "en": "visit"
+      "en": "visit, visitors"
     },
     "example": "Morgen bekomme ich Besuch."
   },
@@ -1071,7 +1072,7 @@
     "article": "die",
     "plural": "Fahrten",
     "meaning": {
-      "en": "journey"
+      "en": "ride, journey (by bus, train, car)"
     },
     "example": "Die Fahrt dauert eine Stunde."
   },
@@ -1085,9 +1086,9 @@
     "article": "der",
     "plural": "Bahnsteige",
     "meaning": {
-      "en": "platform"
+      "en": "platform (where you wait)"
     },
-    "example": "Der Zug kommt auf Bahnsteig 3."
+    "example": "Wir warten auf dem Bahnsteig."
   },
   {
     "id": "v-koffer",
@@ -1224,9 +1225,9 @@
     "article": "das",
     "plural": "Tickets",
     "meaning": {
-      "en": "ticket"
+      "en": "ticket (flight, concert)"
     },
-    "example": "Ich kaufe ein Ticket für den Bus."
+    "example": "Ich kaufe ein Ticket für das Konzert."
   },
   {
     "id": "v-fahren",
@@ -1405,7 +1406,7 @@
     "meaning": {
       "en": "hand"
     },
-    "example": "Ich wasche meine Hände."
+    "example": "Meine Hände sind kalt."
   },
   {
     "id": "v-fuss",
@@ -1543,7 +1544,7 @@
     "article": "der",
     "plural": "Bäuche",
     "meaning": {
-      "en": "stomach, belly"
+      "en": "belly, tummy"
     },
     "example": "Mein Bauch tut weh."
   },
@@ -1559,7 +1560,7 @@
     "meaning": {
       "en": "face"
     },
-    "example": "Ich wasche mein Gesicht."
+    "example": "Sein Gesicht ist rot."
   },
   {
     "id": "v-haar",
@@ -1599,7 +1600,7 @@
     "article": "die",
     "plural": "Erkältungen",
     "meaning": {
-      "en": "cold"
+      "en": "a cold (illness)"
     },
     "example": "Ich habe eine Erkältung."
   },
@@ -1758,7 +1759,7 @@
     "article": "der",
     "plural": "Mägen",
     "meaning": {
-      "en": "stomach"
+      "en": "stomach (the organ)"
     },
     "example": "Mein Magen tut weh."
   },
@@ -1799,7 +1800,7 @@
     "article": "der",
     "plural": "Lehrer",
     "meaning": {
-      "en": "teacher"
+      "en": "teacher (male)"
     },
     "example": "Mein Lehrer ist sehr nett."
   },
@@ -1826,7 +1827,7 @@
     "de": "Unterricht",
     "article": "der",
     "meaning": {
-      "en": "lessons, class"
+      "en": "lessons, teaching"
     },
     "example": "Der Unterricht beginnt um 9 Uhr."
   },
@@ -1840,7 +1841,7 @@
     "article": "die",
     "plural": "Klassen",
     "meaning": {
-      "en": "class"
+      "en": "class (group of learners)"
     },
     "example": "In der Klasse sind zwölf Personen."
   },
@@ -1994,7 +1995,7 @@
     "article": "der",
     "plural": "Buchstaben",
     "meaning": {
-      "en": "letter"
+      "en": "letter (of the alphabet)"
     },
     "example": "Das Wort hat fünf Buchstaben."
   },
@@ -2008,7 +2009,7 @@
     "article": "die",
     "plural": "Zahlen",
     "meaning": {
-      "en": "number"
+      "en": "number (1, 2, 3)"
     },
     "example": "Ich lerne die Zahlen auf Deutsch."
   },
@@ -2050,7 +2051,7 @@
     "article": "der",
     "plural": "Kugelschreiber",
     "meaning": {
-      "en": "pen"
+      "en": "ballpoint pen"
     },
     "example": "Haben Sie einen Kugelschreiber?"
   },
@@ -2148,7 +2149,7 @@
     "difficulty": 1,
     "de": "richtig",
     "meaning": {
-      "en": "right, correct"
+      "en": "correct, right"
     },
     "example": "Die Antwort ist richtig."
   },
@@ -2317,7 +2318,7 @@
     "difficulty": 1,
     "de": "kalt",
     "meaning": {
-      "en": "cold"
+      "en": "cold (not warm)"
     },
     "example": "Im Winter ist es kalt."
   },
@@ -2379,7 +2380,7 @@
     "meaning": {
       "en": "to wash"
     },
-    "example": "Ich wasche meine Hände."
+    "example": "Ich wasche heute das Auto."
   },
   {
     "id": "v-putzen",
@@ -2442,7 +2443,7 @@
     "meaning": {
       "en": "bank"
     },
-    "example": "Die Bank ist um 9 Uhr offen."
+    "example": "Die Bank öffnet um 9 Uhr."
   },
   {
     "id": "v-polizei",
@@ -2565,7 +2566,7 @@
     "article": "die",
     "plural": "Nummern",
     "meaning": {
-      "en": "number"
+      "en": "number (of a bus, a house, a phone)"
     },
     "example": "Welche Nummer hat der Bus?"
   },

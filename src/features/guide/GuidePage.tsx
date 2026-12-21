@@ -56,6 +56,12 @@ export function GuidePage() {
       <Card label={t('guide.book')}>
         {blueprint.provider === 'telc' && <p><Mixed text={t('guide.bookText')} /></p>}
         <p className="mt-2">{t('guide.paper')}</p>
+      </Card>
+
+      <Card label={t('guide.day')}>
+        <p>{t('guide.dayId')}</p>
+        <p className="mt-2">{t('guide.dayPhone')}</p>
+        <p className="mt-2">{t('guide.daySpeaking')}</p>
         <p className="mt-5 text-sm text-muted">{t('guide.source')}</p>
       </Card>
     </Sheet>

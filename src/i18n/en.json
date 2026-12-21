@@ -71,14 +71,15 @@
     "trainers": "Trainers", "trainersText": "No exam points of their own. They carry writing and speaking."
   },
   "partPage": {
-    "start": "Start a round", "continue": "Continue the round", "round_one": "{{count}} exercise, about {{minutes}} min", "round_other": "{{count}} exercises, about {{minutes}} min",
+    "start": "Start a round", "continue": "Continue the round", "round_one": "{{count}} exercise, about {{minutes}} min", "round_other": "{{count}} exercises, about {{minutes}} min", "words": "{{count}} words, about {{minutes}} min",
     "weight": "{{points}} of the {{total}} exam points.", "noWeight": "No exam points of its own.", "notes": "Notes",
     "all": { "S1": "All forms", "S2": "All messages" }, "topics": "By topic", "rules": "By rule", "last": "last time {{points}} of {{max}}", "begun": "not finished yet",
     "weak": "This happens often", "times": "{{count}} times"
   },
   "form": {
     "instruction": "Read the text and fill in the five empty fields.", "spelling": "Right. Exact spelling: {{answer}}. The exam accepts yours, too.", "empty": "Left empty. Right answer: {{answer}}",
-    "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right answer: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right answer: {{answer}}"
+    "wrongField": "This belongs in \"{{label}}\". Here: {{answer}}", "number": "Check the digits. Right answer: {{answer}}", "dateOrder": "Day first, then month: {{answer}}", "wrongInfo": "Right answer: {{answer}}",
+    "changed": "You know this form, but this time the details are new."
   },
   "message": {
     "points": "Write about these 3 points", "label": "Your message", "words_one": "{{count}} word", "words_other": "{{count}} words", "goal": "about 30 words", "phrases": "Useful phrases", "edit": "Change my text",
@@ -213,12 +214,18 @@
   "guide": {
     "title": "Exam guide", "scoringText": "You pass with {{pass}} of {{total}} points. Only the total counts, so a strong part makes up for a weak one.",
     "book": "When you book", "bookText": "Book \"<de>Start Deutsch 1 / telc Deutsch A1</de>\". \"<de>telc Deutsch A1 für Zuwanderer</de>\" is a different test with extra parts.", "paper": "Ask your test centre if the exam is on paper or on a computer.",
+    "day": "On the day", "dayId": "Bring your passport or ID card. Without it you cannot take the exam.", "dayPhone": "Your phone stays switched off, and dictionaries are not allowed.", "daySpeaking": "Speaking has its own time, in a small group. Your test centre tells you when it is, and when your result comes.",
     "shared": "Reading and writing share {{count}} minutes. You decide how to split them. Keep about 20 minutes for writing.", "source": "Checked against the official exam documents of telc and Goethe. Your test centre has the final word."
   },
   "settings": {
     "title": "Settings", "provider": "Exam", "providerHelp": "The tasks are the same. Only the way points are counted differs.",
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.", "importNotKept": "The file is fine, but this browser could not store what is in it. Private windows often block storage.", "exportFailed": "Your progress could not be read in this browser, so no file was made.", "exportPartial": "The database of this browser could not be read. The file holds the answers that were kept outside it.",
+    "zero": "Start from zero",
+    "zeroText": "This deletes everything you have answered on this device, in the A1 exam and in the civics test, and every round and exam you have begun. Your settings stay.",
+    "zeroStart": "Delete my progress", "zeroAsk": "Delete all your answers on this device? Nothing brings them back, except a progress file you saved before.",
+    "zeroYes": "Yes, delete them", "zeroNo": "Keep them",
+    "zeroDone": "Done. This device starts from zero.", "zeroFailed": "This browser could not delete your progress. Nothing was changed.",
     "speech": "Speaking with the microphone",
     "speechText": "In the speaking exercises your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text, on this device. You can always type instead.",
     "voices": "Voices in the recordings", "voicesText": "The recordings were made with the speech program Piper. Voices: Thorsten and Kerstin (free to use) and speakers from Multilingual LibriSpeech (CC BY 4.0, changed).",

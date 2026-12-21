@@ -12,6 +12,8 @@ export interface Round {
   mode?: Mode;
   /** Exercise ids in order. */
   items: string[];
+  /** Forms that were answered before, and how often. They are shown with other details, see `exerciseShown`. */
+  times?: Record<string, number>;
   results: { exerciseId: string; points: number; maxPoints: number }[];
   /** The unfinished answer to the current exercise. */
   draft: unknown;
@@ -23,6 +25,7 @@ export const roundShape: z.ZodType<Round> = z.object({
   key: z.string().optional(),
   mode: z.enum(['practice', 'mock', 'check']).optional(),
   items: z.array(z.string()),
+  times: z.record(z.string(), z.number()).optional(),
   results: z.array(z.object({ exerciseId: z.string(), points: z.number(), maxPoints: z.number() })),
   draft: z.unknown().transform((draft) => draft ?? null),
 });

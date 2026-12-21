@@ -17,7 +17,7 @@ import { Marker } from '@/ui/Marker';
 import { RoundEnd } from '@/ui/RoundEnd';
 import { Mistakes } from './Mistakes';
 import { isSingle, type Round } from './round';
-import { answersOf, keyOf, useStartRound } from './store';
+import { answersOf, keyOf, shownIn, useStartRound } from './store';
 
 /** Points per part, after a level check. */
 function Parts({ results }: { results: Round['results'] }) {
@@ -61,7 +61,8 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
   const max = round.results.reduce((sum, result) => sum + result.maxPoints, 0);
 
   const mistakes = round.results.flatMap((result) => {
-    const exercise = exerciseById(result.exerciseId);
+    // As it was shown: a form that came back is explained with the details it had.
+    const exercise = shownIn(round, result.exerciseId);
     // A message is rarely worth full points. Writing the same one again at once teaches little.
     if (!exercise || exercise.type === 'message') return [];
     // A spoken card is rated by the learner in half points. It comes back when it did not count as right.

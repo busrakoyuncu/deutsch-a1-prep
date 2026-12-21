@@ -52,7 +52,7 @@ test('part 2 is a small conversation: your question, the answer, their question,
   await expect(page.getByText('This has the form of a question.')).toBeVisible();
   await expect(page.getByText('Your sentence is about the card.')).toBeVisible();
   // The partner answers the question that was asked: "wann" gets a time.
-  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Ich frühstücke um sieben Uhr.');
+  await expect(page.getByRole('region', { name: 'Your partner' })).toContainText('Ich frühstücke jeden Tag um sieben Uhr.');
   await expect(page.getByRole('region', { name: 'Good questions' })).toContainText('Was essen Sie zum Frühstück?');
   // The rules found nothing to ask about, so full points are suggested.
   await expect(page.getByText('2 of 2 points')).toBeVisible();
@@ -115,7 +115,7 @@ test('part 3 asks for the pictured thing and reminds of "bitte"', async ({ page 
   await expect(title(page)).toHaveText('Make a request');
   await expect(page.getByRole('heading', { name: 'Ask your partner for this.' })).toBeVisible();
   // The picture has a name, and the German word is not given away before the try.
-  await expect(page.getByText('a pen', { exact: true })).toBeVisible();
+  await expect(page.getByText('the pen', { exact: true })).toBeVisible();
   await expect(page.getByText('der Kugelschreiber')).toHaveCount(0);
 
   await page.getByLabel('Your request').fill('Geben Sie mir den Stift.');

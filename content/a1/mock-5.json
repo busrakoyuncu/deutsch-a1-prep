@@ -69,7 +69,7 @@
     ],
     "correct": 0,
     "evidence": "dann nehme ich ein Kilo Karotten",
-    "explanation": { "en": "The oranges are gone (schon weg), and he has eggs at home. He takes a kilo of carrots: \"ich nehme ein Kilo Karotten\"." }
+    "explanation": { "en": "The oranges are gone (schon weg), and he has eggs at home. He takes a kilo of carrots: \"dann nehme ich ein Kilo Karotten\"." }
   },
   {
     "id": "m5-h1-3",
@@ -348,7 +348,7 @@
     ],
     "correct": 0,
     "evidence": "Bitte holen Sie die Jacke morgen früh bei mir ab.",
-    "explanation": { "en": "The jacket is at school, so she does not need a new one, and the trip is for the class. She picks the jacket up: \"holen Sie die Jacke ab\"." }
+    "explanation": { "en": "The jacket is at school, so she does not need a new one, and the trip is for the class. She picks the jacket up: \"holen Sie die Jacke … ab\"." }
   },
   {
     "id": "m5-h3-5",
@@ -633,7 +633,7 @@
     "statement": "Ab März können Sie am Freitag in die Bibliothek gehen.",
     "correct": true,
     "explanation": {
-      "en": "From 1 March the library is open from Tuesday to Saturday, and Friday is one of these days. Only on Monday it is closed (geschlossen)."
+      "en": "From 1 March the library is open from Tuesday to Saturday, and Friday is one of these days. On Monday it is closed (geschlossen)."
     }
   },
   {
@@ -908,7 +908,7 @@
       { "de": "Lernen Sie viel für die Prüfung?", "meaning": { "en": "Do you study a lot for the exam?" } }
     ],
     "replies": [
-      { "on": ["wann", "wie-lange"], "de": "Meine Prüfung ist im Juni.", "meaning": { "en": "My exam is in June." } },
+      { "on": ["wann", "wie-lange"], "de": "Meine Prüfung ist im Juni. Sie dauert zwei Stunden.", "meaning": { "en": "My exam is in June. It takes two hours." } },
       { "on": ["wo", "wohin"], "de": "Ich mache die Prüfung in der Sprachschule.", "meaning": { "en": "I take the exam at the language school." } },
       { "on": ["ja-nein"], "de": "Ja, ich lerne jeden Tag eine Stunde.", "meaning": { "en": "Yes, I study for an hour every day." } },
       { "de": "Meine Prüfung ist im Juni. Ich lerne jeden Tag.", "meaning": { "en": "My exam is in June. I study every day." } }
@@ -995,7 +995,7 @@
     "voice": "m1",
     "picture": { "kind": "icon", "name": "icecream" },
     "word": "das Eis",
-    "meaning": { "en": "an ice cream" },
+    "meaning": { "en": "the ice cream" },
     "stems": ["eis"],
     "requests": [
       { "de": "Ich möchte bitte ein Eis.", "meaning": { "en": "I would like an ice cream, please." } },

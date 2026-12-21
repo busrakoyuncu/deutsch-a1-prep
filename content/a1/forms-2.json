@@ -5,9 +5,9 @@
     "examPart": "S1",
     "topic": "einkaufen",
     "difficulty": 1,
-    "title": "Telefon und Internet für das Handy",
+    "title": "Mit dem Handy telefonieren",
     "formTitle": "Handy Hallo · Anmeldung",
-    "situation": "Ihr Freund Karim Haddad braucht Telefon und Internet für sein Handy. Er ist am 14. Juni 1990 in Damaskus geboren. Jetzt wohnt er in Köln, in der Bergstraße 7. Die Postleitzahl ist 50667. Karim möchte nur 20 Euro im Monat bezahlen. Sein Handy ist erst ein Jahr alt und noch gut.",
+    "situation": "Ihr Freund Karim Haddad möchte mit dem Handy telefonieren und ins Internet gehen. Er ist am 14. Juni 1990 in Damaskus geboren. Jetzt wohnt er in Köln, in der Bergstraße 7. Die Postleitzahl ist 50667. Karim möchte nur 20 Euro im Monat bezahlen. Sein Handy ist erst ein Jahr alt und noch gut.",
     "fields": [
       {
         "id": "nachname",
@@ -76,7 +76,7 @@
         "id": "angebot",
         "label": "Angebot",
         "meaning": {
-          "en": "Plan"
+          "en": "Offer: which plan"
         },
         "kind": "choice",
         "accepted": [
@@ -106,6 +106,20 @@
         "evidence": "Sein Handy ist erst ein Jahr alt und noch gut"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Karim", "from": "ar-m" },
+        { "swap": "Haddad", "from": "ar-last" },
+        { "date": "14.6.1990", "years": 4 },
+        { "swap": "Damaskus", "with": ["Aleppo", "Beirut", "Amman", "Kairo", "Bagdad"] },
+        { "swap": ["Köln", "50667"], "from": "city" },
+        { "swap": "Bergstraße", "from": "strasse" },
+        { "count": 7, "min": 2, "max": 98, "at": ["Bergstraße 7"] },
+        { "swap": ["nur 20 Euro im Monat", "20 Euro im Monat"], "with": [{"to": ["nur 10 Euro im Monat", "10 Euro im Monat"], "set": {"angebot": ["S: 10 Euro im Monat"]}}, {"to": ["30 Euro im Monat", "30 Euro im Monat"], "set": {"angebot": ["L: 30 Euro im Monat"]}}] },
+        { "swap": ["Sein Handy ist erst ein Jahr alt und noch gut"], "with": [{"to": "Sein Handy ist schon sehr alt und kaputt", "set": {"handy": ["ja"]}}] }
+      ],
+      "explanation": { "en": "Find the price he wants to pay each month and tick the offer with that price. A phone that is still good (\"noch gut\") means nein. A phone that is old and broken (\"kaputt\") means ja." }
+    },
     "explanation": {
       "en": "Karim wants to pay \"20 Euro im Monat\", so he takes plan M. His phone is \"noch gut\", so he does not need a new one: tick nein."
     }
@@ -204,7 +218,8 @@
         "kind": "text",
         "accepted": [
           "Kleidung und Bücher",
-          "Kleidung, Bücher"
+          "Kleidung, Bücher",
+          "Geschenke"
         ],
         "evidence": "Kleidung und Bücher"
       },
@@ -225,6 +240,19 @@
         "evidence": "Es muss nicht schnell ankommen"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "ana", "swap": "Ana", "from": "pt-f" },
+        { "id": "carla", "swap": "Carla", "from": "pt-f" },
+        { "swap": "Ribeiro", "from": "pt-last" },
+        { "swap": "Stuttgart", "from": "city" },
+        { "swap": ["in Österreich", "Wien", "1050"], "with": [["in Österreich", "Graz", "8010"], ["in Österreich", "Salzburg", "5020"], ["in Österreich", "Linz", "4020"], {"to": ["in der Schweiz", "Zürich", "8001"], "set": {"land": ["Schweiz", "die Schweiz"]}}, {"to": ["in der Schweiz", "Bern", "3011"], "set": {"land": ["Schweiz", "die Schweiz"]}}] },
+        { "count": 4, "min": 2, "max": 9, "at": ["Das Paket ist 4 Kilo schwer"], "fields": {"kilo": 0} },
+        { "swap": ["Kleidung und Bücher", "Kleidung, Bücher"], "with": [["Schuhe und Bücher", "Schuhe, Bücher"], ["Kleidung und Schokolade", "Kleidung, Schokolade"], ["Schuhe und Schokolade", "Schuhe, Schokolade"]] },
+        { "swap": ["Es muss nicht schnell ankommen", "erst im Mai"], "with": [{"to": ["Es muss schnell ankommen", "schon morgen"], "set": {"schnell": ["in 1 Tag"]}}] }
+      ],
+      "explanation": { "en": "The Empfänger is the person who gets the parcel: {carla}, not {ana}. \"Nicht schnell\" means the slower delivery is enough. \"Schnell\" means in 1 Tag." }
+    },
     "explanation": {
       "en": "The Empfänger is the person who gets the parcel: Carla, not Ana. \"Es muss nicht schnell ankommen\" means the slower, normal delivery is enough."
     }
@@ -317,6 +345,19 @@
         "evidence": "kommt mit dem Auto"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Jan", "from": "pl-m" },
+        { "swap": "Kowalski", "from": "pl-last" },
+        { "id": "firma", "swap": "Lange", "from": "de-last" },
+        { "swap": "Schulz", "from": "de-last" },
+        { "swap": "Hannover", "from": "city" },
+        { "date": "18.3." },
+        { "count": 10, "min": 8, "max": 12, "at": ["um 10 Uhr"], "fields": {"zeit": 0} },
+        { "swap": ["kommt mit dem Auto"], "with": [{"to": "kommt mit dem Zug", "set": {"parkplatz": ["nein"]}}, {"to": "kommt mit dem Bus", "set": {"parkplatz": ["nein"]}}] }
+      ],
+      "explanation": { "en": "\"Ihre Firma\" is his own company, {firma}, not the company he visits. He needs a parking space only if he comes by car (\"mit dem Auto\")." }
+    },
     "explanation": {
       "en": "\"Ihre Firma\" is his own company, Lange, not the company he visits. He \"kommt mit dem Auto\", so he needs a parking space."
     }
@@ -410,6 +451,17 @@
         "evidence": "ab dem 1. April"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Fatma", "from": "tr-f" },
+        { "swap": "Arslan", "from": "tr-last" },
+        { "id": "alter", "count": 34, "min": 31, "max": 45, "at": ["34 Jahre alt"], "fields": {"alter": 0} },
+        { "id": "kinder", "count": 3, "min": 2, "max": 4, "at": ["drei Kinder"] },
+        { "id": "stunden", "count": 20, "min": 15, "max": 30, "step": 5, "at": ["20 Stunden in der Woche"], "fields": {"stunden": 0} },
+        { "date": "1.4." }
+      ],
+      "explanation": { "en": "There are three numbers in the text: her age ({alter}), her children ({kinder:wort}) and her hours ({stunden}). She is free when the children are at school, \"am Vormittag\"." }
+    },
     "explanation": {
       "en": "There are three numbers in the text: her age (34), her children (drei) and her hours (20). She is free when the children are at school, \"am Vormittag\"."
     }
@@ -508,6 +560,17 @@
         "evidence": "Herr Karimi möchte nicht viel Geld bezahlen"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Ahmad", "from": "fa-m" },
+        { "id": "name", "swap": "Karimi", "from": "fa-last" },
+        { "swap": "Köln", "from": "city" },
+        { "swap": "Hamburg", "from": "city" },
+        { "date": ["3.10.", "5.10."] },
+        { "swap": ["Seine Frau, sein Sohn und seine Mutter fahren auch mit"], "with": [{"to": "Seine Frau, sein Sohn, seine Mutter und sein Vater fahren auch mit", "set": {"erwachsene": ["4", "vier"]}}, {"to": "Seine Frau, sein Sohn und sein Vater fahren auch mit"}] }
+      ],
+      "explanation": { "en": "Count the adults: Herr {name} and the grown-up family members who travel with him. The son (4) is a child. He does not want to pay much, so he takes the cheaper 2. Klasse." }
+    },
     "explanation": {
       "en": "Herr Karimi, his wife and his mother are 3 adults; the son (4) is a child. He does not want to pay much, so he takes the cheaper 2. Klasse."
     }
@@ -604,6 +667,18 @@
         "evidence": "0160 4433218"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Tobias", "from": "de-m" },
+        { "swap": "Becker", "from": "de-last" },
+        { "count": 29, "min": 22, "max": 45, "at": ["29 Jahre alt"], "fields": {"alter": 0} },
+        { "swap": "Bonn", "from": "city" },
+        { "swap": ["zweimal 5 Kilometer", "zum ersten Mal 10 Kilometer"], "with": [{"to": ["zweimal 10 Kilometer", "zum ersten Mal 21 Kilometer"], "set": {"strecke": ["21 km"]}}] },
+        { "swap": ["Größe L"], "with": [{"to": "Größe M", "set": {"groesse": ["M"]}}, {"to": "Größe XL", "set": {"groesse": ["XL"]}}, {"to": "Größe S", "set": {"groesse": ["S"]}}] },
+        { "phone": "0160 4433218" }
+      ],
+      "explanation": { "en": "The text names two distances: what {name} runs every week, and what he wants to run on Sunday \"zum ersten Mal\" (for the first time). The form asks about Sunday." }
+    },
     "explanation": {
       "en": "Tobias usually runs 5 km, but on Sunday he wants to run 10 km \"zum ersten Mal\" (for the first time). The form asks about Sunday."
     }
@@ -696,6 +771,18 @@
         "evidence": "0172 5566031"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Lucía", "from": "es-f" },
+        { "swap": "Fernández", "from": "es-last" },
+        { "swap": ["Sie möchte Salsa tanzen, nicht Tango"], "with": [{"to": "Sie möchte Tango tanzen, nicht Salsa", "set": {"kurs": ["Tango"]}}, {"to": "Sie möchte Walzer tanzen, nicht Salsa", "set": {"kurs": ["Walzer"]}}] },
+        { "swap": "Paul", "with": ["Jonas", "Felix", "Lukas", "David", "Simon", "Max"] },
+        { "swap": ["am Donnerstag"], "with": [{"to": "am Mittwoch", "set": {"tag": ["Mittwoch", "am Mittwoch"]}}, {"to": "am Freitag", "set": {"tag": ["Freitag", "am Freitag"]}}, {"to": "am Dienstag", "set": {"tag": ["Dienstag", "am Dienstag"]}}] },
+        { "swap": ["19.30", "19:30"], "with": [["18.30", "18:30"], ["19.15", "19:15"], ["19.45", "19:45"], ["20.15", "20:15"]] },
+        { "phone": "0172 5566031" }
+      ],
+      "explanation": { "en": "{name} works until 18 Uhr, so the Monday course at 17 Uhr is too early. She can only come to the later course." }
+    },
     "explanation": {
       "en": "Lucía works until 18 Uhr, so the Monday course at 17 Uhr is too early. She can only come on Thursday at 19.30."
     }
@@ -797,6 +884,19 @@
         "evidence": "Den Kuchen macht Frau Ivanova zu Hause"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Svetlana", "from": "slav-f" },
+        { "swap": ["Ivanova", "Ivanov"], "with": [["Petrova", "Petrov"], ["Smirnova", "Smirnov"], ["Popova", "Popov"], ["Orlova", "Orlov"], ["Sokolova", "Sokolov"]] },
+        { "id": "kind", "swap": "Leon", "with": ["Max", "Anton", "Felix", "Viktor", "Artur", "David"] },
+        { "count": 7, "min": 7, "max": 10, "at": ["wird sieben Jahre alt"], "fields": {"alter": 0} },
+        { "date": ["12.5.", "13.5."] },
+        { "count": 8, "min": 4, "max": 10, "at": ["acht Freunde"], "fields": {"kinder": 1} },
+        { "swap": ["und ihre Schwester kommen"], "with": [{"to": "und ihre zwei Schwestern kommen", "set": {"erwachsene": ["3", "drei"]}}, {"to": "und ihr Mann kommen"}] },
+        { "swap": ["Den Kuchen macht", "zu Hause"], "with": [{"to": ["Den Kuchen kauft", "im Museum"], "set": {"kuchen": ["ja"]}}] }
+      ],
+      "explanation": { "en": "{kind} and his friends are {=kinder} children: count {kind} too. The party is one day after the birthday, and the form asks for the party. The cake: nein if the mother makes it at home, ja if she buys it in the museum." }
+    },
     "explanation": {
       "en": "Leon and eight friends are 9 children. The birthday is on 12 May, but the form asks for the party: 13 May. The mother makes the cake, so no cake from the museum."
     }
@@ -872,7 +972,8 @@
         },
         "kind": "text",
         "accepted": [
-          "Yasmin Saleh"
+          "Yasmin Saleh",
+          "Saleh"
         ],
         "evidence": "Frau Yasmin Saleh"
       },
@@ -889,6 +990,18 @@
         "evidence": "0176 2233445"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Yasmin", "from": "ar-f" },
+        { "id": "kind", "swap": "Lina", "from": "ar-f" },
+        { "swap": "Saleh", "from": "ar-last" },
+        { "swap": ["2b", "2 b"], "with": [["1a", "1 a"], ["1b", "1 b"], ["1c", "1 c"], ["2a", "2 a"], ["2c", "2 c"]] },
+        { "swap": ["Sie isst kein Fleisch"], "with": [{"to": "Sie isst gern Fleisch", "set": {"essen": ["mit Fleisch"]}}] },
+        { "swap": ["nur am Montag, Dienstag und Donnerstag", "Am Mittwoch und Freitag isst"], "with": [{"to": ["nur am Montag, Dienstag, Mittwoch und Donnerstag", "Am Freitag isst"], "set": {"tage": ["4", "vier", "4 Tage"]}}] },
+        { "phone": "0176 2233445" }
+      ],
+      "explanation": { "en": "\"Kein Fleisch\" (no meat) is vegetarisch, \"gern Fleisch\" is mit Fleisch. Count the days on which {kind} eats at school: {=tage}." }
+    },
     "explanation": {
       "en": "\"Kein Fleisch\" (no meat) is vegetarisch. Count the days: Montag, Dienstag and Donnerstag are 3 days."
     }
@@ -981,6 +1094,18 @@
         "evidence": "Er arbeitet jeden Tag von 7 bis 15 Uhr"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Thanh", "from": "vn-m" },
+        { "swap": "Nguyen", "from": "vn-last" },
+        { "swap": ["Dresden", null, "0351"], "from": "city" },
+        { "date": "2.10.1985", "years": 5 },
+        { "phone": "0351 7712904" },
+        { "swap": ["Er hat keine Schmerzen, aber er war lange nicht beim Zahnarzt", "Er hat keine Schmerzen"], "with": [{"to": ["Er hat seit drei Tagen Schmerzen", "Er hat seit drei Tagen Schmerzen"], "set": {"grund": ["Schmerzen"]}}] },
+        { "swap": ["von 7 bis 15 Uhr"], "with": [{"to": "von 13 bis 21 Uhr", "set": {"termin": ["vormittags"]}}] }
+      ],
+      "explanation": { "en": "No pain (\"keine Schmerzen\") means a Kontrolle (check-up). With pain, tick Schmerzen. Then look at his working hours: he can only come when he is not at work." }
+    },
     "explanation": {
       "en": "He has no pain (\"keine Schmerzen\"), so he comes for a Kontrolle (check-up). He works until 15 Uhr, so he can only come in the afternoon."
     }
@@ -1069,6 +1194,18 @@
         "evidence": "0152 7788990"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Hanna", "from": "de-f" },
+        { "swap": "Berger", "from": "de-last" },
+        { "swap": "blau", "with": ["rot", "grün", "schwarz", "weiß", "gelb"] },
+        { "swap": ["Das Licht", "das Licht", "Licht"], "with": [["Die Lampe", "die Lampe", "Lampe"]] },
+        { "id": "preis", "count": 40, "min": 20, "max": 60, "step": 5, "at": ["nicht mehr als 40 Euro"], "fields": {"preis": 0} },
+        { "swap": ["am Freitag"], "with": [{"to": "am Montag", "set": {"tag": ["Montag", "am Montag"]}}, {"to": "am Dienstag", "set": {"tag": ["Dienstag", "am Dienstag"]}}, {"to": "am Mittwoch", "set": {"tag": ["Mittwoch", "am Mittwoch"]}}, {"to": "am Donnerstag", "set": {"tag": ["Donnerstag", "am Donnerstag"]}}] },
+        { "phone": "0152 7788990" }
+      ],
+      "explanation": { "en": "\"Nicht mehr als {preis} Euro\" means {preis} Euro is the highest price. \"Abholen\" means to pick up." }
+    },
     "explanation": {
       "en": "\"Nicht mehr als 40 Euro\" means 40 Euro is the highest price. \"Abholen\" means to pick up."
     }
@@ -1163,6 +1300,18 @@
         "evidence": "Er möchte keine E-Mails vom Geschäft"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Marco", "from": "it-m" },
+        { "id": "name", "swap": "Rossi", "from": "it-last" },
+        { "date": "25.11.1979", "years": 5 },
+        { "swap": "Neapel", "with": ["Rom", "Mailand", "Palermo", "Turin", "Florenz", "Venedig"] },
+        { "swap": "Mainz", "from": "city" },
+        { "swap": ["mit seiner Frau und seiner Tochter"], "with": [{"to": "mit seiner Frau und seinen zwei Töchtern", "set": {"familie": ["4", "vier"]}}, {"to": "mit seiner Frau", "set": {"familie": ["2", "zwei"]}}] },
+        { "swap": ["Er möchte keine E-Mails vom Geschäft"], "with": [{"to": "Er möchte auch E-Mails vom Geschäft", "set": {"mail": ["ja"]}}] }
+      ],
+      "explanation": { "en": "Count Herr {name} too, with everyone who lives with him. He buys shirts and trousers for himself, so tick Herren (men)." }
+    },
     "explanation": {
       "en": "Count Herr Rossi too: he, his wife and his daughter are 3 people. He buys shirts and trousers for himself, so tick Herren (men)."
     }
@@ -1252,6 +1401,18 @@
         "evidence": "0163 9081726"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Aylin", "from": "tr-f" },
+        { "swap": "Çelik", "from": "tr-last" },
+        { "swap": ["wohnt mit ihrem Mann zusammen"], "with": [{"to": "wohnt mit ihrem Mann und ihrer Tochter zusammen", "set": {"personen": ["3", "drei"]}}] },
+        { "swap": ["Sie haben eine Katze"], "with": [{"to": "Sie haben keine Tiere", "set": {"tiere": ["nein"]}}, {"to": "Sie haben einen Hund"}] },
+        { "swap": "Verkäuferin", "with": ["Kellnerin", "Köchin", "Friseurin", "Ärztin", "Fahrerin"] },
+        { "date": "1.7.", "day": false },
+        { "phone": "0163 9081726" }
+      ],
+      "explanation": { "en": "The form is for {name}, so \"Ihr Beruf\" is her job, not her husband's. A cat or a dog is a pet: tick ja. \"Keine Tiere\" means nein." }
+    },
     "explanation": {
       "en": "The form is for Aylin, so \"Ihr Beruf\" is her job, not her husband's. A cat is a pet: tick ja."
     }
@@ -1347,6 +1508,19 @@
         "evidence": "0157 6612340"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Piotr", "from": "pl-m" },
+        { "swap": "Zieliński", "from": "pl-last" },
+        { "swap": "Kuba", "with": ["Filip", "Igor", "Oskar", "Antek"] },
+        { "count": 12, "min": 3, "max": 98, "at": ["Hauptstraße 12"], "fields": {"hausnummer": 0} },
+        { "swap": ["hilft auch"], "with": [{"to": "und seine Tochter helfen auch", "set": {"personen": ["3", "drei"]}}] },
+        { "swap": ["bringt einen Kuchen mit"], "with": [{"to": "macht gern Musik", "set": {"hilfe": ["Musik machen"]}}] },
+        { "swap": ["Am Vormittag arbeitet", "Am Nachmittag hat er Zeit, aber am Abend nicht"], "with": [{"to": ["Am Nachmittag arbeitet", "Am Vormittag hat er Zeit, aber am Abend nicht"], "set": {"zeit": ["10 bis 14 Uhr"]}}, {"to": ["Am Vormittag arbeitet", "Am Abend hat er Zeit, aber am Nachmittag nicht"], "set": {"zeit": ["18 bis 22 Uhr"]}}] },
+        { "phone": "0157 6612340" }
+      ],
+      "explanation": { "en": "Count {name} too: he and his family are {=personen} people. He has time at one part of the day only: {=zeit}." }
+    },
     "explanation": {
       "en": "Piotr and his son Kuba help, so 2 people. He has time in the afternoon only: 14 to 18 Uhr."
     }
@@ -1439,6 +1613,17 @@
         "evidence": "Im November ist es draußen zu kalt"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Kemal", "from": "tr-m" },
+        { "id": "name", "swap": "Öztürk", "from": "tr-last" },
+        { "date": "21.11.", "month": false },
+        { "swap": ["19.30", "19:30"], "with": [["18.30", "18:30"], ["19.15", "19:15"], ["20.15", "20:15"], ["18.45", "18:45"]] },
+        { "id": "freunde", "count": 6, "min": 4, "max": 9, "at": ["sechs Freunden"], "fields": {"personen": 2} },
+        { "count": 2, "min": 2, "max": 3, "at": ["Zwei Freunde essen"], "fields": {"ohne": 0} }
+      ],
+      "explanation": { "en": "Count everyone: Herr {name}, his wife and {freunde} friends are {=personen} people. It is too cold outside (\"draußen zu kalt\"), so tick drinnen (inside)." }
+    },
     "explanation": {
       "en": "Count everyone: Herr Öztürk, his wife and six friends are 8 people. It is too cold outside (\"draußen zu kalt\"), so tick drinnen (inside)."
     }
@@ -1537,6 +1722,17 @@
         "evidence": "sie nimmt Brote mit"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Mei", "from": "cn-f" },
+        { "swap": "Chen", "from": "cn-last" },
+        { "swap": ["im Kurs am Abend"], "with": [{"to": "im Kurs am Vormittag", "set": {"kurs": ["Vormittag"]}}, {"to": "im Kurs am Nachmittag", "set": {"kurs": ["Nachmittag"]}}] },
+        { "swap": "Roth", "from": "de-last" },
+        { "count": 9, "min": 6, "max": 12, "at": ["Er ist neun Jahre alt"], "fields": {"alter": 0} },
+        { "swap": ["nicht ins Restaurant, denn sie nimmt Brote mit", "sie nimmt Brote mit"], "with": [{"to": ["ins Restaurant, denn sie nimmt kein Essen mit", "sie nimmt kein Essen mit"], "set": {"mittag": ["im Restaurant"]}}] }
+      ],
+      "explanation": { "en": "{name} brings one child, her son, and he is {=alter}. If she takes sandwiches (\"Brote\"), she brings her own lunch. If she takes no food (\"kein Essen\"), she eats im Restaurant." }
+    },
     "explanation": {
       "en": "Mei brings one child, her son, and he is 9. She takes sandwiches (\"Brote\"), so she brings her own lunch."
     }
@@ -1571,7 +1767,7 @@
           "Samstag",
           "am Samstag"
         ],
-        "evidence": "Am Montag ist der Friseur aber geschlossen"
+        "evidence": "Amina hat am Montag und am Samstag frei. Am Montag ist der Friseur aber geschlossen"
       },
       {
         "id": "zeit",
@@ -1629,6 +1825,18 @@
         "evidence": "0711 3349870"
       }
     ],
+    "vary": {
+      "slots": [
+        { "id": "name", "swap": "Amina", "from": "waf-f" },
+        { "swap": "Diallo", "from": "waf-last" },
+        { "swap": "Awa", "from": "waf-f" },
+        { "swap": ["am Samstag"], "with": [{"to": "am Mittwoch", "set": {"tag": ["Mittwoch", "am Mittwoch"]}}, {"to": "am Donnerstag", "set": {"tag": ["Donnerstag", "am Donnerstag"]}}, {"to": "am Freitag", "set": {"tag": ["Freitag", "am Freitag"]}}] },
+        { "swap": ["Sie kommt gern am Vormittag"], "with": [{"to": "Sie kommt gern am Nachmittag", "set": {"zeit": ["nachmittags"]}}] },
+        { "count": 6, "min": 4, "max": 9, "at": ["sechs Jahre alt"], "fields": {"alter": 0} },
+        { "phone": "0711 3349870" }
+      ],
+      "explanation": { "en": "{name} is free on two days, but the hairdresser is closed on Monday (\"geschlossen\"), so only the other day is left. {name} and her daughter are 2 people." }
+    },
     "explanation": {
       "en": "Amina is free on Monday and Saturday, but the hairdresser is closed on Monday (\"geschlossen\"), so only Saturday is left. Amina and her daughter are 2 people."
     }
@@ -1740,6 +1948,18 @@
         "evidence": "Seine Frau und die Kinder wohnen noch in Athen"
       }
     ],
+    "vary": {
+      "slots": [
+        { "swap": "Dimitris", "from": "gr-m" },
+        { "swap": "Papadopoulos", "from": "gr-last" },
+        { "date": "8.2.1988", "years": 5 },
+        { "date": "1.10." },
+        { "swap": "Lindenstraße", "from": "strasse" },
+        { "count": 15, "min": 2, "max": 98, "at": ["Lindenstraße 15"] },
+        { "swap": ["wohnen noch in Athen"], "with": [{"to": "wohnen mit ihm zusammen", "set": {"personen": ["4", "vier"]}}] }
+      ],
+      "explanation": { "en": "Read where his wife and children live: only the people in the new flat count. \"Aus Griechenland\" gives the nationality: griechisch." }
+    },
     "explanation": {
       "en": "His wife and children still live in Athens, so only 1 person lives in the flat. \"Aus Griechenland\" gives the nationality: griechisch."
     }
