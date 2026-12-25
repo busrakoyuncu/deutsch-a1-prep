@@ -1,0 +1,645 @@
+{
+ "id": "weather",
+ "level": "A1.2",
+ "de": "Wetter und Natur",
+ "title": {
+  "en": "Weather and nature"
+ },
+ "summary": {
+  "en": "Talk about the weather, plants and animals."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "How is the weather?"
+   },
+   "text": {
+    "en": "For the weather the verb always goes with <de>es</de>."
+   },
+   "lines": [
+    {
+     "de": "Wie ist das Wetter?",
+     "meaning": {
+      "en": "What is the weather like?"
+     }
+    },
+    {
+     "de": "Es regnet.",
+     "meaning": {
+      "en": "It is raining."
+     }
+    },
+    {
+     "de": "Es schneit.",
+     "meaning": {
+      "en": "It is snowing."
+     }
+    },
+    {
+     "de": "Die Sonne scheint.",
+     "meaning": {
+      "en": "The sun is shining."
+     }
+    },
+    {
+     "de": "Es ist windig.",
+     "meaning": {
+      "en": "It is windy."
+     }
+    },
+    {
+     "de": "Es ist bewölkt.",
+     "meaning": {
+      "en": "It is cloudy."
+     }
+    },
+    {
+     "de": "Es ist warm. Es ist heiß.",
+     "meaning": {
+      "en": "It is warm. It is hot."
+     }
+    },
+    {
+     "de": "Es ist kalt.",
+     "meaning": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "de": "Es sind zwanzig Grad.",
+     "meaning": {
+      "en": "It is twenty degrees."
+     }
+    },
+    {
+     "de": "Minus fünf Grad",
+     "meaning": {
+      "en": "minus five degrees"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The words"
+   },
+   "lines": [
+    {
+     "de": "das Wetter, der Himmel",
+     "meaning": {
+      "en": "the weather, the sky"
+     }
+    },
+    {
+     "de": "der Regen, der Schnee",
+     "meaning": {
+      "en": "the rain, the snow"
+     }
+    },
+    {
+     "de": "der Wind, die Wolke",
+     "meaning": {
+      "en": "the wind, the cloud"
+     }
+    },
+    {
+     "de": "das Gewitter",
+     "meaning": {
+      "en": "the thunderstorm"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Where in the country?"
+   },
+   "text": {
+    "en": "Points of the compass take <de>im</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Direction"
+     },
+     {
+      "en": "In the"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "der Norden",
+      "im Norden",
+      "Hamburg liegt im Norden."
+     ],
+     [
+      "der Süden",
+      "im Süden",
+      "München liegt im Süden."
+     ],
+     [
+      "der Osten",
+      "im Osten",
+      "Dresden liegt im Osten."
+     ],
+     [
+      "der Westen",
+      "im Westen",
+      "Köln liegt im Westen."
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Plants and animals"
+   },
+   "lines": [
+    {
+     "de": "der Baum, die Blume",
+     "meaning": {
+      "en": "the tree, the flower"
+     }
+    },
+    {
+     "de": "der Wald, der Berg",
+     "meaning": {
+      "en": "the forest, the mountain"
+     }
+    },
+    {
+     "de": "der See, der Fluss",
+     "meaning": {
+      "en": "the lake, the river"
+     }
+    },
+    {
+     "de": "das Tier",
+     "meaning": {
+      "en": "the animal"
+     }
+    },
+    {
+     "de": "der Hund, die Katze",
+     "meaning": {
+      "en": "the dog, the cat"
+     }
+    },
+    {
+     "de": "der Vogel, das Pferd",
+     "meaning": {
+      "en": "the bird, the horse"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "-los means without"
+   },
+   "lines": [
+    {
+     "de": "wolkenlos",
+     "meaning": {
+      "en": "cloudless (without clouds)"
+     }
+    },
+    {
+     "de": "arbeitslos",
+     "meaning": {
+      "en": "unemployed (without work)"
+     }
+    },
+    {
+     "de": "kostenlos",
+     "meaning": {
+      "en": "free of charge (without costs)"
+     }
+    },
+    {
+     "de": "Der Himmel ist wolkenlos.",
+     "meaning": {
+      "en": "The sky is cloudless."
+     }
+    },
+    {
+     "de": "Die Stadt am See ist schön.",
+     "meaning": {
+      "en": "The town by the lake is beautiful."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "weather-match-1",
+   "de": "der Regen",
+   "meaning": {
+    "en": "the rain"
+   }
+  },
+  {
+   "id": "weather-match-2",
+   "de": "der Schnee",
+   "meaning": {
+    "en": "the snow"
+   }
+  },
+  {
+   "id": "weather-match-3",
+   "de": "der Wind",
+   "meaning": {
+    "en": "the wind"
+   }
+  },
+  {
+   "id": "weather-match-4",
+   "de": "die Wolke",
+   "meaning": {
+    "en": "the cloud"
+   }
+  },
+  {
+   "id": "weather-match-5",
+   "de": "das Gewitter",
+   "meaning": {
+    "en": "the thunderstorm"
+   }
+  },
+  {
+   "id": "weather-match-6",
+   "de": "heiß",
+   "meaning": {
+    "en": "hot"
+   }
+  },
+  {
+   "id": "weather-match-7",
+   "de": "der Baum",
+   "meaning": {
+    "en": "the tree"
+   }
+  },
+  {
+   "id": "weather-match-8",
+   "de": "der Wald",
+   "meaning": {
+    "en": "the forest"
+   }
+  },
+  {
+   "id": "weather-match-9",
+   "de": "der Berg",
+   "meaning": {
+    "en": "the mountain"
+   }
+  },
+  {
+   "id": "weather-match-10",
+   "de": "der See",
+   "meaning": {
+    "en": "the lake"
+   }
+  },
+  {
+   "id": "weather-match-11",
+   "de": "der Fluss",
+   "meaning": {
+    "en": "the river"
+   }
+  },
+  {
+   "id": "weather-match-12",
+   "de": "das Tier",
+   "meaning": {
+    "en": "the animal"
+   }
+  },
+  {
+   "id": "weather-match-13",
+   "de": "der Vogel",
+   "meaning": {
+    "en": "the bird"
+   }
+  },
+  {
+   "id": "weather-match-14",
+   "de": "kostenlos",
+   "meaning": {
+    "en": "free of charge"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "weather-fill-1",
+   "type": "fill",
+   "cue": "regnen",
+   "text": "Es ….",
+   "answers": [
+    "regnet"
+   ],
+   "meaning": {
+    "en": "It is raining."
+   }
+  },
+  {
+   "id": "weather-fill-2",
+   "type": "fill",
+   "cue": "schneien",
+   "text": "Es ….",
+   "answers": [
+    "schneit"
+   ],
+   "meaning": {
+    "en": "It is snowing."
+   }
+  },
+  {
+   "id": "weather-fill-3",
+   "type": "fill",
+   "cue": "scheinen",
+   "text": "Die Sonne ….",
+   "answers": [
+    "scheint"
+   ],
+   "meaning": {
+    "en": "The sun is shining."
+   }
+  },
+  {
+   "id": "weather-fill-4",
+   "type": "fill",
+   "text": "Wie ist das …?",
+   "answers": [
+    "Wetter"
+   ],
+   "meaning": {
+    "en": "What is the weather like?"
+   }
+  },
+  {
+   "id": "weather-fill-5",
+   "type": "fill",
+   "text": "Es sind dreißig ….",
+   "answers": [
+    "Grad"
+   ],
+   "meaning": {
+    "en": "It is thirty degrees."
+   }
+  },
+  {
+   "id": "weather-fill-6",
+   "type": "fill",
+   "text": "Hamburg liegt … Norden.",
+   "answers": [
+    "im"
+   ],
+   "meaning": {
+    "en": "Hamburg is in the north."
+   },
+   "why": {
+    "en": "<de>in</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "weather-fill-7",
+   "type": "fill",
+   "text": "Der Himmel ist ….",
+   "answers": [
+    "wolkenlos"
+   ],
+   "meaning": {
+    "en": "The sky is cloudless."
+   },
+   "why": {
+    "en": "Ends in <de>los</de>."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "weather-build-1",
+   "type": "build",
+   "tiles": [
+    "heute",
+    "scheint",
+    "die",
+    "Sonne"
+   ],
+   "end": ".",
+   "also": [
+    "Die Sonne scheint heute."
+   ],
+   "meaning": {
+    "en": "Today the sun is shining."
+   }
+  },
+  {
+   "id": "weather-build-2",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "ist",
+    "das",
+    "Wetter",
+    "bei",
+    "euch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is the weather like where you are?"
+   }
+  },
+  {
+   "id": "weather-build-3",
+   "type": "build",
+   "tiles": [
+    "im",
+    "Winter",
+    "ist",
+    "es",
+    "sehr",
+    "kalt"
+   ],
+   "end": ".",
+   "also": [
+    "Es ist im Winter sehr kalt.",
+    "Es ist sehr kalt im Winter."
+   ],
+   "meaning": {
+    "en": "In winter it is very cold."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "weather-hear-1",
+   "type": "hear",
+   "answers": [
+    "Es regnet."
+   ],
+   "meaning": {
+    "en": "It is raining."
+   }
+  },
+  {
+   "id": "weather-hear-2",
+   "type": "hear",
+   "answers": [
+    "Im Süden scheint die Sonne."
+   ],
+   "meaning": {
+    "en": "In the south the sun is shining."
+   }
+  },
+  {
+   "id": "weather-hear-3",
+   "type": "hear",
+   "answers": [
+    "Es ist windig und kalt."
+   ],
+   "meaning": {
+    "en": "It is windy and cold."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "weather-write-1",
+   "type": "write",
+   "answers": [
+    "Es ist sehr heiß."
+   ],
+   "meaning": {
+    "en": "It is very hot."
+   }
+  },
+  {
+   "id": "weather-write-2",
+   "type": "write",
+   "answers": [
+    "Die Sonne scheint."
+   ],
+   "meaning": {
+    "en": "The sun is shining."
+   }
+  },
+  {
+   "id": "weather-write-3",
+   "type": "write",
+   "answers": [
+    "Es regnet heute.",
+    "Heute regnet es."
+   ],
+   "meaning": {
+    "en": "It is raining today."
+   }
+  },
+  {
+   "id": "weather-write-4",
+   "type": "write",
+   "answers": [
+    "Wie ist das Wetter?"
+   ],
+   "meaning": {
+    "en": "What is the weather like?"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "weather-mixed-1",
+   "type": "fill",
+   "text": "München liegt im ….",
+   "answers": [
+    "Süden"
+   ],
+   "meaning": {
+    "en": "Munich is in the south."
+   }
+  },
+  {
+   "id": "weather-mixed-2",
+   "type": "fill",
+   "text": "Das Museum ist am Sonntag ….",
+   "answers": [
+    "kostenlos"
+   ],
+   "meaning": {
+    "en": "The museum is free on Sunday."
+   },
+   "why": {
+    "en": "Ends in <de>los</de>."
+   }
+  },
+  {
+   "id": "weather-mixed-3",
+   "type": "build",
+   "tiles": [
+    "gestern",
+    "hat",
+    "es",
+    "geregnet"
+   ],
+   "end": ".",
+   "also": [
+    "Es hat gestern geregnet."
+   ],
+   "meaning": {
+    "en": "It rained yesterday."
+   }
+  },
+  {
+   "id": "weather-mixed-4",
+   "type": "write",
+   "answers": [
+    "Es schneit."
+   ],
+   "meaning": {
+    "en": "It is snowing."
+   }
+  },
+  {
+   "id": "weather-mixed-5",
+   "type": "write",
+   "answers": [
+    "Es sind zehn Grad."
+   ],
+   "meaning": {
+    "en": "It is ten degrees."
+   }
+  },
+  {
+   "id": "weather-mixed-6",
+   "type": "write",
+   "answers": [
+    "Im Sommer ist es warm.",
+    "Es ist im Sommer warm.",
+    "Es ist warm im Sommer."
+   ],
+   "meaning": {
+    "en": "In summer it is warm."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Heute ist es warm und die Sonne scheint.",
+   "meaning": {
+    "en": "Today it is warm and the sun is shining."
+   }
+  },
+  {
+   "de": "Im Winter schneit es oft.",
+   "meaning": {
+    "en": "In winter it often snows."
+   }
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo } from 'react';
 import { z } from 'zod';
 import type { ExamPart, Exercise } from '@/content/schema';
-import type { Attempt, CivicsAttempt, Mode, Review, VocabRating } from '@/core/types';
+import type { Attempt, CivicsAttempt, CourseAttempt, Mode, Review, VocabRating } from '@/core/types';
 import { joined, readAll, toBackup, type Backup } from './backup';
 import { db, type AppDatabase } from './db';
 import { newId } from './id';
@@ -146,6 +146,14 @@ export async function recordCivics(answers: { questionId: string; right: boolean
   });
 }
 
+/** Saves one answer in the A1 topics. */
+export async function recordCourse(exerciseId: string, right: boolean, response: string): Promise<void> {
+  await save({
+    attempts: [{ id: newId(), deviceId: deviceId(), at: Date.now(), track: 'course', examPart: 'course', mode: 'practice', exerciseId, points: right ? 1 : 0, maxPoints: 1, responses: response, errorTags: [], durationMs: 0, selfRated: false }],
+    reviews: [],
+  });
+}
+
 /** Progress for the A1 exam. The civics test is counted separately and never affects it. */
 export interface Progress {
   attempts: Attempt[];
@@ -161,4 +169,9 @@ export function useProgress(): Progress | undefined {
 export function useCivicsAttempts(): CivicsAttempt[] | undefined {
   const entries = useEntries();
   return useMemo(() => entries?.attempts.filter((one): one is CivicsAttempt => one.track === 'lid'), [entries]);
+}
+
+export function useCourseAttempts(): CourseAttempt[] | undefined {
+  const entries = useEntries();
+  return useMemo(() => entries?.attempts.filter((one): one is CourseAttempt => one.track === 'course'), [entries]);
 }

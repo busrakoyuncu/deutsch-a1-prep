@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { exercises } from '@/content/loader';
 import type { DrillChoice, DrillOrder } from '@/content/schema';
 import { checkOrder, choiceSentence, mixedTiles, sentenceFrom, solution, tileLabels } from './drill';
-import { introductionSentences, spelled } from './introduction';
+import { checkIntroduction, introductionSentences, spelled } from './introduction';
 
 const drills = exercises.filter((item): item is DrillOrder => item.type === 'drill_order');
 
@@ -85,5 +85,46 @@ describe('introduction', () => {
   it('spells a name', () => {
     expect(spelled('Elif')).toBe('E – L – I – F');
     expect(spelled(' Weiß ')).toBe('W – E – I – ß');
+  });
+});
+
+describe('spoken introduction', () => {
+  const data = { name: 'Elif', age: '30', country: 'der Türkei', city: 'Berlin', languages: 'Türkisch und Englisch', job: 'Softwareentwicklerin', hobby: 'Kochen' };
+  const verdicts = (said: string, from = data) => Object.fromEntries(checkIntroduction(from, said).map(({ key, verdict }) => [key, verdict]));
+  const all = (verdict: string) => Object.fromEntries(Object.keys(data).map((key) => [key, verdict]));
+
+  it('finds every sentence in text without full stops, as speech recognition writes it', () => {
+    const said = 'ich heiße Elif ich bin 30 Jahre alt ich komme aus der Türkei ich wohne in Berlin ich spreche Türkisch und Englisch ich bin Software Entwicklerin von Beruf mein Hobby ist Kochen';
+    expect(verdicts(said)).toEqual(all('good'));
+    expect(checkIntroduction(data, said).filter(({ order }) => order)).toEqual([]);
+  });
+
+  it('finds its own sentences, and other right ways to say them in any order', () => {
+    expect(verdicts(introductionSentences(data).join(' '))).toEqual(all('good'));
+    const said = 'Mein Name ist Elif und ich koche gern. In Berlin wohne ich. Ich bin dreißig. Ich arbeite als Softwareentwicklerin. Ich spreche Englisch und Türkisch und ich komme aus der Türkei.';
+    expect(verdicts(said)).toEqual(all('good'));
+    expect(checkIntroduction(data, said).filter(({ order }) => order)).toEqual([]);
+  });
+
+  it('tells a different detail, a word alone and a missing sentence apart', () => {
+    expect(verdicts('ich heiße Elis ich bin 13 Jahre alt ich wohne in Hamburg Kochen')).toEqual({
+      name: 'detail', age: 'detail', country: 'missing', city: 'detail', languages: 'missing', job: 'missing', hobby: 'sentence',
+    });
+  });
+
+  it('does not take the city from a sentence about something else', () => {
+    expect(verdicts('ich komme aus Berlin ich wohne in Hamburg').city).not.toBe('good');
+  });
+
+  it('points out a word order that is surely wrong', () => {
+    const order = (said: string, field: string) => checkIntroduction(data, said).find(({ key }) => key === field)?.order;
+    expect(order('ich heiße Elif ich in Berlin wohne', 'city')).toEqual({ issue: 'verb-second', said: 'ich in Berlin wohne', suggestion: 'Ich wohne in Berlin.' });
+    expect(order('ich gern koche', 'hobby')?.issue).toBe('verb-second');
+    // Behind "weil" the verb stands at the end.
+    expect(order('ich spreche Deutsch weil ich in Berlin wohne', 'city')).toBeUndefined();
+  });
+
+  it('only looks at the details that were written', () => {
+    expect(verdicts('ich heiße Elif', { ...data, age: '', country: '', city: '', languages: '', job: '', hobby: '' })).toEqual({ name: 'good' });
   });
 });

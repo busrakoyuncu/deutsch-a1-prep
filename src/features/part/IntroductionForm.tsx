@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { introductionSentences, spelled, type IntroductionData } from '@/core/introduction';
+import { checkIntroduction, introductionSentences, spelled, type IntroductionData, type IntroductionFinding } from '@/core/introduction';
 import { settingsStore, updateSettings } from '@/db/local';
+import { SayBox } from '@/features/trainers/SayBox';
+import { Button } from '@/ui/Button';
 import { ExtraKeys } from '@/ui/ExtraKeys';
 import { Card } from '@/ui/Card';
-import { German } from '@/ui/German';
+import { German, Mixed } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
 import { Note } from '@/ui/Note';
 
@@ -67,6 +69,70 @@ export function IntroductionSentences() {
           <p className="mt-6">{t('intro.spell')}</p>
           <p lang="de" className="mt-2 text-xl font-semibold">{spelled(introduction.name)}</p>
         </>
+      )}
+    </Card>
+  );
+}
+
+const toneOf = ({ verdict, order }: IntroductionFinding) => (order ? 'wrong' : verdict === 'good' ? 'right' : 'info');
+
+/** The introduction said aloud (or typed), compared with the sentences above. It gives no points: nobody can fail their own introduction. */
+export function IntroductionSpeaking() {
+  const { t } = useTranslation();
+  const { introduction } = settingsStore.use();
+  const [said, setSaid] = useState('');
+  const [findings, setFindings] = useState<IntroductionFinding[]>();
+  const ready = introductionSentences(introduction).length > 0;
+  const check = () => {
+    if (ready && said.trim() !== '') setFindings(checkIntroduction(introduction, said));
+  };
+  return (
+    <Card label={t('intro.say')}>
+      {ready ? (
+        <>
+          <p className="mb-5">{t('intro.sayText')}</p>
+          <SayBox
+            label={t('intro.sayLabel')}
+            rows={4}
+            value={said}
+            onChange={(text) => {
+              setSaid(text);
+              // What was found belongs to the old text.
+              setFindings(undefined);
+            }}
+            onSubmit={check}
+          />
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Button onClick={check} disabled={said.trim() === ''}>{t('common.check')}</Button>
+          </div>
+          <div aria-live="polite">
+            {findings && (
+              <>
+                <p className="mt-6 font-semibold">{t(findings.every((finding) => toneOf(finding) === 'right') ? 'intro.allHeard' : 'intro.someHeard')}</p>
+                <ul className="mt-4 grid gap-3">
+                  {findings.map((finding) => (
+                    <li key={finding.key}>
+                      <Note tone={toneOf(finding)}>
+                        <German className="font-semibold">{finding.sentence}</German>
+                        <span className="block text-muted">{t(`intro.heard.${finding.verdict}`)}</span>
+                        {finding.order && (
+                          <span className="mt-1 block">
+                            <Mixed text={t(`message.order.${finding.order.issue}`)} />
+                            <span lang="de" className="block text-muted">{finding.order.said}</span>
+                            {finding.order.suggestion && <span lang="de" className="block font-semibold">→ {finding.order.suggestion}</span>}
+                          </span>
+                        )}
+                      </Note>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-5 text-sm text-muted">{t('speaking.limits')}</p>
+              </>
+            )}
+          </div>
+        </>
+      ) : (
+        <p className="text-muted">{t('intro.sayEmpty')}</p>
       )}
     </Card>
   );

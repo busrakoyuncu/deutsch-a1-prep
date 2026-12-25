@@ -1,0 +1,609 @@
+{
+ "id": "directions",
+ "level": "A1.2",
+ "de": "Links, rechts, geradeaus",
+ "title": {
+  "en": "Asking for and giving directions"
+ },
+ "summary": {
+  "en": "Find your way and help others to find theirs."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Asking"
+   },
+   "lines": [
+    {
+     "de": "Wie komme ich zum Bahnhof?",
+     "meaning": {
+      "en": "How do I get to the station?"
+     }
+    },
+    {
+     "de": "Wie komme ich zur Post?",
+     "meaning": {
+      "en": "How do I get to the post office?"
+     }
+    },
+    {
+     "de": "Ist das weit?",
+     "meaning": {
+      "en": "Is that far?"
+     }
+    },
+    {
+     "de": "Nein, das ist ganz nah.",
+     "meaning": {
+      "en": "No, that is very near."
+     }
+    },
+    {
+     "de": "Zehn Minuten zu Fuß.",
+     "meaning": {
+      "en": "Ten minutes on foot."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>zu</de>: to a place in town"
+   },
+   "text": {
+    "en": "<de>zu</de> joins with the article: <de>zu dem</de> becomes <de>zum</de>, <de>zu der</de> becomes <de>zur</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "The place"
+     },
+     {
+      "en": "To the place"
+     }
+    ],
+    "rows": [
+     [
+      "der Bahnhof",
+      "zum Bahnhof"
+     ],
+     [
+      "das Museum",
+      "zum Museum"
+     ],
+     [
+      "die Post",
+      "zur Post"
+     ],
+     [
+      "die Schule",
+      "zur Schule"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Ich gehe zu die Post.",
+     "right": "Ich gehe zur Post.",
+     "why": {
+      "en": "With <de>die</de> words it is <de>zur</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Giving directions"
+   },
+   "text": {
+    "en": "Put the verb first, then <de>Sie</de>. That is a polite instruction."
+   },
+   "lines": [
+    {
+     "de": "Gehen Sie geradeaus.",
+     "meaning": {
+      "en": "Go straight on."
+     }
+    },
+    {
+     "de": "Gehen Sie nach links.",
+     "meaning": {
+      "en": "Go left."
+     }
+    },
+    {
+     "de": "Gehen Sie nach rechts.",
+     "meaning": {
+      "en": "Go right."
+     }
+    },
+    {
+     "de": "Gehen Sie die Straße entlang.",
+     "meaning": {
+      "en": "Go along the street."
+     }
+    },
+    {
+     "de": "Gehen Sie über die Brücke.",
+     "meaning": {
+      "en": "Go over the bridge."
+     }
+    },
+    {
+     "de": "Nehmen Sie die erste Straße links.",
+     "meaning": {
+      "en": "Take the first street on the left."
+     }
+    },
+    {
+     "de": "Nehmen Sie die zweite Straße rechts.",
+     "meaning": {
+      "en": "Take the second street on the right."
+     }
+    },
+    {
+     "de": "Fahren Sie bis zur Ampel.",
+     "meaning": {
+      "en": "Drive as far as the traffic lights."
+     }
+    },
+    {
+     "de": "Biegen Sie an der Ecke rechts ab.",
+     "meaning": {
+      "en": "Turn right at the corner."
+     }
+    },
+    {
+     "de": "Der Bahnhof ist auf der linken Seite.",
+     "meaning": {
+      "en": "The station is on the left side."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>zu</de>, <de>nach</de> or <de>in</de>?"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "For"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "zu",
+      {
+       "en": "a place or a person"
+      },
+      "zum Arzt, zu Anna"
+     ],
+     [
+      "nach",
+      {
+       "en": "a city or most countries"
+      },
+      "nach Köln, nach Spanien"
+     ],
+     [
+      "in",
+      {
+       "en": "going inside; countries with an article"
+      },
+      "ins Kino, in die Türkei"
+     ],
+     [
+      "nach Hause",
+      {
+       "en": "home"
+      },
+      "Ich gehe nach Hause."
+     ],
+     [
+      "zu Hause",
+      {
+       "en": "at home"
+      },
+      "Ich bin zu Hause."
+     ]
+    ]
+   }
+  }
+ ],
+ "match": [
+  {
+   "id": "directions-match-1",
+   "de": "links",
+   "meaning": {
+    "en": "left"
+   }
+  },
+  {
+   "id": "directions-match-2",
+   "de": "rechts",
+   "meaning": {
+    "en": "right"
+   }
+  },
+  {
+   "id": "directions-match-3",
+   "de": "geradeaus",
+   "meaning": {
+    "en": "straight on"
+   }
+  },
+  {
+   "id": "directions-match-4",
+   "de": "weit",
+   "meaning": {
+    "en": "far"
+   }
+  },
+  {
+   "id": "directions-match-5",
+   "de": "nah",
+   "meaning": {
+    "en": "near"
+   }
+  },
+  {
+   "id": "directions-match-6",
+   "de": "die Brücke",
+   "meaning": {
+    "en": "the bridge"
+   }
+  },
+  {
+   "id": "directions-match-7",
+   "de": "die Ampel",
+   "meaning": {
+    "en": "the traffic lights"
+   }
+  },
+  {
+   "id": "directions-match-8",
+   "de": "die Ecke",
+   "meaning": {
+    "en": "the corner"
+   }
+  },
+  {
+   "id": "directions-match-9",
+   "de": "nach Hause",
+   "meaning": {
+    "en": "(going) home"
+   }
+  },
+  {
+   "id": "directions-match-10",
+   "de": "zu Hause",
+   "meaning": {
+    "en": "at home"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "directions-fill-1",
+   "type": "fill",
+   "text": "Wie komme ich … Bahnhof?",
+   "answers": [
+    "zum"
+   ],
+   "meaning": {
+    "en": "How do I get to the station?"
+   },
+   "why": {
+    "en": "<de>zu</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "directions-fill-2",
+   "type": "fill",
+   "text": "Wie komme ich … Post?",
+   "answers": [
+    "zur"
+   ],
+   "meaning": {
+    "en": "How do I get to the post office?"
+   },
+   "why": {
+    "en": "<de>zu</de> and <de>der</de> in one word."
+   }
+  },
+  {
+   "id": "directions-fill-3",
+   "type": "fill",
+   "text": "Gehen Sie ….",
+   "answers": [
+    "geradeaus"
+   ],
+   "meaning": {
+    "en": "Go straight on."
+   }
+  },
+  {
+   "id": "directions-fill-4",
+   "type": "fill",
+   "text": "Nehmen Sie die erste Straße ….",
+   "answers": [
+    "links"
+   ],
+   "meaning": {
+    "en": "Take the first street on the left."
+   }
+  },
+  {
+   "id": "directions-fill-5",
+   "type": "fill",
+   "text": "Ich gehe … Hause.",
+   "answers": [
+    "nach"
+   ],
+   "meaning": {
+    "en": "I am going home."
+   },
+   "why": {
+    "en": "Going there."
+   }
+  },
+  {
+   "id": "directions-fill-6",
+   "type": "fill",
+   "text": "Ich bin … Hause.",
+   "answers": [
+    "zu"
+   ],
+   "meaning": {
+    "en": "I am at home."
+   },
+   "why": {
+    "en": "Being there."
+   }
+  },
+  {
+   "id": "directions-fill-7",
+   "type": "fill",
+   "text": "Ich fahre … Köln.",
+   "answers": [
+    "nach"
+   ],
+   "meaning": {
+    "en": "I am going to Cologne."
+   },
+   "why": {
+    "en": "A city."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "directions-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "komme",
+    "ich",
+    "zum",
+    "Museum"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How do I get to the museum?"
+   }
+  },
+  {
+   "id": "directions-build-2",
+   "type": "build",
+   "tiles": [
+    "Gehen",
+    "Sie",
+    "nach",
+    "rechts"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Go right."
+   }
+  },
+  {
+   "id": "directions-build-3",
+   "type": "build",
+   "tiles": [
+    "Nehmen",
+    "Sie",
+    "die",
+    "zweite",
+    "Straße",
+    "links"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Take the second street on the left."
+   }
+  },
+  {
+   "id": "directions-build-4",
+   "type": "build",
+   "tiles": [
+    "ist",
+    "das",
+    "weit",
+    "von",
+    "hier"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Is that far from here?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "directions-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wie komme ich zur Apotheke?"
+   ],
+   "meaning": {
+    "en": "How do I get to the pharmacy?"
+   }
+  },
+  {
+   "id": "directions-hear-2",
+   "type": "hear",
+   "answers": [
+    "Gehen Sie geradeaus."
+   ],
+   "meaning": {
+    "en": "Go straight on."
+   }
+  },
+  {
+   "id": "directions-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das ist nicht weit."
+   ],
+   "meaning": {
+    "en": "That is not far."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "directions-write-1",
+   "type": "write",
+   "answers": [
+    "Wie komme ich zum Bahnhof?"
+   ],
+   "meaning": {
+    "en": "How do I get to the station?"
+   }
+  },
+  {
+   "id": "directions-write-2",
+   "type": "write",
+   "answers": [
+    "Gehen Sie nach links.",
+    "Gehen Sie links."
+   ],
+   "meaning": {
+    "en": "Go left."
+   }
+  },
+  {
+   "id": "directions-write-3",
+   "type": "write",
+   "answers": [
+    "Ist das weit?"
+   ],
+   "meaning": {
+    "en": "Is that far?"
+   }
+  },
+  {
+   "id": "directions-write-4",
+   "type": "write",
+   "answers": [
+    "Ich gehe nach Hause."
+   ],
+   "meaning": {
+    "en": "I am going home. (on foot)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "directions-mixed-1",
+   "type": "fill",
+   "text": "Gehen Sie … die Brücke.",
+   "answers": [
+    "über"
+   ],
+   "meaning": {
+    "en": "Go over the bridge."
+   }
+  },
+  {
+   "id": "directions-mixed-2",
+   "type": "fill",
+   "text": "Ich gehe … Arzt.",
+   "answers": [
+    "zum"
+   ],
+   "meaning": {
+    "en": "I am going to the doctor."
+   },
+   "why": {
+    "en": "<de>zu</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "directions-mixed-3",
+   "type": "build",
+   "tiles": [
+    "Fahren",
+    "Sie",
+    "bis",
+    "zur",
+    "Ampel"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Drive as far as the traffic lights."
+   }
+  },
+  {
+   "id": "directions-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wie komme ich zur Schule?"
+   ],
+   "meaning": {
+    "en": "How do I get to the school?"
+   }
+  },
+  {
+   "id": "directions-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich bin zu Hause."
+   ],
+   "meaning": {
+    "en": "I am at home."
+   }
+  },
+  {
+   "id": "directions-mixed-6",
+   "type": "write",
+   "answers": [
+    "Nehmen Sie die erste Straße rechts."
+   ],
+   "meaning": {
+    "en": "Take the first street on the right."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+   "meaning": {
+    "en": "Excuse me, how do I get to the station?"
+   }
+  },
+  {
+   "de": "Gehen Sie geradeaus und dann nach links.",
+   "meaning": {
+    "en": "Go straight on and then left."
+   }
+  }
+ ]
+}

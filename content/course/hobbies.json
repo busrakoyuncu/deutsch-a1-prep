@@ -1,0 +1,624 @@
+{
+ "id": "hobbies",
+ "level": "A1.1",
+ "de": "Freizeit und Hobbys",
+ "title": {
+  "en": "Free time and hobbies"
+ },
+ "summary": {
+  "en": "Say what you like to do and how often."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "<de>gern</de>: you like doing it"
+   },
+   "text": {
+    "en": "Put <de>gern</de> after the verb and it means that you like doing it. <de>nicht gern</de> means that you do not."
+   },
+   "lines": [
+    {
+     "de": "Ich koche gern.",
+     "meaning": {
+      "en": "I like cooking."
+     }
+    },
+    {
+     "de": "Ich spiele gern Fußball.",
+     "meaning": {
+      "en": "I like playing football."
+     }
+    },
+    {
+     "de": "Ich tanze nicht gern.",
+     "meaning": {
+      "en": "I do not like dancing."
+     }
+    },
+    {
+     "de": "Was machst du gern?",
+     "meaning": {
+      "en": "What do you like doing? (to a friend)"
+     }
+    },
+    {
+     "de": "Was sind Ihre Hobbys?",
+     "meaning": {
+      "en": "What are your hobbies? (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Things people do"
+   },
+   "lines": [
+    {
+     "de": "Musik hören, Musik machen",
+     "meaning": {
+      "en": "to listen to music, to make music"
+     }
+    },
+    {
+     "de": "Freunde treffen",
+     "meaning": {
+      "en": "to meet friends"
+     }
+    },
+    {
+     "de": "Bücher lesen",
+     "meaning": {
+      "en": "to read books"
+     }
+    },
+    {
+     "de": "schwimmen, wandern",
+     "meaning": {
+      "en": "to swim, to hike"
+     }
+    },
+    {
+     "de": "Fahrrad fahren",
+     "meaning": {
+      "en": "to ride a bicycle"
+     }
+    },
+    {
+     "de": "Filme sehen",
+     "meaning": {
+      "en": "to watch films"
+     }
+    },
+    {
+     "de": "im Internet surfen",
+     "meaning": {
+      "en": "to surf the internet"
+     }
+    },
+    {
+     "de": "im Garten arbeiten",
+     "meaning": {
+      "en": "to work in the garden"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Verbs that change their vowel"
+   },
+   "text": {
+    "en": "With <de>du</de> and <de>er, sie, es</de> these verbs change like <de>sprechen</de>. All other persons are normal."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Verb"
+     },
+     "ich",
+     "du",
+     "er, sie"
+    ],
+    "rows": [
+     [
+      "lesen",
+      "lese",
+      "liest",
+      "liest"
+     ],
+     [
+      "sehen",
+      "sehe",
+      "siehst",
+      "sieht"
+     ],
+     [
+      "treffen",
+      "treffe",
+      "triffst",
+      "trifft"
+     ],
+     [
+      "fahren",
+      "fahre",
+      "fährst",
+      "fährt"
+     ],
+     [
+      "schlafen",
+      "schlafe",
+      "schläfst",
+      "schläft"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Er fahrt gern Fahrrad.",
+     "right": "Er fährt gern Fahrrad.",
+     "why": {
+      "en": "With <de>er</de> the a gets dots."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "How often?"
+   },
+   "lines": [
+    {
+     "de": "immer",
+     "meaning": {
+      "en": "always"
+     }
+    },
+    {
+     "de": "oft",
+     "meaning": {
+      "en": "often"
+     }
+    },
+    {
+     "de": "manchmal",
+     "meaning": {
+      "en": "sometimes"
+     }
+    },
+    {
+     "de": "nie",
+     "meaning": {
+      "en": "never"
+     }
+    },
+    {
+     "de": "jeden Tag",
+     "meaning": {
+      "en": "every day"
+     }
+    },
+    {
+     "de": "Ich lese oft.",
+     "meaning": {
+      "en": "I often read."
+     }
+    },
+    {
+     "de": "Er kocht nie.",
+     "meaning": {
+      "en": "He never cooks."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "hobbies-match-1",
+   "de": "kochen",
+   "meaning": {
+    "en": "to cook"
+   }
+  },
+  {
+   "id": "hobbies-match-2",
+   "de": "tanzen",
+   "meaning": {
+    "en": "to dance"
+   }
+  },
+  {
+   "id": "hobbies-match-3",
+   "de": "schwimmen",
+   "meaning": {
+    "en": "to swim"
+   }
+  },
+  {
+   "id": "hobbies-match-4",
+   "de": "wandern",
+   "meaning": {
+    "en": "to hike"
+   }
+  },
+  {
+   "id": "hobbies-match-5",
+   "de": "lesen",
+   "meaning": {
+    "en": "to read"
+   }
+  },
+  {
+   "id": "hobbies-match-6",
+   "de": "treffen",
+   "meaning": {
+    "en": "to meet"
+   }
+  },
+  {
+   "id": "hobbies-match-7",
+   "de": "spielen",
+   "meaning": {
+    "en": "to play"
+   }
+  },
+  {
+   "id": "hobbies-match-8",
+   "de": "hören",
+   "meaning": {
+    "en": "to hear, to listen"
+   }
+  },
+  {
+   "id": "hobbies-match-9",
+   "de": "immer",
+   "meaning": {
+    "en": "always"
+   }
+  },
+  {
+   "id": "hobbies-match-10",
+   "de": "oft",
+   "meaning": {
+    "en": "often"
+   }
+  },
+  {
+   "id": "hobbies-match-11",
+   "de": "manchmal",
+   "meaning": {
+    "en": "sometimes"
+   }
+  },
+  {
+   "id": "hobbies-match-12",
+   "de": "nie",
+   "meaning": {
+    "en": "never"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "hobbies-fill-1",
+   "type": "fill",
+   "text": "Ich koche ….",
+   "answers": [
+    "gern"
+   ],
+   "meaning": {
+    "en": "I like cooking."
+   }
+  },
+  {
+   "id": "hobbies-fill-2",
+   "type": "fill",
+   "cue": "lesen",
+   "text": "Er … gern.",
+   "answers": [
+    "liest"
+   ],
+   "meaning": {
+    "en": "He likes reading."
+   },
+   "why": {
+    "en": "With <de>er</de> the e becomes ie."
+   }
+  },
+  {
+   "id": "hobbies-fill-3",
+   "type": "fill",
+   "cue": "fahren",
+   "text": "Du … gern Fahrrad.",
+   "answers": [
+    "fährst"
+   ],
+   "meaning": {
+    "en": "You like cycling."
+   },
+   "why": {
+    "en": "With <de>du</de> the a gets dots."
+   }
+  },
+  {
+   "id": "hobbies-fill-4",
+   "type": "fill",
+   "cue": "treffen",
+   "text": "Sie … oft Freunde.",
+   "answers": [
+    "trifft"
+   ],
+   "meaning": {
+    "en": "She often meets friends."
+   },
+   "why": {
+    "en": "With <de>sie</de> for \"she\" the e becomes i."
+   }
+  },
+  {
+   "id": "hobbies-fill-5",
+   "type": "fill",
+   "cue": "spielen",
+   "text": "Wir … gern Fußball.",
+   "answers": [
+    "spielen"
+   ],
+   "meaning": {
+    "en": "We like playing football."
+   }
+  },
+  {
+   "id": "hobbies-fill-6",
+   "type": "fill",
+   "cue": "schlafen",
+   "text": "Er … gern.",
+   "answers": [
+    "schläft"
+   ],
+   "meaning": {
+    "en": "He likes sleeping."
+   },
+   "why": {
+    "en": "With <de>er</de> the a gets dots."
+   }
+  },
+  {
+   "id": "hobbies-fill-7",
+   "type": "fill",
+   "text": "Ich tanze ….",
+   "answers": [
+    "nie"
+   ],
+   "meaning": {
+    "en": "I never dance."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "hobbies-build-1",
+   "type": "build",
+   "tiles": [
+    "was",
+    "machst",
+    "du",
+    "gern"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What do you like doing?"
+   }
+  },
+  {
+   "id": "hobbies-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "höre",
+    "gern",
+    "Musik"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I like listening to music."
+   }
+  },
+  {
+   "id": "hobbies-build-3",
+   "type": "build",
+   "tiles": [
+    "Tom",
+    "fährt",
+    "jeden",
+    "Tag",
+    "Fahrrad"
+   ],
+   "end": ".",
+   "also": [
+    "Jeden Tag fährt Tom Fahrrad."
+   ],
+   "meaning": {
+    "en": "Tom rides his bicycle every day."
+   }
+  },
+  {
+   "id": "hobbies-build-4",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "tanze",
+    "nicht",
+    "gern"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not like dancing."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "hobbies-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich schwimme gern."
+   ],
+   "meaning": {
+    "en": "I like swimming."
+   }
+  },
+  {
+   "id": "hobbies-hear-2",
+   "type": "hear",
+   "answers": [
+    "Er liest jeden Tag."
+   ],
+   "meaning": {
+    "en": "He reads every day."
+   }
+  },
+  {
+   "id": "hobbies-hear-3",
+   "type": "hear",
+   "answers": [
+    "Was machst du gern?"
+   ],
+   "meaning": {
+    "en": "What do you like doing?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "hobbies-write-1",
+   "type": "write",
+   "answers": [
+    "Ich lese gern."
+   ],
+   "meaning": {
+    "en": "I like reading."
+   }
+  },
+  {
+   "id": "hobbies-write-2",
+   "type": "write",
+   "answers": [
+    "Er kocht oft."
+   ],
+   "meaning": {
+    "en": "He often cooks."
+   }
+  },
+  {
+   "id": "hobbies-write-3",
+   "type": "write",
+   "answers": [
+    "Wir treffen manchmal Freunde.",
+    "Manchmal treffen wir Freunde."
+   ],
+   "meaning": {
+    "en": "We sometimes meet friends."
+   }
+  },
+  {
+   "id": "hobbies-write-4",
+   "type": "write",
+   "answers": [
+    "Sie fährt gern Fahrrad."
+   ],
+   "meaning": {
+    "en": "She likes cycling."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "hobbies-mixed-1",
+   "type": "fill",
+   "cue": "sehen",
+   "text": "Du … gern Filme.",
+   "answers": [
+    "siehst"
+   ],
+   "meaning": {
+    "en": "You like watching films."
+   },
+   "why": {
+    "en": "With <de>du</de> the e becomes ie."
+   }
+  },
+  {
+   "id": "hobbies-mixed-2",
+   "type": "fill",
+   "text": "Er tanzt ….",
+   "answers": [
+    "immer"
+   ],
+   "meaning": {
+    "en": "He is always dancing."
+   }
+  },
+  {
+   "id": "hobbies-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "spiele",
+    "oft",
+    "Fußball"
+   ],
+   "end": ".",
+   "also": [
+    "Oft spiele ich Fußball."
+   ],
+   "meaning": {
+    "en": "I often play football."
+   }
+  },
+  {
+   "id": "hobbies-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich höre gern Musik."
+   ],
+   "meaning": {
+    "en": "I like listening to music."
+   }
+  },
+  {
+   "id": "hobbies-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich koche nicht gern."
+   ],
+   "meaning": {
+    "en": "I do not like cooking."
+   }
+  },
+  {
+   "id": "hobbies-mixed-6",
+   "type": "write",
+   "answers": [
+    "Was sind deine Hobbys?"
+   ],
+   "meaning": {
+    "en": "What are your hobbies? (to a friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich lese gern und treffe oft Freunde.",
+   "meaning": {
+    "en": "I like reading and often meet friends."
+   }
+  },
+  {
+   "de": "Was machst du gern?",
+   "meaning": {
+    "en": "What do you like doing?"
+   }
+  }
+ ]
+}

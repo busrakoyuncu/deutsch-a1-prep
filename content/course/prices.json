@@ -1,0 +1,573 @@
+{
+ "id": "prices",
+ "level": "A1.1",
+ "de": "Große Zahlen und Preise",
+ "title": {
+  "en": "Big numbers and prices"
+ },
+ "summary": {
+  "en": "Read a price tag, ask what something costs, and say numbers up to a million."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "From 100 upwards"
+   },
+   "text": {
+    "en": "Long numbers are written as one word. Big numbers use a point where English has a comma: 1.000."
+   },
+   "lines": [
+    {
+     "de": "hundert, zweihundert",
+     "meaning": {
+      "en": "100, 200"
+     }
+    },
+    {
+     "de": "dreihundert, fünfhundert, achthundert",
+     "meaning": {
+      "en": "300, 500, 800"
+     }
+    },
+    {
+     "de": "hundertfünfzig",
+     "meaning": {
+      "en": "150"
+     }
+    },
+    {
+     "de": "zweihundertfünfzig, fünfhundertzwanzig",
+     "meaning": {
+      "en": "250, 520"
+     }
+    },
+    {
+     "de": "dreihundertfünfundzwanzig",
+     "meaning": {
+      "en": "325"
+     }
+    },
+    {
+     "de": "tausend, zweitausend",
+     "meaning": {
+      "en": "1.000, 2.000"
+     }
+    },
+    {
+     "de": "zehntausend",
+     "meaning": {
+      "en": "10.000"
+     }
+    },
+    {
+     "de": "hunderttausend",
+     "meaning": {
+      "en": "100.000"
+     }
+    },
+    {
+     "de": "eine Million",
+     "meaning": {
+      "en": "1.000.000"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Prices"
+   },
+   "text": {
+    "en": "Prices use a comma. Say <de>Euro</de> in the middle, not at the end."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "You see"
+     },
+     {
+      "en": "You say"
+     }
+    ],
+    "rows": [
+     [
+      "3,50 €",
+      "drei Euro fünfzig"
+     ],
+     [
+      "19,99 €",
+      "neunzehn Euro neunundneunzig"
+     ],
+     [
+      "0,80 €",
+      "achtzig Cent"
+     ],
+     [
+      "149 €",
+      "hundertneunundvierzig Euro"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Asking"
+   },
+   "lines": [
+    {
+     "de": "Was kostet der Tisch?",
+     "meaning": {
+      "en": "What does the table cost?"
+     }
+    },
+    {
+     "de": "Der Tisch kostet neunzig Euro.",
+     "meaning": {
+      "en": "The table costs 90 euros."
+     }
+    },
+    {
+     "de": "Was kosten die Stühle?",
+     "meaning": {
+      "en": "What do the chairs cost?"
+     }
+    },
+    {
+     "de": "Wie viel kostet das?",
+     "meaning": {
+      "en": "How much is that?"
+     }
+    },
+    {
+     "de": "Das ist billig!",
+     "meaning": {
+      "en": "That is cheap!"
+     }
+    },
+    {
+     "de": "Das ist aber teuer!",
+     "meaning": {
+      "en": "That is really expensive!"
+     }
+    },
+    {
+     "de": "Das ist im Angebot.",
+     "meaning": {
+      "en": "That is on offer."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Was kostet die Stühle?",
+     "right": "Was kosten die Stühle?",
+     "why": {
+      "en": "Several chairs: <de>kosten</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What do you think of it?"
+   },
+   "lines": [
+    {
+     "de": "Wie finden Sie den Preis?",
+     "meaning": {
+      "en": "What do you think of the price? (polite)"
+     }
+    },
+    {
+     "de": "Ich finde das zu teuer.",
+     "meaning": {
+      "en": "I find that too expensive."
+     }
+    },
+    {
+     "de": "Das finde ich gut.",
+     "meaning": {
+      "en": "I like that. (I find that good.)"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "prices-match-1",
+   "de": "hundert",
+   "meaning": {
+    "en": "100"
+   }
+  },
+  {
+   "id": "prices-match-2",
+   "de": "tausend",
+   "meaning": {
+    "en": "1,000"
+   }
+  },
+  {
+   "id": "prices-match-3",
+   "de": "zehntausend",
+   "meaning": {
+    "en": "10,000"
+   }
+  },
+  {
+   "id": "prices-match-4",
+   "de": "eine Million",
+   "meaning": {
+    "en": "1,000,000"
+   }
+  },
+  {
+   "id": "prices-match-5",
+   "de": "zweihundert",
+   "meaning": {
+    "en": "200"
+   }
+  },
+  {
+   "id": "prices-match-6",
+   "de": "kosten",
+   "meaning": {
+    "en": "to cost"
+   }
+  },
+  {
+   "id": "prices-match-7",
+   "de": "der Preis",
+   "meaning": {
+    "en": "the price"
+   }
+  },
+  {
+   "id": "prices-match-8",
+   "de": "wie viel?",
+   "meaning": {
+    "en": "how much?"
+   }
+  },
+  {
+   "id": "prices-match-9",
+   "de": "das Angebot",
+   "meaning": {
+    "en": "the offer"
+   }
+  },
+  {
+   "id": "prices-match-10",
+   "de": "finden",
+   "meaning": {
+    "en": "to find, to think of"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "prices-fill-1",
+   "type": "fill",
+   "cue": "kosten",
+   "text": "Was … das Bett?",
+   "answers": [
+    "kostet"
+   ],
+   "meaning": {
+    "en": "What does the bed cost?"
+   },
+   "why": {
+    "en": "One thing: <de>es</de> gives the verb a t."
+   }
+  },
+  {
+   "id": "prices-fill-2",
+   "type": "fill",
+   "cue": "kosten",
+   "text": "Was … die Stühle?",
+   "answers": [
+    "kosten"
+   ],
+   "meaning": {
+    "en": "What do the chairs cost?"
+   },
+   "why": {
+    "en": "More than one thing."
+   }
+  },
+  {
+   "id": "prices-fill-3",
+   "type": "fill",
+   "text": "Das kostet zwei Euro ….",
+   "answers": [
+    "fünfzig"
+   ],
+   "meaning": {
+    "en": "That costs 2.50 euros."
+   }
+  },
+  {
+   "id": "prices-fill-4",
+   "type": "fill",
+   "text": "Wie … kostet das?",
+   "answers": [
+    "viel"
+   ],
+   "meaning": {
+    "en": "How much is that?"
+   }
+  },
+  {
+   "id": "prices-fill-5",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "dreihundert"
+   ],
+   "meaning": {
+    "en": "300"
+   },
+   "why": {
+    "en": "One word."
+   }
+  },
+  {
+   "id": "prices-fill-6",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "fünfhundertzwanzig"
+   ],
+   "meaning": {
+    "en": "520"
+   },
+   "why": {
+    "en": "One word, without <de>und</de> in the middle."
+   }
+  },
+  {
+   "id": "prices-fill-7",
+   "type": "fill",
+   "cue": "finden",
+   "text": "Ich … das zu teuer.",
+   "answers": [
+    "finde"
+   ],
+   "meaning": {
+    "en": "I find that too expensive."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "prices-build-1",
+   "type": "build",
+   "tiles": [
+    "was",
+    "kostet",
+    "die",
+    "Lampe"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What does the lamp cost?"
+   }
+  },
+  {
+   "id": "prices-build-2",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Schrank",
+    "kostet",
+    "zweihundert",
+    "Euro"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The wardrobe costs 200 euros."
+   }
+  },
+  {
+   "id": "prices-build-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "aber",
+    "teuer"
+   ],
+   "end": "!",
+   "meaning": {
+    "en": "That is really expensive!"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "prices-hear-1",
+   "type": "hear",
+   "answers": [
+    "Was kostet das?"
+   ],
+   "meaning": {
+    "en": "What does that cost?"
+   }
+  },
+  {
+   "id": "prices-hear-2",
+   "type": "hear",
+   "answers": [
+    "Der Tisch kostet neunzig Euro."
+   ],
+   "meaning": {
+    "en": "The table costs 90 euros."
+   }
+  },
+  {
+   "id": "prices-hear-3",
+   "type": "hear",
+   "answers": [
+    "zweihundertfünfzig"
+   ],
+   "meaning": {
+    "en": "250"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "prices-write-1",
+   "type": "write",
+   "answers": [
+    "Wie viel kostet das?",
+    "Was kostet das?"
+   ],
+   "meaning": {
+    "en": "How much is that?"
+   }
+  },
+  {
+   "id": "prices-write-2",
+   "type": "write",
+   "answers": [
+    "Das Sofa kostet tausend Euro.",
+    "Das Sofa kostet 1000 Euro.",
+    "Das Sofa kostet eintausend Euro."
+   ],
+   "meaning": {
+    "en": "The sofa costs a thousand euros."
+   }
+  },
+  {
+   "id": "prices-write-3",
+   "type": "write",
+   "answers": [
+    "Das ist zu teuer."
+   ],
+   "meaning": {
+    "en": "That is too expensive."
+   }
+  },
+  {
+   "id": "prices-write-4",
+   "type": "write",
+   "answers": [
+    "Was kosten die Stühle?",
+    "Wie viel kosten die Stühle?"
+   ],
+   "meaning": {
+    "en": "What do the chairs cost?"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "prices-mixed-1",
+   "type": "fill",
+   "text": "Das ist im ….",
+   "answers": [
+    "Angebot"
+   ],
+   "meaning": {
+    "en": "That is on offer."
+   }
+  },
+  {
+   "id": "prices-mixed-2",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "zweitausend"
+   ],
+   "meaning": {
+    "en": "2.000"
+   },
+   "why": {
+    "en": "One word."
+   }
+  },
+  {
+   "id": "prices-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "viel",
+    "kostet",
+    "der",
+    "Tisch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How much is the table?"
+   }
+  },
+  {
+   "id": "prices-mixed-4",
+   "type": "write",
+   "answers": [
+    "achthundert"
+   ],
+   "meaning": {
+    "en": "800 (as a word)"
+   }
+  },
+  {
+   "id": "prices-mixed-5",
+   "type": "write",
+   "answers": [
+    "Das finde ich gut.",
+    "Ich finde das gut."
+   ],
+   "meaning": {
+    "en": "I like that. (I find that good.)"
+   }
+  },
+  {
+   "id": "prices-mixed-6",
+   "type": "write",
+   "answers": [
+    "Die Lampe kostet zwanzig Euro.",
+    "Die Lampe kostet 20 Euro."
+   ],
+   "meaning": {
+    "en": "The lamp costs 20 euros."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Was kostet der Stuhl?",
+   "meaning": {
+    "en": "What does the chair cost?"
+   }
+  },
+  {
+   "de": "Der Stuhl kostet fünfzig Euro.",
+   "meaning": {
+    "en": "The chair costs fifty euros."
+   }
+  }
+ ]
+}

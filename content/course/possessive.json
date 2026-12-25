@@ -1,0 +1,641 @@
+{
+ "id": "possessive",
+ "level": "A1.2",
+ "de": "Sein, ihr, unser",
+ "title": {
+  "en": "His, her, our"
+ },
+ "summary": {
+  "en": "All the words that say whose it is."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "All of them"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     {
+      "en": "Whose"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "ich",
+      "mein",
+      {
+       "en": "my"
+      }
+     ],
+     [
+      "du",
+      "dein",
+      {
+       "en": "your (one friend)"
+      }
+     ],
+     [
+      "er, es",
+      "sein",
+      {
+       "en": "his, its"
+      }
+     ],
+     [
+      "sie",
+      "ihr",
+      {
+       "en": "her"
+      }
+     ],
+     [
+      "wir",
+      "unser",
+      {
+       "en": "our"
+      }
+     ],
+     [
+      "ihr",
+      "euer",
+      {
+       "en": "your (friends)"
+      }
+     ],
+     [
+      "sie",
+      "ihr",
+      {
+       "en": "their"
+      }
+     ],
+     [
+      "Sie",
+      "Ihr",
+      {
+       "en": "your (polite)"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "his or her?"
+   },
+   "text": {
+    "en": "Look at the owner first. <de>Tom</de>: <de>sein</de>. <de>Anna</de>: <de>ihr</de>. Then look at the thing for the ending."
+   },
+   "lines": [
+    {
+     "de": "Tom sucht seine Brille.",
+     "meaning": {
+      "en": "Tom is looking for his glasses."
+     }
+    },
+    {
+     "de": "Anna sucht ihre Brille.",
+     "meaning": {
+      "en": "Anna is looking for her glasses."
+     }
+    },
+    {
+     "de": "Das ist Tom und das ist sein Hund.",
+     "meaning": {
+      "en": "This is Tom and this is his dog."
+     }
+    },
+    {
+     "de": "Das ist Anna und das ist ihr Hund.",
+     "meaning": {
+      "en": "This is Anna and this is her dog."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Anna sucht seine Tasche.",
+     "right": "Anna sucht ihre Tasche.",
+     "why": {
+      "en": "Anna is a woman: <de>ihr</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The endings"
+   },
+   "text": {
+    "en": "They all work like <de>ein</de>. As an object, <de>der</de> words get <de>en</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Noun"
+     },
+     {
+      "en": "Who or what is it?"
+     },
+     {
+      "en": "As an object"
+     }
+    ],
+    "rows": [
+     [
+      "der Hund",
+      "sein Hund",
+      "seinen Hund"
+     ],
+     [
+      "die Tasche",
+      "seine Tasche",
+      "seine Tasche"
+     ],
+     [
+      "das Auto",
+      "sein Auto",
+      "sein Auto"
+     ],
+     [
+      "die Kinder",
+      "seine Kinder",
+      "seine Kinder"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "<de>unser</de> and <de>euer</de>"
+   },
+   "text": {
+    "en": "<de>euer</de> loses an e when it gets an ending: <de>eure</de>."
+   },
+   "lines": [
+    {
+     "de": "Unser Haus ist klein.",
+     "meaning": {
+      "en": "Our house is small."
+     }
+    },
+    {
+     "de": "Unsere Wohnung ist im Zentrum.",
+     "meaning": {
+      "en": "Our flat is in the centre."
+     }
+    },
+    {
+     "de": "Wo ist euer Auto?",
+     "meaning": {
+      "en": "Where is your car? (to friends)"
+     }
+    },
+    {
+     "de": "Wo sind eure Kinder?",
+     "meaning": {
+      "en": "Where are your children? (to friends)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In sentences"
+   },
+   "lines": [
+    {
+     "de": "Sie besucht ihren Bruder.",
+     "meaning": {
+      "en": "She is visiting her brother."
+     }
+    },
+    {
+     "de": "Er liebt seine Frau.",
+     "meaning": {
+      "en": "He loves his wife."
+     }
+    },
+    {
+     "de": "Haben Sie Ihren Ausweis dabei?",
+     "meaning": {
+      "en": "Do you have your identity card with you? (polite)"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "possessive-match-1",
+   "de": "sein Auto",
+   "meaning": {
+    "en": "his car"
+   }
+  },
+  {
+   "id": "possessive-match-2",
+   "de": "ihr Auto",
+   "meaning": {
+    "en": "her car"
+   }
+  },
+  {
+   "id": "possessive-match-3",
+   "de": "unser Auto",
+   "meaning": {
+    "en": "our car"
+   }
+  },
+  {
+   "id": "possessive-match-4",
+   "de": "euer Auto",
+   "meaning": {
+    "en": "your car (friends)"
+   }
+  },
+  {
+   "id": "possessive-match-5",
+   "de": "mein Auto",
+   "meaning": {
+    "en": "my car"
+   }
+  },
+  {
+   "id": "possessive-match-6",
+   "de": "dein Auto",
+   "meaning": {
+    "en": "your car (one friend)"
+   }
+  },
+  {
+   "id": "possessive-match-7",
+   "de": "der Hund",
+   "meaning": {
+    "en": "the dog"
+   }
+  },
+  {
+   "id": "possessive-match-8",
+   "de": "die Katze",
+   "meaning": {
+    "en": "the cat"
+   }
+  },
+  {
+   "id": "possessive-match-9",
+   "de": "besuchen",
+   "meaning": {
+    "en": "to visit"
+   }
+  },
+  {
+   "id": "possessive-match-10",
+   "de": "lieben",
+   "meaning": {
+    "en": "to love"
+   }
+  },
+  {
+   "id": "possessive-match-11",
+   "de": "der Ausweis",
+   "meaning": {
+    "en": "the identity card"
+   }
+  },
+  {
+   "id": "possessive-match-12",
+   "de": "dabei",
+   "meaning": {
+    "en": "with you"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "possessive-fill-1",
+   "type": "fill",
+   "text": "Tom sucht … Brille.",
+   "answers": [
+    "seine"
+   ],
+   "meaning": {
+    "en": "Tom is looking for his glasses."
+   },
+   "why": {
+    "en": "Tom is a man, and <de>die Brille</de>."
+   }
+  },
+  {
+   "id": "possessive-fill-2",
+   "type": "fill",
+   "text": "Anna sucht … Tasche.",
+   "answers": [
+    "ihre"
+   ],
+   "meaning": {
+    "en": "Anna is looking for her bag."
+   },
+   "why": {
+    "en": "Anna is a woman, and <de>die Tasche</de>."
+   }
+  },
+  {
+   "id": "possessive-fill-3",
+   "type": "fill",
+   "text": "Das ist Tom und das ist … Hund.",
+   "answers": [
+    "sein"
+   ],
+   "meaning": {
+    "en": "This is Tom and this is his dog."
+   },
+   "why": {
+    "en": "<de>der Hund</de>, not an object."
+   }
+  },
+  {
+   "id": "possessive-fill-4",
+   "type": "fill",
+   "text": "Sie besucht … Bruder.",
+   "answers": [
+    "ihren"
+   ],
+   "meaning": {
+    "en": "She is visiting her brother."
+   },
+   "why": {
+    "en": "<de>der Bruder</de> is the object."
+   }
+  },
+  {
+   "id": "possessive-fill-5",
+   "type": "fill",
+   "text": "… Wohnung ist klein.",
+   "answers": [
+    "Unsere"
+   ],
+   "meaning": {
+    "en": "Our flat is small."
+   },
+   "why": {
+    "en": "<de>die Wohnung</de>."
+   }
+  },
+  {
+   "id": "possessive-fill-6",
+   "type": "fill",
+   "text": "Wo ist … Auto?",
+   "answers": [
+    "euer"
+   ],
+   "meaning": {
+    "en": "Where is your car? (to friends)"
+   },
+   "why": {
+    "en": "<de>das Auto</de>: no ending."
+   }
+  },
+  {
+   "id": "possessive-fill-7",
+   "type": "fill",
+   "text": "Wo sind … Kinder?",
+   "answers": [
+    "eure"
+   ],
+   "meaning": {
+    "en": "Where are your children? (to friends)"
+   },
+   "why": {
+    "en": "With an ending one e goes."
+   }
+  },
+  {
+   "id": "possessive-fill-8",
+   "type": "fill",
+   "text": "Haben Sie … Ausweis dabei?",
+   "answers": [
+    "Ihren"
+   ],
+   "meaning": {
+    "en": "Do you have your identity card with you? (polite)"
+   },
+   "why": {
+    "en": "<de>der Ausweis</de> is the object. With a capital."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "possessive-build-1",
+   "type": "build",
+   "tiles": [
+    "er",
+    "besucht",
+    "seine",
+    "Eltern"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He is visiting his parents."
+   }
+  },
+  {
+   "id": "possessive-build-2",
+   "type": "build",
+   "tiles": [
+    "unser",
+    "Auto",
+    "ist",
+    "sehr",
+    "alt"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Our car is very old."
+   }
+  },
+  {
+   "id": "possessive-build-3",
+   "type": "build",
+   "tiles": [
+    "Anna",
+    "liebt",
+    "ihren",
+    "Hund"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Anna loves her dog."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "possessive-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das ist unser Haus."
+   ],
+   "meaning": {
+    "en": "This is our house."
+   }
+  },
+  {
+   "id": "possessive-hear-2",
+   "type": "hear",
+   "answers": [
+    "Er sucht seinen Schlüssel."
+   ],
+   "meaning": {
+    "en": "He is looking for his key."
+   }
+  },
+  {
+   "id": "possessive-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ihre Tochter ist drei Jahre alt."
+   ],
+   "meaning": {
+    "en": "Her daughter is three years old."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "possessive-write-1",
+   "type": "write",
+   "answers": [
+    "Das ist sein Auto."
+   ],
+   "meaning": {
+    "en": "That is his car."
+   }
+  },
+  {
+   "id": "possessive-write-2",
+   "type": "write",
+   "answers": [
+    "Das ist ihre Mutter."
+   ],
+   "meaning": {
+    "en": "That is her mother."
+   }
+  },
+  {
+   "id": "possessive-write-3",
+   "type": "write",
+   "answers": [
+    "Unsere Kinder sind in der Schule."
+   ],
+   "meaning": {
+    "en": "Our children are at school."
+   }
+  },
+  {
+   "id": "possessive-write-4",
+   "type": "write",
+   "answers": [
+    "Er liebt seine Frau."
+   ],
+   "meaning": {
+    "en": "He loves his wife."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "possessive-mixed-1",
+   "type": "fill",
+   "text": "Tom besucht … Freund.",
+   "answers": [
+    "seinen"
+   ],
+   "meaning": {
+    "en": "Tom is visiting his friend."
+   },
+   "why": {
+    "en": "<de>der Freund</de> is the object."
+   }
+  },
+  {
+   "id": "possessive-mixed-2",
+   "type": "fill",
+   "text": "… Mann arbeitet in Köln.",
+   "answers": [
+    "Ihr"
+   ],
+   "meaning": {
+    "en": "Her husband works in Cologne."
+   },
+   "why": {
+    "en": "<de>der Mann</de>, not an object."
+   }
+  },
+  {
+   "id": "possessive-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "besuchen",
+    "unsere",
+    "Großeltern"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We are visiting our grandparents."
+   }
+  },
+  {
+   "id": "possessive-mixed-4",
+   "type": "write",
+   "answers": [
+    "Unser Haus ist groß."
+   ],
+   "meaning": {
+    "en": "Our house is big."
+   }
+  },
+  {
+   "id": "possessive-mixed-5",
+   "type": "write",
+   "answers": [
+    "Anna sucht ihren Schlüssel."
+   ],
+   "meaning": {
+    "en": "Anna is looking for her key."
+   }
+  },
+  {
+   "id": "possessive-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wo ist seine Tasche?"
+   ],
+   "meaning": {
+    "en": "Where is his bag?"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Das ist mein Bruder und das ist seine Frau.",
+   "meaning": {
+    "en": "This is my brother and this is his wife."
+   }
+  },
+  {
+   "de": "Unsere Wohnung hat drei Zimmer.",
+   "meaning": {
+    "en": "Our flat has three rooms."
+   }
+  }
+ ]
+}

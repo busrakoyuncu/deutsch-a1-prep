@@ -1,0 +1,593 @@
+{
+ "id": "city",
+ "level": "A1.2",
+ "de": "In der Stadt",
+ "title": {
+  "en": "Places in the city"
+ },
+ "summary": {
+  "en": "Name the places in a town and say what there is."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Places"
+   },
+   "lines": [
+    {
+     "de": "die Bank, die Post",
+     "meaning": {
+      "en": "the bank, the post office"
+     }
+    },
+    {
+     "de": "die Apotheke, das Krankenhaus",
+     "meaning": {
+      "en": "the pharmacy, the hospital"
+     }
+    },
+    {
+     "de": "die Bäckerei, der Markt",
+     "meaning": {
+      "en": "the bakery, the market"
+     }
+    },
+    {
+     "de": "das Rathaus, die Polizei",
+     "meaning": {
+      "en": "the town hall, the police"
+     }
+    },
+    {
+     "de": "die Kirche, das Schloss",
+     "meaning": {
+      "en": "the church, the castle"
+     }
+    },
+    {
+     "de": "das Museum, das Theater",
+     "meaning": {
+      "en": "the museum, the theatre"
+     }
+    },
+    {
+     "de": "der Park, der Spielplatz",
+     "meaning": {
+      "en": "the park, the playground"
+     }
+    },
+    {
+     "de": "das Schwimmbad, die Bibliothek",
+     "meaning": {
+      "en": "the swimming pool, the library"
+     }
+    },
+    {
+     "de": "der Kindergarten",
+     "meaning": {
+      "en": "the nursery school"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>es gibt</de>: there is, there are"
+   },
+   "text": {
+    "en": "<de>es gibt</de> never changes, for one thing or for many. The thing stands in the accusative, so <de>der</de> words get <de>einen</de>."
+   },
+   "lines": [
+    {
+     "de": "Es gibt einen Park.",
+     "meaning": {
+      "en": "There is a park."
+     }
+    },
+    {
+     "de": "Es gibt eine Bank.",
+     "meaning": {
+      "en": "There is a bank."
+     }
+    },
+    {
+     "de": "Es gibt ein Schloss.",
+     "meaning": {
+      "en": "There is a castle."
+     }
+    },
+    {
+     "de": "Es gibt viele Cafés.",
+     "meaning": {
+      "en": "There are many cafés."
+     }
+    },
+    {
+     "de": "Es gibt keinen Bahnhof.",
+     "meaning": {
+      "en": "There is no station."
+     }
+    },
+    {
+     "de": "Gibt es hier eine Apotheke?",
+     "meaning": {
+      "en": "Is there a pharmacy here?"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Es gibt ein Markt.",
+     "right": "Es gibt einen Markt.",
+     "why": {
+      "en": "<de>der Markt</de> is the object of <de>es gibt</de>."
+     }
+    },
+    {
+     "wrong": "Es ist ein Park hier.",
+     "right": "Es gibt hier einen Park.",
+     "why": {
+      "en": "To say that something exists, use <de>es gibt</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What is your town like?"
+   },
+   "lines": [
+    {
+     "de": "Die Stadt ist sehr interessant.",
+     "meaning": {
+      "en": "The town is very interesting."
+     }
+    },
+    {
+     "de": "Das Dorf ist ruhig.",
+     "meaning": {
+      "en": "The village is quiet."
+     }
+    },
+    {
+     "de": "Die Straße ist laut.",
+     "meaning": {
+      "en": "The street is noisy."
+     }
+    },
+    {
+     "de": "Das Zentrum ist schön.",
+     "meaning": {
+      "en": "The centre is beautiful."
+     }
+    },
+    {
+     "de": "Mir gefällt die Stadt.",
+     "meaning": {
+      "en": "I like the town."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Asking the way politely"
+   },
+   "lines": [
+    {
+     "de": "Entschuldigung, wo ist hier die Post?",
+     "meaning": {
+      "en": "Excuse me, where is the post office here?"
+     }
+    },
+    {
+     "de": "Wo gibt es einen Supermarkt?",
+     "meaning": {
+      "en": "Where is there a supermarket?"
+     }
+    },
+    {
+     "de": "Das weiß ich leider nicht.",
+     "meaning": {
+      "en": "Unfortunately I do not know."
+     }
+    },
+    {
+     "de": "Ich bin nicht von hier.",
+     "meaning": {
+      "en": "I am not from here."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "city-match-1",
+   "de": "die Apotheke",
+   "meaning": {
+    "en": "the pharmacy"
+   }
+  },
+  {
+   "id": "city-match-2",
+   "de": "das Krankenhaus",
+   "meaning": {
+    "en": "the hospital"
+   }
+  },
+  {
+   "id": "city-match-3",
+   "de": "die Bäckerei",
+   "meaning": {
+    "en": "the bakery"
+   }
+  },
+  {
+   "id": "city-match-4",
+   "de": "der Markt",
+   "meaning": {
+    "en": "the market"
+   }
+  },
+  {
+   "id": "city-match-5",
+   "de": "das Rathaus",
+   "meaning": {
+    "en": "the town hall"
+   }
+  },
+  {
+   "id": "city-match-6",
+   "de": "die Polizei",
+   "meaning": {
+    "en": "the police"
+   }
+  },
+  {
+   "id": "city-match-7",
+   "de": "die Kirche",
+   "meaning": {
+    "en": "the church"
+   }
+  },
+  {
+   "id": "city-match-8",
+   "de": "das Schloss",
+   "meaning": {
+    "en": "the castle"
+   }
+  },
+  {
+   "id": "city-match-9",
+   "de": "der Spielplatz",
+   "meaning": {
+    "en": "the playground"
+   }
+  },
+  {
+   "id": "city-match-10",
+   "de": "das Schwimmbad",
+   "meaning": {
+    "en": "the swimming pool"
+   }
+  },
+  {
+   "id": "city-match-11",
+   "de": "das Dorf",
+   "meaning": {
+    "en": "the village"
+   }
+  },
+  {
+   "id": "city-match-12",
+   "de": "ruhig",
+   "meaning": {
+    "en": "quiet"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "city-fill-1",
+   "type": "fill",
+   "text": "Es … viele Cafés.",
+   "answers": [
+    "gibt"
+   ],
+   "meaning": {
+    "en": "There are many cafés."
+   }
+  },
+  {
+   "id": "city-fill-2",
+   "type": "fill",
+   "text": "Es gibt … Park.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "There is a park."
+   },
+   "why": {
+    "en": "<de>der Park</de> is the object of <de>es gibt</de>."
+   }
+  },
+  {
+   "id": "city-fill-3",
+   "type": "fill",
+   "text": "Gibt es hier … Bank?",
+   "answers": [
+    "eine"
+   ],
+   "meaning": {
+    "en": "Is there a bank here?"
+   },
+   "why": {
+    "en": "<de>die Bank</de>."
+   }
+  },
+  {
+   "id": "city-fill-4",
+   "type": "fill",
+   "text": "Es gibt … Markt.",
+   "answers": [
+    "keinen"
+   ],
+   "meaning": {
+    "en": "There is no market."
+   },
+   "why": {
+    "en": "<de>der Markt</de> is the object, and you say \"no\"."
+   }
+  },
+  {
+   "id": "city-fill-5",
+   "type": "fill",
+   "text": "Es gibt … Schloss.",
+   "answers": [
+    "ein"
+   ],
+   "meaning": {
+    "en": "There is a castle."
+   },
+   "why": {
+    "en": "<de>das Schloss</de>."
+   }
+  },
+  {
+   "id": "city-fill-6",
+   "type": "fill",
+   "text": "Ich bin nicht … hier.",
+   "answers": [
+    "von"
+   ],
+   "meaning": {
+    "en": "I am not from here."
+   }
+  },
+  {
+   "id": "city-fill-7",
+   "type": "fill",
+   "text": "Die Straße ist sehr ….",
+   "answers": [
+    "laut"
+   ],
+   "meaning": {
+    "en": "The street is very noisy."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "city-build-1",
+   "type": "build",
+   "tiles": [
+    "gibt",
+    "es",
+    "hier",
+    "eine",
+    "Apotheke"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Is there a pharmacy here?"
+   }
+  },
+  {
+   "id": "city-build-2",
+   "type": "build",
+   "tiles": [
+    "Entschuldigung,",
+    "wo",
+    "ist",
+    "hier",
+    "die",
+    "Post"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Excuse me, where is the post office here?"
+   }
+  },
+  {
+   "id": "city-build-3",
+   "type": "build",
+   "tiles": [
+    "es",
+    "gibt",
+    "keinen",
+    "Bahnhof"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "There is no station."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "city-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wo ist das Rathaus?"
+   ],
+   "meaning": {
+    "en": "Where is the town hall?"
+   }
+  },
+  {
+   "id": "city-hear-2",
+   "type": "hear",
+   "answers": [
+    "Es gibt viele Cafés."
+   ],
+   "meaning": {
+    "en": "There are many cafés."
+   }
+  },
+  {
+   "id": "city-hear-3",
+   "type": "hear",
+   "answers": [
+    "Gibt es hier einen Supermarkt?"
+   ],
+   "meaning": {
+    "en": "Is there a supermarket here?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "city-write-1",
+   "type": "write",
+   "answers": [
+    "Es gibt einen Park."
+   ],
+   "meaning": {
+    "en": "There is a park."
+   }
+  },
+  {
+   "id": "city-write-2",
+   "type": "write",
+   "answers": [
+    "Gibt es hier eine Bäckerei?",
+    "Gibt es eine Bäckerei hier?"
+   ],
+   "meaning": {
+    "en": "Is there a bakery here?"
+   }
+  },
+  {
+   "id": "city-write-3",
+   "type": "write",
+   "answers": [
+    "Wo ist das Museum?"
+   ],
+   "meaning": {
+    "en": "Where is the museum?"
+   }
+  },
+  {
+   "id": "city-write-4",
+   "type": "write",
+   "answers": [
+    "Das Dorf ist sehr ruhig."
+   ],
+   "meaning": {
+    "en": "The village is very quiet."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "city-mixed-1",
+   "type": "fill",
+   "text": "Es gibt … Spielplatz.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "There is a playground."
+   },
+   "why": {
+    "en": "<de>der Spielplatz</de> is the object."
+   }
+  },
+  {
+   "id": "city-mixed-2",
+   "type": "fill",
+   "text": "Wo … es ein Schwimmbad?",
+   "answers": [
+    "gibt"
+   ],
+   "meaning": {
+    "en": "Where is there a swimming pool?"
+   }
+  },
+  {
+   "id": "city-mixed-3",
+   "type": "build",
+   "tiles": [
+    "es",
+    "gibt",
+    "hier",
+    "zwei",
+    "Kirchen"
+   ],
+   "end": ".",
+   "also": [
+    "Hier gibt es zwei Kirchen."
+   ],
+   "meaning": {
+    "en": "There are two churches here."
+   }
+  },
+  {
+   "id": "city-mixed-4",
+   "type": "write",
+   "answers": [
+    "Es gibt kein Krankenhaus."
+   ],
+   "meaning": {
+    "en": "There is no hospital."
+   }
+  },
+  {
+   "id": "city-mixed-5",
+   "type": "write",
+   "answers": [
+    "Gibt es hier eine Post?",
+    "Gibt es eine Post hier?"
+   ],
+   "meaning": {
+    "en": "Is there a post office here?"
+   }
+  },
+  {
+   "id": "city-mixed-6",
+   "type": "write",
+   "answers": [
+    "Die Stadt ist interessant."
+   ],
+   "meaning": {
+    "en": "The town is interesting."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Entschuldigung, wo ist hier die Post?",
+   "meaning": {
+    "en": "Excuse me, where is the post office here?"
+   }
+  },
+  {
+   "de": "In Berlin gibt es viele Museen.",
+   "meaning": {
+    "en": "In Berlin there are many museums."
+   }
+  }
+ ]
+}

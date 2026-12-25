@@ -4,8 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { Link, NavLink, Outlet, useLocation } from 'react-router';
 import { Sheet } from '@/ui/Page';
 
-/** The two tabs as one switch: the current one is a white pill on the grey track. */
-const tabLook = 'inline-flex min-h-10 flex-auto items-center justify-center rounded-full px-3 text-sm font-semibold whitespace-nowrap text-muted no-underline transition-colors hover:text-ink aria-[current]:bg-raised aria-[current]:text-ink aria-[current]:shadow-[0_1px_2px_rgb(0_0_0/0.12)] md:px-5 md:text-aside';
+/** The three tabs as one switch: the current one is a white pill on the grey track. */
+const tabLook = 'inline-flex min-h-10 flex-auto items-center justify-center rounded-full px-2 text-center text-sm leading-tight font-semibold min-[24rem]:whitespace-nowrap min-[26rem]:px-3 text-muted no-underline transition-colors hover:text-ink aria-[current]:bg-raised aria-[current]:text-ink aria-[current]:shadow-[0_1px_2px_rgb(0_0_0/0.12)] md:px-5 md:text-aside';
 const extraLook = 'inline-flex size-11 items-center justify-center gap-2 rounded-full press text-aside font-semibold text-muted no-underline hover:bg-surface hover:text-ink aria-[current]:bg-surface aria-[current]:text-ink md:w-auto md:px-4';
 
 const extras = [
@@ -28,8 +28,9 @@ export function Shell() {
         <Sheet width="home" className="flex flex-wrap items-center gap-x-6 gap-y-2 py-3 md:py-5">
           <p lang="de" className="font-display text-[1.375rem] leading-none font-bold tracking-[-0.04em]">{t('app')}</p>
           <nav aria-label={t('nav.label')} className="order-last flex w-full rounded-full bg-surface p-1 md:order-none md:w-auto">
-            <Link to="/" aria-current={inExam} className={tabLook}>{t('nav.exam')}</Link>
+            <Link to="/" aria-current={inExam} className={`${tabLook} whitespace-nowrap`}>{t('nav.exam')}</Link>
             <NavLink to="/lid" lang="de" className={tabLook}>{t('nav.lid')}</NavLink>
+            <NavLink to="/topics" className={`${tabLook} whitespace-nowrap`}>{t('nav.topics')}</NavLink>
           </nav>
           <nav aria-label={t('nav.more')} className="-mr-2 ml-auto flex md:mr-0 md:gap-1">
             {extras.map(({ to, name, Icon }) => (

@@ -18,6 +18,9 @@ import { Shell } from './Shell';
 const LidPage = lazy(() => import('@/features/lid').then((lid) => ({ default: lid.LidPage })));
 const LidPractice = lazy(() => import('@/features/lid').then((lid) => ({ default: lid.LidPractice })));
 const LidTest = lazy(() => import('@/features/lid').then((lid) => ({ default: lid.LidTest })));
+/** So are the A1 topics, with all their texts. */
+const CoursePage = lazy(() => import('@/features/course').then((topics) => ({ default: topics.CoursePage })));
+const TopicPage = lazy(() => import('@/features/course').then((topics) => ({ default: topics.TopicPage })));
 
 function NotFound() {
   const { t } = useTranslation();
@@ -48,6 +51,8 @@ export function App() {
           <Route element={<Shell />}>
             <Route index element={<StartPage />} />
             <Route path="/lid" element={<Suspense fallback={null}><LidPage /></Suspense>} />
+            <Route path="/topics" element={<Suspense fallback={null}><CoursePage /></Suspense>} />
+            <Route path="/topics/:topic" element={<Suspense fallback={null}><TopicPage /></Suspense>} />
             <Route path="/part/:part" element={<PartPage />} />
             <Route path="/part/:part/:group" element={<GroupPage />} />
             <Route path="/practice/:part" element={<OldPart />} />

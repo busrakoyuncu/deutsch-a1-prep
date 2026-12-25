@@ -1,0 +1,625 @@
+{
+ "id": "help",
+ "level": "A1.2",
+ "de": "Es funktioniert nicht",
+ "title": {
+  "en": "When something does not work"
+ },
+ "summary": {
+  "en": "Devices, repairs, and asking for help or offering it."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Devices"
+   },
+   "lines": [
+    {
+     "de": "der Fernseher, das Radio",
+     "meaning": {
+      "en": "the television, the radio"
+     }
+    },
+    {
+     "de": "die Waschmaschine",
+     "meaning": {
+      "en": "the washing machine"
+     }
+    },
+    {
+     "de": "die Heizung",
+     "meaning": {
+      "en": "the heating"
+     }
+    },
+    {
+     "de": "der Aufzug",
+     "meaning": {
+      "en": "the lift"
+     }
+    },
+    {
+     "de": "der Automat",
+     "meaning": {
+      "en": "the machine (tickets, drinks)"
+     }
+    },
+    {
+     "de": "das Licht",
+     "meaning": {
+      "en": "the light"
+     }
+    },
+    {
+     "de": "der Bildschirm, die Taste",
+     "meaning": {
+      "en": "the screen, the key"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What is wrong?"
+   },
+   "lines": [
+    {
+     "de": "Der Drucker funktioniert nicht.",
+     "meaning": {
+      "en": "The printer does not work."
+     }
+    },
+    {
+     "de": "Die Heizung ist kaputt.",
+     "meaning": {
+      "en": "The heating is broken."
+     }
+    },
+    {
+     "de": "Das Internet geht nicht.",
+     "meaning": {
+      "en": "The internet is not working."
+     }
+    },
+    {
+     "de": "Der Akku ist leer.",
+     "meaning": {
+      "en": "The battery is empty."
+     }
+    },
+    {
+     "de": "Etwas ist nicht in Ordnung.",
+     "meaning": {
+      "en": "Something is not all right."
+     }
+    },
+    {
+     "de": "Können Sie das reparieren?",
+     "meaning": {
+      "en": "Can you repair that? (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Asking for help"
+   },
+   "text": {
+    "en": "<de>Könnten Sie …?</de> is even more polite than <de>Können Sie …?</de>"
+   },
+   "lines": [
+    {
+     "de": "Können Sie mir helfen?",
+     "meaning": {
+      "en": "Can you help me? (polite)"
+     }
+    },
+    {
+     "de": "Könnten Sie bitte kommen?",
+     "meaning": {
+      "en": "Could you please come?"
+     }
+    },
+    {
+     "de": "Ich brauche Hilfe.",
+     "meaning": {
+      "en": "I need help."
+     }
+    },
+    {
+     "de": "Können Sie mir das erklären?",
+     "meaning": {
+      "en": "Can you explain that to me?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Offering help"
+   },
+   "lines": [
+    {
+     "de": "Kann ich Ihnen helfen?",
+     "meaning": {
+      "en": "Can I help you? (polite)"
+     }
+    },
+    {
+     "de": "Soll ich dir helfen?",
+     "meaning": {
+      "en": "Shall I help you? (to a friend)"
+     }
+    },
+    {
+     "de": "Ja, das ist sehr nett.",
+     "meaning": {
+      "en": "Yes, that is very kind."
+     }
+    },
+    {
+     "de": "Nein, danke. Es geht schon.",
+     "meaning": {
+      "en": "No, thank you. I can manage."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Step by step"
+   },
+   "lines": [
+    {
+     "de": "den Computer anmachen, ausmachen",
+     "meaning": {
+      "en": "to turn the computer on, off"
+     }
+    },
+    {
+     "de": "auf die Taste drücken",
+     "meaning": {
+      "en": "to press the key"
+     }
+    },
+    {
+     "de": "den Link anklicken",
+     "meaning": {
+      "en": "to click on the link"
+     }
+    },
+    {
+     "de": "das Dokument ausdrucken",
+     "meaning": {
+      "en": "to print out the document"
+     }
+    },
+    {
+     "de": "eine Datei speichern",
+     "meaning": {
+      "en": "to save a file"
+     }
+    },
+    {
+     "de": "Zuerst machen Sie den Computer an.",
+     "meaning": {
+      "en": "First you turn the computer on."
+     }
+    },
+    {
+     "de": "Dann klicken Sie den Link an.",
+     "meaning": {
+      "en": "Then you click on the link."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "help-match-1",
+   "de": "der Fernseher",
+   "meaning": {
+    "en": "the television"
+   }
+  },
+  {
+   "id": "help-match-2",
+   "de": "die Waschmaschine",
+   "meaning": {
+    "en": "the washing machine"
+   }
+  },
+  {
+   "id": "help-match-3",
+   "de": "die Heizung",
+   "meaning": {
+    "en": "the heating"
+   }
+  },
+  {
+   "id": "help-match-4",
+   "de": "der Aufzug",
+   "meaning": {
+    "en": "the lift"
+   }
+  },
+  {
+   "id": "help-match-5",
+   "de": "der Automat",
+   "meaning": {
+    "en": "the machine (tickets, drinks)"
+   }
+  },
+  {
+   "id": "help-match-6",
+   "de": "das Licht",
+   "meaning": {
+    "en": "the light"
+   }
+  },
+  {
+   "id": "help-match-7",
+   "de": "kaputt",
+   "meaning": {
+    "en": "broken"
+   }
+  },
+  {
+   "id": "help-match-8",
+   "de": "leer",
+   "meaning": {
+    "en": "empty"
+   }
+  },
+  {
+   "id": "help-match-9",
+   "de": "reparieren",
+   "meaning": {
+    "en": "to repair"
+   }
+  },
+  {
+   "id": "help-match-10",
+   "de": "erklären",
+   "meaning": {
+    "en": "to explain"
+   }
+  },
+  {
+   "id": "help-match-11",
+   "de": "die Hilfe",
+   "meaning": {
+    "en": "the help"
+   }
+  },
+  {
+   "id": "help-match-12",
+   "de": "drücken",
+   "meaning": {
+    "en": "to press"
+   }
+  },
+  {
+   "id": "help-match-13",
+   "de": "anmachen",
+   "meaning": {
+    "en": "to turn on"
+   }
+  },
+  {
+   "id": "help-match-14",
+   "de": "ausmachen",
+   "meaning": {
+    "en": "to turn off"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "help-fill-1",
+   "type": "fill",
+   "cue": "funktionieren",
+   "text": "Der Drucker … nicht.",
+   "answers": [
+    "funktioniert"
+   ],
+   "meaning": {
+    "en": "The printer does not work."
+   }
+  },
+  {
+   "id": "help-fill-2",
+   "type": "fill",
+   "text": "Die Heizung ist ….",
+   "answers": [
+    "kaputt"
+   ],
+   "meaning": {
+    "en": "The heating is broken."
+   }
+  },
+  {
+   "id": "help-fill-3",
+   "type": "fill",
+   "text": "Können Sie das …?",
+   "answers": [
+    "reparieren"
+   ],
+   "meaning": {
+    "en": "Can you repair that?"
+   }
+  },
+  {
+   "id": "help-fill-4",
+   "type": "fill",
+   "text": "Ich brauche ….",
+   "answers": [
+    "Hilfe"
+   ],
+   "meaning": {
+    "en": "I need help."
+   }
+  },
+  {
+   "id": "help-fill-5",
+   "type": "fill",
+   "text": "Kann ich … helfen?",
+   "answers": [
+    "Ihnen"
+   ],
+   "meaning": {
+    "en": "Can I help you? (polite)"
+   },
+   "why": {
+    "en": "<de>helfen</de> needs the dative."
+   }
+  },
+  {
+   "id": "help-fill-6",
+   "type": "fill",
+   "cue": "anmachen",
+   "text": "Machst du bitte das Licht …?",
+   "answers": [
+    "an"
+   ],
+   "meaning": {
+    "en": "Will you turn on the light, please?"
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "help-fill-7",
+   "type": "fill",
+   "text": "… Sie bitte kommen?",
+   "answers": [
+    "Könnten"
+   ],
+   "meaning": {
+    "en": "Could you please come?"
+   },
+   "why": {
+    "en": "Even more polite than <de>können</de>."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "help-build-1",
+   "type": "build",
+   "tiles": [
+    "können",
+    "Sie",
+    "mir",
+    "bitte",
+    "helfen"
+   ],
+   "end": "?",
+   "also": [
+    "Können Sie mir helfen, bitte?"
+   ],
+   "meaning": {
+    "en": "Can you help me, please?"
+   }
+  },
+  {
+   "id": "help-build-2",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Aufzug",
+    "funktioniert",
+    "leider",
+    "nicht"
+   ],
+   "end": ".",
+   "also": [
+    "Leider funktioniert der Aufzug nicht."
+   ],
+   "meaning": {
+    "en": "Unfortunately the lift is not working."
+   }
+  },
+  {
+   "id": "help-build-3",
+   "type": "build",
+   "tiles": [
+    "können",
+    "Sie",
+    "mir",
+    "das",
+    "erklären"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you explain that to me?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "help-hear-1",
+   "type": "hear",
+   "answers": [
+    "Die Waschmaschine ist kaputt."
+   ],
+   "meaning": {
+    "en": "The washing machine is broken."
+   }
+  },
+  {
+   "id": "help-hear-2",
+   "type": "hear",
+   "answers": [
+    "Soll ich dir helfen?"
+   ],
+   "meaning": {
+    "en": "Shall I help you?"
+   }
+  },
+  {
+   "id": "help-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das Internet geht nicht."
+   ],
+   "meaning": {
+    "en": "The internet is not working."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "help-write-1",
+   "type": "write",
+   "answers": [
+    "Der Fernseher ist kaputt."
+   ],
+   "meaning": {
+    "en": "The television is broken."
+   }
+  },
+  {
+   "id": "help-write-2",
+   "type": "write",
+   "answers": [
+    "Die Heizung funktioniert nicht.",
+    "Die Heizung geht nicht."
+   ],
+   "meaning": {
+    "en": "The heating does not work."
+   }
+  },
+  {
+   "id": "help-write-3",
+   "type": "write",
+   "answers": [
+    "Können Sie mir helfen?"
+   ],
+   "meaning": {
+    "en": "Can you help me? (polite)"
+   }
+  },
+  {
+   "id": "help-write-4",
+   "type": "write",
+   "answers": [
+    "Ich brauche Hilfe."
+   ],
+   "meaning": {
+    "en": "I need help."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "help-mixed-1",
+   "type": "fill",
+   "text": "Der Akku ist ….",
+   "answers": [
+    "leer"
+   ],
+   "meaning": {
+    "en": "The battery is empty."
+   }
+  },
+  {
+   "id": "help-mixed-2",
+   "type": "fill",
+   "cue": "ausmachen",
+   "text": "Ich mache den Computer ….",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "I am turning the computer off."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "help-mixed-3",
+   "type": "build",
+   "tiles": [
+    "können",
+    "Sie",
+    "den",
+    "Drucker",
+    "reparieren"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you repair the printer?"
+   }
+  },
+  {
+   "id": "help-mixed-4",
+   "type": "write",
+   "answers": [
+    "Kann ich dir helfen?"
+   ],
+   "meaning": {
+    "en": "Can I help you? (to a friend)"
+   }
+  },
+  {
+   "id": "help-mixed-5",
+   "type": "write",
+   "answers": [
+    "Der Aufzug ist kaputt."
+   ],
+   "meaning": {
+    "en": "The lift is broken."
+   }
+  },
+  {
+   "id": "help-mixed-6",
+   "type": "write",
+   "answers": [
+    "Können Sie das erklären?",
+    "Können Sie mir das erklären?"
+   ],
+   "meaning": {
+    "en": "Can you explain that? (polite)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, meine Heizung funktioniert nicht.",
+   "meaning": {
+    "en": "Good day, my heating does not work."
+   }
+  },
+  {
+   "de": "Könnten Sie bitte morgen kommen?",
+   "meaning": {
+    "en": "Could you please come tomorrow?"
+   }
+  }
+ ]
+}

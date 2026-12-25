@@ -11,7 +11,7 @@ import { partPointsOf } from '@/core/scoring';
 import { rounds } from '@/core/suggest';
 import { isBegun, statesFor, statesOf, type ExerciseState } from '@/core/states';
 import { useProgress, type Progress } from '@/db/progress';
-import { IntroductionForm, IntroductionSentences } from '@/features/part/IntroductionForm';
+import { IntroductionForm, IntroductionSentences, IntroductionSpeaking } from '@/features/part/IntroductionForm';
 import { roundOf, useOpenRounds, useStartRound } from '@/features/round/store';
 import { useLanguage } from '@/i18n';
 import { Bar, Legend, StateMark, RoundBar, useCountText } from '@/ui/Bar';
@@ -146,6 +146,7 @@ function Part({ part, progress }: { part: ExamPart; progress: Progress }) {
           <>
             <div className="card"><IntroductionForm /></div>
             <IntroductionSentences />
+            <IntroductionSpeaking />
           </>
         )}
 

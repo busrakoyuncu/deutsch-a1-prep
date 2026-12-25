@@ -1,0 +1,640 @@
+{
+ "id": "day",
+ "level": "A1.1",
+ "de": "Mein Tag",
+ "title": {
+  "en": "My day"
+ },
+ "summary": {
+  "en": "Tell your day from morning to night, and read opening hours."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "What you do every day"
+   },
+   "text": {
+    "en": "Many of these verbs split, as you learned with <de>ankommen</de>."
+   },
+   "lines": [
+    {
+     "de": "Ich stehe um sieben Uhr auf.",
+     "meaning": {
+      "en": "I get up at seven o'clock."
+     }
+    },
+    {
+     "de": "Ich frühstücke.",
+     "meaning": {
+      "en": "I have breakfast."
+     }
+    },
+    {
+     "de": "Ich gehe zur Arbeit.",
+     "meaning": {
+      "en": "I go to work."
+     }
+    },
+    {
+     "de": "Ich kaufe ein.",
+     "meaning": {
+      "en": "I do the shopping."
+     }
+    },
+    {
+     "de": "Ich räume die Wohnung auf.",
+     "meaning": {
+      "en": "I tidy the flat."
+     }
+    },
+    {
+     "de": "Ich sehe fern.",
+     "meaning": {
+      "en": "I watch television."
+     }
+    },
+    {
+     "de": "Ich gehe ins Bett.",
+     "meaning": {
+      "en": "I go to bed."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The basic forms"
+   },
+   "lines": [
+    {
+     "de": "aufstehen",
+     "meaning": {
+      "en": "to get up"
+     }
+    },
+    {
+     "de": "frühstücken",
+     "meaning": {
+      "en": "to have breakfast"
+     }
+    },
+    {
+     "de": "einkaufen",
+     "meaning": {
+      "en": "to go shopping"
+     }
+    },
+    {
+     "de": "aufräumen",
+     "meaning": {
+      "en": "to tidy up"
+     }
+    },
+    {
+     "de": "fernsehen",
+     "meaning": {
+      "en": "to watch television"
+     }
+    },
+    {
+     "de": "anfangen",
+     "meaning": {
+      "en": "to start"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "One thing after the other"
+   },
+   "text": {
+    "en": "These words show the order. After them comes the verb."
+   },
+   "lines": [
+    {
+     "de": "Zuerst frühstücke ich.",
+     "meaning": {
+      "en": "First I have breakfast."
+     }
+    },
+    {
+     "de": "Dann gehe ich zur Arbeit.",
+     "meaning": {
+      "en": "Then I go to work."
+     }
+    },
+    {
+     "de": "Danach kaufe ich ein.",
+     "meaning": {
+      "en": "After that I go shopping."
+     }
+    },
+    {
+     "de": "Zuletzt sehe ich fern.",
+     "meaning": {
+      "en": "Last of all I watch television."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dann ich gehe zur Arbeit.",
+     "right": "Dann gehe ich zur Arbeit.",
+     "why": {
+      "en": "After <de>dann</de> the verb is number two."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "From when to when?"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "German"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "von acht bis zwölf Uhr",
+      {
+       "en": "from eight to twelve o'clock"
+      }
+     ],
+     [
+      "von Montag bis Freitag",
+      {
+       "en": "from Monday to Friday"
+      }
+     ],
+     [
+      "ab neun Uhr",
+      {
+       "en": "from nine o'clock on"
+      }
+     ],
+     [
+      "bis achtzehn Uhr",
+      {
+       "en": "until six in the evening"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Opening hours"
+   },
+   "lines": [
+    {
+     "de": "Wann haben Sie geöffnet?",
+     "meaning": {
+      "en": "When are you open? (polite)"
+     }
+    },
+    {
+     "de": "Der Laden ist geöffnet.",
+     "meaning": {
+      "en": "The shop is open."
+     }
+    },
+    {
+     "de": "Am Sonntag ist geschlossen.",
+     "meaning": {
+      "en": "It is closed on Sunday."
+     }
+    },
+    {
+     "de": "Der Supermarkt macht um acht Uhr auf.",
+     "meaning": {
+      "en": "The supermarket opens at eight o'clock."
+     }
+    },
+    {
+     "de": "Er macht um zwanzig Uhr zu.",
+     "meaning": {
+      "en": "It closes at eight in the evening."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "day-match-1",
+   "de": "aufstehen",
+   "meaning": {
+    "en": "to get up"
+   }
+  },
+  {
+   "id": "day-match-2",
+   "de": "frühstücken",
+   "meaning": {
+    "en": "to have breakfast"
+   }
+  },
+  {
+   "id": "day-match-3",
+   "de": "einkaufen",
+   "meaning": {
+    "en": "to go shopping"
+   }
+  },
+  {
+   "id": "day-match-4",
+   "de": "aufräumen",
+   "meaning": {
+    "en": "to tidy up"
+   }
+  },
+  {
+   "id": "day-match-5",
+   "de": "fernsehen",
+   "meaning": {
+    "en": "to watch television"
+   }
+  },
+  {
+   "id": "day-match-6",
+   "de": "anfangen",
+   "meaning": {
+    "en": "to start"
+   }
+  },
+  {
+   "id": "day-match-7",
+   "de": "zuerst",
+   "meaning": {
+    "en": "first"
+   }
+  },
+  {
+   "id": "day-match-8",
+   "de": "dann",
+   "meaning": {
+    "en": "then"
+   }
+  },
+  {
+   "id": "day-match-9",
+   "de": "danach",
+   "meaning": {
+    "en": "after that"
+   }
+  },
+  {
+   "id": "day-match-10",
+   "de": "geöffnet",
+   "meaning": {
+    "en": "open"
+   }
+  },
+  {
+   "id": "day-match-11",
+   "de": "geschlossen",
+   "meaning": {
+    "en": "closed"
+   }
+  },
+  {
+   "id": "day-match-12",
+   "de": "der Laden",
+   "meaning": {
+    "en": "the shop"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "day-fill-1",
+   "type": "fill",
+   "cue": "aufstehen",
+   "text": "Ich stehe um sieben Uhr ….",
+   "answers": [
+    "auf"
+   ],
+   "meaning": {
+    "en": "I get up at seven o'clock."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "day-fill-2",
+   "type": "fill",
+   "text": "Ich arbeite … Montag bis Freitag.",
+   "answers": [
+    "von"
+   ],
+   "meaning": {
+    "en": "I work from Monday to Friday."
+   }
+  },
+  {
+   "id": "day-fill-3",
+   "type": "fill",
+   "text": "Der Laden ist von neun … achtzehn Uhr geöffnet.",
+   "answers": [
+    "bis"
+   ],
+   "meaning": {
+    "en": "The shop is open from nine to six."
+   }
+  },
+  {
+   "id": "day-fill-4",
+   "type": "fill",
+   "text": "… frühstücke ich.",
+   "answers": [
+    "Zuerst"
+   ],
+   "meaning": {
+    "en": "First I have breakfast."
+   }
+  },
+  {
+   "id": "day-fill-5",
+   "type": "fill",
+   "cue": "gehen",
+   "text": "Dann … ich zur Arbeit.",
+   "answers": [
+    "gehe"
+   ],
+   "meaning": {
+    "en": "Then I go to work."
+   }
+  },
+  {
+   "id": "day-fill-6",
+   "type": "fill",
+   "text": "… neun Uhr bin ich da.",
+   "answers": [
+    "Ab"
+   ],
+   "meaning": {
+    "en": "From nine o'clock on I am there."
+   }
+  },
+  {
+   "id": "day-fill-7",
+   "type": "fill",
+   "text": "Am Sonntag ist ….",
+   "answers": [
+    "geschlossen"
+   ],
+   "meaning": {
+    "en": "It is closed on Sunday."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "day-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "stehe",
+    "um",
+    "sechs",
+    "Uhr",
+    "auf"
+   ],
+   "end": ".",
+   "also": [
+    "Um sechs Uhr stehe ich auf."
+   ],
+   "meaning": {
+    "en": "I get up at six o'clock."
+   }
+  },
+  {
+   "id": "day-build-2",
+   "type": "build",
+   "tiles": [
+    "danach",
+    "kaufe",
+    "ich",
+    "ein"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "After that I go shopping."
+   }
+  },
+  {
+   "id": "day-build-3",
+   "type": "build",
+   "tiles": [
+    "er",
+    "sieht",
+    "jeden",
+    "Abend",
+    "fern"
+   ],
+   "end": ".",
+   "also": [
+    "Jeden Abend sieht er fern."
+   ],
+   "meaning": {
+    "en": "He watches television every evening."
+   }
+  },
+  {
+   "id": "day-build-4",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "arbeite",
+    "von",
+    "acht",
+    "bis",
+    "vier"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I work from eight to four."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "day-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wann stehst du auf?"
+   ],
+   "meaning": {
+    "en": "When do you get up?"
+   }
+  },
+  {
+   "id": "day-hear-2",
+   "type": "hear",
+   "answers": [
+    "Dann gehe ich ins Bett."
+   ],
+   "meaning": {
+    "en": "Then I go to bed."
+   }
+  },
+  {
+   "id": "day-hear-3",
+   "type": "hear",
+   "answers": [
+    "Der Laden ist geschlossen."
+   ],
+   "meaning": {
+    "en": "The shop is closed."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "day-write-1",
+   "type": "write",
+   "answers": [
+    "Ich stehe um sieben Uhr auf.",
+    "Ich stehe um sieben auf.",
+    "Um sieben Uhr stehe ich auf."
+   ],
+   "meaning": {
+    "en": "I get up at seven o'clock."
+   }
+  },
+  {
+   "id": "day-write-2",
+   "type": "write",
+   "answers": [
+    "Dann frühstücke ich.",
+    "Ich frühstücke dann."
+   ],
+   "meaning": {
+    "en": "Then I have breakfast."
+   }
+  },
+  {
+   "id": "day-write-3",
+   "type": "write",
+   "answers": [
+    "Ich arbeite von Montag bis Freitag."
+   ],
+   "meaning": {
+    "en": "I work from Monday to Friday."
+   }
+  },
+  {
+   "id": "day-write-4",
+   "type": "write",
+   "answers": [
+    "Am Abend sehe ich fern.",
+    "Ich sehe am Abend fern."
+   ],
+   "meaning": {
+    "en": "In the evening I watch television."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "day-mixed-1",
+   "type": "fill",
+   "cue": "aufräumen",
+   "text": "Ich räume am Samstag ….",
+   "answers": [
+    "auf"
+   ],
+   "meaning": {
+    "en": "I tidy up on Saturday."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "day-mixed-2",
+   "type": "fill",
+   "text": "Der Supermarkt macht um acht Uhr ….",
+   "answers": [
+    "auf"
+   ],
+   "meaning": {
+    "en": "The supermarket opens at eight o'clock."
+   }
+  },
+  {
+   "id": "day-mixed-3",
+   "type": "build",
+   "tiles": [
+    "zuerst",
+    "räume",
+    "ich",
+    "die",
+    "Wohnung",
+    "auf"
+   ],
+   "end": ".",
+   "also": [
+    "Ich räume zuerst die Wohnung auf."
+   ],
+   "meaning": {
+    "en": "First I tidy the flat."
+   }
+  },
+  {
+   "id": "day-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wann stehst du auf?"
+   ],
+   "meaning": {
+    "en": "When do you get up? (to a friend)"
+   }
+  },
+  {
+   "id": "day-mixed-5",
+   "type": "write",
+   "answers": [
+    "Danach gehe ich ins Bett.",
+    "Ich gehe danach ins Bett."
+   ],
+   "meaning": {
+    "en": "After that I go to bed."
+   }
+  },
+  {
+   "id": "day-mixed-6",
+   "type": "write",
+   "answers": [
+    "Der Laden ist von neun bis zwölf Uhr geöffnet.",
+    "Der Laden ist von neun bis zwölf geöffnet.",
+    "Der Laden ist von neun Uhr bis zwölf Uhr geöffnet."
+   ],
+   "meaning": {
+    "en": "The shop is open from nine to twelve o'clock."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Zuerst frühstücke ich, dann gehe ich zur Arbeit.",
+   "meaning": {
+    "en": "First I have breakfast, then I go to work."
+   }
+  },
+  {
+   "de": "Am Abend kaufe ich ein und koche.",
+   "meaning": {
+    "en": "In the evening I go shopping and cook."
+   }
+  }
+ ]
+}

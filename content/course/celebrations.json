@@ -1,0 +1,667 @@
+{
+ "id": "celebrations",
+ "level": "A1.2",
+ "de": "Feste, Datum, Glückwünsche",
+ "title": {
+  "en": "Celebrations, dates and good wishes"
+ },
+ "summary": {
+  "en": "Say the date, invite people, and wish them well."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "First, second, third"
+   },
+   "text": {
+    "en": "Up to 19 add <de>te</de>, from 20 <de>ste</de>. Four are special: <de>erste</de>, <de>dritte</de>, <de>siebte</de>, <de>achte</de>. A point after the number means the same: 3. = <de>dritte</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Number"
+     },
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Number"
+     },
+     {
+      "en": "Word"
+     }
+    ],
+    "rows": [
+     [
+      "1.",
+      "erste",
+      "7.",
+      "siebte"
+     ],
+     [
+      "2.",
+      "zweite",
+      "8.",
+      "achte"
+     ],
+     [
+      "3.",
+      "dritte",
+      "10.",
+      "zehnte"
+     ],
+     [
+      "4.",
+      "vierte",
+      "20.",
+      "zwanzigste"
+     ],
+     [
+      "5.",
+      "fünfte",
+      "31.",
+      "einunddreißigste"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "The date"
+   },
+   "lines": [
+    {
+     "de": "Heute ist der erste Mai.",
+     "meaning": {
+      "en": "Today is the first of May."
+     }
+    },
+    {
+     "de": "Der Wievielte ist heute?",
+     "meaning": {
+      "en": "What is the date today?"
+     }
+    },
+    {
+     "de": "Am ersten Mai habe ich frei.",
+     "meaning": {
+      "en": "On the first of May I have the day off."
+     }
+    },
+    {
+     "de": "Ich bin am zehnten Juli geboren.",
+     "meaning": {
+      "en": "I was born on the tenth of July."
+     }
+    },
+    {
+     "de": "vom ersten bis zum fünften August",
+     "meaning": {
+      "en": "from the first to the fifth of August"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Heute ist der ersten Mai.",
+     "right": "Heute ist der erste Mai.",
+     "why": {
+      "en": "After <de>der</de>: <de>erste</de>. After <de>am</de>: <de>ersten</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Congratulations"
+   },
+   "lines": [
+    {
+     "de": "Herzlichen Glückwunsch!",
+     "meaning": {
+      "en": "Congratulations!"
+     }
+    },
+    {
+     "de": "Alles Gute zum Geburtstag!",
+     "meaning": {
+      "en": "Happy birthday!"
+     }
+    },
+    {
+     "de": "Viel Glück!",
+     "meaning": {
+      "en": "Good luck!"
+     }
+    },
+    {
+     "de": "Viel Spaß!",
+     "meaning": {
+      "en": "Have fun!"
+     }
+    },
+    {
+     "de": "Frohe Weihnachten!",
+     "meaning": {
+      "en": "Merry Christmas!"
+     }
+    },
+    {
+     "de": "Gutes neues Jahr!",
+     "meaning": {
+      "en": "Happy New Year!"
+     }
+    },
+    {
+     "de": "Schönes Wochenende!",
+     "meaning": {
+      "en": "Have a nice weekend!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Inviting"
+   },
+   "lines": [
+    {
+     "de": "Ich möchte dich einladen.",
+     "meaning": {
+      "en": "I would like to invite you."
+     }
+    },
+    {
+     "de": "Ich mache am Samstag eine Party.",
+     "meaning": {
+      "en": "I am having a party on Saturday."
+     }
+    },
+    {
+     "de": "Kannst du einen Kuchen mitbringen?",
+     "meaning": {
+      "en": "Can you bring a cake?"
+     }
+    },
+    {
+     "de": "Danke für die Einladung!",
+     "meaning": {
+      "en": "Thank you for the invitation!"
+     }
+    },
+    {
+     "de": "Ich komme gern.",
+     "meaning": {
+      "en": "I will be glad to come."
+     }
+    },
+    {
+     "de": "Ich kann leider nicht kommen.",
+     "meaning": {
+      "en": "Unfortunately I cannot come."
+     }
+    },
+    {
+     "de": "die Hochzeit",
+     "meaning": {
+      "en": "the wedding"
+     }
+    },
+    {
+     "de": "der Gast, die Gäste",
+     "meaning": {
+      "en": "the guest, the guests"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>würde</de>, <de>hätte</de>, <de>wäre</de>"
+   },
+   "text": {
+    "en": "Three soft words for wishes."
+   },
+   "lines": [
+    {
+     "de": "Ich würde gern kommen.",
+     "meaning": {
+      "en": "I would like to come."
+     }
+    },
+    {
+     "de": "Ich hätte gern mehr Zeit.",
+     "meaning": {
+      "en": "I would like to have more time."
+     }
+    },
+    {
+     "de": "Das wäre schön!",
+     "meaning": {
+      "en": "That would be nice!"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "celebrations-match-1",
+   "de": "der erste",
+   "meaning": {
+    "en": "the first"
+   }
+  },
+  {
+   "id": "celebrations-match-2",
+   "de": "der dritte",
+   "meaning": {
+    "en": "the third"
+   }
+  },
+  {
+   "id": "celebrations-match-3",
+   "de": "der siebte",
+   "meaning": {
+    "en": "the seventh"
+   }
+  },
+  {
+   "id": "celebrations-match-4",
+   "de": "der zwanzigste",
+   "meaning": {
+    "en": "the twentieth"
+   }
+  },
+  {
+   "id": "celebrations-match-5",
+   "de": "Herzlichen Glückwunsch!",
+   "meaning": {
+    "en": "Congratulations!"
+   }
+  },
+  {
+   "id": "celebrations-match-6",
+   "de": "Viel Glück!",
+   "meaning": {
+    "en": "Good luck!"
+   }
+  },
+  {
+   "id": "celebrations-match-7",
+   "de": "Frohe Weihnachten!",
+   "meaning": {
+    "en": "Merry Christmas!"
+   }
+  },
+  {
+   "id": "celebrations-match-8",
+   "de": "einladen",
+   "meaning": {
+    "en": "to invite"
+   }
+  },
+  {
+   "id": "celebrations-match-9",
+   "de": "die Einladung",
+   "meaning": {
+    "en": "the invitation"
+   }
+  },
+  {
+   "id": "celebrations-match-10",
+   "de": "mitbringen",
+   "meaning": {
+    "en": "to bring along"
+   }
+  },
+  {
+   "id": "celebrations-match-11",
+   "de": "die Hochzeit",
+   "meaning": {
+    "en": "the wedding"
+   }
+  },
+  {
+   "id": "celebrations-match-12",
+   "de": "der Gast",
+   "meaning": {
+    "en": "the guest"
+   }
+  },
+  {
+   "id": "celebrations-match-13",
+   "de": "geboren",
+   "meaning": {
+    "en": "born"
+   }
+  },
+  {
+   "id": "celebrations-match-14",
+   "de": "schenken",
+   "meaning": {
+    "en": "to give as a present"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "celebrations-fill-1",
+   "type": "fill",
+   "cue": "1.",
+   "text": "Heute ist der … Mai.",
+   "answers": [
+    "erste"
+   ],
+   "meaning": {
+    "en": "Today is the first of May."
+   },
+   "why": {
+    "en": "After <de>der</de> it ends in e."
+   }
+  },
+  {
+   "id": "celebrations-fill-2",
+   "type": "fill",
+   "cue": "3.",
+   "text": "Heute ist der … Juni.",
+   "answers": [
+    "dritte"
+   ],
+   "meaning": {
+    "en": "Today is the third of June."
+   },
+   "why": {
+    "en": "A special one."
+   }
+  },
+  {
+   "id": "celebrations-fill-3",
+   "type": "fill",
+   "cue": "10.",
+   "text": "Am … Juli habe ich Geburtstag.",
+   "answers": [
+    "zehnten"
+   ],
+   "meaning": {
+    "en": "My birthday is on the tenth of July."
+   },
+   "why": {
+    "en": "After <de>am</de> it ends in en."
+   }
+  },
+  {
+   "id": "celebrations-fill-4",
+   "type": "fill",
+   "text": "Herzlichen …!",
+   "answers": [
+    "Glückwunsch"
+   ],
+   "meaning": {
+    "en": "Congratulations!"
+   }
+  },
+  {
+   "id": "celebrations-fill-5",
+   "type": "fill",
+   "text": "Alles … zum Geburtstag!",
+   "answers": [
+    "Gute"
+   ],
+   "meaning": {
+    "en": "Happy birthday!"
+   }
+  },
+  {
+   "id": "celebrations-fill-6",
+   "type": "fill",
+   "text": "Ich … gern kommen.",
+   "answers": [
+    "würde"
+   ],
+   "meaning": {
+    "en": "I would like to come."
+   }
+  },
+  {
+   "id": "celebrations-fill-7",
+   "type": "fill",
+   "text": "Danke für die …!",
+   "answers": [
+    "Einladung"
+   ],
+   "meaning": {
+    "en": "Thank you for the invitation!"
+   }
+  },
+  {
+   "id": "celebrations-fill-8",
+   "type": "fill",
+   "text": "Ich bin … zweiten März geboren.",
+   "answers": [
+    "am"
+   ],
+   "meaning": {
+    "en": "I was born on the second of March."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "celebrations-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "möchte",
+    "dich",
+    "zu meiner Party",
+    "einladen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like to invite you to my party."
+   }
+  },
+  {
+   "id": "celebrations-build-2",
+   "type": "build",
+   "tiles": [
+    "kannst",
+    "du",
+    "einen",
+    "Kuchen",
+    "mitbringen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you bring a cake?"
+   }
+  },
+  {
+   "id": "celebrations-build-3",
+   "type": "build",
+   "tiles": [
+    "heute",
+    "ist",
+    "der",
+    "zweite",
+    "Juli"
+   ],
+   "end": ".",
+   "also": [
+    "Der zweite Juli ist heute."
+   ],
+   "meaning": {
+    "en": "Today is the second of July."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "celebrations-hear-1",
+   "type": "hear",
+   "answers": [
+    "Alles Gute zum Geburtstag!"
+   ],
+   "meaning": {
+    "en": "Happy birthday!"
+   }
+  },
+  {
+   "id": "celebrations-hear-2",
+   "type": "hear",
+   "answers": [
+    "Heute ist der erste April."
+   ],
+   "meaning": {
+    "en": "Today is the first of April."
+   }
+  },
+  {
+   "id": "celebrations-hear-3",
+   "type": "hear",
+   "answers": [
+    "Viel Spaß!"
+   ],
+   "meaning": {
+    "en": "Have fun!"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "celebrations-write-1",
+   "type": "write",
+   "answers": [
+    "Herzlichen Glückwunsch!"
+   ],
+   "meaning": {
+    "en": "Congratulations!"
+   }
+  },
+  {
+   "id": "celebrations-write-2",
+   "type": "write",
+   "answers": [
+    "Danke für die Einladung!",
+    "Vielen Dank für die Einladung!"
+   ],
+   "meaning": {
+    "en": "Thank you for the invitation!"
+   }
+  },
+  {
+   "id": "celebrations-write-3",
+   "type": "write",
+   "answers": [
+    "Heute ist der vierte Mai.",
+    "Heute ist der 4. Mai."
+   ],
+   "meaning": {
+    "en": "Today is the fourth of May."
+   }
+  },
+  {
+   "id": "celebrations-write-4",
+   "type": "write",
+   "answers": [
+    "Ich habe am ersten Juli Geburtstag.",
+    "Am ersten Juli habe ich Geburtstag.",
+    "Mein Geburtstag ist am ersten Juli."
+   ],
+   "meaning": {
+    "en": "My birthday is on the first of July."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "celebrations-mixed-1",
+   "type": "fill",
+   "cue": "7.",
+   "text": "Am … Mai fahren wir nach Köln.",
+   "answers": [
+    "siebten"
+   ],
+   "meaning": {
+    "en": "On the seventh of May we are going to Cologne."
+   },
+   "why": {
+    "en": "After <de>am</de> it ends in en."
+   }
+  },
+  {
+   "id": "celebrations-mixed-2",
+   "type": "fill",
+   "text": "Das … schön!",
+   "answers": [
+    "wäre"
+   ],
+   "meaning": {
+    "en": "That would be nice!"
+   }
+  },
+  {
+   "id": "celebrations-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "kann",
+    "leider",
+    "nicht",
+    "kommen"
+   ],
+   "end": ".",
+   "also": [
+    "Leider kann ich nicht kommen."
+   ],
+   "meaning": {
+    "en": "Unfortunately I cannot come."
+   }
+  },
+  {
+   "id": "celebrations-mixed-4",
+   "type": "write",
+   "answers": [
+    "Viel Glück!"
+   ],
+   "meaning": {
+    "en": "Good luck!"
+   }
+  },
+  {
+   "id": "celebrations-mixed-5",
+   "type": "write",
+   "answers": [
+    "Frohe Weihnachten!"
+   ],
+   "meaning": {
+    "en": "Merry Christmas!"
+   }
+  },
+  {
+   "id": "celebrations-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich würde gern kommen."
+   ],
+   "meaning": {
+    "en": "I would like to come. (with <de>würde</de>)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Herzlichen Glückwunsch und alles Gute!",
+   "meaning": {
+    "en": "Congratulations and all the best!"
+   }
+  },
+  {
+   "de": "Ich bin am zehnten Mai geboren.",
+   "meaning": {
+    "en": "I was born on the tenth of May."
+   }
+  }
+ ]
+}

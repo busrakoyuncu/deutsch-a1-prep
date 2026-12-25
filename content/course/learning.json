@@ -1,0 +1,653 @@
+{
+ "id": "learning",
+ "level": "A1.2",
+ "de": "Schule, Kurs und Arbeit",
+ "title": {
+  "en": "School, courses and work"
+ },
+ "summary": {
+  "en": "Talk about childcare, school, your German course and your workplace."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "From small to big"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Place"
+     },
+     {
+      "en": "Who"
+     }
+    ],
+    "rows": [
+     [
+      "die Kita, der Kindergarten",
+      {
+       "en": "children up to six"
+      }
+     ],
+     [
+      "die Grundschule",
+      {
+       "en": "from six, four years long"
+      }
+     ],
+     [
+      "die Schule, das Gymnasium",
+      {
+       "en": "older children"
+      }
+     ],
+     [
+      "die Berufsschule",
+      {
+       "en": "during vocational training"
+      }
+     ],
+     [
+      "die Universität",
+      {
+       "en": "students"
+      }
+     ],
+     [
+      "die Volkshochschule",
+      {
+       "en": "courses for adults"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "In the course"
+   },
+   "lines": [
+    {
+     "de": "der Kurs, der Unterricht",
+     "meaning": {
+      "en": "the course, the lessons"
+     }
+    },
+    {
+     "de": "der Schüler, die Schülerin",
+     "meaning": {
+      "en": "the pupil (boy, girl)"
+     }
+    },
+    {
+     "de": "der Teilnehmer",
+     "meaning": {
+      "en": "the participant (man)"
+     }
+    },
+    {
+     "de": "die Hausaufgabe",
+     "meaning": {
+      "en": "the homework"
+     }
+    },
+    {
+     "de": "die Prüfung",
+     "meaning": {
+      "en": "the exam"
+     }
+    },
+    {
+     "de": "die Pause",
+     "meaning": {
+      "en": "the break"
+     }
+    },
+    {
+     "de": "das Wort, der Satz",
+     "meaning": {
+      "en": "the word, the sentence"
+     }
+    },
+    {
+     "de": "der Fehler, die Übung",
+     "meaning": {
+      "en": "the mistake, the exercise"
+     }
+    },
+    {
+     "de": "Ich habe einen Fehler gemacht.",
+     "meaning": {
+      "en": "I made a mistake."
+     }
+    },
+    {
+     "de": "Ich habe die Prüfung bestanden!",
+     "meaning": {
+      "en": "I passed the exam!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Childcare"
+   },
+   "lines": [
+    {
+     "de": "Haben Sie noch einen Platz frei?",
+     "meaning": {
+      "en": "Do you still have a place free? (polite)"
+     }
+    },
+    {
+     "de": "Ich möchte mein Kind anmelden.",
+     "meaning": {
+      "en": "I would like to register my child."
+     }
+    },
+    {
+     "de": "Mein Sohn ist heute krank.",
+     "meaning": {
+      "en": "My son is ill today."
+     }
+    },
+    {
+     "de": "Ich hole meine Tochter um drei Uhr ab.",
+     "meaning": {
+      "en": "I pick up my daughter at three o'clock."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "At work"
+   },
+   "lines": [
+    {
+     "de": "die Firma, das Büro",
+     "meaning": {
+      "en": "the company, the office"
+     }
+    },
+    {
+     "de": "der Kollege, die Kollegin",
+     "meaning": {
+      "en": "the colleague (man, woman)"
+     }
+    },
+    {
+     "de": "der Chef, die Chefin",
+     "meaning": {
+      "en": "the boss (man, woman)"
+     }
+    },
+    {
+     "de": "die Stelle, die Bewerbung",
+     "meaning": {
+      "en": "the job, the application"
+     }
+    },
+    {
+     "de": "Vollzeit, Teilzeit",
+     "meaning": {
+      "en": "full-time, part-time"
+     }
+    },
+    {
+     "de": "arbeitslos",
+     "meaning": {
+      "en": "unemployed"
+     }
+    },
+    {
+     "de": "Ich arbeite vierzig Stunden pro Woche.",
+     "meaning": {
+      "en": "I work forty hours a week."
+     }
+    },
+    {
+     "de": "Wie viel verdient man?",
+     "meaning": {
+      "en": "How much does one earn?"
+     }
+    },
+    {
+     "de": "Ich habe heute frei.",
+     "meaning": {
+      "en": "I have the day off today."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Position of <de>nicht</de> and <de>gern</de>"
+   },
+   "text": {
+    "en": "<de>gern</de> stands before the thing, <de>nicht</de> before the word it is about."
+   },
+   "lines": [
+    {
+     "de": "Ich lerne gern Deutsch.",
+     "meaning": {
+      "en": "I like learning German."
+     }
+    },
+    {
+     "de": "Ich lerne heute nicht.",
+     "meaning": {
+      "en": "I am not studying today."
+     }
+    },
+    {
+     "de": "Ich arbeite nicht am Samstag.",
+     "meaning": {
+      "en": "I do not work on Saturdays."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "learning-match-1",
+   "de": "der Unterricht",
+   "meaning": {
+    "en": "the lessons"
+   }
+  },
+  {
+   "id": "learning-match-2",
+   "de": "die Prüfung",
+   "meaning": {
+    "en": "the exam"
+   }
+  },
+  {
+   "id": "learning-match-3",
+   "de": "die Hausaufgabe",
+   "meaning": {
+    "en": "the homework"
+   }
+  },
+  {
+   "id": "learning-match-4",
+   "de": "der Fehler",
+   "meaning": {
+    "en": "the mistake"
+   }
+  },
+  {
+   "id": "learning-match-5",
+   "de": "das Wort",
+   "meaning": {
+    "en": "the word"
+   }
+  },
+  {
+   "id": "learning-match-6",
+   "de": "der Satz",
+   "meaning": {
+    "en": "the sentence"
+   }
+  },
+  {
+   "id": "learning-match-7",
+   "de": "der Platz",
+   "meaning": {
+    "en": "the place, the seat"
+   }
+  },
+  {
+   "id": "learning-match-8",
+   "de": "anmelden",
+   "meaning": {
+    "en": "to register"
+   }
+  },
+  {
+   "id": "learning-match-9",
+   "de": "die Firma",
+   "meaning": {
+    "en": "the company"
+   }
+  },
+  {
+   "id": "learning-match-10",
+   "de": "der Kollege",
+   "meaning": {
+    "en": "the colleague (man)"
+   }
+  },
+  {
+   "id": "learning-match-11",
+   "de": "die Stelle",
+   "meaning": {
+    "en": "the job, the position"
+   }
+  },
+  {
+   "id": "learning-match-12",
+   "de": "verdienen",
+   "meaning": {
+    "en": "to earn"
+   }
+  },
+  {
+   "id": "learning-match-13",
+   "de": "die Bewerbung",
+   "meaning": {
+    "en": "the application"
+   }
+  },
+  {
+   "id": "learning-match-14",
+   "de": "arbeitslos",
+   "meaning": {
+    "en": "unemployed"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "learning-fill-1",
+   "type": "fill",
+   "text": "Ich habe einen … gemacht.",
+   "answers": [
+    "Fehler"
+   ],
+   "meaning": {
+    "en": "I made a mistake."
+   }
+  },
+  {
+   "id": "learning-fill-2",
+   "type": "fill",
+   "text": "Ich möchte mein Kind ….",
+   "answers": [
+    "anmelden"
+   ],
+   "meaning": {
+    "en": "I would like to register my child."
+   }
+  },
+  {
+   "id": "learning-fill-3",
+   "type": "fill",
+   "cue": "abholen",
+   "text": "Ich hole meine Tochter um drei Uhr ….",
+   "answers": [
+    "ab"
+   ],
+   "meaning": {
+    "en": "I pick up my daughter at three o'clock."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "learning-fill-4",
+   "type": "fill",
+   "text": "Haben Sie noch einen … frei?",
+   "answers": [
+    "Platz"
+   ],
+   "meaning": {
+    "en": "Do you still have a place free?"
+   }
+  },
+  {
+   "id": "learning-fill-5",
+   "type": "fill",
+   "text": "Ich arbeite vierzig Stunden pro ….",
+   "answers": [
+    "Woche"
+   ],
+   "meaning": {
+    "en": "I work forty hours a week."
+   }
+  },
+  {
+   "id": "learning-fill-6",
+   "type": "fill",
+   "cue": "Kollege",
+   "text": "Meine … ist sehr nett.",
+   "answers": [
+    "Kollegin"
+   ],
+   "meaning": {
+    "en": "My colleague is very nice. (a woman)"
+   },
+   "why": {
+    "en": "The e at the end becomes <de>in</de>."
+   }
+  },
+  {
+   "id": "learning-fill-7",
+   "type": "fill",
+   "cue": "verdienen",
+   "text": "Wie viel … man?",
+   "answers": [
+    "verdient"
+   ],
+   "meaning": {
+    "en": "How much does one earn?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "learning-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "die",
+    "Hausaufgabe",
+    "nicht",
+    "gemacht"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I have not done the homework."
+   }
+  },
+  {
+   "id": "learning-build-2",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "beginnt",
+    "der",
+    "Unterricht"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When do the lessons begin?"
+   }
+  },
+  {
+   "id": "learning-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "heute",
+    "frei"
+   ],
+   "end": ".",
+   "also": [
+    "Heute habe ich frei."
+   ],
+   "meaning": {
+    "en": "I have the day off today."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "learning-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich habe die Prüfung bestanden!"
+   ],
+   "meaning": {
+    "en": "I passed the exam!"
+   }
+  },
+  {
+   "id": "learning-hear-2",
+   "type": "hear",
+   "answers": [
+    "Mein Sohn ist heute krank."
+   ],
+   "meaning": {
+    "en": "My son is ill today."
+   }
+  },
+  {
+   "id": "learning-hear-3",
+   "type": "hear",
+   "answers": [
+    "Haben Sie noch einen Platz frei?"
+   ],
+   "meaning": {
+    "en": "Do you still have a place free?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "learning-write-1",
+   "type": "write",
+   "answers": [
+    "Ich habe einen Fehler gemacht."
+   ],
+   "meaning": {
+    "en": "I made a mistake."
+   }
+  },
+  {
+   "id": "learning-write-2",
+   "type": "write",
+   "answers": [
+    "Mein Kollege ist krank."
+   ],
+   "meaning": {
+    "en": "My colleague is ill. (a man)"
+   }
+  },
+  {
+   "id": "learning-write-3",
+   "type": "write",
+   "answers": [
+    "Ich suche eine Stelle."
+   ],
+   "meaning": {
+    "en": "I am looking for a job. (with <de>Stelle</de>)"
+   }
+  },
+  {
+   "id": "learning-write-4",
+   "type": "write",
+   "answers": [
+    "Ich möchte meine Tochter anmelden."
+   ],
+   "meaning": {
+    "en": "I would like to register my daughter."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "learning-mixed-1",
+   "type": "fill",
+   "text": "Er ist ….",
+   "answers": [
+    "arbeitslos"
+   ],
+   "meaning": {
+    "en": "He is unemployed."
+   },
+   "why": {
+    "en": "Ends in <de>los</de>."
+   }
+  },
+  {
+   "id": "learning-mixed-2",
+   "type": "fill",
+   "text": "Die … ist am Freitag.",
+   "answers": [
+    "Prüfung"
+   ],
+   "meaning": {
+    "en": "The exam is on Friday."
+   }
+  },
+  {
+   "id": "learning-mixed-3",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Unterricht",
+    "ist",
+    "von",
+    "neun",
+    "bis",
+    "zwölf"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The lessons are from nine to twelve."
+   }
+  },
+  {
+   "id": "learning-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich arbeite in einem Büro.",
+    "Ich arbeite im Büro."
+   ],
+   "meaning": {
+    "en": "I work in an office."
+   }
+  },
+  {
+   "id": "learning-mixed-5",
+   "type": "write",
+   "answers": [
+    "Meine Chefin ist nett."
+   ],
+   "meaning": {
+    "en": "My boss is nice. (a woman)"
+   }
+  },
+  {
+   "id": "learning-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wann ist die Prüfung?"
+   ],
+   "meaning": {
+    "en": "When is the exam?"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, ich möchte mein Kind anmelden.",
+   "meaning": {
+    "en": "Good day, I would like to register my child."
+   }
+  },
+  {
+   "de": "Ich arbeite Teilzeit in einem Büro.",
+   "meaning": {
+    "en": "I work part-time in an office."
+   }
+  }
+ ]
+}

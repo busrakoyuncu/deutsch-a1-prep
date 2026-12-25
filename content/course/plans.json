@@ -1,0 +1,605 @@
+{
+ "id": "plans",
+ "level": "A1.2",
+ "de": "Pläne und Wünsche",
+ "title": {
+  "en": "Plans and wishes"
+ },
+ "summary": {
+  "en": "<de>wollen</de>, <de>werden</de> and <de>würde gern</de>: what you want, what you will be, what you would like."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "<de>wollen</de>: to want"
+   },
+   "text": {
+    "en": "It works like <de>können</de>: <de>ich</de> and <de>er</de> have no ending, and the second verb goes to the end."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "wollen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "will"
+     ],
+     [
+      "du",
+      "willst"
+     ],
+     [
+      "er, sie, es",
+      "will"
+     ],
+     [
+      "wir, sie, Sie",
+      "wollen"
+     ],
+     [
+      "ihr",
+      "wollt"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "will is not \"will\""
+   },
+   "text": {
+    "en": "<de>ich will</de> means \"I want to\". It is strong. To ask for something, <de>ich möchte</de> is more polite."
+   },
+   "lines": [
+    {
+     "de": "Ich will Deutsch lernen.",
+     "meaning": {
+      "en": "I want to learn German."
+     }
+    },
+    {
+     "de": "Was willst du machen?",
+     "meaning": {
+      "en": "What do you want to do?"
+     }
+    },
+    {
+     "de": "Sie will nicht heiraten.",
+     "meaning": {
+      "en": "She does not want to get married."
+     }
+    },
+    {
+     "de": "Wir wollen ein Haus kaufen.",
+     "meaning": {
+      "en": "We want to buy a house."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich will morgen kommen. (I will come tomorrow.)",
+     "right": "Ich komme morgen.",
+     "why": {
+      "en": "For the future German uses the present."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>würde gern</de>: a wish"
+   },
+   "lines": [
+    {
+     "de": "Ich würde gern reisen.",
+     "meaning": {
+      "en": "I would like to travel."
+     }
+    },
+    {
+     "de": "Er würde gern in Spanien leben.",
+     "meaning": {
+      "en": "He would like to live in Spain."
+     }
+    },
+    {
+     "de": "Was würdest du gern machen?",
+     "meaning": {
+      "en": "What would you like to do?"
+     }
+    },
+    {
+     "de": "Wir würden gern umziehen.",
+     "meaning": {
+      "en": "We would like to move house."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>werden</de>: to become"
+   },
+   "text": {
+    "en": "<de>ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden</de>"
+   },
+   "lines": [
+    {
+     "de": "Ich möchte Arzt werden.",
+     "meaning": {
+      "en": "I would like to become a doctor."
+     }
+    },
+    {
+     "de": "Meine Tochter wird Lehrerin.",
+     "meaning": {
+      "en": "My daughter is going to be a teacher."
+     }
+    },
+    {
+     "de": "Er wird morgen dreißig.",
+     "meaning": {
+      "en": "He is turning thirty tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>mit</de>, <de>ohne</de>, <de>für</de>"
+   },
+   "text": {
+    "en": "<de>mit</de> (with) takes the dative. <de>ohne</de> (without) and <de>für</de> (for) take the accusative."
+   },
+   "lines": [
+    {
+     "de": "mit meinem Freund, mit meiner Freundin",
+     "meaning": {
+      "en": "with my friend (man, woman)"
+     }
+    },
+    {
+     "de": "ohne meinen Freund, ohne meine Freundin",
+     "meaning": {
+      "en": "without my friend (man, woman)"
+     }
+    },
+    {
+     "de": "Das ist für meinen Sohn.",
+     "meaning": {
+      "en": "This is for my son."
+     }
+    },
+    {
+     "de": "Kaffee mit Milch, aber ohne Zucker",
+     "meaning": {
+      "en": "coffee with milk, but without sugar"
+     }
+    },
+    {
+     "de": "Ich will eine Ausbildung machen.",
+     "meaning": {
+      "en": "I want to do vocational training."
+     }
+    },
+    {
+     "de": "Ich will an der Universität studieren.",
+     "meaning": {
+      "en": "I want to study at the university."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "plans-match-1",
+   "de": "wollen",
+   "meaning": {
+    "en": "to want"
+   }
+  },
+  {
+   "id": "plans-match-2",
+   "de": "werden",
+   "meaning": {
+    "en": "to become"
+   }
+  },
+  {
+   "id": "plans-match-3",
+   "de": "heiraten",
+   "meaning": {
+    "en": "to get married"
+   }
+  },
+  {
+   "id": "plans-match-4",
+   "de": "reisen",
+   "meaning": {
+    "en": "to travel"
+   }
+  },
+  {
+   "id": "plans-match-5",
+   "de": "die Ausbildung",
+   "meaning": {
+    "en": "the vocational training"
+   }
+  },
+  {
+   "id": "plans-match-6",
+   "de": "studieren",
+   "meaning": {
+    "en": "to study (at university)"
+   }
+  },
+  {
+   "id": "plans-match-7",
+   "de": "mit",
+   "meaning": {
+    "en": "with"
+   }
+  },
+  {
+   "id": "plans-match-8",
+   "de": "ohne",
+   "meaning": {
+    "en": "without"
+   }
+  },
+  {
+   "id": "plans-match-9",
+   "de": "für",
+   "meaning": {
+    "en": "for"
+   }
+  },
+  {
+   "id": "plans-match-10",
+   "de": "der Zucker",
+   "meaning": {
+    "en": "the sugar"
+   }
+  },
+  {
+   "id": "plans-match-11",
+   "de": "der Wunsch",
+   "meaning": {
+    "en": "the wish"
+   }
+  },
+  {
+   "id": "plans-match-12",
+   "de": "der Plan",
+   "meaning": {
+    "en": "the plan"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "plans-fill-1",
+   "type": "fill",
+   "cue": "wollen",
+   "text": "Ich … Deutsch lernen.",
+   "answers": [
+    "will"
+   ],
+   "meaning": {
+    "en": "I want to learn German."
+   },
+   "why": {
+    "en": "With <de>ich</de> there is no ending."
+   }
+  },
+  {
+   "id": "plans-fill-2",
+   "type": "fill",
+   "cue": "wollen",
+   "text": "Was … du machen?",
+   "answers": [
+    "willst"
+   ],
+   "meaning": {
+    "en": "What do you want to do?"
+   }
+  },
+  {
+   "id": "plans-fill-3",
+   "type": "fill",
+   "text": "Ich … gern reisen.",
+   "answers": [
+    "würde"
+   ],
+   "meaning": {
+    "en": "I would like to travel."
+   }
+  },
+  {
+   "id": "plans-fill-4",
+   "type": "fill",
+   "text": "Ich möchte Arzt ….",
+   "answers": [
+    "werden"
+   ],
+   "meaning": {
+    "en": "I would like to become a doctor."
+   }
+  },
+  {
+   "id": "plans-fill-5",
+   "type": "fill",
+   "text": "Kaffee … Zucker, bitte.",
+   "answers": [
+    "ohne"
+   ],
+   "meaning": {
+    "en": "Coffee without sugar, please."
+   }
+  },
+  {
+   "id": "plans-fill-6",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Ich fahre mit … Freund.",
+   "answers": [
+    "meinem"
+   ],
+   "meaning": {
+    "en": "I am going with my friend."
+   },
+   "why": {
+    "en": "<de>mit</de> takes the dative: <de>der Freund</de>."
+   }
+  },
+  {
+   "id": "plans-fill-7",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Das ist für … Sohn.",
+   "answers": [
+    "meinen"
+   ],
+   "meaning": {
+    "en": "This is for my son."
+   },
+   "why": {
+    "en": "<de>für</de> takes the accusative: <de>der Sohn</de>."
+   }
+  },
+  {
+   "id": "plans-fill-8",
+   "type": "fill",
+   "cue": "werden",
+   "text": "Er … Koch.",
+   "answers": [
+    "wird"
+   ],
+   "meaning": {
+    "en": "He is going to be a cook."
+   },
+   "why": {
+    "en": "The e becomes i."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "plans-build-1",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "wollen",
+    "ein",
+    "Haus",
+    "kaufen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We want to buy a house."
+   }
+  },
+  {
+   "id": "plans-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "würde",
+    "gern",
+    "in",
+    "Spanien",
+    "leben"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like to live in Spain."
+   }
+  },
+  {
+   "id": "plans-build-3",
+   "type": "build",
+   "tiles": [
+    "meine",
+    "Tochter",
+    "möchte",
+    "Ärztin",
+    "werden"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My daughter would like to become a doctor."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "plans-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich will nach Hause gehen."
+   ],
+   "meaning": {
+    "en": "I want to go home."
+   }
+  },
+  {
+   "id": "plans-hear-2",
+   "type": "hear",
+   "answers": [
+    "Was willst du werden?"
+   ],
+   "meaning": {
+    "en": "What do you want to be?"
+   }
+  },
+  {
+   "id": "plans-hear-3",
+   "type": "hear",
+   "answers": [
+    "Tee mit Milch, bitte."
+   ],
+   "meaning": {
+    "en": "Tea with milk, please."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "plans-write-1",
+   "type": "write",
+   "answers": [
+    "Ich will Deutsch lernen."
+   ],
+   "meaning": {
+    "en": "I want to learn German."
+   }
+  },
+  {
+   "id": "plans-write-2",
+   "type": "write",
+   "answers": [
+    "Ich würde gern reisen."
+   ],
+   "meaning": {
+    "en": "I would like to travel. (with <de>würde</de>)"
+   }
+  },
+  {
+   "id": "plans-write-3",
+   "type": "write",
+   "answers": [
+    "Kaffee ohne Milch, bitte."
+   ],
+   "meaning": {
+    "en": "Coffee without milk, please."
+   }
+  },
+  {
+   "id": "plans-write-4",
+   "type": "write",
+   "answers": [
+    "Er will nicht heiraten."
+   ],
+   "meaning": {
+    "en": "He does not want to get married."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "plans-mixed-1",
+   "type": "fill",
+   "cue": "wollen",
+   "text": "Wir … umziehen.",
+   "answers": [
+    "wollen"
+   ],
+   "meaning": {
+    "en": "We want to move house."
+   }
+  },
+  {
+   "id": "plans-mixed-2",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Ich komme ohne … Frau.",
+   "answers": [
+    "meine"
+   ],
+   "meaning": {
+    "en": "I am coming without my wife."
+   },
+   "why": {
+    "en": "<de>ohne</de> takes the accusative: <de>die Frau</de>."
+   }
+  },
+  {
+   "id": "plans-mixed-3",
+   "type": "build",
+   "tiles": [
+    "er",
+    "würde",
+    "gern",
+    "eine",
+    "Ausbildung",
+    "machen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He would like to do vocational training."
+   }
+  },
+  {
+   "id": "plans-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich möchte Lehrerin werden.",
+    "Ich will Lehrerin werden.",
+    "Ich würde gern Lehrerin werden."
+   ],
+   "meaning": {
+    "en": "I would like to become a teacher. (a woman)"
+   }
+  },
+  {
+   "id": "plans-mixed-5",
+   "type": "write",
+   "answers": [
+    "Sie will ein Auto kaufen."
+   ],
+   "meaning": {
+    "en": "She wants to buy a car."
+   }
+  },
+  {
+   "id": "plans-mixed-6",
+   "type": "write",
+   "answers": [
+    "Das ist für meine Mutter."
+   ],
+   "meaning": {
+    "en": "This is for my mother."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich will gut Deutsch sprechen.",
+   "meaning": {
+    "en": "I want to speak German well."
+   }
+  },
+  {
+   "de": "Ich würde gern eine Ausbildung machen.",
+   "meaning": {
+    "en": "I would like to do vocational training."
+   }
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "id": "rules",
+ "level": "A1.2",
+ "de": "Regeln: dürfen und müssen",
+ "title": {
+  "en": "Rules: may and must"
+ },
+ "summary": {
+  "en": "What is allowed, what is forbidden and what you have to do."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "<de>dürfen</de> and <de>müssen</de>"
+   },
+   "text": {
+    "en": "Both work like <de>können</de>: no ending with <de>ich</de> and <de>er</de>, and the second verb at the end."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "dürfen",
+     "müssen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "darf",
+      "muss"
+     ],
+     [
+      "du",
+      "darfst",
+      "musst"
+     ],
+     [
+      "er, sie, es",
+      "darf",
+      "muss"
+     ],
+     [
+      "wir, sie, Sie",
+      "dürfen",
+      "müssen"
+     ],
+     [
+      "ihr",
+      "dürft",
+      "müsst"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "What they mean"
+   },
+   "lines": [
+    {
+     "de": "Hier darf man parken.",
+     "meaning": {
+      "en": "You may park here."
+     }
+    },
+    {
+     "de": "Hier darf man nicht parken.",
+     "meaning": {
+      "en": "You must not park here."
+     }
+    },
+    {
+     "de": "Ich muss arbeiten.",
+     "meaning": {
+      "en": "I have to work."
+     }
+    },
+    {
+     "de": "Ich muss heute nicht arbeiten.",
+     "meaning": {
+      "en": "I do not have to work today."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hier muss man nicht rauchen. (forbidden)",
+     "right": "Hier darf man nicht rauchen.",
+     "why": {
+      "en": "<de>muss nicht</de> only means that it is not necessary."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>man</de>: people in general"
+   },
+   "text": {
+    "en": "<de>man</de> means \"you\" or \"people\". The verb is like with <de>er</de>."
+   },
+   "lines": [
+    {
+     "de": "Man muss leise sein.",
+     "meaning": {
+      "en": "You have to be quiet."
+     }
+    },
+    {
+     "de": "Was darf man hier machen?",
+     "meaning": {
+      "en": "What are you allowed to do here?"
+     }
+    },
+    {
+     "de": "Das ist verboten.",
+     "meaning": {
+      "en": "That is forbidden."
+     }
+    },
+    {
+     "de": "Das ist erlaubt.",
+     "meaning": {
+      "en": "That is allowed."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In traffic"
+   },
+   "lines": [
+    {
+     "de": "der Verkehr, das Schild",
+     "meaning": {
+      "en": "the traffic, the sign"
+     }
+    },
+    {
+     "de": "der Führerschein",
+     "meaning": {
+      "en": "the driving licence"
+     }
+    },
+    {
+     "de": "halten, parken",
+     "meaning": {
+      "en": "to stop, to park"
+     }
+    },
+    {
+     "de": "der Helm",
+     "meaning": {
+      "en": "the helmet"
+     }
+    },
+    {
+     "de": "überholen",
+     "meaning": {
+      "en": "to overtake"
+     }
+    },
+    {
+     "de": "Bei Rot muss man halten.",
+     "meaning": {
+      "en": "You have to stop at red."
+     }
+    },
+    {
+     "de": "Kinder müssen einen Helm tragen.",
+     "meaning": {
+      "en": "Children have to wear a helmet."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Environment"
+   },
+   "lines": [
+    {
+     "de": "die Umwelt",
+     "meaning": {
+      "en": "the environment"
+     }
+    },
+    {
+     "de": "der Müll, die Mülltonne",
+     "meaning": {
+      "en": "the rubbish, the bin"
+     }
+    },
+    {
+     "de": "trennen",
+     "meaning": {
+      "en": "to separate"
+     }
+    },
+    {
+     "de": "Man muss den Müll trennen.",
+     "meaning": {
+      "en": "You have to separate the rubbish."
+     }
+    },
+    {
+     "de": "Glas kommt in den Container.",
+     "meaning": {
+      "en": "Glass goes into the container."
+     }
+    },
+    {
+     "de": "Energie sparen",
+     "meaning": {
+      "en": "to save energy"
+     }
+    },
+    {
+     "de": "Wir müssen die Natur schützen.",
+     "meaning": {
+      "en": "We have to protect nature."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What do you think?"
+   },
+   "lines": [
+    {
+     "de": "Das finde ich richtig.",
+     "meaning": {
+      "en": "I think that is right."
+     }
+    },
+    {
+     "de": "Das finde ich falsch.",
+     "meaning": {
+      "en": "I think that is wrong."
+     }
+    },
+    {
+     "de": "Das ist mir egal.",
+     "meaning": {
+      "en": "I do not mind."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "rules-match-1",
+   "de": "dürfen",
+   "meaning": {
+    "en": "to be allowed to"
+   }
+  },
+  {
+   "id": "rules-match-2",
+   "de": "müssen",
+   "meaning": {
+    "en": "to have to"
+   }
+  },
+  {
+   "id": "rules-match-3",
+   "de": "verboten",
+   "meaning": {
+    "en": "forbidden"
+   }
+  },
+  {
+   "id": "rules-match-4",
+   "de": "erlaubt",
+   "meaning": {
+    "en": "allowed"
+   }
+  },
+  {
+   "id": "rules-match-5",
+   "de": "der Verkehr",
+   "meaning": {
+    "en": "the traffic"
+   }
+  },
+  {
+   "id": "rules-match-6",
+   "de": "das Schild",
+   "meaning": {
+    "en": "the sign"
+   }
+  },
+  {
+   "id": "rules-match-7",
+   "de": "der Führerschein",
+   "meaning": {
+    "en": "the driving licence"
+   }
+  },
+  {
+   "id": "rules-match-8",
+   "de": "halten",
+   "meaning": {
+    "en": "to stop"
+   }
+  },
+  {
+   "id": "rules-match-9",
+   "de": "die Umwelt",
+   "meaning": {
+    "en": "the environment"
+   }
+  },
+  {
+   "id": "rules-match-10",
+   "de": "trennen",
+   "meaning": {
+    "en": "to separate"
+   }
+  },
+  {
+   "id": "rules-match-11",
+   "de": "richtig",
+   "meaning": {
+    "en": "right, correct"
+   }
+  },
+  {
+   "id": "rules-match-12",
+   "de": "falsch",
+   "meaning": {
+    "en": "wrong"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "rules-fill-1",
+   "type": "fill",
+   "cue": "dürfen",
+   "text": "Hier … man nicht rauchen.",
+   "answers": [
+    "darf"
+   ],
+   "meaning": {
+    "en": "You must not smoke here."
+   },
+   "why": {
+    "en": "<de>man</de> is like <de>er</de>: no ending."
+   }
+  },
+  {
+   "id": "rules-fill-2",
+   "type": "fill",
+   "cue": "müssen",
+   "text": "Ich … heute arbeiten.",
+   "answers": [
+    "muss"
+   ],
+   "meaning": {
+    "en": "I have to work today."
+   },
+   "why": {
+    "en": "With <de>ich</de> there is no ending."
+   }
+  },
+  {
+   "id": "rules-fill-3",
+   "type": "fill",
+   "cue": "dürfen",
+   "text": "Du … hier parken.",
+   "answers": [
+    "darfst"
+   ],
+   "meaning": {
+    "en": "You may park here."
+   }
+  },
+  {
+   "id": "rules-fill-4",
+   "type": "fill",
+   "cue": "müssen",
+   "text": "Wir … den Müll trennen.",
+   "answers": [
+    "müssen"
+   ],
+   "meaning": {
+    "en": "We have to separate the rubbish."
+   }
+  },
+  {
+   "id": "rules-fill-5",
+   "type": "fill",
+   "cue": "dürfen",
+   "text": "… wir hier essen?",
+   "answers": [
+    "Dürfen"
+   ],
+   "meaning": {
+    "en": "May we eat here?"
+   }
+  },
+  {
+   "id": "rules-fill-6",
+   "type": "fill",
+   "text": "Rauchen ist hier ….",
+   "answers": [
+    "verboten"
+   ],
+   "meaning": {
+    "en": "Smoking is forbidden here."
+   }
+  },
+  {
+   "id": "rules-fill-7",
+   "type": "fill",
+   "text": "… muss leise sein.",
+   "answers": [
+    "Man"
+   ],
+   "meaning": {
+    "en": "You have to be quiet."
+   },
+   "why": {
+    "en": "Not one person but people in general."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "rules-build-1",
+   "type": "build",
+   "tiles": [
+    "hier",
+    "darf",
+    "man",
+    "nicht",
+    "parken"
+   ],
+   "end": ".",
+   "also": [
+    "Man darf hier nicht parken."
+   ],
+   "meaning": {
+    "en": "You must not park here."
+   }
+  },
+  {
+   "id": "rules-build-2",
+   "type": "build",
+   "tiles": [
+    "du",
+    "musst",
+    "einen",
+    "Helm",
+    "tragen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "You have to wear a helmet."
+   }
+  },
+  {
+   "id": "rules-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "muss",
+    "morgen",
+    "nicht",
+    "arbeiten"
+   ],
+   "end": ".",
+   "also": [
+    "Morgen muss ich nicht arbeiten."
+   ],
+   "meaning": {
+    "en": "I do not have to work tomorrow."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "rules-hear-1",
+   "type": "hear",
+   "answers": [
+    "Darf ich hier rauchen?"
+   ],
+   "meaning": {
+    "en": "May I smoke here?"
+   }
+  },
+  {
+   "id": "rules-hear-2",
+   "type": "hear",
+   "answers": [
+    "Wir müssen leise sein."
+   ],
+   "meaning": {
+    "en": "We have to be quiet."
+   }
+  },
+  {
+   "id": "rules-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das ist verboten."
+   ],
+   "meaning": {
+    "en": "That is forbidden."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "rules-write-1",
+   "type": "write",
+   "answers": [
+    "Ich muss arbeiten."
+   ],
+   "meaning": {
+    "en": "I have to work."
+   }
+  },
+  {
+   "id": "rules-write-2",
+   "type": "write",
+   "answers": [
+    "Hier darf man nicht rauchen.",
+    "Man darf hier nicht rauchen."
+   ],
+   "meaning": {
+    "en": "You must not smoke here. (people in general)"
+   }
+  },
+  {
+   "id": "rules-write-3",
+   "type": "write",
+   "answers": [
+    "Darf ich hier parken?"
+   ],
+   "meaning": {
+    "en": "May I park here?"
+   }
+  },
+  {
+   "id": "rules-write-4",
+   "type": "write",
+   "answers": [
+    "Wir müssen Energie sparen."
+   ],
+   "meaning": {
+    "en": "We have to save energy."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "rules-mixed-1",
+   "type": "fill",
+   "cue": "müssen",
+   "text": "Er … zum Arzt gehen.",
+   "answers": [
+    "muss"
+   ],
+   "meaning": {
+    "en": "He has to go to the doctor."
+   }
+  },
+  {
+   "id": "rules-mixed-2",
+   "type": "fill",
+   "cue": "dürfen",
+   "text": "Kinder … hier spielen.",
+   "answers": [
+    "dürfen"
+   ],
+   "meaning": {
+    "en": "Children may play here."
+   }
+  },
+  {
+   "id": "rules-mixed-3",
+   "type": "build",
+   "tiles": [
+    "bei",
+    "Rot",
+    "muss",
+    "man",
+    "halten"
+   ],
+   "end": ".",
+   "also": [
+    "Man muss bei Rot halten."
+   ],
+   "meaning": {
+    "en": "You have to stop at red."
+   }
+  },
+  {
+   "id": "rules-mixed-4",
+   "type": "write",
+   "answers": [
+    "Du musst heute nicht kommen.",
+    "Heute musst du nicht kommen."
+   ],
+   "meaning": {
+    "en": "You do not have to come today. (to a friend)"
+   }
+  },
+  {
+   "id": "rules-mixed-5",
+   "type": "write",
+   "answers": [
+    "Das finde ich falsch.",
+    "Ich finde das falsch."
+   ],
+   "meaning": {
+    "en": "I think that is wrong."
+   }
+  },
+  {
+   "id": "rules-mixed-6",
+   "type": "write",
+   "answers": [
+    "Man muss den Müll trennen."
+   ],
+   "meaning": {
+    "en": "You have to separate the rubbish. (people in general)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Entschuldigung, hier darf man nicht rauchen.",
+   "meaning": {
+    "en": "Excuse me, smoking is not allowed here."
+   }
+  },
+  {
+   "de": "Ich muss morgen früh aufstehen.",
+   "meaning": {
+    "en": "I have to get up early tomorrow."
+   }
+  }
+ ]
+}

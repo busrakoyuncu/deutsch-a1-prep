@@ -23,6 +23,7 @@ const answered = {
 export const attempt: z.ZodType<StoredAttempt> = z.discriminatedUnion('track', [
   z.object({ ...answered, track: z.literal('a1'), examPart }),
   z.object({ ...answered, track: z.literal('lid'), examPart: z.literal('lid') }),
+  z.object({ ...answered, track: z.literal('course'), examPart: z.literal('course') }),
 ]);
 
 export const review: z.ZodType<Review> = z.object({

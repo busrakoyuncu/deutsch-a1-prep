@@ -1,0 +1,549 @@
+{
+ "id": "clock",
+ "level": "A1.1",
+ "de": "Wie spät ist es?",
+ "title": {
+  "en": "Telling the time"
+ },
+ "summary": {
+  "en": "There are two ways to say the time: the exact one and the one people use every day."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Asking"
+   },
+   "lines": [
+    {
+     "de": "Wie spät ist es?",
+     "meaning": {
+      "en": "What time is it?"
+     }
+    },
+    {
+     "de": "Es ist acht Uhr.",
+     "meaning": {
+      "en": "It is eight o'clock."
+     }
+    },
+    {
+     "de": "Um wie viel Uhr kommst du?",
+     "meaning": {
+      "en": "What time are you coming?"
+     }
+    },
+    {
+     "de": "Um neun Uhr.",
+     "meaning": {
+      "en": "At nine o'clock."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The exact time"
+   },
+   "text": {
+    "en": "You hear it on the radio, at the station and in announcements. It counts to 24, and <de>Uhr</de> stands in the middle."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "You see"
+     },
+     {
+      "en": "You say"
+     }
+    ],
+    "rows": [
+     [
+      "8:15",
+      "acht Uhr fünfzehn"
+     ],
+     [
+      "14:30",
+      "vierzehn Uhr dreißig"
+     ],
+     [
+      "20:45",
+      "zwanzig Uhr fünfundvierzig"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "The everyday time"
+   },
+   "text": {
+    "en": "<de>vor</de> is \"to\" and <de>nach</de> is \"past\". <de>halb</de> looks ahead: <de>halb acht</de> is half an hour before eight, so 7:30."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "You see"
+     },
+     {
+      "en": "You say"
+     }
+    ],
+    "rows": [
+     [
+      "8:05",
+      "fünf nach acht"
+     ],
+     [
+      "8:15",
+      "Viertel nach acht"
+     ],
+     [
+      "8:25",
+      "fünf vor halb neun"
+     ],
+     [
+      "8:30",
+      "halb neun"
+     ],
+     [
+      "8:45",
+      "Viertel vor neun"
+     ],
+     [
+      "8:55",
+      "fünf vor neun"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "halb sieben (7:30)",
+     "right": "halb acht (7:30)",
+     "why": {
+      "en": "<de>halb acht</de> is on the way to eight."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>um</de>: at"
+   },
+   "lines": [
+    {
+     "de": "Der Kurs beginnt um zehn Uhr.",
+     "meaning": {
+      "en": "The course begins at ten o'clock."
+     }
+    },
+    {
+     "de": "Der Film ist um halb neun.",
+     "meaning": {
+      "en": "The film is at half past eight."
+     }
+    },
+    {
+     "de": "Es ist zehn nach drei.",
+     "meaning": {
+      "en": "It is ten past three."
+     }
+    },
+    {
+     "de": "eine Stunde, eine Minute",
+     "meaning": {
+      "en": "an hour, a minute"
+     }
+    },
+    {
+     "de": "Es ist ein Uhr. / Es ist eins.",
+     "meaning": {
+      "en": "It is one o'clock."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "clock-match-1",
+   "de": "acht Uhr",
+   "meaning": {
+    "en": "8:00"
+   }
+  },
+  {
+   "id": "clock-match-2",
+   "de": "halb acht",
+   "meaning": {
+    "en": "7:30"
+   }
+  },
+  {
+   "id": "clock-match-3",
+   "de": "Viertel nach acht",
+   "meaning": {
+    "en": "8:15"
+   }
+  },
+  {
+   "id": "clock-match-4",
+   "de": "Viertel vor acht",
+   "meaning": {
+    "en": "7:45"
+   }
+  },
+  {
+   "id": "clock-match-5",
+   "de": "zehn nach acht",
+   "meaning": {
+    "en": "8:10"
+   }
+  },
+  {
+   "id": "clock-match-6",
+   "de": "fünf vor acht",
+   "meaning": {
+    "en": "7:55"
+   }
+  },
+  {
+   "id": "clock-match-7",
+   "de": "die Stunde",
+   "meaning": {
+    "en": "the hour"
+   }
+  },
+  {
+   "id": "clock-match-8",
+   "de": "die Minute",
+   "meaning": {
+    "en": "the minute"
+   }
+  },
+  {
+   "id": "clock-match-9",
+   "de": "beginnen",
+   "meaning": {
+    "en": "to begin"
+   }
+  },
+  {
+   "id": "clock-match-10",
+   "de": "Wie spät ist es?",
+   "meaning": {
+    "en": "What time is it?"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "clock-fill-1",
+   "type": "fill",
+   "text": "Wie … ist es?",
+   "answers": [
+    "spät"
+   ],
+   "meaning": {
+    "en": "What time is it?"
+   }
+  },
+  {
+   "id": "clock-fill-2",
+   "type": "fill",
+   "text": "Es ist … neun.",
+   "answers": [
+    "halb"
+   ],
+   "meaning": {
+    "en": "It is 8:30."
+   },
+   "why": {
+    "en": "In everyday German half an hour is on the way to nine."
+   }
+  },
+  {
+   "id": "clock-fill-3",
+   "type": "fill",
+   "text": "Es ist Viertel … zwei.",
+   "answers": [
+    "nach"
+   ],
+   "meaning": {
+    "en": "It is 2:15."
+   },
+   "why": {
+    "en": "\"Past\"."
+   }
+  },
+  {
+   "id": "clock-fill-4",
+   "type": "fill",
+   "text": "Es ist Viertel … sechs.",
+   "answers": [
+    "vor"
+   ],
+   "meaning": {
+    "en": "It is 5:45."
+   },
+   "why": {
+    "en": "\"To\"."
+   }
+  },
+  {
+   "id": "clock-fill-5",
+   "type": "fill",
+   "text": "Der Kurs beginnt … zehn Uhr.",
+   "answers": [
+    "um"
+   ],
+   "meaning": {
+    "en": "The course begins at ten o'clock."
+   },
+   "why": {
+    "en": "\"At\" for a clock time."
+   }
+  },
+  {
+   "id": "clock-fill-6",
+   "type": "fill",
+   "text": "Es ist halb ….",
+   "answers": [
+    "vier"
+   ],
+   "meaning": {
+    "en": "It is 3:30."
+   },
+   "why": {
+    "en": "Which hour are we on the way to?"
+   }
+  },
+  {
+   "id": "clock-fill-7",
+   "type": "fill",
+   "text": "Es ist … nach fünf.",
+   "answers": [
+    "zehn"
+   ],
+   "meaning": {
+    "en": "It is 5:10."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "clock-build-1",
+   "type": "build",
+   "tiles": [
+    "um wie viel Uhr",
+    "kommst",
+    "du",
+    "morgen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What time are you coming tomorrow?"
+   }
+  },
+  {
+   "id": "clock-build-2",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Film",
+    "beginnt",
+    "um",
+    "halb",
+    "neun"
+   ],
+   "end": ".",
+   "also": [
+    "Um halb neun beginnt der Film."
+   ],
+   "meaning": {
+    "en": "The film begins at half past eight."
+   }
+  },
+  {
+   "id": "clock-build-3",
+   "type": "build",
+   "tiles": [
+    "es",
+    "ist",
+    "Viertel",
+    "nach",
+    "sieben"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "It is quarter past seven."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "clock-hear-1",
+   "type": "hear",
+   "answers": [
+    "Es ist halb zehn."
+   ],
+   "meaning": {
+    "en": "It is 9:30."
+   }
+  },
+  {
+   "id": "clock-hear-2",
+   "type": "hear",
+   "answers": [
+    "Um neun Uhr."
+   ],
+   "meaning": {
+    "en": "At nine o'clock."
+   }
+  },
+  {
+   "id": "clock-hear-3",
+   "type": "hear",
+   "answers": [
+    "Es ist Viertel vor drei."
+   ],
+   "meaning": {
+    "en": "It is 2:45."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "clock-write-1",
+   "type": "write",
+   "answers": [
+    "Wie spät ist es?",
+    "Wie viel Uhr ist es?"
+   ],
+   "meaning": {
+    "en": "What time is it?"
+   }
+  },
+  {
+   "id": "clock-write-2",
+   "type": "write",
+   "answers": [
+    "Es ist halb sieben."
+   ],
+   "meaning": {
+    "en": "It is 6:30. (the everyday way)"
+   }
+  },
+  {
+   "id": "clock-write-3",
+   "type": "write",
+   "answers": [
+    "Es ist Viertel nach zehn."
+   ],
+   "meaning": {
+    "en": "It is 10:15. (the everyday way)"
+   }
+  },
+  {
+   "id": "clock-write-4",
+   "type": "write",
+   "answers": [
+    "Der Kurs beginnt um neun Uhr.",
+    "Der Kurs beginnt um neun."
+   ],
+   "meaning": {
+    "en": "The course begins at nine o'clock."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "clock-mixed-1",
+   "type": "fill",
+   "text": "Es ist halb ….",
+   "answers": [
+    "zwölf"
+   ],
+   "meaning": {
+    "en": "It is 11:30."
+   },
+   "why": {
+    "en": "Which hour are we on the way to?"
+   }
+  },
+  {
+   "id": "clock-mixed-2",
+   "type": "fill",
+   "text": "Es ist fünf … acht.",
+   "answers": [
+    "vor"
+   ],
+   "meaning": {
+    "en": "It is 7:55."
+   }
+  },
+  {
+   "id": "clock-mixed-3",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Kurs",
+    "beginnt",
+    "um",
+    "acht",
+    "Uhr"
+   ],
+   "end": ".",
+   "also": [
+    "Um acht Uhr beginnt der Kurs."
+   ],
+   "meaning": {
+    "en": "The course begins at eight o'clock."
+   }
+  },
+  {
+   "id": "clock-mixed-4",
+   "type": "write",
+   "answers": [
+    "Es ist halb zwei."
+   ],
+   "meaning": {
+    "en": "It is 1:30. (the everyday way)"
+   }
+  },
+  {
+   "id": "clock-mixed-5",
+   "type": "write",
+   "answers": [
+    "Es ist Viertel vor neun."
+   ],
+   "meaning": {
+    "en": "It is 8:45. (the everyday way)"
+   }
+  },
+  {
+   "id": "clock-mixed-6",
+   "type": "write",
+   "answers": [
+    "Es ist zwanzig nach drei.",
+    "Es ist zehn vor halb vier."
+   ],
+   "meaning": {
+    "en": "It is 3:20. (the everyday way)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Es ist Viertel nach acht.",
+   "meaning": {
+    "en": "It is quarter past eight."
+   }
+  },
+  {
+   "de": "Der Kurs beginnt um halb neun.",
+   "meaning": {
+    "en": "The course begins at half past eight."
+   }
+  }
+ ]
+}

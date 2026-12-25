@@ -220,3 +220,42 @@ test('the two speaking parts are on the home page, with notes and study material
   await expect(page.getByText('Always say bitte.')).toBeVisible();
   await expect(page.getByRole('region', { name: 'Reacting' })).toContainText('Tut mir leid, das geht nicht.');
 });
+
+const introduction = { name: 'Elif', age: '30', country: 'der Türkei', city: 'Berlin', languages: '', job: '', hobby: '' };
+
+test('the introduction can be said into the microphone and is compared with your own sentences', async ({ page }) => {
+  await withMicrophone(page, ['ich heiße Elif ich bin 30 Jahre alt', 'ich wohne in Hamburg']);
+  await prepare(page, { 'a1.settings': { provider: 'telc', introduction } });
+  await page.goto('/part/P1');
+  const say = page.getByRole('region', { name: 'Say it yourself' });
+  await expect(say.getByText('Chrome sends the sound to Google for that.')).toBeVisible();
+  await say.getByRole('button', { name: 'Speak' }).click();
+  await expect(say.getByLabel('Your introduction')).toHaveValue('ich heiße Elif ich bin 30 Jahre alt ich wohne in Hamburg');
+  await say.getByRole('button', { name: 'Stop listening' }).click();
+  await say.getByRole('button', { name: 'Check' }).click();
+  const row = (sentence: string) => say.getByRole('listitem').filter({ hasText: sentence });
+  await expect(row('Ich heiße Elif.')).toContainText('Heard.');
+  await expect(row('Ich bin 30 Jahre alt.')).toContainText('Heard.');
+  await expect(row('Ich komme aus der Türkei.')).toContainText('Not heard.');
+  await expect(row('Ich wohne in Berlin.')).toContainText('The app did not hear exactly this.');
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+
+  // A changed text is checked anew, and typing does the same job.
+  await say.getByLabel('Your introduction').fill('Ich heiße Elif. Ich bin 30 Jahre alt. Ich komme aus der Türkei. Ich wohne in Berlin.');
+  await expect(say.getByRole('listitem')).toHaveCount(0);
+  await page.keyboard.press('Enter');
+  await expect(say.getByText('All your sentences were heard.')).toBeVisible();
+});
+
+test('the introduction says what to do first, and works without a microphone', async ({ page }) => {
+  await withoutMicrophone(page);
+  await page.goto('/part/P1');
+  const say = page.getByRole('region', { name: 'Say it yourself' });
+  await expect(say).toContainText('Write your details above.');
+  await page.getByLabel('First name').fill('Elif');
+  await expect(say.getByRole('button', { name: 'Speak' })).toHaveCount(0);
+  await expect(say).toContainText('This browser cannot turn speech into text.');
+  await say.getByLabel('Your introduction').fill('Ich heiße Elif.');
+  await say.getByRole('button', { name: 'Check' }).click();
+  await expect(say.getByText('All your sentences were heard.')).toBeVisible();
+});

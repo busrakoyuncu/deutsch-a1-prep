@@ -4,6 +4,7 @@ import type { StudyCell, StudySection, StudySheet } from '@/content/schema';
 import { useLanguage } from '@/i18n';
 import { Card } from '@/ui/Card';
 import { German, Mixed } from '@/ui/German';
+import { Listen } from '@/ui/Listen';
 
 /** German words inside a muted English explanation keep the ink colour, so the eye finds them. */
 export const markGerman = '[&_[lang=de]]:font-medium [&_[lang=de]]:text-ink';
@@ -47,7 +48,7 @@ function Table({ table }: { table: NonNullable<StudySection['table']> }) {
   );
 }
 
-function Section({ section }: { section: StudySection }) {
+function Section({ section, listen }: { section: StudySection; listen: boolean }) {
   const { t } = useTranslation();
   const { pick } = useLanguage();
   const lines = section.lines ?? [];
@@ -60,9 +61,12 @@ function Section({ section }: { section: StudySection }) {
         {lines.length > 0 && (
           <ul className={`grid gap-1.5 ${short ? 'sm:grid-cols-2' : ''}`}>
             {lines.map((line) => (
-              <li key={line.de} className="rounded-row bg-inset px-4 py-3">
-                <span lang="de" className="block text-lg leading-[1.4] font-semibold whitespace-pre-line">{line.de}</span>
-                <span className={`block text-sm text-muted ${markGerman}`}><Mixed text={pick(line.meaning)} /></span>
+              <li key={line.de} className="flex items-center gap-2 rounded-row bg-inset px-4 py-3">
+                <span className="min-w-0 flex-1">
+                  <span lang="de" className="block text-lg leading-[1.4] font-semibold whitespace-pre-line">{line.de}</span>
+                  <span className={`block text-sm text-muted ${markGerman}`}><Mixed text={pick(line.meaning)} /></span>
+                </span>
+                {listen && <span className="-my-1 -mr-2 flex"><Listen text={line.de} /></span>}
               </li>
             ))}
           </ul>
@@ -90,8 +94,8 @@ function Section({ section }: { section: StudySection }) {
   );
 }
 
-/** The study material of a part, topic or rule: one neutral field per point, each with its own quiet label. */
-export function Study({ sheet }: { sheet: StudySheet | undefined }) {
+/** The study material of a part, topic or rule: one neutral field per point, each with its own quiet label. With `listen`, every German line can be heard. */
+export function Study({ sheet, listen = false }: { sheet: StudySheet | undefined; listen?: boolean }) {
   if (!sheet) return null;
-  return sheet.sections.map((section) => <Section key={section.title.en} section={section} />);
+  return sheet.sections.map((section) => <Section key={section.title.en} section={section} listen={listen} />);
 }

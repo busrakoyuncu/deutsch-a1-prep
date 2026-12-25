@@ -1,0 +1,650 @@
+{
+ "id": "people",
+ "level": "A1.2",
+ "de": "Aussehen und Charakter",
+ "title": {
+  "en": "Looks and character"
+ },
+ "summary": {
+  "en": "Describe people and tell what they were like."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "What someone looks like"
+   },
+   "lines": [
+    {
+     "de": "groß, klein",
+     "meaning": {
+      "en": "tall, short"
+     }
+    },
+    {
+     "de": "schlank, dick",
+     "meaning": {
+      "en": "slim, fat"
+     }
+    },
+    {
+     "de": "jung, alt",
+     "meaning": {
+      "en": "young, old"
+     }
+    },
+    {
+     "de": "hübsch, hässlich",
+     "meaning": {
+      "en": "pretty, ugly"
+     }
+    },
+    {
+     "de": "blond",
+     "meaning": {
+      "en": "blond"
+     }
+    },
+    {
+     "de": "lange Haare, kurze Haare",
+     "meaning": {
+      "en": "long hair, short hair"
+     }
+    },
+    {
+     "de": "der Bart",
+     "meaning": {
+      "en": "the beard"
+     }
+    },
+    {
+     "de": "Er trägt eine Brille.",
+     "meaning": {
+      "en": "He wears glasses."
+     }
+    },
+    {
+     "de": "Sie hat blaue Augen.",
+     "meaning": {
+      "en": "She has blue eyes."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>aussehen</de>: to look"
+   },
+   "text": {
+    "en": "The first part goes to the end, and e becomes ie: <de>er sieht … aus</de>."
+   },
+   "lines": [
+    {
+     "de": "Du siehst gut aus!",
+     "meaning": {
+      "en": "You look good!"
+     }
+    },
+    {
+     "de": "Wie sieht er aus?",
+     "meaning": {
+      "en": "What does he look like?"
+     }
+    },
+    {
+     "de": "Sie sieht müde aus.",
+     "meaning": {
+      "en": "She looks tired."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Er aussieht gut.",
+     "right": "Er sieht gut aus.",
+     "why": {
+      "en": "<de>aus</de> goes to the end."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What someone is like"
+   },
+   "lines": [
+    {
+     "de": "nett, freundlich",
+     "meaning": {
+      "en": "nice, friendly"
+     }
+    },
+    {
+     "de": "lustig, ernst",
+     "meaning": {
+      "en": "funny, serious"
+     }
+    },
+    {
+     "de": "glücklich, traurig",
+     "meaning": {
+      "en": "happy, sad"
+     }
+    },
+    {
+     "de": "zufrieden, böse",
+     "meaning": {
+      "en": "content, angry"
+     }
+    },
+    {
+     "de": "ruhig, nervös",
+     "meaning": {
+      "en": "calm, nervous"
+     }
+    },
+    {
+     "de": "interessant, langweilig",
+     "meaning": {
+      "en": "interesting, boring"
+     }
+    },
+    {
+     "de": "intelligent",
+     "meaning": {
+      "en": "intelligent"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "un- turns it around"
+   },
+   "text": {
+    "en": "Many words get <de>un</de> in front and mean the opposite."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Opposite"
+     }
+    ],
+    "rows": [
+     [
+      "freundlich",
+      "unfreundlich"
+     ],
+     [
+      "glücklich",
+      "unglücklich"
+     ],
+     [
+      "zufrieden",
+      "unzufrieden"
+     ],
+     [
+      "interessant",
+      "uninteressant"
+     ],
+     [
+      "pünktlich",
+      "unpünktlich"
+     ],
+     [
+      {
+       "en": "<de>höflich</de> (polite)"
+      },
+      "unhöflich"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "My opinion"
+   },
+   "lines": [
+    {
+     "de": "Wie findest du ihn?",
+     "meaning": {
+      "en": "What do you think of him?"
+     }
+    },
+    {
+     "de": "Ich finde ihn sehr sympathisch.",
+     "meaning": {
+      "en": "I find him very likeable."
+     }
+    },
+    {
+     "de": "Ich glaube, sie ist nett.",
+     "meaning": {
+      "en": "I think she is nice."
+     }
+    },
+    {
+     "de": "Wirklich?",
+     "meaning": {
+      "en": "Really?"
+     }
+    },
+    {
+     "de": "Das stimmt.",
+     "meaning": {
+      "en": "That is right."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "people-match-1",
+   "de": "jung",
+   "meaning": {
+    "en": "young"
+   }
+  },
+  {
+   "id": "people-match-2",
+   "de": "schlank",
+   "meaning": {
+    "en": "slim"
+   }
+  },
+  {
+   "id": "people-match-3",
+   "de": "der Bart",
+   "meaning": {
+    "en": "the beard"
+   }
+  },
+  {
+   "id": "people-match-4",
+   "de": "die Haare",
+   "meaning": {
+    "en": "the hair"
+   }
+  },
+  {
+   "id": "people-match-5",
+   "de": "aussehen",
+   "meaning": {
+    "en": "to look, to appear"
+   }
+  },
+  {
+   "id": "people-match-6",
+   "de": "nett",
+   "meaning": {
+    "en": "nice"
+   }
+  },
+  {
+   "id": "people-match-7",
+   "de": "lustig",
+   "meaning": {
+    "en": "funny"
+   }
+  },
+  {
+   "id": "people-match-8",
+   "de": "traurig",
+   "meaning": {
+    "en": "sad"
+   }
+  },
+  {
+   "id": "people-match-9",
+   "de": "glücklich",
+   "meaning": {
+    "en": "happy"
+   }
+  },
+  {
+   "id": "people-match-10",
+   "de": "müde",
+   "meaning": {
+    "en": "tired"
+   }
+  },
+  {
+   "id": "people-match-11",
+   "de": "langweilig",
+   "meaning": {
+    "en": "boring"
+   }
+  },
+  {
+   "id": "people-match-12",
+   "de": "zufrieden",
+   "meaning": {
+    "en": "content"
+   }
+  },
+  {
+   "id": "people-match-13",
+   "de": "freundlich",
+   "meaning": {
+    "en": "friendly"
+   }
+  },
+  {
+   "id": "people-match-14",
+   "de": "glauben",
+   "meaning": {
+    "en": "to believe, to think"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "people-fill-1",
+   "type": "fill",
+   "cue": "aussehen",
+   "text": "Du siehst gut …!",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "You look good!"
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "people-fill-2",
+   "type": "fill",
+   "cue": "tragen",
+   "text": "Er … eine Brille.",
+   "answers": [
+    "trägt"
+   ],
+   "meaning": {
+    "en": "He wears glasses."
+   },
+   "why": {
+    "en": "The a gets dots."
+   }
+  },
+  {
+   "id": "people-fill-3",
+   "type": "fill",
+   "text": "Sie hat lange ….",
+   "answers": [
+    "Haare"
+   ],
+   "meaning": {
+    "en": "She has long hair."
+   }
+  },
+  {
+   "id": "people-fill-4",
+   "type": "fill",
+   "text": "Er ist nicht freundlich, er ist ….",
+   "answers": [
+    "unfreundlich"
+   ],
+   "meaning": {
+    "en": "He is not friendly, he is unfriendly."
+   },
+   "why": {
+    "en": "Two letters in front."
+   }
+  },
+  {
+   "id": "people-fill-5",
+   "type": "fill",
+   "text": "Wie findest du …?",
+   "answers": [
+    "ihn"
+   ],
+   "meaning": {
+    "en": "What do you think of him?"
+   },
+   "why": {
+    "en": "<de>er</de> as an object."
+   }
+  },
+  {
+   "id": "people-fill-6",
+   "type": "fill",
+   "cue": "aussehen",
+   "text": "Sie … müde aus.",
+   "answers": [
+    "sieht"
+   ],
+   "meaning": {
+    "en": "She looks tired."
+   },
+   "why": {
+    "en": "The e becomes ie."
+   }
+  },
+  {
+   "id": "people-fill-7",
+   "type": "fill",
+   "text": "Ich bin sehr ….",
+   "answers": [
+    "glücklich"
+   ],
+   "meaning": {
+    "en": "I am very happy."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "people-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "sieht",
+    "deine",
+    "Schwester",
+    "aus"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What does your sister look like?"
+   }
+  },
+  {
+   "id": "people-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "finde",
+    "ihn",
+    "sehr",
+    "nett"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I find him very nice."
+   }
+  },
+  {
+   "id": "people-build-3",
+   "type": "build",
+   "tiles": [
+    "mein",
+    "Bruder",
+    "hat",
+    "kurze",
+    "Haare"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My brother has short hair."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "people-hear-1",
+   "type": "hear",
+   "answers": [
+    "Du siehst müde aus."
+   ],
+   "meaning": {
+    "en": "You look tired."
+   }
+  },
+  {
+   "id": "people-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich finde sie sehr nett."
+   ],
+   "meaning": {
+    "en": "I find her very nice."
+   }
+  },
+  {
+   "id": "people-hear-3",
+   "type": "hear",
+   "answers": [
+    "Er ist lustig und freundlich."
+   ],
+   "meaning": {
+    "en": "He is funny and friendly."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "people-write-1",
+   "type": "write",
+   "answers": [
+    "Er ist jung und schlank.",
+    "Er ist schlank und jung."
+   ],
+   "meaning": {
+    "en": "He is young and slim."
+   }
+  },
+  {
+   "id": "people-write-2",
+   "type": "write",
+   "answers": [
+    "Du siehst gut aus."
+   ],
+   "meaning": {
+    "en": "You look good. (to a friend)"
+   }
+  },
+  {
+   "id": "people-write-3",
+   "type": "write",
+   "answers": [
+    "Sie hat kurze Haare."
+   ],
+   "meaning": {
+    "en": "She has short hair."
+   }
+  },
+  {
+   "id": "people-write-4",
+   "type": "write",
+   "answers": [
+    "Mein Chef ist unfreundlich.",
+    "Mein Chef ist nicht freundlich."
+   ],
+   "meaning": {
+    "en": "My boss is unfriendly."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "people-mixed-1",
+   "type": "fill",
+   "cue": "aussehen",
+   "text": "Wie … du denn aus?",
+   "answers": [
+    "siehst"
+   ],
+   "meaning": {
+    "en": "What do you look like!"
+   },
+   "why": {
+    "en": "The e becomes ie."
+   }
+  },
+  {
+   "id": "people-mixed-2",
+   "type": "fill",
+   "text": "Der Film ist nicht interessant, er ist ….",
+   "answers": [
+    "langweilig"
+   ],
+   "meaning": {
+    "en": "The film is not interesting, it is boring."
+   }
+  },
+  {
+   "id": "people-mixed-3",
+   "type": "build",
+   "tiles": [
+    "mein",
+    "Vater",
+    "hat",
+    "einen",
+    "Bart"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My father has a beard."
+   }
+  },
+  {
+   "id": "people-mixed-4",
+   "type": "write",
+   "answers": [
+    "Sie ist sehr freundlich."
+   ],
+   "meaning": {
+    "en": "She is very friendly."
+   }
+  },
+  {
+   "id": "people-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er sieht traurig aus."
+   ],
+   "meaning": {
+    "en": "He looks sad."
+   }
+  },
+  {
+   "id": "people-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich finde ihn lustig."
+   ],
+   "meaning": {
+    "en": "I find him funny."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Meine Schwester ist groß und hat lange Haare.",
+   "meaning": {
+    "en": "My sister is tall and has long hair."
+   }
+  },
+  {
+   "de": "Ich finde sie sehr nett.",
+   "meaning": {
+    "en": "I find her very nice."
+   }
+  }
+ ]
+}

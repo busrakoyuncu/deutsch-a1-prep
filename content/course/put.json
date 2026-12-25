@@ -1,0 +1,576 @@
+{
+ "id": "put",
+ "level": "A1.2",
+ "de": "Wohin damit?",
+ "title": {
+  "en": "Putting things somewhere"
+ },
+ "summary": {
+  "en": "Where is it? Where does it go? One question takes the dative, the other the accusative."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Wo or wohin?"
+   },
+   "text": {
+    "en": "The nine place words can do two jobs. <de>Wo?</de> (where?) takes the dative. <de>Wohin?</de> (where to?) takes the accusative."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Noun"
+     },
+     "Wohin?",
+     "Wo?"
+    ],
+    "rows": [
+     [
+      "der Tisch",
+      "auf den Tisch",
+      "auf dem Tisch"
+     ],
+     [
+      "die Küche",
+      "in die Küche",
+      "in der Küche"
+     ],
+     [
+      "das Regal",
+      "in das Regal, ins Regal",
+      "in dem Regal, im Regal"
+     ],
+     [
+      "die Stühle",
+      "auf die Stühle",
+      "auf den Stühlen"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Pairs of verbs"
+   },
+   "text": {
+    "en": "German is exact here. One verb puts the thing there, the other says that it is there."
+   },
+   "lines": [
+    {
+     "de": "Ich stelle die Flasche auf den Tisch.",
+     "meaning": {
+      "en": "I put the bottle on the table. (it stands)"
+     }
+    },
+    {
+     "de": "Die Flasche steht auf dem Tisch.",
+     "meaning": {
+      "en": "The bottle is on the table."
+     }
+    },
+    {
+     "de": "Ich lege das Buch auf das Bett.",
+     "meaning": {
+      "en": "I put the book on the bed. (it lies flat)"
+     }
+    },
+    {
+     "de": "Das Buch liegt auf dem Bett.",
+     "meaning": {
+      "en": "The book is on the bed."
+     }
+    },
+    {
+     "de": "Ich hänge das Bild an die Wand.",
+     "meaning": {
+      "en": "I hang the picture on the wall."
+     }
+    },
+    {
+     "de": "Das Bild hängt an der Wand.",
+     "meaning": {
+      "en": "The picture hangs on the wall."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Overview"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "You do it"
+     },
+     {
+      "en": "It is there"
+     }
+    ],
+    "rows": [
+     [
+      "stellen",
+      "stehen"
+     ],
+     [
+      "legen",
+      "liegen"
+     ],
+     [
+      "hängen",
+      "hängen"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Ich lege das Buch auf dem Tisch.",
+     "right": "Ich lege das Buch auf den Tisch.",
+     "why": {
+      "en": "Where to? The accusative."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Going in, being in"
+   },
+   "lines": [
+    {
+     "de": "Ich gehe in die Schule.",
+     "meaning": {
+      "en": "I am going to school."
+     }
+    },
+    {
+     "de": "Ich bin in der Schule.",
+     "meaning": {
+      "en": "I am at school."
+     }
+    },
+    {
+     "de": "Wir gehen ins Kino.",
+     "meaning": {
+      "en": "We are going to the cinema."
+     }
+    },
+    {
+     "de": "Wir sind im Kino.",
+     "meaning": {
+      "en": "We are at the cinema."
+     }
+    },
+    {
+     "de": "Kommst du mit ins Schwimmbad?",
+     "meaning": {
+      "en": "Are you coming along to the swimming pool?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "put-match-1",
+   "de": "wohin?",
+   "meaning": {
+    "en": "where to?"
+   }
+  },
+  {
+   "id": "put-match-2",
+   "de": "stellen",
+   "meaning": {
+    "en": "to put (standing)"
+   }
+  },
+  {
+   "id": "put-match-3",
+   "de": "legen",
+   "meaning": {
+    "en": "to put (lying)"
+   }
+  },
+  {
+   "id": "put-match-4",
+   "de": "hängen",
+   "meaning": {
+    "en": "to hang"
+   }
+  },
+  {
+   "id": "put-match-5",
+   "de": "stehen",
+   "meaning": {
+    "en": "to stand"
+   }
+  },
+  {
+   "id": "put-match-6",
+   "de": "liegen",
+   "meaning": {
+    "en": "to lie"
+   }
+  },
+  {
+   "id": "put-match-7",
+   "de": "die Wand",
+   "meaning": {
+    "en": "the wall"
+   }
+  },
+  {
+   "id": "put-match-8",
+   "de": "der Boden",
+   "meaning": {
+    "en": "the floor"
+   }
+  },
+  {
+   "id": "put-match-9",
+   "de": "die Ecke",
+   "meaning": {
+    "en": "the corner"
+   }
+  },
+  {
+   "id": "put-match-10",
+   "de": "die Flasche",
+   "meaning": {
+    "en": "the bottle"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "put-fill-1",
+   "type": "fill",
+   "text": "Ich stelle die Flasche auf … Tisch.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "I put the bottle on the table."
+   },
+   "why": {
+    "en": "Where to? The accusative."
+   }
+  },
+  {
+   "id": "put-fill-2",
+   "type": "fill",
+   "text": "Die Flasche steht auf … Tisch.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "The bottle is on the table."
+   },
+   "why": {
+    "en": "Where? The dative."
+   }
+  },
+  {
+   "id": "put-fill-3",
+   "type": "fill",
+   "text": "Ich hänge das Bild an … Wand.",
+   "answers": [
+    "die"
+   ],
+   "meaning": {
+    "en": "I hang the picture on the wall."
+   },
+   "why": {
+    "en": "Where to? The accusative."
+   }
+  },
+  {
+   "id": "put-fill-4",
+   "type": "fill",
+   "text": "Das Bild hängt an … Wand.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "The picture hangs on the wall."
+   },
+   "why": {
+    "en": "Where? The dative."
+   }
+  },
+  {
+   "id": "put-fill-5",
+   "type": "fill",
+   "text": "Wir gehen … Kino.",
+   "answers": [
+    "ins"
+   ],
+   "meaning": {
+    "en": "We are going to the cinema."
+   },
+   "why": {
+    "en": "<de>in</de> and <de>das</de> in one word."
+   }
+  },
+  {
+   "id": "put-fill-6",
+   "type": "fill",
+   "text": "Wir sind … Kino.",
+   "answers": [
+    "im"
+   ],
+   "meaning": {
+    "en": "We are at the cinema."
+   },
+   "why": {
+    "en": "<de>in</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "put-fill-7",
+   "type": "fill",
+   "cue": "liegen",
+   "text": "Das Buch … auf dem Bett.",
+   "answers": [
+    "liegt"
+   ],
+   "meaning": {
+    "en": "The book is lying on the bed."
+   }
+  },
+  {
+   "id": "put-fill-8",
+   "type": "fill",
+   "text": "… gehst du?",
+   "answers": [
+    "Wohin"
+   ],
+   "meaning": {
+    "en": "Where are you going to?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "put-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "lege",
+    "das",
+    "Buch",
+    "auf",
+    "den",
+    "Tisch"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I put the book on the table."
+   }
+  },
+  {
+   "id": "put-build-2",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Schrank",
+    "steht",
+    "in",
+    "der",
+    "Ecke"
+   ],
+   "end": ".",
+   "also": [
+    "In der Ecke steht der Schrank."
+   ],
+   "meaning": {
+    "en": "The wardrobe is in the corner."
+   }
+  },
+  {
+   "id": "put-build-3",
+   "type": "build",
+   "tiles": [
+    "wohin",
+    "stellst",
+    "du",
+    "die",
+    "Lampe"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where are you putting the lamp?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "put-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich gehe in die Küche."
+   ],
+   "meaning": {
+    "en": "I am going into the kitchen."
+   }
+  },
+  {
+   "id": "put-hear-2",
+   "type": "hear",
+   "answers": [
+    "Das Bild hängt an der Wand."
+   ],
+   "meaning": {
+    "en": "The picture hangs on the wall."
+   }
+  },
+  {
+   "id": "put-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wohin gehst du?"
+   ],
+   "meaning": {
+    "en": "Where are you going?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "put-write-1",
+   "type": "write",
+   "answers": [
+    "Ich gehe in die Schule.",
+    "Ich gehe zur Schule."
+   ],
+   "meaning": {
+    "en": "I am going to school."
+   }
+  },
+  {
+   "id": "put-write-2",
+   "type": "write",
+   "answers": [
+    "Die Lampe steht auf dem Tisch.",
+    "Die Lampe ist auf dem Tisch."
+   ],
+   "meaning": {
+    "en": "The lamp is on the table."
+   }
+  },
+  {
+   "id": "put-write-3",
+   "type": "write",
+   "answers": [
+    "Ich hänge das Bild an die Wand."
+   ],
+   "meaning": {
+    "en": "I hang the picture on the wall."
+   }
+  },
+  {
+   "id": "put-write-4",
+   "type": "write",
+   "answers": [
+    "Wir gehen ins Museum."
+   ],
+   "meaning": {
+    "en": "We are going to the museum."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "put-mixed-1",
+   "type": "fill",
+   "text": "Er stellt den Stuhl in … Küche.",
+   "answers": [
+    "die"
+   ],
+   "meaning": {
+    "en": "He puts the chair in the kitchen."
+   },
+   "why": {
+    "en": "Where to? The accusative."
+   }
+  },
+  {
+   "id": "put-mixed-2",
+   "type": "fill",
+   "text": "Der Stuhl steht in … Küche.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "The chair is in the kitchen."
+   },
+   "why": {
+    "en": "Where? The dative."
+   }
+  },
+  {
+   "id": "put-mixed-3",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Kinder",
+    "sind",
+    "im",
+    "Schwimmbad"
+   ],
+   "end": ".",
+   "also": [
+    "Im Schwimmbad sind die Kinder."
+   ],
+   "meaning": {
+    "en": "The children are at the swimming pool."
+   }
+  },
+  {
+   "id": "put-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wohin gehst du?"
+   ],
+   "meaning": {
+    "en": "Where are you going? (to a friend)"
+   }
+  },
+  {
+   "id": "put-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich lege den Schlüssel auf den Tisch."
+   ],
+   "meaning": {
+    "en": "I put the key on the table. (lying)"
+   }
+  },
+  {
+   "id": "put-mixed-6",
+   "type": "write",
+   "answers": [
+    "Der Tisch steht im Wohnzimmer.",
+    "Der Tisch ist im Wohnzimmer."
+   ],
+   "meaning": {
+    "en": "The table is in the living room."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich stelle die Lampe auf den Tisch.",
+   "meaning": {
+    "en": "I put the lamp on the table."
+   }
+  },
+  {
+   "de": "Jetzt steht sie auf dem Tisch.",
+   "meaning": {
+    "en": "Now it is on the table."
+   }
+  }
+ ]
+}

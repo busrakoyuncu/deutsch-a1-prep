@@ -1,0 +1,631 @@
+{
+ "id": "restaurant",
+ "level": "A1.1",
+ "de": "Im Restaurant und im Supermarkt",
+ "title": {
+  "en": "In the restaurant and the supermarket"
+ },
+ "summary": {
+  "en": "Order, pay and ask for the amount you need."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "<de>nehmen</de>: to take"
+   },
+   "text": {
+    "en": "You need <de>nehmen</de> to order. It changes a lot with <de>du</de> and <de>er</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "nehmen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "nehme"
+     ],
+     [
+      "du",
+      "nimmst"
+     ],
+     [
+      "er, sie, es",
+      "nimmt"
+     ],
+     [
+      "wir, sie, Sie",
+      "nehmen"
+     ],
+     [
+      "ihr",
+      "nehmt"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Ordering"
+   },
+   "lines": [
+    {
+     "de": "Die Speisekarte, bitte.",
+     "meaning": {
+      "en": "The menu, please."
+     }
+    },
+    {
+     "de": "Was möchten Sie trinken?",
+     "meaning": {
+      "en": "What would you like to drink? (polite)"
+     }
+    },
+    {
+     "de": "Ich nehme den Fisch.",
+     "meaning": {
+      "en": "I will have the fish."
+     }
+    },
+    {
+     "de": "Ich hätte gern eine Suppe.",
+     "meaning": {
+      "en": "I would like a soup. (polite)"
+     }
+    },
+    {
+     "de": "Einen Apfelsaft für mich, bitte.",
+     "meaning": {
+      "en": "An apple juice for me, please."
+     }
+    },
+    {
+     "de": "Guten Appetit!",
+     "meaning": {
+      "en": "Enjoy your meal!"
+     }
+    },
+    {
+     "de": "Schmeckt es?",
+     "meaning": {
+      "en": "Does it taste good?"
+     }
+    },
+    {
+     "de": "Ja, sehr lecker!",
+     "meaning": {
+      "en": "Yes, very tasty!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Paying"
+   },
+   "lines": [
+    {
+     "de": "Zahlen, bitte!",
+     "meaning": {
+      "en": "The bill, please!"
+     }
+    },
+    {
+     "de": "Zusammen oder getrennt?",
+     "meaning": {
+      "en": "Together or separately?"
+     }
+    },
+    {
+     "de": "Getrennt, bitte.",
+     "meaning": {
+      "en": "Separately, please."
+     }
+    },
+    {
+     "de": "Das macht zwölf Euro.",
+     "meaning": {
+      "en": "That comes to twelve euros."
+     }
+    },
+    {
+     "de": "Stimmt so.",
+     "meaning": {
+      "en": "Keep the change."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "How much?"
+   },
+   "text": {
+    "en": "After an amount there is no \"of\": <de>ein Kilo Kartoffeln</de>."
+   },
+   "lines": [
+    {
+     "de": "ein Kilo Kartoffeln",
+     "meaning": {
+      "en": "a kilo of potatoes"
+     }
+    },
+    {
+     "de": "200 Gramm Käse",
+     "meaning": {
+      "en": "200 grams of cheese"
+     }
+    },
+    {
+     "de": "ein Liter Milch",
+     "meaning": {
+      "en": "a litre of milk"
+     }
+    },
+    {
+     "de": "eine Flasche Wasser",
+     "meaning": {
+      "en": "a bottle of water"
+     }
+    },
+    {
+     "de": "ein Stück Kuchen",
+     "meaning": {
+      "en": "a piece of cake"
+     }
+    },
+    {
+     "de": "eine Tasse Kaffee",
+     "meaning": {
+      "en": "a cup of coffee"
+     }
+    },
+    {
+     "de": "ein Glas Wein",
+     "meaning": {
+      "en": "a glass of wine"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "eine Flasche von Wasser",
+     "right": "eine Flasche Wasser",
+     "why": {
+      "en": "No word for \"of\" after an amount."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In the supermarket"
+   },
+   "lines": [
+    {
+     "de": "Wo finde ich Eier?",
+     "meaning": {
+      "en": "Where do I find eggs?"
+     }
+    },
+    {
+     "de": "Haben Sie frisches Brot?",
+     "meaning": {
+      "en": "Do you have fresh bread? (polite)"
+     }
+    },
+    {
+     "de": "Sonst noch etwas?",
+     "meaning": {
+      "en": "Anything else?"
+     }
+    },
+    {
+     "de": "Nein, danke. Das ist alles.",
+     "meaning": {
+      "en": "No, thank you. That is all."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "restaurant-match-1",
+   "de": "die Speisekarte",
+   "meaning": {
+    "en": "the menu"
+   }
+  },
+  {
+   "id": "restaurant-match-2",
+   "de": "die Suppe",
+   "meaning": {
+    "en": "the soup"
+   }
+  },
+  {
+   "id": "restaurant-match-3",
+   "de": "lecker",
+   "meaning": {
+    "en": "tasty"
+   }
+  },
+  {
+   "id": "restaurant-match-4",
+   "de": "zahlen",
+   "meaning": {
+    "en": "to pay"
+   }
+  },
+  {
+   "id": "restaurant-match-5",
+   "de": "zusammen",
+   "meaning": {
+    "en": "together"
+   }
+  },
+  {
+   "id": "restaurant-match-6",
+   "de": "getrennt",
+   "meaning": {
+    "en": "separately"
+   }
+  },
+  {
+   "id": "restaurant-match-7",
+   "de": "nehmen",
+   "meaning": {
+    "en": "to take"
+   }
+  },
+  {
+   "id": "restaurant-match-8",
+   "de": "die Flasche",
+   "meaning": {
+    "en": "the bottle"
+   }
+  },
+  {
+   "id": "restaurant-match-9",
+   "de": "die Tasse",
+   "meaning": {
+    "en": "the cup"
+   }
+  },
+  {
+   "id": "restaurant-match-10",
+   "de": "das Stück",
+   "meaning": {
+    "en": "the piece"
+   }
+  },
+  {
+   "id": "restaurant-match-11",
+   "de": "alles",
+   "meaning": {
+    "en": "everything"
+   }
+  },
+  {
+   "id": "restaurant-match-12",
+   "de": "etwas",
+   "meaning": {
+    "en": "something"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "restaurant-fill-1",
+   "type": "fill",
+   "cue": "nehmen",
+   "text": "Ich … den Fisch.",
+   "answers": [
+    "nehme"
+   ],
+   "meaning": {
+    "en": "I will have the fish."
+   }
+  },
+  {
+   "id": "restaurant-fill-2",
+   "type": "fill",
+   "cue": "nehmen",
+   "text": "Was … du?",
+   "answers": [
+    "nimmst"
+   ],
+   "meaning": {
+    "en": "What are you having?"
+   },
+   "why": {
+    "en": "<de>nehmen</de> changes a lot with <de>du</de>."
+   }
+  },
+  {
+   "id": "restaurant-fill-3",
+   "type": "fill",
+   "text": "Ich nehme … Salat.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "I will have the salad."
+   },
+   "why": {
+    "en": "<de>der Salat</de> is the object."
+   }
+  },
+  {
+   "id": "restaurant-fill-4",
+   "type": "fill",
+   "text": "Zusammen oder …?",
+   "answers": [
+    "getrennt"
+   ],
+   "meaning": {
+    "en": "Together or separately?"
+   }
+  },
+  {
+   "id": "restaurant-fill-5",
+   "type": "fill",
+   "text": "Ich hätte … ein Eis.",
+   "answers": [
+    "gern"
+   ],
+   "meaning": {
+    "en": "I would like an ice cream."
+   }
+  },
+  {
+   "id": "restaurant-fill-6",
+   "type": "fill",
+   "text": "eine … Wasser",
+   "answers": [
+    "Flasche"
+   ],
+   "meaning": {
+    "en": "a bottle of water"
+   }
+  },
+  {
+   "id": "restaurant-fill-7",
+   "type": "fill",
+   "text": "ein … Kuchen",
+   "answers": [
+    "Stück"
+   ],
+   "meaning": {
+    "en": "a piece of cake"
+   }
+  },
+  {
+   "id": "restaurant-fill-8",
+   "type": "fill",
+   "text": "Das ist ….",
+   "answers": [
+    "alles"
+   ],
+   "meaning": {
+    "en": "That is all."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "restaurant-build-1",
+   "type": "build",
+   "tiles": [
+    "was",
+    "möchten",
+    "Sie",
+    "trinken"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What would you like to drink?"
+   }
+  },
+  {
+   "id": "restaurant-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "nehme",
+    "eine",
+    "Suppe",
+    "und",
+    "einen",
+    "Salat"
+   ],
+   "end": ".",
+   "also": [
+    "Ich nehme einen Salat und eine Suppe."
+   ],
+   "meaning": {
+    "en": "I will have a soup and a salad."
+   }
+  },
+  {
+   "id": "restaurant-build-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "möchten",
+    "bitte",
+    "zahlen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We would like to pay, please."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "restaurant-hear-1",
+   "type": "hear",
+   "answers": [
+    "Zahlen, bitte!"
+   ],
+   "meaning": {
+    "en": "The bill, please!"
+   }
+  },
+  {
+   "id": "restaurant-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich nehme den Fisch."
+   ],
+   "meaning": {
+    "en": "I will have the fish."
+   }
+  },
+  {
+   "id": "restaurant-hear-3",
+   "type": "hear",
+   "answers": [
+    "Sonst noch etwas?"
+   ],
+   "meaning": {
+    "en": "Anything else?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "restaurant-write-1",
+   "type": "write",
+   "answers": [
+    "Die Speisekarte, bitte."
+   ],
+   "meaning": {
+    "en": "The menu, please."
+   }
+  },
+  {
+   "id": "restaurant-write-2",
+   "type": "write",
+   "answers": [
+    "Ich nehme die Suppe."
+   ],
+   "meaning": {
+    "en": "I will have the soup."
+   }
+  },
+  {
+   "id": "restaurant-write-3",
+   "type": "write",
+   "answers": [
+    "Ein Kilo Tomaten, bitte."
+   ],
+   "meaning": {
+    "en": "A kilo of tomatoes, please."
+   }
+  },
+  {
+   "id": "restaurant-write-4",
+   "type": "write",
+   "answers": [
+    "Ich hätte gern einen Kaffee."
+   ],
+   "meaning": {
+    "en": "I would like a coffee. (with <de>hätte</de>)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "restaurant-mixed-1",
+   "type": "fill",
+   "cue": "nehmen",
+   "text": "Er … ein Bier.",
+   "answers": [
+    "nimmt"
+   ],
+   "meaning": {
+    "en": "He is having a beer."
+   },
+   "why": {
+    "en": "<de>nehmen</de> changes a lot with <de>er</de>."
+   }
+  },
+  {
+   "id": "restaurant-mixed-2",
+   "type": "fill",
+   "text": "Guten …!",
+   "answers": [
+    "Appetit"
+   ],
+   "meaning": {
+    "en": "Enjoy your meal!"
+   }
+  },
+  {
+   "id": "restaurant-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "hätte",
+    "gern",
+    "eine",
+    "Tasse",
+    "Tee"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like a cup of tea."
+   }
+  },
+  {
+   "id": "restaurant-mixed-4",
+   "type": "write",
+   "answers": [
+    "Zusammen, bitte."
+   ],
+   "meaning": {
+    "en": "Together, please."
+   }
+  },
+  {
+   "id": "restaurant-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich nehme ein Glas Wein."
+   ],
+   "meaning": {
+    "en": "I will have a glass of wine."
+   }
+  },
+  {
+   "id": "restaurant-mixed-6",
+   "type": "write",
+   "answers": [
+    "Eine Flasche Wasser, bitte."
+   ],
+   "meaning": {
+    "en": "A bottle of water, please."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich hätte gern die Suppe und ein Glas Wasser.",
+   "meaning": {
+    "en": "I would like the soup and a glass of water."
+   }
+  },
+  {
+   "de": "Wir möchten bitte zahlen.",
+   "meaning": {
+    "en": "We would like to pay, please."
+   }
+  }
+ ]
+}

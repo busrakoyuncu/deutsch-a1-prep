@@ -1,0 +1,567 @@
+{
+ "id": "numbers",
+ "level": "A1.1",
+ "de": "Zahlen von 0 bis 100",
+ "title": {
+  "en": "Numbers from 0 to 100"
+ },
+ "summary": {
+  "en": "Numbers are everywhere: age, phone, address, price. Learn 0 to 12 by heart, the rest follows a rule."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "0 to 12"
+   },
+   "lines": [
+    {
+     "de": "null, eins, zwei, drei",
+     "meaning": {
+      "en": "0, 1, 2, 3"
+     }
+    },
+    {
+     "de": "vier, fünf, sechs",
+     "meaning": {
+      "en": "4, 5, 6"
+     }
+    },
+    {
+     "de": "sieben, acht, neun",
+     "meaning": {
+      "en": "7, 8, 9"
+     }
+    },
+    {
+     "de": "zehn, elf, zwölf",
+     "meaning": {
+      "en": "10, 11, 12"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "13 to 19: the small number and zehn"
+   },
+   "text": {
+    "en": "<de>sechs</de> loses its s and <de>sieben</de> loses its <de>en</de>."
+   },
+   "lines": [
+    {
+     "de": "dreizehn, vierzehn, fünfzehn",
+     "meaning": {
+      "en": "13, 14, 15"
+     }
+    },
+    {
+     "de": "sechzehn, siebzehn",
+     "meaning": {
+      "en": "16, 17"
+     }
+    },
+    {
+     "de": "achtzehn, neunzehn",
+     "meaning": {
+      "en": "18, 19"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The tens"
+   },
+   "text": {
+    "en": "Most end in <de>zig</de>. Only 30 is written with <de>ß</de>: <de>dreißig</de>."
+   },
+   "lines": [
+    {
+     "de": "zwanzig, dreißig, vierzig",
+     "meaning": {
+      "en": "20, 30, 40"
+     }
+    },
+    {
+     "de": "fünfzig, sechzig, siebzig",
+     "meaning": {
+      "en": "50, 60, 70"
+     }
+    },
+    {
+     "de": "achtzig, neunzig, hundert",
+     "meaning": {
+      "en": "80, 90, 100"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "21 to 99: say it backwards"
+   },
+   "text": {
+    "en": "First the small number, then <de>und</de>, then the ten, all in one word: 21 is \"one and twenty\". <de>eins</de> loses its s."
+   },
+   "lines": [
+    {
+     "de": "einundzwanzig",
+     "meaning": {
+      "en": "21"
+     }
+    },
+    {
+     "de": "fünfunddreißig",
+     "meaning": {
+      "en": "35"
+     }
+    },
+    {
+     "de": "achtundvierzig",
+     "meaning": {
+      "en": "48"
+     }
+    },
+    {
+     "de": "siebenundneunzig",
+     "meaning": {
+      "en": "97"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "zwanzigeins",
+     "right": "einundzwanzig",
+     "why": {
+      "en": "The small number comes first."
+     }
+    },
+    {
+     "wrong": "einsundzwanzig",
+     "right": "einundzwanzig",
+     "why": {
+      "en": "Before <de>und</de> the s goes."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Asking for a number"
+   },
+   "lines": [
+    {
+     "de": "Wie ist deine Nummer?",
+     "meaning": {
+      "en": "What is your number? (to a friend)"
+     }
+    },
+    {
+     "de": "Wie ist Ihre Nummer?",
+     "meaning": {
+      "en": "What is your number? (polite)"
+     }
+    },
+    {
+     "de": "Meine Nummer ist null, eins, sieben, sechs.",
+     "meaning": {
+      "en": "My number is 0, 1, 7, 6."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "numbers-match-1",
+   "de": "null",
+   "meaning": {
+    "en": "0"
+   }
+  },
+  {
+   "id": "numbers-match-2",
+   "de": "drei",
+   "meaning": {
+    "en": "3"
+   }
+  },
+  {
+   "id": "numbers-match-3",
+   "de": "sechs",
+   "meaning": {
+    "en": "6"
+   }
+  },
+  {
+   "id": "numbers-match-4",
+   "de": "sieben",
+   "meaning": {
+    "en": "7"
+   }
+  },
+  {
+   "id": "numbers-match-5",
+   "de": "acht",
+   "meaning": {
+    "en": "8"
+   }
+  },
+  {
+   "id": "numbers-match-6",
+   "de": "elf",
+   "meaning": {
+    "en": "11"
+   }
+  },
+  {
+   "id": "numbers-match-7",
+   "de": "zwölf",
+   "meaning": {
+    "en": "12"
+   }
+  },
+  {
+   "id": "numbers-match-8",
+   "de": "sechzehn",
+   "meaning": {
+    "en": "16"
+   }
+  },
+  {
+   "id": "numbers-match-9",
+   "de": "siebzehn",
+   "meaning": {
+    "en": "17"
+   }
+  },
+  {
+   "id": "numbers-match-10",
+   "de": "zwanzig",
+   "meaning": {
+    "en": "20"
+   }
+  },
+  {
+   "id": "numbers-match-11",
+   "de": "siebzig",
+   "meaning": {
+    "en": "70"
+   }
+  },
+  {
+   "id": "numbers-match-12",
+   "de": "hundert",
+   "meaning": {
+    "en": "100"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "numbers-fill-1",
+   "type": "fill",
+   "text": "eins, zwei, …",
+   "answers": [
+    "drei"
+   ],
+   "meaning": {
+    "en": "1, 2, 3"
+   }
+  },
+  {
+   "id": "numbers-fill-2",
+   "type": "fill",
+   "text": "elf, …",
+   "answers": [
+    "zwölf"
+   ],
+   "meaning": {
+    "en": "11, 12"
+   }
+  },
+  {
+   "id": "numbers-fill-3",
+   "type": "fill",
+   "text": "fünfzehn, …",
+   "answers": [
+    "sechzehn"
+   ],
+   "meaning": {
+    "en": "15, 16"
+   },
+   "why": {
+    "en": "<de>sechs</de> loses its s."
+   }
+  },
+  {
+   "id": "numbers-fill-4",
+   "type": "fill",
+   "text": "zwanzig, …",
+   "answers": [
+    "dreißig"
+   ],
+   "meaning": {
+    "en": "20, 30"
+   },
+   "why": {
+    "en": "The one ten with <de>ß</de>."
+   }
+  },
+  {
+   "id": "numbers-fill-5",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "einundzwanzig"
+   ],
+   "meaning": {
+    "en": "21"
+   },
+   "why": {
+    "en": "Small number, <de>und</de>, ten: one word."
+   }
+  },
+  {
+   "id": "numbers-fill-6",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "fünfundvierzig"
+   ],
+   "meaning": {
+    "en": "45"
+   },
+   "why": {
+    "en": "Small number, <de>und</de>, ten: one word."
+   }
+  },
+  {
+   "id": "numbers-fill-7",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "siebenundsechzig"
+   ],
+   "meaning": {
+    "en": "67"
+   },
+   "why": {
+    "en": "Small number, <de>und</de>, ten: one word."
+   }
+  },
+  {
+   "id": "numbers-fill-8",
+   "type": "fill",
+   "text": "Meine … ist vier, acht, neun.",
+   "answers": [
+    "Nummer"
+   ],
+   "meaning": {
+    "en": "My number is 4, 8, 9."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "numbers-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "ist",
+    "deine",
+    "Nummer"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is your number? (to a friend)"
+   }
+  },
+  {
+   "id": "numbers-build-2",
+   "type": "build",
+   "tiles": [
+    "meine",
+    "Nummer",
+    "ist",
+    "drei,",
+    "sieben,",
+    "neun"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My number is 3, 7, 9."
+   }
+  },
+  {
+   "id": "numbers-build-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "ist",
+    "Ihre",
+    "Nummer"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is your number? (polite)"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "numbers-hear-1",
+   "type": "hear",
+   "answers": [
+    "siebzehn"
+   ],
+   "meaning": {
+    "en": "17"
+   }
+  },
+  {
+   "id": "numbers-hear-2",
+   "type": "hear",
+   "answers": [
+    "zweiunddreißig"
+   ],
+   "meaning": {
+    "en": "32"
+   }
+  },
+  {
+   "id": "numbers-hear-3",
+   "type": "hear",
+   "answers": [
+    "dreiundzwanzig"
+   ],
+   "meaning": {
+    "en": "23"
+   }
+  },
+  {
+   "id": "numbers-hear-4",
+   "type": "hear",
+   "answers": [
+    "sechsundfünfzig"
+   ],
+   "meaning": {
+    "en": "56"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "numbers-write-1",
+   "type": "write",
+   "answers": [
+    "dreizehn"
+   ],
+   "meaning": {
+    "en": "13 (as a word)"
+   }
+  },
+  {
+   "id": "numbers-write-2",
+   "type": "write",
+   "answers": [
+    "achtundachtzig"
+   ],
+   "meaning": {
+    "en": "88 (as a word)"
+   }
+  },
+  {
+   "id": "numbers-write-3",
+   "type": "write",
+   "answers": [
+    "neunundneunzig"
+   ],
+   "meaning": {
+    "en": "99 (as a word)"
+   }
+  },
+  {
+   "id": "numbers-write-4",
+   "type": "write",
+   "answers": [
+    "Wie ist deine Nummer?"
+   ],
+   "meaning": {
+    "en": "What is your number? (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "numbers-mixed-1",
+   "type": "fill",
+   "text": "neunzig, …",
+   "answers": [
+    "hundert"
+   ],
+   "meaning": {
+    "en": "90, 100"
+   }
+  },
+  {
+   "id": "numbers-mixed-2",
+   "type": "fill",
+   "text": "…",
+   "answers": [
+    "vierundsiebzig"
+   ],
+   "meaning": {
+    "en": "74"
+   },
+   "why": {
+    "en": "Small number, <de>und</de>, ten: one word."
+   }
+  },
+  {
+   "id": "numbers-mixed-3",
+   "type": "write",
+   "answers": [
+    "einundfünfzig"
+   ],
+   "meaning": {
+    "en": "51 (as a word)"
+   }
+  },
+  {
+   "id": "numbers-mixed-4",
+   "type": "write",
+   "answers": [
+    "siebenundzwanzig"
+   ],
+   "meaning": {
+    "en": "27 (as a word)"
+   }
+  },
+  {
+   "id": "numbers-mixed-5",
+   "type": "write",
+   "answers": [
+    "Meine Nummer ist acht, null, zwei."
+   ],
+   "meaning": {
+    "en": "My number is 8, 0, 2."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Meine Nummer ist null, eins, sieben.",
+   "meaning": {
+    "en": "My number is 0, 1, 7."
+   }
+  },
+  {
+   "de": "einundzwanzig, zweiundzwanzig, dreiundzwanzig",
+   "meaning": {
+    "en": "21, 22, 23"
+   }
+  }
+ ]
+}

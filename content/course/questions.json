@@ -1,0 +1,599 @@
+{
+ "id": "questions",
+ "level": "A1.1",
+ "de": "Fragen und Antworten",
+ "title": {
+  "en": "Questions and answers"
+ },
+ "summary": {
+  "en": "Where the verb stands, how to ask, and how to answer with yes and no."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The verb is number two"
+   },
+   "text": {
+    "en": "In a normal sentence the verb is the second part. That part can be one word or more, but the verb never moves away from place two."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "1"
+     },
+     {
+      "en": "2: the verb"
+     },
+     {
+      "en": "The rest"
+     }
+    ],
+    "rows": [
+     [
+      "Ich",
+      "wohne",
+      "in Berlin."
+     ],
+     [
+      "Mein Name",
+      "ist",
+      "Anna."
+     ],
+     [
+      "Anna und Tom",
+      "lernen",
+      "Deutsch."
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Questions with a question word"
+   },
+   "text": {
+    "en": "The question word comes first, the verb is number two again."
+   },
+   "lines": [
+    {
+     "de": "Wer ist das?",
+     "meaning": {
+      "en": "Who is that?"
+     }
+    },
+    {
+     "de": "Was ist das?",
+     "meaning": {
+      "en": "What is that?"
+     }
+    },
+    {
+     "de": "Wo arbeitest du?",
+     "meaning": {
+      "en": "Where do you work?"
+     }
+    },
+    {
+     "de": "Wann kommst du?",
+     "meaning": {
+      "en": "When are you coming?"
+     }
+    },
+    {
+     "de": "Wie alt bist du?",
+     "meaning": {
+      "en": "How old are you?"
+     }
+    },
+    {
+     "de": "Warum lernst du Deutsch?",
+     "meaning": {
+      "en": "Why are you learning German?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Yes or no questions"
+   },
+   "text": {
+    "en": "Here the verb comes first. German has no word like the English \"do\"."
+   },
+   "lines": [
+    {
+     "de": "Kommst du aus Spanien?",
+     "meaning": {
+      "en": "Do you come from Spain?"
+     }
+    },
+    {
+     "de": "Wohnen Sie in Berlin?",
+     "meaning": {
+      "en": "Do you live in Berlin? (polite)"
+     }
+    },
+    {
+     "de": "Ist das Anna?",
+     "meaning": {
+      "en": "Is that Anna?"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du kommst aus Spanien?",
+     "right": "Kommst du aus Spanien?",
+     "why": {
+      "en": "To ask, the verb goes to the front."
+     }
+    },
+    {
+     "wrong": "Tust du arbeiten hier?",
+     "right": "Arbeitest du hier?",
+     "why": {
+      "en": "There is no \"do\" in German questions."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>ja, nein, doch</de>"
+   },
+   "text": {
+    "en": "<de>Doch</de> is a \"yes\" that says \"you are wrong, I do\". You use it when the question has <de>nicht</de> (not) in it."
+   },
+   "lines": [
+    {
+     "de": "Kommst du? – Ja.",
+     "meaning": {
+      "en": "Are you coming? – Yes."
+     }
+    },
+    {
+     "de": "Kommst du nicht? – Doch!",
+     "meaning": {
+      "en": "Aren't you coming? – Yes, I am!"
+     }
+    },
+    {
+     "de": "Kommst du nicht? – Nein.",
+     "meaning": {
+      "en": "Aren't you coming? – No."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>nicht</de>: saying no"
+   },
+   "text": {
+    "en": "<de>nicht</de> makes a sentence negative. It often stands near the end, but before a place or a word that describes."
+   },
+   "lines": [
+    {
+     "de": "Ich komme nicht.",
+     "meaning": {
+      "en": "I am not coming."
+     }
+    },
+    {
+     "de": "Ich wohne nicht in Berlin.",
+     "meaning": {
+      "en": "I do not live in Berlin."
+     }
+    },
+    {
+     "de": "Das ist nicht gut.",
+     "meaning": {
+      "en": "That is not good."
+     }
+    },
+    {
+     "de": "Ich bin dreißig Jahre alt.",
+     "meaning": {
+      "en": "I am thirty years old."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "questions-match-1",
+   "de": "was?",
+   "meaning": {
+    "en": "what?"
+   }
+  },
+  {
+   "id": "questions-match-2",
+   "de": "wann?",
+   "meaning": {
+    "en": "when?"
+   }
+  },
+  {
+   "id": "questions-match-3",
+   "de": "warum?",
+   "meaning": {
+    "en": "why?"
+   }
+  },
+  {
+   "id": "questions-match-4",
+   "de": "wer?",
+   "meaning": {
+    "en": "who?"
+   }
+  },
+  {
+   "id": "questions-match-5",
+   "de": "wo?",
+   "meaning": {
+    "en": "where?"
+   }
+  },
+  {
+   "id": "questions-match-6",
+   "de": "wie alt?",
+   "meaning": {
+    "en": "how old?"
+   }
+  },
+  {
+   "id": "questions-match-7",
+   "de": "doch",
+   "meaning": {
+    "en": "yes, I do (after a question with \"not\")"
+   }
+  },
+  {
+   "id": "questions-match-8",
+   "de": "nicht",
+   "meaning": {
+    "en": "not"
+   }
+  },
+  {
+   "id": "questions-match-9",
+   "de": "alt",
+   "meaning": {
+    "en": "old"
+   }
+  },
+  {
+   "id": "questions-match-10",
+   "de": "das Jahr",
+   "meaning": {
+    "en": "the year"
+   }
+  },
+  {
+   "id": "questions-match-11",
+   "de": "die Frage",
+   "meaning": {
+    "en": "the question"
+   }
+  },
+  {
+   "id": "questions-match-12",
+   "de": "die Antwort",
+   "meaning": {
+    "en": "the answer"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "questions-fill-1",
+   "type": "fill",
+   "text": "… ist das?",
+   "answers": [
+    "Was"
+   ],
+   "meaning": {
+    "en": "What is that?"
+   }
+  },
+  {
+   "id": "questions-fill-2",
+   "type": "fill",
+   "text": "… kommst du?",
+   "answers": [
+    "Wann"
+   ],
+   "meaning": {
+    "en": "When are you coming?"
+   }
+  },
+  {
+   "id": "questions-fill-3",
+   "type": "fill",
+   "cue": "wohnen",
+   "text": "… du in Berlin?",
+   "answers": [
+    "Wohnst"
+   ],
+   "meaning": {
+    "en": "Do you live in Berlin?"
+   },
+   "why": {
+    "en": "To ask, the verb comes first."
+   }
+  },
+  {
+   "id": "questions-fill-4",
+   "type": "fill",
+   "text": "Kommst du nicht? – …!",
+   "answers": [
+    "Doch"
+   ],
+   "meaning": {
+    "en": "Aren't you coming? – Yes, I am!"
+   },
+   "why": {
+    "en": "<de>ja</de> does not work after a question with <de>nicht</de>."
+   }
+  },
+  {
+   "id": "questions-fill-5",
+   "type": "fill",
+   "text": "Ich komme ….",
+   "answers": [
+    "nicht"
+   ],
+   "meaning": {
+    "en": "I am not coming."
+   }
+  },
+  {
+   "id": "questions-fill-6",
+   "type": "fill",
+   "text": "Wie … bist du?",
+   "answers": [
+    "alt"
+   ],
+   "meaning": {
+    "en": "How old are you?"
+   }
+  },
+  {
+   "id": "questions-fill-7",
+   "type": "fill",
+   "text": "Ich bin zwanzig … alt.",
+   "answers": [
+    "Jahre"
+   ],
+   "meaning": {
+    "en": "I am twenty years old."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "questions-build-1",
+   "type": "build",
+   "tiles": [
+    "kommst",
+    "du",
+    "aus",
+    "Spanien"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you come from Spain?"
+   }
+  },
+  {
+   "id": "questions-build-2",
+   "type": "build",
+   "tiles": [
+    "warum",
+    "lernst",
+    "du",
+    "Deutsch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Why are you learning German?"
+   }
+  },
+  {
+   "id": "questions-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "wohne",
+    "nicht",
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not live in Berlin."
+   }
+  },
+  {
+   "id": "questions-build-4",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "alt",
+    "sind",
+    "Sie"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How old are you? (polite)"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "questions-hear-1",
+   "type": "hear",
+   "answers": [
+    "Was ist das?"
+   ],
+   "meaning": {
+    "en": "What is that?"
+   }
+  },
+  {
+   "id": "questions-hear-2",
+   "type": "hear",
+   "answers": [
+    "Wann kommst du?"
+   ],
+   "meaning": {
+    "en": "When are you coming?"
+   }
+  },
+  {
+   "id": "questions-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das ist nicht gut."
+   ],
+   "meaning": {
+    "en": "That is not good."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "questions-write-1",
+   "type": "write",
+   "answers": [
+    "Wer ist das?"
+   ],
+   "meaning": {
+    "en": "Who is that?"
+   }
+  },
+  {
+   "id": "questions-write-2",
+   "type": "write",
+   "answers": [
+    "Arbeiten Sie hier?"
+   ],
+   "meaning": {
+    "en": "Do you work here? (polite)"
+   }
+  },
+  {
+   "id": "questions-write-3",
+   "type": "write",
+   "answers": [
+    "Ich bin dreißig Jahre alt.",
+    "Ich bin dreißig.",
+    "Ich bin 30 Jahre alt.",
+    "Ich bin 30."
+   ],
+   "meaning": {
+    "en": "I am thirty years old."
+   }
+  },
+  {
+   "id": "questions-write-4",
+   "type": "write",
+   "answers": [
+    "Ich komme nicht."
+   ],
+   "meaning": {
+    "en": "I am not coming."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "questions-mixed-1",
+   "type": "fill",
+   "text": "… arbeitest du?",
+   "answers": [
+    "Wo"
+   ],
+   "meaning": {
+    "en": "Where do you work?"
+   }
+  },
+  {
+   "id": "questions-mixed-2",
+   "type": "fill",
+   "cue": "lernen",
+   "text": "… Sie Deutsch?",
+   "answers": [
+    "Lernen"
+   ],
+   "meaning": {
+    "en": "Are you learning German? (polite)"
+   },
+   "why": {
+    "en": "To ask, the verb comes first."
+   }
+  },
+  {
+   "id": "questions-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "komme",
+    "nicht",
+    "aus",
+    "Spanien"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not come from Spain."
+   }
+  },
+  {
+   "id": "questions-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wie alt bist du?"
+   ],
+   "meaning": {
+    "en": "How old are you? (to a friend)"
+   }
+  },
+  {
+   "id": "questions-mixed-5",
+   "type": "write",
+   "answers": [
+    "Wohnst du in Köln?",
+    "Lebst du in Köln?"
+   ],
+   "meaning": {
+    "en": "Do you live in Cologne? (to a friend)"
+   }
+  },
+  {
+   "id": "questions-mixed-6",
+   "type": "write",
+   "answers": [
+    "Was ist das?"
+   ],
+   "meaning": {
+    "en": "What is that?"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Wohnen Sie in Berlin?",
+   "meaning": {
+    "en": "Do you live in Berlin?"
+   }
+  },
+  {
+   "de": "Nein, ich wohne nicht in Berlin.",
+   "meaning": {
+    "en": "No, I do not live in Berlin."
+   }
+  }
+ ]
+}

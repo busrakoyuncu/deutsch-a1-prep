@@ -1,0 +1,597 @@
+{
+ "id": "languages",
+ "level": "A1.1",
+ "de": "Länder und Sprachen",
+ "title": {
+  "en": "Countries and languages"
+ },
+ "summary": {
+  "en": "Talk about where people are from and which languages they speak."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Countries, people, languages"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Country"
+     },
+     {
+      "en": "Language"
+     },
+     {
+      "en": "Man"
+     },
+     {
+      "en": "Woman"
+     }
+    ],
+    "rows": [
+     [
+      "Deutschland",
+      "Deutsch",
+      "der Deutsche",
+      "die Deutsche"
+     ],
+     [
+      "die Türkei",
+      "Türkisch",
+      "der Türke",
+      "die Türkin"
+     ],
+     [
+      "Spanien",
+      "Spanisch",
+      "der Spanier",
+      "die Spanierin"
+     ],
+     [
+      "England",
+      "Englisch",
+      "der Engländer",
+      "die Engländerin"
+     ],
+     [
+      "Frankreich",
+      "Französisch",
+      "der Franzose",
+      "die Französin"
+     ],
+     [
+      "Polen",
+      "Polnisch",
+      "der Pole",
+      "die Polin"
+     ],
+     [
+      "Italien",
+      "Italienisch",
+      "der Italiener",
+      "die Italienerin"
+     ],
+     [
+      "die Ukraine",
+      "Ukrainisch",
+      "der Ukrainer",
+      "die Ukrainerin"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "sprechen changes its e"
+   },
+   "text": {
+    "en": "Some verbs change a vowel with <de>du</de> and <de>er, sie, es</de>. <de>sprechen</de> turns e into i."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "sprechen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "spreche"
+     ],
+     [
+      "du",
+      "sprichst"
+     ],
+     [
+      "er, sie, es",
+      "spricht"
+     ],
+     [
+      "wir, sie, Sie",
+      "sprechen"
+     ],
+     [
+      "ihr",
+      "sprecht"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "How well?"
+   },
+   "lines": [
+    {
+     "de": "Ich spreche Türkisch und Englisch.",
+     "meaning": {
+      "en": "I speak Turkish and English."
+     }
+    },
+    {
+     "de": "Ich spreche ein bisschen Deutsch.",
+     "meaning": {
+      "en": "I speak a little German."
+     }
+    },
+    {
+     "de": "Sie spricht sehr gut Französisch.",
+     "meaning": {
+      "en": "She speaks French very well."
+     }
+    },
+    {
+     "de": "Welche Sprachen sprechen Sie?",
+     "meaning": {
+      "en": "Which languages do you speak? (polite)"
+     }
+    },
+    {
+     "de": "Sprichst du Englisch?",
+     "meaning": {
+      "en": "Do you speak English? (to a friend)"
+     }
+    },
+    {
+     "de": "Meine Muttersprache ist Arabisch.",
+     "meaning": {
+      "en": "My first language is Arabic."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Er sprecht Deutsch.",
+     "right": "Er spricht Deutsch.",
+     "why": {
+      "en": "With <de>er</de> the e becomes i."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Other people"
+   },
+   "lines": [
+    {
+     "de": "Er kommt aus Polen.",
+     "meaning": {
+      "en": "He comes from Poland."
+     }
+    },
+    {
+     "de": "Sie sind aus Italien.",
+     "meaning": {
+      "en": "They are from Italy."
+     }
+    },
+    {
+     "de": "Auf Deutsch, bitte!",
+     "meaning": {
+      "en": "In German, please!"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "languages-match-1",
+   "de": "die Sprache",
+   "meaning": {
+    "en": "the language"
+   }
+  },
+  {
+   "id": "languages-match-2",
+   "de": "die Muttersprache",
+   "meaning": {
+    "en": "the first language"
+   }
+  },
+  {
+   "id": "languages-match-3",
+   "de": "das Land",
+   "meaning": {
+    "en": "the country"
+   }
+  },
+  {
+   "id": "languages-match-4",
+   "de": "sprechen",
+   "meaning": {
+    "en": "to speak"
+   }
+  },
+  {
+   "id": "languages-match-5",
+   "de": "ein bisschen",
+   "meaning": {
+    "en": "a little"
+   }
+  },
+  {
+   "id": "languages-match-6",
+   "de": "sehr gut",
+   "meaning": {
+    "en": "very well"
+   }
+  },
+  {
+   "id": "languages-match-7",
+   "de": "Englisch",
+   "meaning": {
+    "en": "English"
+   }
+  },
+  {
+   "id": "languages-match-8",
+   "de": "Türkisch",
+   "meaning": {
+    "en": "Turkish"
+   }
+  },
+  {
+   "id": "languages-match-9",
+   "de": "Spanisch",
+   "meaning": {
+    "en": "Spanish"
+   }
+  },
+  {
+   "id": "languages-match-10",
+   "de": "Arabisch",
+   "meaning": {
+    "en": "Arabic"
+   }
+  },
+  {
+   "id": "languages-match-11",
+   "de": "Frankreich",
+   "meaning": {
+    "en": "France"
+   }
+  },
+  {
+   "id": "languages-match-12",
+   "de": "Polen",
+   "meaning": {
+    "en": "Poland"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "languages-fill-1",
+   "type": "fill",
+   "cue": "sprechen",
+   "text": "Er … Deutsch.",
+   "answers": [
+    "spricht"
+   ],
+   "meaning": {
+    "en": "He speaks German."
+   },
+   "why": {
+    "en": "With <de>er</de> the e becomes i."
+   }
+  },
+  {
+   "id": "languages-fill-2",
+   "type": "fill",
+   "cue": "sprechen",
+   "text": "… du Englisch?",
+   "answers": [
+    "Sprichst"
+   ],
+   "meaning": {
+    "en": "Do you speak English?"
+   },
+   "why": {
+    "en": "With <de>du</de> the e becomes i."
+   }
+  },
+  {
+   "id": "languages-fill-3",
+   "type": "fill",
+   "cue": "sprechen",
+   "text": "Wir … Türkisch.",
+   "answers": [
+    "sprechen"
+   ],
+   "meaning": {
+    "en": "We speak Turkish."
+   }
+  },
+  {
+   "id": "languages-fill-4",
+   "type": "fill",
+   "text": "Welche … sprechen Sie?",
+   "answers": [
+    "Sprachen"
+   ],
+   "meaning": {
+    "en": "Which languages do you speak?"
+   }
+  },
+  {
+   "id": "languages-fill-5",
+   "type": "fill",
+   "text": "Ich spreche ein … Deutsch.",
+   "answers": [
+    "bisschen"
+   ],
+   "meaning": {
+    "en": "I speak a little German."
+   }
+  },
+  {
+   "id": "languages-fill-6",
+   "type": "fill",
+   "text": "Sie kommt aus ….",
+   "answers": [
+    "Italien"
+   ],
+   "meaning": {
+    "en": "She comes from Italy."
+   }
+  },
+  {
+   "id": "languages-fill-7",
+   "type": "fill",
+   "text": "Ich komme aus Frankreich und spreche ….",
+   "answers": [
+    "Französisch"
+   ],
+   "meaning": {
+    "en": "I come from France and speak French."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "languages-build-1",
+   "type": "build",
+   "tiles": [
+    "welche",
+    "Sprachen",
+    "sprechen",
+    "Sie"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Which languages do you speak?"
+   }
+  },
+  {
+   "id": "languages-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "spreche",
+    "ein",
+    "bisschen",
+    "Deutsch"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I speak a little German."
+   }
+  },
+  {
+   "id": "languages-build-3",
+   "type": "build",
+   "tiles": [
+    "meine",
+    "Muttersprache",
+    "ist",
+    "Arabisch"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My first language is Arabic."
+   }
+  },
+  {
+   "id": "languages-build-4",
+   "type": "build",
+   "tiles": [
+    "Anna",
+    "spricht",
+    "sehr",
+    "gut",
+    "Englisch"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Anna speaks English very well."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "languages-hear-1",
+   "type": "hear",
+   "answers": [
+    "Sprichst du Englisch?"
+   ],
+   "meaning": {
+    "en": "Do you speak English?"
+   }
+  },
+  {
+   "id": "languages-hear-2",
+   "type": "hear",
+   "answers": [
+    "Er kommt aus Polen."
+   ],
+   "meaning": {
+    "en": "He comes from Poland."
+   }
+  },
+  {
+   "id": "languages-hear-3",
+   "type": "hear",
+   "answers": [
+    "Meine Muttersprache ist Türkisch."
+   ],
+   "meaning": {
+    "en": "My first language is Turkish."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "languages-write-1",
+   "type": "write",
+   "answers": [
+    "Ich spreche Englisch und Deutsch."
+   ],
+   "meaning": {
+    "en": "I speak English and German."
+   }
+  },
+  {
+   "id": "languages-write-2",
+   "type": "write",
+   "answers": [
+    "Sprechen Sie Deutsch?"
+   ],
+   "meaning": {
+    "en": "Do you speak German? (polite)"
+   }
+  },
+  {
+   "id": "languages-write-3",
+   "type": "write",
+   "answers": [
+    "Er spricht sehr gut Spanisch.",
+    "Er spricht Spanisch sehr gut."
+   ],
+   "meaning": {
+    "en": "He speaks Spanish very well."
+   }
+  },
+  {
+   "id": "languages-write-4",
+   "type": "write",
+   "answers": [
+    "Sie kommt aus Italien.",
+    "Sie ist aus Italien."
+   ],
+   "meaning": {
+    "en": "She comes from Italy."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "languages-mixed-1",
+   "type": "fill",
+   "text": "Meine … ist Polnisch.",
+   "answers": [
+    "Muttersprache"
+   ],
+   "meaning": {
+    "en": "My first language is Polish."
+   }
+  },
+  {
+   "id": "languages-mixed-2",
+   "type": "fill",
+   "cue": "sprechen",
+   "text": "Sie … Französisch.",
+   "answers": [
+    "spricht"
+   ],
+   "meaning": {
+    "en": "She speaks French."
+   },
+   "why": {
+    "en": "With <de>sie</de> for \"she\" the e becomes i."
+   }
+  },
+  {
+   "id": "languages-mixed-3",
+   "type": "build",
+   "tiles": [
+    "er",
+    "kommt",
+    "aus",
+    "der",
+    "Türkei"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He comes from Turkey."
+   }
+  },
+  {
+   "id": "languages-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich spreche ein bisschen Deutsch."
+   ],
+   "meaning": {
+    "en": "I speak a little German."
+   }
+  },
+  {
+   "id": "languages-mixed-5",
+   "type": "write",
+   "answers": [
+    "Welche Sprachen sprichst du?"
+   ],
+   "meaning": {
+    "en": "Which languages do you speak? (to a friend)"
+   }
+  },
+  {
+   "id": "languages-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wir kommen aus Spanien.",
+    "Wir sind aus Spanien."
+   ],
+   "meaning": {
+    "en": "We come from Spain."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich spreche Englisch und ein bisschen Deutsch.",
+   "meaning": {
+    "en": "I speak English and a little German."
+   }
+  },
+  {
+   "de": "Welche Sprachen sprechen Sie?",
+   "meaning": {
+    "en": "Which languages do you speak?"
+   }
+  }
+ ]
+}

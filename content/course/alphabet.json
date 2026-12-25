@@ -1,0 +1,664 @@
+{
+ "id": "alphabet",
+ "level": "A1.1",
+ "de": "Das Alphabet",
+ "title": {
+  "en": "Letters and sounds"
+ },
+ "summary": {
+  "en": "German sounds are regular: once you know them, you can read any word aloud."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The letters"
+   },
+   "text": {
+    "en": "German has the 26 letters you know and four more: <de>ä</de>, <de>ö</de>, <de>ü</de> and <de>ß</de>. Listen to each word and say it after the voice."
+   },
+   "lines": [
+    {
+     "de": "Anna",
+     "meaning": {
+      "en": "A, as in father"
+     }
+    },
+    {
+     "de": "Apfel",
+     "meaning": {
+      "en": "apple"
+     }
+    },
+    {
+     "de": "Äpfel",
+     "meaning": {
+      "en": "apples: <de>ä</de>, like the e in \"bed\""
+     }
+    },
+    {
+     "de": "schön",
+     "meaning": {
+      "en": "beautiful: <de>ö</de>, say \"e\" and make your lips round"
+     }
+    },
+    {
+     "de": "fünf",
+     "meaning": {
+      "en": "five: <de>ü</de>, say \"ee\" and make your lips round"
+     }
+    },
+    {
+     "de": "Straße",
+     "meaning": {
+      "en": "street: <de>ß</de> is a sharp s"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Two letters, one sound"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Letters"
+     },
+     {
+      "en": "Sounds like"
+     },
+     "Wort",
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "ei",
+      {
+       "en": "eye"
+      },
+      "nein",
+      {
+       "en": "no"
+      }
+     ],
+     [
+      "ie",
+      {
+       "en": "ee in \"see\""
+      },
+      "vier",
+      {
+       "en": "four"
+      }
+     ],
+     [
+      "eu, äu",
+      {
+       "en": "oy in \"boy\""
+      },
+      "neun",
+      {
+       "en": "nine"
+      }
+     ],
+     [
+      "au",
+      {
+       "en": "ow in \"now\""
+      },
+      "Haus",
+      {
+       "en": "house"
+      }
+     ],
+     [
+      "sch",
+      {
+       "en": "sh"
+      },
+      "Schule",
+      {
+       "en": "school"
+      }
+     ],
+     [
+      "ch",
+      {
+       "en": "a soft hiss, as in \"huge\""
+      },
+      "ich",
+      {
+       "en": "I"
+      }
+     ],
+     [
+      "st, sp",
+      {
+       "en": "sht, shp at the start of a word"
+      },
+      "Stadt",
+      {
+       "en": "city"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Letters that surprise"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Letter"
+     },
+     {
+      "en": "Sounds like"
+     },
+     "Wort",
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "w",
+      {
+       "en": "v"
+      },
+      "Wasser",
+      {
+       "en": "water"
+      }
+     ],
+     [
+      "v",
+      {
+       "en": "f"
+      },
+      "Vater",
+      {
+       "en": "father"
+      }
+     ],
+     [
+      "z",
+      {
+       "en": "ts"
+      },
+      "zehn",
+      {
+       "en": "ten"
+      }
+     ],
+     [
+      "j",
+      {
+       "en": "y in \"yes\""
+      },
+      "ja",
+      {
+       "en": "yes"
+      }
+     ],
+     [
+      "s",
+      {
+       "en": "z before a vowel"
+      },
+      "Sonne",
+      {
+       "en": "sun"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Spelling your name"
+   },
+   "text": {
+    "en": "On the phone or in an office you often spell your name. The letters are called <de>A</de> (ah), <de>B</de> (beh), <de>C</de> (tseh), <de>E</de> (eh), <de>I</de> (ee), <de>J</de> (yot), <de>V</de> (fow), <de>W</de> (veh), <de>Y</de> (said <de>Ypsilon</de>), <de>Z</de> (tset)."
+   },
+   "lines": [
+    {
+     "de": "Das ist Anna.",
+     "meaning": {
+      "en": "This is Anna."
+     }
+    },
+    {
+     "de": "Ich buchstabiere: A, N, N, A.",
+     "meaning": {
+      "en": "I spell: A, N, N, A."
+     }
+    },
+    {
+     "de": "Mit zwei N.",
+     "meaning": {
+      "en": "With two Ns."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Big letters"
+   },
+   "text": {
+    "en": "Every noun, the name of a thing or a person, has a capital letter in German, also in the middle of a sentence. <de>ich</de> (I) has a small one. The words <de>der</de>, <de>die</de> and <de>das</de> all mean \"the\": a later topic explains them."
+   },
+   "mistakes": [
+    {
+     "wrong": "das haus",
+     "right": "das Haus",
+     "why": {
+      "en": "A house is a thing, so <de>Haus</de> has a capital."
+     }
+    },
+    {
+     "wrong": "Ich und Du",
+     "right": "ich und du",
+     "why": {
+      "en": "<de>ich</de> and <de>du</de> are not nouns."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "alphabet-match-1",
+   "de": "ja",
+   "meaning": {
+    "en": "yes"
+   }
+  },
+  {
+   "id": "alphabet-match-2",
+   "de": "nein",
+   "meaning": {
+    "en": "no"
+   }
+  },
+  {
+   "id": "alphabet-match-3",
+   "de": "ich",
+   "meaning": {
+    "en": "I"
+   }
+  },
+  {
+   "id": "alphabet-match-4",
+   "de": "das Haus",
+   "meaning": {
+    "en": "the house"
+   }
+  },
+  {
+   "id": "alphabet-match-5",
+   "de": "die Schule",
+   "meaning": {
+    "en": "the school"
+   }
+  },
+  {
+   "id": "alphabet-match-6",
+   "de": "das Wasser",
+   "meaning": {
+    "en": "the water"
+   }
+  },
+  {
+   "id": "alphabet-match-7",
+   "de": "die Stadt",
+   "meaning": {
+    "en": "the city"
+   }
+  },
+  {
+   "id": "alphabet-match-8",
+   "de": "die Straße",
+   "meaning": {
+    "en": "the street"
+   }
+  },
+  {
+   "id": "alphabet-match-9",
+   "de": "der Vater",
+   "meaning": {
+    "en": "the father"
+   }
+  },
+  {
+   "id": "alphabet-match-10",
+   "de": "der Apfel",
+   "meaning": {
+    "en": "the apple"
+   }
+  },
+  {
+   "id": "alphabet-match-11",
+   "de": "die Sonne",
+   "meaning": {
+    "en": "the sun"
+   }
+  },
+  {
+   "id": "alphabet-match-12",
+   "de": "schön",
+   "meaning": {
+    "en": "beautiful"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "alphabet-fill-1",
+   "type": "fill",
+   "text": "H…s",
+   "answers": [
+    "au"
+   ],
+   "meaning": {
+    "en": "house"
+   },
+   "why": {
+    "en": "Two letters that sound like \"ow\" in \"now\"."
+   }
+  },
+  {
+   "id": "alphabet-fill-2",
+   "type": "fill",
+   "text": "Sch…le",
+   "answers": [
+    "u"
+   ],
+   "meaning": {
+    "en": "school"
+   },
+   "why": {
+    "en": "It sounds like \"oo\"."
+   }
+  },
+  {
+   "id": "alphabet-fill-3",
+   "type": "fill",
+   "text": "n…n",
+   "answers": [
+    "ei"
+   ],
+   "meaning": {
+    "en": "no"
+   },
+   "why": {
+    "en": "Two letters that sound like \"eye\"."
+   }
+  },
+  {
+   "id": "alphabet-fill-4",
+   "type": "fill",
+   "text": "…asser",
+   "answers": [
+    "W"
+   ],
+   "meaning": {
+    "en": "water"
+   },
+   "why": {
+    "en": "It sounds like an English v, and nouns start with a capital."
+   }
+  },
+  {
+   "id": "alphabet-fill-5",
+   "type": "fill",
+   "text": "Stra…e",
+   "answers": [
+    "ß"
+   ],
+   "meaning": {
+    "en": "street"
+   },
+   "why": {
+    "en": "The letter for a sharp s after a long vowel."
+   }
+  },
+  {
+   "id": "alphabet-fill-6",
+   "type": "fill",
+   "text": "sch…n",
+   "answers": [
+    "ö"
+   ],
+   "meaning": {
+    "en": "beautiful"
+   },
+   "why": {
+    "en": "A letter with two dots."
+   }
+  },
+  {
+   "id": "alphabet-fill-7",
+   "type": "fill",
+   "text": "…ater",
+   "answers": [
+    "V"
+   ],
+   "meaning": {
+    "en": "father"
+   },
+   "why": {
+    "en": "It sounds like f, but it is another letter."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "alphabet-build-1",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "Anna"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "This is Anna."
+   }
+  },
+  {
+   "id": "alphabet-build-2",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "das",
+    "Haus"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "This is the house."
+   }
+  },
+  {
+   "id": "alphabet-build-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "die",
+    "Schule"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "This is the school."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "alphabet-hear-1",
+   "type": "hear",
+   "answers": [
+    "Haus"
+   ],
+   "meaning": {
+    "en": "house"
+   }
+  },
+  {
+   "id": "alphabet-hear-2",
+   "type": "hear",
+   "answers": [
+    "nein"
+   ],
+   "meaning": {
+    "en": "no"
+   }
+  },
+  {
+   "id": "alphabet-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das ist Anna."
+   ],
+   "meaning": {
+    "en": "This is Anna."
+   }
+  },
+  {
+   "id": "alphabet-hear-4",
+   "type": "hear",
+   "answers": [
+    "schön"
+   ],
+   "meaning": {
+    "en": "beautiful"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "alphabet-write-1",
+   "type": "write",
+   "answers": [
+    "Das ist Anna."
+   ],
+   "meaning": {
+    "en": "This is Anna."
+   }
+  },
+  {
+   "id": "alphabet-write-2",
+   "type": "write",
+   "answers": [
+    "ja und nein"
+   ],
+   "meaning": {
+    "en": "yes and no"
+   }
+  },
+  {
+   "id": "alphabet-write-3",
+   "type": "write",
+   "answers": [
+    "Das ist die Stadt."
+   ],
+   "meaning": {
+    "en": "This is the city."
+   }
+  },
+  {
+   "id": "alphabet-write-4",
+   "type": "write",
+   "answers": [
+    "Das ist die Straße."
+   ],
+   "meaning": {
+    "en": "This is the street."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "alphabet-mixed-1",
+   "type": "fill",
+   "text": "f…nf",
+   "answers": [
+    "ü"
+   ],
+   "meaning": {
+    "en": "five"
+   },
+   "why": {
+    "en": "A letter with two dots."
+   }
+  },
+  {
+   "id": "alphabet-mixed-2",
+   "type": "fill",
+   "text": "v…r",
+   "answers": [
+    "ie"
+   ],
+   "meaning": {
+    "en": "four"
+   },
+   "why": {
+    "en": "Two letters that sound like \"ee\"."
+   }
+  },
+  {
+   "id": "alphabet-mixed-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "der",
+    "Vater"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "This is the father."
+   }
+  },
+  {
+   "id": "alphabet-mixed-4",
+   "type": "write",
+   "answers": [
+    "Das ist die Schule."
+   ],
+   "meaning": {
+    "en": "This is the school."
+   }
+  },
+  {
+   "id": "alphabet-mixed-5",
+   "type": "write",
+   "answers": [
+    "Das ist der Apfel."
+   ],
+   "meaning": {
+    "en": "This is the apple."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Das ist schön.",
+   "meaning": {
+    "en": "That is beautiful."
+   }
+  },
+  {
+   "de": "Ich buchstabiere: A, N, N, A.",
+   "meaning": {
+    "en": "I spell: A, N, N, A."
+   }
+  }
+ ]
+}

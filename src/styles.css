@@ -30,6 +30,8 @@
   --sprechen-tint: #d9f2e7;
   --civics: #c85510;
   --civics-tint: #ffe7d2;
+  --topics: #a03080;
+  --topics-tint: #fae3f3;
   --good: #17794a;
   --good-soft: #dcf2e3;
   --bad: #b3261e;
@@ -61,6 +63,8 @@
     --sprechen-tint: #0f2c24;
     --civics: #ff9c5a;
     --civics-tint: #39200f;
+    --topics: #f094d2;
+    --topics-tint: #371530;
     --good: #72d49c;
     --good-soft: #173524;
     --bad: #ff9d94;
@@ -76,6 +80,7 @@
 [data-hue='schreiben'] { --hue: var(--schreiben); --tint: var(--schreiben-tint); }
 [data-hue='sprechen'] { --hue: var(--sprechen); --tint: var(--sprechen-tint); }
 [data-hue='civics'] { --hue: var(--civics); --tint: var(--civics-tint); }
+[data-hue='topics'] { --hue: var(--topics); --tint: var(--topics-tint); }
 
 @theme inline {
   --color-paper: var(--paper);
@@ -296,6 +301,7 @@
   --schreiben: #f0bf3a;
   --sprechen: #58d3ac;
   --civics: #ff9c5a;
+  --topics: #f094d2;
   --on-hue: #141417;
   background-color: var(--paper);
   color: var(--ink);
@@ -316,6 +322,7 @@
     --schreiben: #a87200;
     --sprechen: #0b7f61;
     --civics: #c85510;
+    --topics: #a03080;
     --on-hue: #ffffff;
   }
 }

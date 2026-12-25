@@ -1,6 +1,33 @@
 {
   "app": "Deutsch A1",
-  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "guide": "Exam guide", "settings": "Settings" },
+  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "topics": "A1 topics", "guide": "Exam guide", "settings": "Settings" },
+  "course": {
+    "title": "A1 topics", "text": "All of A1 from the first letter on. No German needed to begin: every topic explains first, then you practise.",
+    "done_one": "{{count}} topic complete", "done_other": "{{count}} topics complete", "level": { "one": "the first half", "two": "the second half" },
+    "toPractice": "Go to the exercises", "match": "Match the meanings", "matchTask": "Tap a German word, then what it means in English.",
+    "fill": "Write the missing word", "fillTask": "The English line says what the sentence means. A word in a grey pill is the basic form: change it so that it fits.",
+    "build": "Put the words in order", "buildTask": "Tap the words one after the other. The sentence is checked when the last word is in.",
+    "hear": "Listen and write", "hearTask": "Write the sentence you hear. You can listen as often as you like.",
+    "write": "Write it in German", "writeTask": "Write the whole sentence and press Enter.",
+    "mixed": "Mixed questions", "mixedTask": "New sentences with everything from this topic.",
+    "say": "Say it aloud", "sayTask": "An extra that does not count for the check: say the sentence and see what the microphone understands.",
+    "youSaid": "What you said", "heardOther": "That sounded different. Listen and try again:", "nextSentence": "Next sentence",
+    "field": { "fill": "Missing word", "hear": "What you hear", "write": "Your sentence in German" },
+    "hearIt": "Listen, then write.", "fromMemory": "Now from memory.", "showAnswer": "Show the answer", "nowYou": "Read it, then write it yourself.", "again": "Try again",
+    "noPair": "{{word}} does not mean \"{{meaning}}\". Try another one.",
+    "capitals": "Right. Compare the capital letters.", "keyboard": "Right. This is how it looks with German letters.",
+    "wrong": {
+      "polite": "Almost. Look at the first letter of {{word}}: with a capital it is the polite \"you\".",
+      "umlaut": "Almost. Look at the dots in {{word}}: a and ä, o and ö, u and ü are different letters.",
+      "spelling": "Almost. Look at the letters in {{word}}.",
+      "order": "All the words are there, but the order is not right yet.",
+      "missing": "Something is missing.",
+      "extra": "There is a word too many: {{word}}.",
+      "word": "Not right yet. Look at {{word}}.",
+      "several": "Not right yet. Try again, or look at the answer."
+    },
+    "complete": "Everything in this topic was right.", "practiseAgain": "Practise again", "next": "Next: {{topic}}"
+  },
   "common": {
     "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen", "continue": "Continue", "start": "Start", "range": "{{low}} to {{high}}",
     "minutes": "about {{count}} min", "points": "{{points}} points", "pointsOf": "{{points}} of {{max}} points", "right": "Right", "wrong": "Not right", "partly": "{{points}} of {{max}} right",
@@ -58,7 +85,15 @@
     "name": "First name", "age": "Age", "country": "Country, in German", "city": "City", "languages": "Languages, in German", "job": "Job, in German", "hobby": "Hobby, in German",
     "hintCountry": "der Türkei, Polen, Indien", "hintLanguages": "Türkisch und Englisch", "hintJob": "Koch, Lehrerin, Ingenieur", "hintHobby": "Kochen, Lesen, Fußball",
     "result": "Your sentences", "empty": "Your sentences appear here.", "spell": "Then the examiner asks you to spell a word, often your name. Practise it:", "private": "Stored only on this device.", "notKept": "Your sentences could not be stored in this browser. Private windows often block storage.",
-    "practise": "Say the sentences aloud until you no longer need to read them."
+    "practise": "Say the sentences aloud until you no longer need to read them.",
+    "say": "Say it yourself", "sayText": "Introduce yourself aloud. The app compares what it hears with your sentences. Their order does not matter.", "sayLabel": "Your introduction", "sayEmpty": "Write your details above. Then you can say your sentences here and have them checked.",
+    "allHeard": "All your sentences were heard.", "someHeard": "Look at the sentences without a check.",
+    "heard": {
+      "good": "Heard.",
+      "detail": "The app did not hear exactly this. Names are often misheard, so look at the text above.",
+      "sentence": "The word was heard. Say it in a whole sentence.",
+      "missing": "Not heard."
+    }
   },
   "states": { "count": "{{right}} right, {{tried}} tried, {{open}} open", "right": "right", "tried": "tried", "open": "open", "written": "written" },
   "home": {
@@ -114,7 +149,7 @@
     "notice": "Your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text.",
     "problem": {
       "blocked": "The microphone is not allowed on this page. Allow it in the browser, or type your sentence.",
-      "offline": "Your voice could not be turned into text. That needs the internet. Type your sentence instead.",
+      "offline": "Your voice could not be turned into text. That needs the internet and a browser such as Chrome or Safari. You can type your sentence instead.",
       "silent": "Nothing was heard. Try again, or type your sentence.",
       "failed": "Listening did not work this time. Try again, or type your sentence."
     },

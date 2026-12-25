@@ -1,0 +1,582 @@
+{
+ "id": "phone",
+ "level": "A1.1",
+ "de": "Am Telefon",
+ "title": {
+  "en": "On the phone, and when you do not understand"
+ },
+ "summary": {
+  "en": "Phrases for calls and for every moment when German is too fast."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "When you do not understand"
+   },
+   "lines": [
+    {
+     "de": "Wie bitte?",
+     "meaning": {
+      "en": "Pardon?"
+     }
+    },
+    {
+     "de": "Noch einmal, bitte.",
+     "meaning": {
+      "en": "Once more, please."
+     }
+    },
+    {
+     "de": "Bitte langsam!",
+     "meaning": {
+      "en": "Slowly, please!"
+     }
+    },
+    {
+     "de": "Ich verstehe das nicht.",
+     "meaning": {
+      "en": "I do not understand that."
+     }
+    },
+    {
+     "de": "Ich verstehe Sie nicht gut.",
+     "meaning": {
+      "en": "I cannot hear or understand you well. (polite)"
+     }
+    },
+    {
+     "de": "Was bedeutet das?",
+     "meaning": {
+      "en": "What does that mean?"
+     }
+    },
+    {
+     "de": "Wie schreibt man das?",
+     "meaning": {
+      "en": "How do you write that?"
+     }
+    },
+    {
+     "de": "Buchstabieren Sie bitte.",
+     "meaning": {
+      "en": "Please spell it. (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Making a call"
+   },
+   "text": {
+    "en": "On the phone Germans say their last name first."
+   },
+   "lines": [
+    {
+     "de": "Klein, guten Tag.",
+     "meaning": {
+      "en": "Klein speaking, good day."
+     }
+    },
+    {
+     "de": "Hier ist Maria Silva.",
+     "meaning": {
+      "en": "This is Maria Silva."
+     }
+    },
+    {
+     "de": "Ist Frau Klein da?",
+     "meaning": {
+      "en": "Is Ms Klein there?"
+     }
+    },
+    {
+     "de": "Einen Moment, bitte.",
+     "meaning": {
+      "en": "One moment, please."
+     }
+    },
+    {
+     "de": "Tut mir leid, sie ist nicht da.",
+     "meaning": {
+      "en": "I am sorry, she is not there."
+     }
+    },
+    {
+     "de": "Danke für den Anruf.",
+     "meaning": {
+      "en": "Thank you for calling."
+     }
+    },
+    {
+     "de": "Auf Wiederhören!",
+     "meaning": {
+      "en": "Goodbye! (only on the phone)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Numbers and addresses"
+   },
+   "lines": [
+    {
+     "de": "Wie ist Ihre Telefonnummer?",
+     "meaning": {
+      "en": "What is your phone number? (polite)"
+     }
+    },
+    {
+     "de": "Wie ist die Vorwahl von Berlin?",
+     "meaning": {
+      "en": "What is the area code of Berlin?"
+     }
+    },
+    {
+     "de": "Wie ist deine Handynummer?",
+     "meaning": {
+      "en": "What is your mobile number? (to a friend)"
+     }
+    },
+    {
+     "de": "Wie ist Ihre Adresse?",
+     "meaning": {
+      "en": "What is your address? (polite)"
+     }
+    },
+    {
+     "de": "Wie ist Ihre E-Mail-Adresse?",
+     "meaning": {
+      "en": "What is your e-mail address? (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Saying an e-mail address"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Sign"
+     },
+     {
+      "en": "You say"
+     }
+    ],
+    "rows": [
+     [
+      "@",
+      "at"
+     ],
+     [
+      ".",
+      "Punkt"
+     ],
+     [
+      "-",
+      "Minus"
+     ],
+     [
+      "_",
+      "Unterstrich"
+     ]
+    ]
+   }
+  }
+ ],
+ "match": [
+  {
+   "id": "phone-match-1",
+   "de": "Wie bitte?",
+   "meaning": {
+    "en": "Pardon?"
+   }
+  },
+  {
+   "id": "phone-match-2",
+   "de": "Noch einmal, bitte.",
+   "meaning": {
+    "en": "Once more, please."
+   }
+  },
+  {
+   "id": "phone-match-3",
+   "de": "langsam",
+   "meaning": {
+    "en": "slow, slowly"
+   }
+  },
+  {
+   "id": "phone-match-4",
+   "de": "verstehen",
+   "meaning": {
+    "en": "to understand"
+   }
+  },
+  {
+   "id": "phone-match-5",
+   "de": "bedeuten",
+   "meaning": {
+    "en": "to mean"
+   }
+  },
+  {
+   "id": "phone-match-6",
+   "de": "schreiben",
+   "meaning": {
+    "en": "to write"
+   }
+  },
+  {
+   "id": "phone-match-7",
+   "de": "der Anruf",
+   "meaning": {
+    "en": "the call"
+   }
+  },
+  {
+   "id": "phone-match-8",
+   "de": "die Vorwahl",
+   "meaning": {
+    "en": "the area code"
+   }
+  },
+  {
+   "id": "phone-match-9",
+   "de": "die Adresse",
+   "meaning": {
+    "en": "the address"
+   }
+  },
+  {
+   "id": "phone-match-10",
+   "de": "Auf Wiederhören!",
+   "meaning": {
+    "en": "Goodbye! (on the phone)"
+   }
+  },
+  {
+   "id": "phone-match-11",
+   "de": "Einen Moment, bitte.",
+   "meaning": {
+    "en": "One moment, please."
+   }
+  },
+  {
+   "id": "phone-match-12",
+   "de": "Tut mir leid.",
+   "meaning": {
+    "en": "I am sorry."
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "phone-fill-1",
+   "type": "fill",
+   "cue": "verstehen",
+   "text": "Ich … das nicht.",
+   "answers": [
+    "verstehe"
+   ],
+   "meaning": {
+    "en": "I do not understand that."
+   }
+  },
+  {
+   "id": "phone-fill-2",
+   "type": "fill",
+   "text": "Noch …, bitte.",
+   "answers": [
+    "einmal"
+   ],
+   "meaning": {
+    "en": "Once more, please."
+   }
+  },
+  {
+   "id": "phone-fill-3",
+   "type": "fill",
+   "cue": "bedeuten",
+   "text": "Was … das?",
+   "answers": [
+    "bedeutet"
+   ],
+   "meaning": {
+    "en": "What does that mean?"
+   },
+   "why": {
+    "en": "After t there is an extra e."
+   }
+  },
+  {
+   "id": "phone-fill-4",
+   "type": "fill",
+   "text": "… ist Maria Silva.",
+   "answers": [
+    "Hier"
+   ],
+   "meaning": {
+    "en": "This is Maria Silva. (on the phone)"
+   }
+  },
+  {
+   "id": "phone-fill-5",
+   "type": "fill",
+   "text": "Tut mir ….",
+   "answers": [
+    "leid"
+   ],
+   "meaning": {
+    "en": "I am sorry."
+   }
+  },
+  {
+   "id": "phone-fill-6",
+   "type": "fill",
+   "text": "Wie ist Ihre …?",
+   "answers": [
+    "Adresse"
+   ],
+   "meaning": {
+    "en": "What is your address?"
+   }
+  },
+  {
+   "id": "phone-fill-7",
+   "type": "fill",
+   "text": "Einen …, bitte.",
+   "answers": [
+    "Moment"
+   ],
+   "meaning": {
+    "en": "One moment, please."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "phone-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "verstehe",
+    "das",
+    "nicht"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not understand that."
+   }
+  },
+  {
+   "id": "phone-build-2",
+   "type": "build",
+   "tiles": [
+    "ist",
+    "Frau",
+    "Klein",
+    "da"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Is Ms Klein there?"
+   }
+  },
+  {
+   "id": "phone-build-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "schreibt",
+    "man",
+    "das"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How do you write that?"
+   }
+  },
+  {
+   "id": "phone-build-4",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "ist",
+    "Ihre",
+    "Telefonnummer"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is your phone number?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "phone-hear-1",
+   "type": "hear",
+   "answers": [
+    "Noch einmal, bitte."
+   ],
+   "meaning": {
+    "en": "Once more, please."
+   }
+  },
+  {
+   "id": "phone-hear-2",
+   "type": "hear",
+   "answers": [
+    "Einen Moment, bitte."
+   ],
+   "meaning": {
+    "en": "One moment, please."
+   }
+  },
+  {
+   "id": "phone-hear-3",
+   "type": "hear",
+   "answers": [
+    "Was bedeutet das?"
+   ],
+   "meaning": {
+    "en": "What does that mean?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "phone-write-1",
+   "type": "write",
+   "answers": [
+    "Ich verstehe das nicht."
+   ],
+   "meaning": {
+    "en": "I do not understand that."
+   }
+  },
+  {
+   "id": "phone-write-2",
+   "type": "write",
+   "answers": [
+    "Wie ist Ihre Telefonnummer?"
+   ],
+   "meaning": {
+    "en": "What is your phone number? (polite)"
+   }
+  },
+  {
+   "id": "phone-write-3",
+   "type": "write",
+   "answers": [
+    "Hier ist Tom Klein."
+   ],
+   "meaning": {
+    "en": "This is Tom Klein. (on the phone)"
+   }
+  },
+  {
+   "id": "phone-write-4",
+   "type": "write",
+   "answers": [
+    "Tut mir leid, sie ist nicht da.",
+    "Es tut mir leid, sie ist nicht da."
+   ],
+   "meaning": {
+    "en": "I am sorry, she is not there."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "phone-mixed-1",
+   "type": "fill",
+   "cue": "schreiben",
+   "text": "Wie … man das?",
+   "answers": [
+    "schreibt"
+   ],
+   "meaning": {
+    "en": "How do you write that?"
+   },
+   "why": {
+    "en": "<de>man</de> takes the same ending as <de>er</de>."
+   }
+  },
+  {
+   "id": "phone-mixed-2",
+   "type": "fill",
+   "text": "Auf …!",
+   "answers": [
+    "Wiederhören"
+   ],
+   "meaning": {
+    "en": "Goodbye! (on the phone)"
+   }
+  },
+  {
+   "id": "phone-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "ist",
+    "die",
+    "Vorwahl",
+    "von",
+    "Berlin"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is the area code of Berlin?"
+   }
+  },
+  {
+   "id": "phone-mixed-4",
+   "type": "write",
+   "answers": [
+    "Was bedeutet das?",
+    "Was heißt das?"
+   ],
+   "meaning": {
+    "en": "What does that mean?"
+   }
+  },
+  {
+   "id": "phone-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ist Herr Klein da?"
+   ],
+   "meaning": {
+    "en": "Is Mr Klein there?"
+   }
+  },
+  {
+   "id": "phone-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wie ist deine Adresse?"
+   ],
+   "meaning": {
+    "en": "What is your address? (to a friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, hier ist Maria Silva.",
+   "meaning": {
+    "en": "Good day, this is Maria Silva."
+   }
+  },
+  {
+   "de": "Ich verstehe das nicht. Noch einmal, bitte.",
+   "meaning": {
+    "en": "I do not understand that. Once more, please."
+   }
+  }
+ ]
+}

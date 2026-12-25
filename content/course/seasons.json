@@ -1,0 +1,613 @@
+{
+ "id": "seasons",
+ "level": "A1.1",
+ "de": "Monate, Jahreszeiten, Feste",
+ "title": {
+  "en": "Months, seasons and celebrations"
+ },
+ "summary": {
+  "en": "Say when something happens in the year and how long something has been going on."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The months"
+   },
+   "lines": [
+    {
+     "de": "Januar, Februar, März",
+     "meaning": {
+      "en": "January, February, March"
+     }
+    },
+    {
+     "de": "April, Mai, Juni",
+     "meaning": {
+      "en": "April, May, June"
+     }
+    },
+    {
+     "de": "Juli, August, September",
+     "meaning": {
+      "en": "July, August, September"
+     }
+    },
+    {
+     "de": "Oktober, November, Dezember",
+     "meaning": {
+      "en": "October, November, December"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The seasons"
+   },
+   "lines": [
+    {
+     "de": "der Frühling",
+     "meaning": {
+      "en": "spring"
+     }
+    },
+    {
+     "de": "der Sommer",
+     "meaning": {
+      "en": "summer"
+     }
+    },
+    {
+     "de": "der Herbst",
+     "meaning": {
+      "en": "autumn"
+     }
+    },
+    {
+     "de": "der Winter",
+     "meaning": {
+      "en": "winter"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Which small word?"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "For"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "um",
+      {
+       "en": "a clock time"
+      },
+      "um acht Uhr"
+     ],
+     [
+      "am",
+      {
+       "en": "a day or part of a day"
+      },
+      "am Montag, am Abend"
+     ],
+     [
+      "im",
+      {
+       "en": "a month or season"
+      },
+      "im Mai, im Winter"
+     ],
+     [
+      {
+       "en": "nothing"
+      },
+      {
+       "en": "a year"
+      },
+      "2020"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "in Mai",
+     "right": "im Mai",
+     "why": {
+      "en": "Months and seasons always have <de>im</de>."
+     }
+    },
+    {
+     "wrong": "in 2020",
+     "right": "2020",
+     "why": {
+      "en": "Before a year there is no word."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>seit</de>: since, for"
+   },
+   "text": {
+    "en": "<de>seit</de> goes with the present in German: it is still true."
+   },
+   "lines": [
+    {
+     "de": "Ich wohne seit Mai in Berlin.",
+     "meaning": {
+      "en": "I have lived in Berlin since May."
+     }
+    },
+    {
+     "de": "Ich lerne seit zwei Monaten Deutsch.",
+     "meaning": {
+      "en": "I have been learning German for two months."
+     }
+    },
+    {
+     "de": "Seit wann sind Sie hier?",
+     "meaning": {
+      "en": "Since when have you been here? (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Celebrations"
+   },
+   "lines": [
+    {
+     "de": "Weihnachten ist im Dezember.",
+     "meaning": {
+      "en": "Christmas is in December."
+     }
+    },
+    {
+     "de": "Ostern ist im Frühling.",
+     "meaning": {
+      "en": "Easter is in spring."
+     }
+    },
+    {
+     "de": "der Geburtstag",
+     "meaning": {
+      "en": "the birthday"
+     }
+    },
+    {
+     "de": "Mein Geburtstag ist im Juli.",
+     "meaning": {
+      "en": "My birthday is in July."
+     }
+    },
+    {
+     "de": "Wann hast du Geburtstag?",
+     "meaning": {
+      "en": "When is your birthday? (to a friend)"
+     }
+    },
+    {
+     "de": "die Feier, feiern",
+     "meaning": {
+      "en": "the party, to celebrate"
+     }
+    },
+    {
+     "de": "Wir haben im Sommer Urlaub.",
+     "meaning": {
+      "en": "We are on holiday in the summer."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "seasons-match-1",
+   "de": "der Frühling",
+   "meaning": {
+    "en": "the spring"
+   }
+  },
+  {
+   "id": "seasons-match-2",
+   "de": "der Sommer",
+   "meaning": {
+    "en": "the summer"
+   }
+  },
+  {
+   "id": "seasons-match-3",
+   "de": "der Herbst",
+   "meaning": {
+    "en": "the autumn"
+   }
+  },
+  {
+   "id": "seasons-match-4",
+   "de": "der Winter",
+   "meaning": {
+    "en": "the winter"
+   }
+  },
+  {
+   "id": "seasons-match-5",
+   "de": "der Monat",
+   "meaning": {
+    "en": "the month"
+   }
+  },
+  {
+   "id": "seasons-match-6",
+   "de": "der Januar",
+   "meaning": {
+    "en": "January"
+   }
+  },
+  {
+   "id": "seasons-match-7",
+   "de": "der März",
+   "meaning": {
+    "en": "March"
+   }
+  },
+  {
+   "id": "seasons-match-8",
+   "de": "der Mai",
+   "meaning": {
+    "en": "May"
+   }
+  },
+  {
+   "id": "seasons-match-9",
+   "de": "der Juli",
+   "meaning": {
+    "en": "July"
+   }
+  },
+  {
+   "id": "seasons-match-10",
+   "de": "der Geburtstag",
+   "meaning": {
+    "en": "the birthday"
+   }
+  },
+  {
+   "id": "seasons-match-11",
+   "de": "Weihnachten",
+   "meaning": {
+    "en": "Christmas"
+   }
+  },
+  {
+   "id": "seasons-match-12",
+   "de": "der Urlaub",
+   "meaning": {
+    "en": "the holiday (from work)"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "seasons-fill-1",
+   "type": "fill",
+   "text": "… Sommer haben wir Urlaub.",
+   "answers": [
+    "Im"
+   ],
+   "meaning": {
+    "en": "In the summer we are on holiday."
+   },
+   "why": {
+    "en": "The small word for months and seasons."
+   }
+  },
+  {
+   "id": "seasons-fill-2",
+   "type": "fill",
+   "text": "Mein Geburtstag ist … Mai.",
+   "answers": [
+    "im"
+   ],
+   "meaning": {
+    "en": "My birthday is in May."
+   },
+   "why": {
+    "en": "The small word for months and seasons."
+   }
+  },
+  {
+   "id": "seasons-fill-3",
+   "type": "fill",
+   "text": "Ich wohne … Januar hier.",
+   "answers": [
+    "seit"
+   ],
+   "meaning": {
+    "en": "I have lived here since January."
+   }
+  },
+  {
+   "id": "seasons-fill-4",
+   "type": "fill",
+   "text": "… Montag habe ich Geburtstag.",
+   "answers": [
+    "Am"
+   ],
+   "meaning": {
+    "en": "Monday is my birthday."
+   },
+   "why": {
+    "en": "A day, not a month."
+   }
+  },
+  {
+   "id": "seasons-fill-5",
+   "type": "fill",
+   "text": "Weihnachten ist im ….",
+   "answers": [
+    "Dezember"
+   ],
+   "meaning": {
+    "en": "Christmas is in December."
+   }
+  },
+  {
+   "id": "seasons-fill-6",
+   "type": "fill",
+   "text": "… acht Uhr beginnt die Feier.",
+   "answers": [
+    "Um"
+   ],
+   "meaning": {
+    "en": "The party begins at eight o'clock."
+   },
+   "why": {
+    "en": "A clock time."
+   }
+  },
+  {
+   "id": "seasons-fill-7",
+   "type": "fill",
+   "text": "Wann hast du …?",
+   "answers": [
+    "Geburtstag"
+   ],
+   "meaning": {
+    "en": "When is your birthday?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "seasons-build-1",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "haben",
+    "Sie",
+    "Urlaub"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When are you on holiday? (polite)"
+   }
+  },
+  {
+   "id": "seasons-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "lerne",
+    "seit",
+    "März",
+    "Deutsch"
+   ],
+   "end": ".",
+   "also": [
+    "Seit März lerne ich Deutsch."
+   ],
+   "meaning": {
+    "en": "I have been learning German since March."
+   }
+  },
+  {
+   "id": "seasons-build-3",
+   "type": "build",
+   "tiles": [
+    "im Winter",
+    "fahre",
+    "ich",
+    "gern",
+    "Ski"
+   ],
+   "end": ".",
+   "also": [
+    "Ich fahre im Winter gern Ski."
+   ],
+   "meaning": {
+    "en": "In the winter I like skiing."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "seasons-hear-1",
+   "type": "hear",
+   "answers": [
+    "Im Herbst habe ich Geburtstag."
+   ],
+   "meaning": {
+    "en": "My birthday is in autumn."
+   }
+  },
+  {
+   "id": "seasons-hear-2",
+   "type": "hear",
+   "answers": [
+    "Seit wann sind Sie hier?"
+   ],
+   "meaning": {
+    "en": "Since when have you been here?"
+   }
+  },
+  {
+   "id": "seasons-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wir feiern im Juli."
+   ],
+   "meaning": {
+    "en": "We are celebrating in July."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "seasons-write-1",
+   "type": "write",
+   "answers": [
+    "Mein Geburtstag ist im Juni.",
+    "Ich habe im Juni Geburtstag."
+   ],
+   "meaning": {
+    "en": "My birthday is in June."
+   }
+  },
+  {
+   "id": "seasons-write-2",
+   "type": "write",
+   "answers": [
+    "Ich wohne seit Mai in Berlin.",
+    "Ich lebe seit Mai in Berlin.",
+    "Seit Mai wohne ich in Berlin."
+   ],
+   "meaning": {
+    "en": "I have lived in Berlin since May."
+   }
+  },
+  {
+   "id": "seasons-write-3",
+   "type": "write",
+   "answers": [
+    "Im Winter ist Weihnachten.",
+    "Weihnachten ist im Winter."
+   ],
+   "meaning": {
+    "en": "Christmas is in winter."
+   }
+  },
+  {
+   "id": "seasons-write-4",
+   "type": "write",
+   "answers": [
+    "Wann hast du Geburtstag?"
+   ],
+   "meaning": {
+    "en": "When is your birthday? (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "seasons-mixed-1",
+   "type": "fill",
+   "text": "Er arbeitet … zwei Jahren hier.",
+   "answers": [
+    "seit"
+   ],
+   "meaning": {
+    "en": "He has worked here for two years."
+   }
+  },
+  {
+   "id": "seasons-mixed-2",
+   "type": "fill",
+   "text": "… April ist Ostern.",
+   "answers": [
+    "Im"
+   ],
+   "meaning": {
+    "en": "In April it is Easter."
+   },
+   "why": {
+    "en": "The small word for months and seasons."
+   }
+  },
+  {
+   "id": "seasons-mixed-3",
+   "type": "build",
+   "tiles": [
+    "Seit wann",
+    "lernst",
+    "du",
+    "Deutsch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Since when have you been learning German?"
+   }
+  },
+  {
+   "id": "seasons-mixed-4",
+   "type": "write",
+   "answers": [
+    "Im Sommer habe ich Urlaub.",
+    "Ich habe im Sommer Urlaub."
+   ],
+   "meaning": {
+    "en": "In the summer I am on holiday."
+   }
+  },
+  {
+   "id": "seasons-mixed-5",
+   "type": "write",
+   "answers": [
+    "Wir feiern am Samstag.",
+    "Am Samstag feiern wir."
+   ],
+   "meaning": {
+    "en": "We are celebrating on Saturday."
+   }
+  },
+  {
+   "id": "seasons-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich lerne seit Januar Deutsch.",
+    "Seit Januar lerne ich Deutsch."
+   ],
+   "meaning": {
+    "en": "I have been learning German since January."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Mein Geburtstag ist im Mai.",
+   "meaning": {
+    "en": "My birthday is in May."
+   }
+  },
+  {
+   "de": "Ich lerne seit drei Monaten Deutsch.",
+   "meaning": {
+    "en": "I have been learning German for three months."
+   }
+  }
+ ]
+}

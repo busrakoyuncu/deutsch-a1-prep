@@ -1,0 +1,649 @@
+{
+ "id": "persons",
+ "level": "A1.1",
+ "de": "Ich, du, er, sie, wir",
+ "title": {
+  "en": "I, you, he, she, we"
+ },
+ "summary": {
+  "en": "The words for people and the ending each of them gives the verb."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The persons"
+   },
+   "text": {
+    "en": "<de>sie</de> means \"she\" or \"they\". The verb shows which one: <de>sie kommt</de> is she, <de>sie kommen</de> is they."
+   },
+   "lines": [
+    {
+     "de": "ich",
+     "meaning": {
+      "en": "I"
+     }
+    },
+    {
+     "de": "du",
+     "meaning": {
+      "en": "you (one friend)"
+     }
+    },
+    {
+     "de": "er",
+     "meaning": {
+      "en": "he"
+     }
+    },
+    {
+     "de": "sie",
+     "meaning": {
+      "en": "she / they"
+     }
+    },
+    {
+     "de": "es",
+     "meaning": {
+      "en": "it"
+     }
+    },
+    {
+     "de": "wir",
+     "meaning": {
+      "en": "we"
+     }
+    },
+    {
+     "de": "ihr",
+     "meaning": {
+      "en": "you (two or more friends)"
+     }
+    },
+    {
+     "de": "Sie",
+     "meaning": {
+      "en": "you (polite, one or more people)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The endings"
+   },
+   "text": {
+    "en": "Take <de>en</de> off the basic form and add the ending. This works for almost every verb."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     {
+      "en": "Ending"
+     },
+     "wohnen",
+     "lernen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "-e",
+      "wohne",
+      "lerne"
+     ],
+     [
+      "du",
+      "-st",
+      "wohnst",
+      "lernst"
+     ],
+     [
+      "er, sie, es",
+      "-t",
+      "wohnt",
+      "lernt"
+     ],
+     [
+      "wir, sie, Sie",
+      "-en",
+      "wohnen",
+      "lernen"
+     ],
+     [
+      "ihr",
+      "-t",
+      "wohnt",
+      "lernt"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "arbeiten: one e more"
+   },
+   "text": {
+    "en": "After t or d an extra e makes the verb easier to say."
+   },
+   "lines": [
+    {
+     "de": "ich arbeite, du arbeitest",
+     "meaning": {
+      "en": "I work, you work"
+     }
+    },
+    {
+     "de": "er arbeitet, ihr arbeitet",
+     "meaning": {
+      "en": "he works, you work"
+     }
+    },
+    {
+     "de": "wir arbeiten",
+     "meaning": {
+      "en": "we work"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>sein</de> and <de>haben</de>"
+   },
+   "text": {
+    "en": "You need these two all the time. Learn them by heart."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "sein",
+     "haben"
+    ],
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "habe"
+     ],
+     [
+      "du",
+      "bist",
+      "hast"
+     ],
+     [
+      "er, sie, es",
+      "ist",
+      "hat"
+     ],
+     [
+      "wir, sie, Sie",
+      "sind",
+      "haben"
+     ],
+     [
+      "ihr",
+      "seid",
+      "habt"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "In a sentence"
+   },
+   "lines": [
+    {
+     "de": "Wir leben in Deutschland.",
+     "meaning": {
+      "en": "We live in Germany."
+     }
+    },
+    {
+     "de": "Er arbeitet in Köln.",
+     "meaning": {
+      "en": "He works in Cologne."
+     }
+    },
+    {
+     "de": "Sie lernt Deutsch.",
+     "meaning": {
+      "en": "She is learning German."
+     }
+    },
+    {
+     "de": "Ihr habt Zeit.",
+     "meaning": {
+      "en": "You have time."
+     }
+    },
+    {
+     "de": "Anna und Tom sind hier.",
+     "meaning": {
+      "en": "Anna and Tom are here."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "persons-match-1",
+   "de": "wir",
+   "meaning": {
+    "en": "we"
+   }
+  },
+  {
+   "id": "persons-match-2",
+   "de": "er",
+   "meaning": {
+    "en": "he"
+   }
+  },
+  {
+   "id": "persons-match-3",
+   "de": "ihr",
+   "meaning": {
+    "en": "you (two or more friends)"
+   }
+  },
+  {
+   "id": "persons-match-4",
+   "de": "es",
+   "meaning": {
+    "en": "it"
+   }
+  },
+  {
+   "id": "persons-match-5",
+   "de": "lernen",
+   "meaning": {
+    "en": "to learn"
+   }
+  },
+  {
+   "id": "persons-match-6",
+   "de": "arbeiten",
+   "meaning": {
+    "en": "to work"
+   }
+  },
+  {
+   "id": "persons-match-7",
+   "de": "leben",
+   "meaning": {
+    "en": "to live"
+   }
+  },
+  {
+   "id": "persons-match-8",
+   "de": "haben",
+   "meaning": {
+    "en": "to have"
+   }
+  },
+  {
+   "id": "persons-match-9",
+   "de": "hier",
+   "meaning": {
+    "en": "here"
+   }
+  },
+  {
+   "id": "persons-match-10",
+   "de": "die Zeit",
+   "meaning": {
+    "en": "the time"
+   }
+  },
+  {
+   "id": "persons-match-11",
+   "de": "Deutschland",
+   "meaning": {
+    "en": "Germany"
+   }
+  },
+  {
+   "id": "persons-match-12",
+   "de": "Deutsch",
+   "meaning": {
+    "en": "German (the language)"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "persons-fill-1",
+   "type": "fill",
+   "cue": "wohnen",
+   "text": "Er … in Köln.",
+   "answers": [
+    "wohnt"
+   ],
+   "meaning": {
+    "en": "He lives in Cologne."
+   },
+   "why": {
+    "en": "With <de>er</de> the verb ends in t."
+   }
+  },
+  {
+   "id": "persons-fill-2",
+   "type": "fill",
+   "cue": "lernen",
+   "text": "Wir … Deutsch.",
+   "answers": [
+    "lernen"
+   ],
+   "meaning": {
+    "en": "We are learning German."
+   },
+   "why": {
+    "en": "With <de>wir</de> the verb is like the basic form."
+   }
+  },
+  {
+   "id": "persons-fill-3",
+   "type": "fill",
+   "cue": "arbeiten",
+   "text": "Anna … hier.",
+   "answers": [
+    "arbeitet"
+   ],
+   "meaning": {
+    "en": "Anna works here."
+   },
+   "why": {
+    "en": "Anna is \"she\". After t there is an extra e."
+   }
+  },
+  {
+   "id": "persons-fill-4",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Ihr … hier.",
+   "answers": [
+    "seid"
+   ],
+   "meaning": {
+    "en": "You are here. (friends)"
+   },
+   "why": {
+    "en": "<de>sein</de> has its own forms."
+   }
+  },
+  {
+   "id": "persons-fill-5",
+   "type": "fill",
+   "cue": "haben",
+   "text": "Du … Zeit.",
+   "answers": [
+    "hast"
+   ],
+   "meaning": {
+    "en": "You have time."
+   },
+   "why": {
+    "en": "With <de>du</de> the b goes."
+   }
+  },
+  {
+   "id": "persons-fill-6",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Tom und Anna … in Berlin.",
+   "answers": [
+    "sind"
+   ],
+   "meaning": {
+    "en": "Tom and Anna are in Berlin."
+   },
+   "why": {
+    "en": "Two people are \"they\"."
+   }
+  },
+  {
+   "id": "persons-fill-7",
+   "type": "fill",
+   "cue": "haben",
+   "text": "Sie … Zeit.",
+   "answers": [
+    "hat"
+   ],
+   "meaning": {
+    "en": "She has time."
+   },
+   "why": {
+    "en": "With <de>sie</de> for \"she\" the b goes."
+   }
+  },
+  {
+   "id": "persons-fill-8",
+   "type": "fill",
+   "text": "… wohnt in Berlin.",
+   "answers": [
+    "Ihr"
+   ],
+   "meaning": {
+    "en": "You live in Berlin. (two friends)"
+   },
+   "why": {
+    "en": "The verb ends in t, and it is two friends."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "persons-build-1",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "leben",
+    "in",
+    "Deutschland"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We live in Germany."
+   }
+  },
+  {
+   "id": "persons-build-2",
+   "type": "build",
+   "tiles": [
+    "er",
+    "arbeitet",
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He works in Berlin."
+   }
+  },
+  {
+   "id": "persons-build-3",
+   "type": "build",
+   "tiles": [
+    "Anna",
+    "und",
+    "Tom",
+    "lernen",
+    "Deutsch"
+   ],
+   "end": ".",
+   "also": [
+    "Tom und Anna lernen Deutsch."
+   ],
+   "meaning": {
+    "en": "Anna and Tom are learning German."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "persons-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wir lernen Deutsch."
+   ],
+   "meaning": {
+    "en": "We are learning German."
+   }
+  },
+  {
+   "id": "persons-hear-2",
+   "type": "hear",
+   "answers": [
+    "Er arbeitet hier."
+   ],
+   "meaning": {
+    "en": "He works here."
+   }
+  },
+  {
+   "id": "persons-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ihr habt Zeit."
+   ],
+   "meaning": {
+    "en": "You have time."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "persons-write-1",
+   "type": "write",
+   "answers": [
+    "Wir wohnen in Köln.",
+    "Wir leben in Köln."
+   ],
+   "meaning": {
+    "en": "We live in Cologne."
+   }
+  },
+  {
+   "id": "persons-write-2",
+   "type": "write",
+   "answers": [
+    "Sie lernt Deutsch."
+   ],
+   "meaning": {
+    "en": "She is learning German."
+   }
+  },
+  {
+   "id": "persons-write-3",
+   "type": "write",
+   "answers": [
+    "Ich habe Zeit."
+   ],
+   "meaning": {
+    "en": "I have time."
+   }
+  },
+  {
+   "id": "persons-write-4",
+   "type": "write",
+   "answers": [
+    "Er ist hier."
+   ],
+   "meaning": {
+    "en": "He is here."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "persons-mixed-1",
+   "type": "fill",
+   "cue": "haben",
+   "text": "Wir … Zeit.",
+   "answers": [
+    "haben"
+   ],
+   "meaning": {
+    "en": "We have time."
+   }
+  },
+  {
+   "id": "persons-mixed-2",
+   "type": "fill",
+   "cue": "arbeiten",
+   "text": "Du … hier.",
+   "answers": [
+    "arbeitest"
+   ],
+   "meaning": {
+    "en": "You work here."
+   },
+   "why": {
+    "en": "After t there is an extra e."
+   }
+  },
+  {
+   "id": "persons-mixed-3",
+   "type": "build",
+   "tiles": [
+    "Tom",
+    "lebt",
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Tom lives in Berlin."
+   }
+  },
+  {
+   "id": "persons-mixed-4",
+   "type": "write",
+   "answers": [
+    "Er arbeitet in Köln."
+   ],
+   "meaning": {
+    "en": "He works in Cologne."
+   }
+  },
+  {
+   "id": "persons-mixed-5",
+   "type": "write",
+   "answers": [
+    "Wir sind in Deutschland."
+   ],
+   "meaning": {
+    "en": "We are in Germany."
+   }
+  },
+  {
+   "id": "persons-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich lerne Deutsch."
+   ],
+   "meaning": {
+    "en": "I am learning German."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich lebe in Deutschland und lerne Deutsch.",
+   "meaning": {
+    "en": "I live in Germany and I am learning German."
+   }
+  },
+  {
+   "de": "Er arbeitet, und sie lernt.",
+   "meaning": {
+    "en": "He works, and she studies."
+   }
+  }
+ ]
+}

@@ -1,0 +1,686 @@
+{
+ "id": "household",
+ "level": "A1.2",
+ "de": "Im Haushalt",
+ "title": {
+  "en": "Household, and mich, dich, ihn"
+ },
+ "summary": {
+  "en": "Who does what at home, and short words instead of names and things."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Household jobs"
+   },
+   "lines": [
+    {
+     "de": "die Wäsche waschen",
+     "meaning": {
+      "en": "to do the laundry"
+     }
+    },
+    {
+     "de": "das Geschirr spülen",
+     "meaning": {
+      "en": "to do the dishes"
+     }
+    },
+    {
+     "de": "die Wohnung putzen",
+     "meaning": {
+      "en": "to clean the flat"
+     }
+    },
+    {
+     "de": "den Müll rausbringen",
+     "meaning": {
+      "en": "to take out the rubbish"
+     }
+    },
+    {
+     "de": "den Boden wischen",
+     "meaning": {
+      "en": "to mop the floor"
+     }
+    },
+    {
+     "de": "staubsaugen",
+     "meaning": {
+      "en": "to vacuum"
+     }
+    },
+    {
+     "de": "bügeln",
+     "meaning": {
+      "en": "to iron"
+     }
+    },
+    {
+     "de": "den Tisch decken",
+     "meaning": {
+      "en": "to lay the table"
+     }
+    },
+    {
+     "de": "das Bett machen",
+     "meaning": {
+      "en": "to make the bed"
+     }
+    },
+    {
+     "de": "die Blumen gießen",
+     "meaning": {
+      "en": "to water the flowers"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Useful words"
+   },
+   "lines": [
+    {
+     "de": "der Haushalt",
+     "meaning": {
+      "en": "the household"
+     }
+    },
+    {
+     "de": "sauber, schmutzig",
+     "meaning": {
+      "en": "clean, dirty"
+     }
+    },
+    {
+     "de": "fertig",
+     "meaning": {
+      "en": "finished, ready"
+     }
+    },
+    {
+     "de": "schon, noch nicht",
+     "meaning": {
+      "en": "already, not yet"
+     }
+    },
+    {
+     "de": "Das Bad ist noch nicht sauber.",
+     "meaning": {
+      "en": "The bathroom is not clean yet."
+     }
+    },
+    {
+     "de": "Hast du die Küche schon geputzt?",
+     "meaning": {
+      "en": "Have you cleaned the kitchen already?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Words for the object"
+   },
+   "text": {
+    "en": "<de>Ich sehe den Mann</de> becomes <de>Ich sehe ihn</de>. Only four of them are new."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     {
+      "en": "Accusative"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "ich",
+      "mich",
+      {
+       "en": "me"
+      }
+     ],
+     [
+      "du",
+      "dich",
+      {
+       "en": "you"
+      }
+     ],
+     [
+      "er",
+      "ihn",
+      {
+       "en": "him (or a <de>der</de> thing)"
+      }
+     ],
+     [
+      "sie, es",
+      "sie, es",
+      {
+       "en": "her, it"
+      }
+     ],
+     [
+      "wir",
+      "uns",
+      {
+       "en": "us"
+      }
+     ],
+     [
+      "ihr",
+      "euch",
+      {
+       "en": "you (friends)"
+      }
+     ],
+     [
+      "sie, Sie",
+      "sie, Sie",
+      {
+       "en": "them, you (polite)"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Things too"
+   },
+   "lines": [
+    {
+     "de": "Der Müll? Ich bringe ihn raus.",
+     "meaning": {
+      "en": "The rubbish? I am taking it out."
+     }
+    },
+    {
+     "de": "Die Wäsche? Ich wasche sie morgen.",
+     "meaning": {
+      "en": "The laundry? I will do it tomorrow."
+     }
+    },
+    {
+     "de": "Das Geschirr? Ich spüle es gleich.",
+     "meaning": {
+      "en": "The dishes? I will do them in a moment."
+     }
+    },
+    {
+     "de": "Liebst du mich?",
+     "meaning": {
+      "en": "Do you love me?"
+     }
+    },
+    {
+     "de": "Ich verstehe dich nicht.",
+     "meaning": {
+      "en": "I do not understand you."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Der Müll? Ich bringe es raus.",
+     "right": "Der Müll? Ich bringe ihn raus.",
+     "why": {
+      "en": "<de>der Müll</de>, so <de>ihn</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "mich or mir?"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Accusative"
+     },
+     {
+      "en": "Dative"
+     }
+    ],
+    "rows": [
+     [
+      "Ich sehe dich.",
+      "Ich helfe dir."
+     ],
+     [
+      "Er ruft mich an.",
+      "Er dankt mir."
+     ],
+     [
+      {
+       "en": "most verbs"
+      },
+      {
+       "en": "<de>helfen, danken, gefallen, gehören</de>"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "match": [
+  {
+   "id": "household-match-1",
+   "de": "waschen",
+   "meaning": {
+    "en": "to wash"
+   }
+  },
+  {
+   "id": "household-match-2",
+   "de": "putzen",
+   "meaning": {
+    "en": "to clean"
+   }
+  },
+  {
+   "id": "household-match-3",
+   "de": "spülen",
+   "meaning": {
+    "en": "to do the dishes"
+   }
+  },
+  {
+   "id": "household-match-4",
+   "de": "bügeln",
+   "meaning": {
+    "en": "to iron"
+   }
+  },
+  {
+   "id": "household-match-5",
+   "de": "der Müll",
+   "meaning": {
+    "en": "the rubbish"
+   }
+  },
+  {
+   "id": "household-match-6",
+   "de": "die Wäsche",
+   "meaning": {
+    "en": "the laundry"
+   }
+  },
+  {
+   "id": "household-match-7",
+   "de": "das Geschirr",
+   "meaning": {
+    "en": "the dishes"
+   }
+  },
+  {
+   "id": "household-match-8",
+   "de": "die Blume",
+   "meaning": {
+    "en": "the flower"
+   }
+  },
+  {
+   "id": "household-match-9",
+   "de": "sauber",
+   "meaning": {
+    "en": "clean"
+   }
+  },
+  {
+   "id": "household-match-10",
+   "de": "schmutzig",
+   "meaning": {
+    "en": "dirty"
+   }
+  },
+  {
+   "id": "household-match-11",
+   "de": "fertig",
+   "meaning": {
+    "en": "finished"
+   }
+  },
+  {
+   "id": "household-match-12",
+   "de": "der Haushalt",
+   "meaning": {
+    "en": "the household"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "household-fill-1",
+   "type": "fill",
+   "text": "Der Müll? Ich bringe … raus.",
+   "answers": [
+    "ihn"
+   ],
+   "meaning": {
+    "en": "The rubbish? I am taking it out."
+   },
+   "why": {
+    "en": "<de>der Müll</de> as an object."
+   }
+  },
+  {
+   "id": "household-fill-2",
+   "type": "fill",
+   "text": "Die Wäsche? Ich wasche … morgen.",
+   "answers": [
+    "sie"
+   ],
+   "meaning": {
+    "en": "The laundry? I will do it tomorrow."
+   },
+   "why": {
+    "en": "<de>die Wäsche</de> as an object."
+   }
+  },
+  {
+   "id": "household-fill-3",
+   "type": "fill",
+   "text": "Das Bett? Ich mache … später.",
+   "answers": [
+    "es"
+   ],
+   "meaning": {
+    "en": "The bed? I will make it later."
+   },
+   "why": {
+    "en": "<de>das Bett</de> as an object."
+   }
+  },
+  {
+   "id": "household-fill-4",
+   "type": "fill",
+   "text": "Ich verstehe … nicht.",
+   "answers": [
+    "dich"
+   ],
+   "meaning": {
+    "en": "I do not understand you. (one friend)"
+   },
+   "why": {
+    "en": "<de>du</de> as an object."
+   }
+  },
+  {
+   "id": "household-fill-5",
+   "type": "fill",
+   "text": "Rufst du … an?",
+   "answers": [
+    "mich"
+   ],
+   "meaning": {
+    "en": "Will you phone me?"
+   },
+   "why": {
+    "en": "<de>ich</de> as an object."
+   }
+  },
+  {
+   "id": "household-fill-6",
+   "type": "fill",
+   "text": "Das Bad ist noch … sauber.",
+   "answers": [
+    "nicht"
+   ],
+   "meaning": {
+    "en": "The bathroom is not clean yet."
+   }
+  },
+  {
+   "id": "household-fill-7",
+   "type": "fill",
+   "cue": "putzen",
+   "text": "Wir … am Samstag die Wohnung.",
+   "answers": [
+    "putzen"
+   ],
+   "meaning": {
+    "en": "On Saturday we clean the flat."
+   }
+  },
+  {
+   "id": "household-fill-8",
+   "type": "fill",
+   "text": "Ich helfe ….",
+   "answers": [
+    "dir"
+   ],
+   "meaning": {
+    "en": "I am helping you. (one friend)"
+   },
+   "why": {
+    "en": "<de>helfen</de> needs the dative."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "household-build-1",
+   "type": "build",
+   "tiles": [
+    "hast",
+    "du",
+    "die",
+    "Küche",
+    "schon",
+    "geputzt"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Have you cleaned the kitchen already?"
+   }
+  },
+  {
+   "id": "household-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "das",
+    "Geschirr",
+    "noch nicht",
+    "gespült"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I have not done the dishes yet."
+   }
+  },
+  {
+   "id": "household-build-3",
+   "type": "build",
+   "tiles": [
+    "kannst",
+    "du",
+    "bitte",
+    "den",
+    "Müll",
+    "rausbringen"
+   ],
+   "end": "?",
+   "also": [
+    "Kannst du den Müll bitte rausbringen?"
+   ],
+   "meaning": {
+    "en": "Can you take out the rubbish, please?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "household-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich verstehe dich nicht."
+   ],
+   "meaning": {
+    "en": "I do not understand you."
+   }
+  },
+  {
+   "id": "household-hear-2",
+   "type": "hear",
+   "answers": [
+    "Die Wäsche ist fertig."
+   ],
+   "meaning": {
+    "en": "The laundry is finished."
+   }
+  },
+  {
+   "id": "household-hear-3",
+   "type": "hear",
+   "answers": [
+    "Kannst du den Tisch decken?"
+   ],
+   "meaning": {
+    "en": "Can you lay the table?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "household-write-1",
+   "type": "write",
+   "answers": [
+    "Ich putze die Küche."
+   ],
+   "meaning": {
+    "en": "I am cleaning the kitchen."
+   }
+  },
+  {
+   "id": "household-write-2",
+   "type": "write",
+   "answers": [
+    "Das Bad ist schmutzig."
+   ],
+   "meaning": {
+    "en": "The bathroom is dirty."
+   }
+  },
+  {
+   "id": "household-write-3",
+   "type": "write",
+   "answers": [
+    "Ich liebe dich."
+   ],
+   "meaning": {
+    "en": "I love you."
+   }
+  },
+  {
+   "id": "household-write-4",
+   "type": "write",
+   "answers": [
+    "Kannst du die Wäsche waschen?",
+    "Kannst du die Wäsche machen?"
+   ],
+   "meaning": {
+    "en": "Can you do the laundry? (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "household-mixed-1",
+   "type": "fill",
+   "text": "Der Tisch? Ich kaufe ….",
+   "answers": [
+    "ihn"
+   ],
+   "meaning": {
+    "en": "The table? I am buying it."
+   },
+   "why": {
+    "en": "<de>der Tisch</de> as an object."
+   }
+  },
+  {
+   "id": "household-mixed-2",
+   "type": "fill",
+   "text": "Er besucht … am Sonntag.",
+   "answers": [
+    "uns"
+   ],
+   "meaning": {
+    "en": "He is visiting us on Sunday."
+   },
+   "why": {
+    "en": "<de>wir</de> as an object."
+   }
+  },
+  {
+   "id": "household-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "bringe",
+    "den",
+    "Müll",
+    "raus"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I am taking out the rubbish."
+   }
+  },
+  {
+   "id": "household-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich verstehe dich nicht."
+   ],
+   "meaning": {
+    "en": "I do not understand you. (to a friend)"
+   }
+  },
+  {
+   "id": "household-mixed-5",
+   "type": "write",
+   "answers": [
+    "Die Küche ist sauber."
+   ],
+   "meaning": {
+    "en": "The kitchen is clean."
+   }
+  },
+  {
+   "id": "household-mixed-6",
+   "type": "write",
+   "answers": [
+    "Rufst du mich an?"
+   ],
+   "meaning": {
+    "en": "Will you phone me? (to a friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich habe geputzt und die Wäsche gewaschen.",
+   "meaning": {
+    "en": "I have cleaned and done the laundry."
+   }
+  },
+  {
+   "de": "Kannst du mir bitte helfen?",
+   "meaning": {
+    "en": "Can you help me, please?"
+   }
+  }
+ ]
+}

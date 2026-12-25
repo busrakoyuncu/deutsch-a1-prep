@@ -21,6 +21,8 @@ colors:
   sprechen-tint: "#D9F2E7"
   civics: "#C85510"
   civics-tint: "#FFE7D2"
+  topics: "#A03080"
+  topics-tint: "#FAE3F3"
   good: "#17794A"
   good-soft: "#DCF2E3"
   bad: "#B3261E"
@@ -44,6 +46,8 @@ colors:
   sprechen-tint-dark: "#0F2C24"
   civics-dark: "#FF9C5A"
   civics-tint-dark: "#39200F"
+  topics-dark: "#F094D2"
+  topics-tint-dark: "#371530"
   good-dark: "#72D49C"
   good-soft-dark: "#173524"
   bad-dark: "#FF9D94"
@@ -162,6 +166,7 @@ Each has a strong tone (bars, marks, the dot before a name) and a soft tint (its
 - **Ochre on yellow** (`schreiben`): Schreiben. The tint is yellow, the strong tone is a dark ochre, so it holds on the tint without an outline.
 - **Green** (`sprechen`): Sprechen.
 - **Orange** (`civics`): the Leben in Deutschland tab, which shows no other skill colour.
+- **Plum** (`topics`): the A1 topics tab, which shows no other skill colour.
 
 In dark mode the tints become deep tones of the same hue and the strong tones become light.
 
@@ -208,7 +213,7 @@ Two families, both installed from npm (open licence, bundled with the app, no re
 - **Touch targets:** rows 56px, buttons 48px, chips 40px.
 
 ### Header
-The name of the app in the display face, the two tabs as one switch (a grey pill track, the current tab a white pill), and Exam guide and Settings on the right (icon only, with an accessible name, on a phone). On a phone the switch is a second row.
+The name of the app in the display face, the three tabs as one switch (a grey pill track, the current tab a white pill), and Exam guide and Settings on the right (icon only, with an accessible name, on a phone). On a phone the switch is a second row.
 
 ### Home, A1 exam
 The four German skill names are the face of this page: large, each in its own colour, each with its parts beside it. Everything else is quieter than they are.
@@ -304,6 +309,16 @@ Study material as a language teacher would put it on the board, one neutral fiel
 - **Common mistakes:** a patch per mistake: the wrong form muted and struck through after a cross, the right one bold after a check, then why in one sentence. Screen readers hear "Not right" and "Right", so nothing depends on the icons.
 German words inside the muted English keep the ink colour, so the eye finds them. Strictly A1, original, never from exam material; `npm run content:check` holds every German line, table cell and right form to the word list and the word-order check.
 
+### A1 topics
+The home page has the same left column as the others, and beside it one tinted field for A1.1 and one for A1.2, each a list of rows: English title, German name below, the usual short bar, and the solid check once everything in the topic was right. No topic is locked.
+
+A topic is one page in reading order. First the title, which gets a plum circle with a check once everything was right, and a chip that goes straight to the exercises. Then the explanation as study fields, where every German line has a listen button. Then one tinted field per kind of exercise, each with a label and one sentence that says what to do: match, missing word, word order, listen and write, write in German, mixed. Last a neutral field to say a sentence aloud, which does not count.
+- **Checked at once:** a pair with the second tap, a word order with the last word, a missing word on Enter, on leaving the field or after a short pause. A pause only ever says "right", so nobody is corrected in the middle of a word. A sentence is checked on Enter or "Check".
+- **Wrong:** a cross, where to look ("Look at the letters in heißt"), the rule in one line, and a chip "Show the answer". The shown answer goes as soon as typing starts, and the exercise stays open until it is right.
+- **Right:** the row becomes the whole German sentence with a check, its meaning, the rule and a listen button. Other capitals, or ae, oe, ue and ss, count as right with one line that says so.
+- **Extra letters:** ä ö ü ß stay in view at the top of a field while its exercises scroll.
+- **Practise again** opens every exercise once more. The check stays.
+
 ### Notes
 Three to five per part on one neutral field, written like the working notes of a language teacher. Each has its number in a small ink circle, one bold sentence, at most two plain sentences, and where it helps one or two German examples, each on its own inset patch with the English below in muted text. Strictly A1, original, never from exam material.
 
@@ -318,6 +333,7 @@ Three to five per part on one neutral field, written like the working notes of a
 - **Audio:** a 56px ink circle to play. The plays that are left are shown as dots.
 - **German text to read:** a white sheet with a hairline, 20px radius.
 - **Speaking, parts 2 and 3:** one card is a small conversation of two turns, on four light screens: say your turn, look at it with your partner's reply, say your second turn after your partner's line, look at that. The card lies on the page like on the exam table: a white sheet with "Thema: …" and the word in the display face, or one large pictogram, and its English meaning below because this is practice. Under it the 56px ink circle with a microphone and a two-line text field side by side. The circle turns to the skill colour with a stop square while it listens. What is heard lands in the field and can be corrected; typing alone always works. One quiet line under the field says what is going on (listening, nothing heard, microphone not allowed). Where the sound goes is said there until the microphone was used once, and stays in the settings.
+- **Speaking, part 1:** on the part page, under "Your sentences", a neutral field "Say it yourself" with the same microphone and text field. After "Check" each of the learner's sentences stands there with a check or an info mark and one plain line on what was heard. Only the word order is ever called a mistake. It gives no points.
 - **Your partner:** a tinted field labelled "Your partner": a 44px ink circle to hear the line again, the German sentence and its meaning. The partner's own card is one small line under it.
 - **Looking at a turn:** neutral fields in reading order: the conversation as it went, "You said" with what the rules found (the word order is the only thing they call a mistake, everything else is a question to the learner), good sentences to compare with and to hear, and the points as one row of three levels. Full points are preselected only when the rules found nothing to ask about. The bottom bar is neutral and shows the points, never "Right" or "Not right": the learner is the examiner here. The seconds until the first sound are shown as a plain sentence, never as a clock that runs.
 - **Message check:** after "Check", four neutral fields in reading order: your message, what the app found (with the chip that copies everything for a chat assistant), the points, and the two sample messages. Two columns from 1100px: text and findings left, points and samples right. A row of the marking scheme shows its three levels side by side; the chosen one is filled with ink.

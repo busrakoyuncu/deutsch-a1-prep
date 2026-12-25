@@ -1,0 +1,629 @@
+{
+ "id": "appointments",
+ "level": "A1.2",
+ "de": "Einen Termin machen",
+ "title": {
+  "en": "Appointments: make, move, cancel"
+ },
+ "summary": {
+  "en": "Phrases for the doctor, the office and every other date, and how to say before and after."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Making one"
+   },
+   "lines": [
+    {
+     "de": "Ich hätte gern einen Termin.",
+     "meaning": {
+      "en": "I would like an appointment."
+     }
+    },
+    {
+     "de": "Haben Sie morgen einen Termin frei?",
+     "meaning": {
+      "en": "Do you have an appointment free tomorrow? (polite)"
+     }
+    },
+    {
+     "de": "Geht es am Dienstag um zehn?",
+     "meaning": {
+      "en": "Is Tuesday at ten all right?"
+     }
+    },
+    {
+     "de": "Ja, das passt mir gut.",
+     "meaning": {
+      "en": "Yes, that suits me well."
+     }
+    },
+    {
+     "de": "Nein, das geht leider nicht.",
+     "meaning": {
+      "en": "No, unfortunately that is not possible."
+     }
+    },
+    {
+     "de": "Geht es auch später?",
+     "meaning": {
+      "en": "Is later possible too?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Moving and cancelling"
+   },
+   "lines": [
+    {
+     "de": "Ich möchte den Termin verschieben.",
+     "meaning": {
+      "en": "I would like to move the appointment."
+     }
+    },
+    {
+     "de": "Ich muss den Termin leider absagen.",
+     "meaning": {
+      "en": "Unfortunately I have to cancel the appointment."
+     }
+    },
+    {
+     "de": "Ich komme zehn Minuten später.",
+     "meaning": {
+      "en": "I am coming ten minutes later."
+     }
+    },
+    {
+     "de": "Entschuldigen Sie die Verspätung!",
+     "meaning": {
+      "en": "Sorry for being late! (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>vor</de>, <de>nach</de>, <de>in</de>: when?"
+   },
+   "text": {
+    "en": "For time these three take the dative."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Meaning"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "vor",
+      {
+       "en": "before"
+      },
+      "vor dem Essen"
+     ],
+     [
+      "vor",
+      {
+       "en": "ago"
+      },
+      "vor zwei Tagen"
+     ],
+     [
+      "nach",
+      {
+       "en": "after"
+      },
+      "nach der Arbeit"
+     ],
+     [
+      "in",
+      {
+       "en": "in (from now)"
+      },
+      "in einer Stunde"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "für einer Stunde",
+     "right": "vor einer Stunde",
+     "why": {
+      "en": "\"ago\" is <de>vor</de> and stands in front."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In sentences"
+   },
+   "lines": [
+    {
+     "de": "Der Arzt kommt in fünf Minuten.",
+     "meaning": {
+      "en": "The doctor is coming in five minutes."
+     }
+    },
+    {
+     "de": "Nach dem Kurs gehe ich nach Hause.",
+     "meaning": {
+      "en": "After the course I go home."
+     }
+    },
+    {
+     "de": "Vor der Arbeit trinke ich Kaffee.",
+     "meaning": {
+      "en": "Before work I drink coffee."
+     }
+    },
+    {
+     "de": "Vor einem Monat war ich in Köln.",
+     "meaning": {
+      "en": "A month ago I was in Cologne."
+     }
+    },
+    {
+     "de": "in einer Woche, in zwei Wochen",
+     "meaning": {
+      "en": "in a week, in two weeks"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Early and late"
+   },
+   "lines": [
+    {
+     "de": "pünktlich",
+     "meaning": {
+      "en": "on time"
+     }
+    },
+    {
+     "de": "früh, spät",
+     "meaning": {
+      "en": "early, late"
+     }
+    },
+    {
+     "de": "früher, später",
+     "meaning": {
+      "en": "earlier, later"
+     }
+    },
+    {
+     "de": "jetzt, gleich, bald",
+     "meaning": {
+      "en": "now, in a moment, soon"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "appointments-match-1",
+   "de": "verschieben",
+   "meaning": {
+    "en": "to move, to postpone"
+   }
+  },
+  {
+   "id": "appointments-match-2",
+   "de": "absagen",
+   "meaning": {
+    "en": "to cancel"
+   }
+  },
+  {
+   "id": "appointments-match-3",
+   "de": "pünktlich",
+   "meaning": {
+    "en": "on time"
+   }
+  },
+  {
+   "id": "appointments-match-4",
+   "de": "früh",
+   "meaning": {
+    "en": "early"
+   }
+  },
+  {
+   "id": "appointments-match-5",
+   "de": "spät",
+   "meaning": {
+    "en": "late"
+   }
+  },
+  {
+   "id": "appointments-match-6",
+   "de": "später",
+   "meaning": {
+    "en": "later"
+   }
+  },
+  {
+   "id": "appointments-match-7",
+   "de": "gleich",
+   "meaning": {
+    "en": "in a moment"
+   }
+  },
+  {
+   "id": "appointments-match-8",
+   "de": "jetzt",
+   "meaning": {
+    "en": "now"
+   }
+  },
+  {
+   "id": "appointments-match-9",
+   "de": "nach der Arbeit",
+   "meaning": {
+    "en": "after work"
+   }
+  },
+  {
+   "id": "appointments-match-10",
+   "de": "vor dem Essen",
+   "meaning": {
+    "en": "before the meal"
+   }
+  },
+  {
+   "id": "appointments-match-11",
+   "de": "vor zwei Tagen",
+   "meaning": {
+    "en": "two days ago"
+   }
+  },
+  {
+   "id": "appointments-match-12",
+   "de": "in einer Stunde",
+   "meaning": {
+    "en": "in an hour"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "appointments-fill-1",
+   "type": "fill",
+   "text": "Ich hätte gern einen ….",
+   "answers": [
+    "Termin"
+   ],
+   "meaning": {
+    "en": "I would like an appointment."
+   }
+  },
+  {
+   "id": "appointments-fill-2",
+   "type": "fill",
+   "text": "Ich möchte den Termin ….",
+   "answers": [
+    "verschieben"
+   ],
+   "meaning": {
+    "en": "I would like to move the appointment."
+   }
+  },
+  {
+   "id": "appointments-fill-3",
+   "type": "fill",
+   "text": "… der Arbeit gehe ich einkaufen.",
+   "answers": [
+    "Nach"
+   ],
+   "meaning": {
+    "en": "After work I go shopping."
+   }
+  },
+  {
+   "id": "appointments-fill-4",
+   "type": "fill",
+   "text": "Nach … Kurs gehe ich nach Hause.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "After the course I go home."
+   },
+   "why": {
+    "en": "<de>der Kurs</de> in the dative."
+   }
+  },
+  {
+   "id": "appointments-fill-5",
+   "type": "fill",
+   "text": "… zwei Tagen war ich krank.",
+   "answers": [
+    "Vor"
+   ],
+   "meaning": {
+    "en": "Two days ago I was ill."
+   }
+  },
+  {
+   "id": "appointments-fill-6",
+   "type": "fill",
+   "text": "Der Zug kommt … fünf Minuten.",
+   "answers": [
+    "in"
+   ],
+   "meaning": {
+    "en": "The train is coming in five minutes."
+   }
+  },
+  {
+   "id": "appointments-fill-7",
+   "type": "fill",
+   "cue": "passen",
+   "text": "Das … mir gut.",
+   "answers": [
+    "passt"
+   ],
+   "meaning": {
+    "en": "That suits me well."
+   }
+  },
+  {
+   "id": "appointments-fill-8",
+   "type": "fill",
+   "text": "Vor … Arbeit trinke ich Kaffee.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "Before work I drink coffee."
+   },
+   "why": {
+    "en": "<de>die Arbeit</de> in the dative."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "appointments-build-1",
+   "type": "build",
+   "tiles": [
+    "haben",
+    "Sie",
+    "morgen",
+    "einen",
+    "Termin",
+    "frei"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have an appointment free tomorrow?"
+   }
+  },
+  {
+   "id": "appointments-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "möchte",
+    "den",
+    "Termin",
+    "absagen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like to cancel the appointment."
+   }
+  },
+  {
+   "id": "appointments-build-3",
+   "type": "build",
+   "tiles": [
+    "geht",
+    "es",
+    "am Dienstag",
+    "um zehn"
+   ],
+   "end": "?",
+   "also": [
+    "Geht es um zehn am Dienstag?"
+   ],
+   "meaning": {
+    "en": "Is Tuesday at ten all right?"
+   }
+  },
+  {
+   "id": "appointments-build-4",
+   "type": "build",
+   "tiles": [
+    "nach",
+    "dem",
+    "Essen",
+    "lese",
+    "ich",
+    "gern"
+   ],
+   "end": ".",
+   "also": [
+    "Ich lese gern nach dem Essen.",
+    "Ich lese nach dem Essen gern."
+   ],
+   "meaning": {
+    "en": "After the meal I like reading."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "appointments-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das passt mir gut."
+   ],
+   "meaning": {
+    "en": "That suits me well."
+   }
+  },
+  {
+   "id": "appointments-hear-2",
+   "type": "hear",
+   "answers": [
+    "Geht es auch später?"
+   ],
+   "meaning": {
+    "en": "Is later possible too?"
+   }
+  },
+  {
+   "id": "appointments-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich komme in einer Stunde."
+   ],
+   "meaning": {
+    "en": "I am coming in an hour."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "appointments-write-1",
+   "type": "write",
+   "answers": [
+    "Ich hätte gern einen Termin.",
+    "Ich möchte einen Termin."
+   ],
+   "meaning": {
+    "en": "I would like an appointment."
+   }
+  },
+  {
+   "id": "appointments-write-2",
+   "type": "write",
+   "answers": [
+    "Ich komme in einer Stunde."
+   ],
+   "meaning": {
+    "en": "I am coming in an hour."
+   }
+  },
+  {
+   "id": "appointments-write-3",
+   "type": "write",
+   "answers": [
+    "Das passt mir gut."
+   ],
+   "meaning": {
+    "en": "That suits me well."
+   }
+  },
+  {
+   "id": "appointments-write-4",
+   "type": "write",
+   "answers": [
+    "Nach der Arbeit gehe ich nach Hause.",
+    "Ich gehe nach der Arbeit nach Hause."
+   ],
+   "meaning": {
+    "en": "After work I go home."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "appointments-mixed-1",
+   "type": "fill",
+   "text": "Ich war … einem Monat in Köln.",
+   "answers": [
+    "vor"
+   ],
+   "meaning": {
+    "en": "I was in Cologne a month ago."
+   }
+  },
+  {
+   "id": "appointments-mixed-2",
+   "type": "fill",
+   "text": "Entschuldigen Sie die …!",
+   "answers": [
+    "Verspätung"
+   ],
+   "meaning": {
+    "en": "Sorry for being late!"
+   }
+  },
+  {
+   "id": "appointments-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "komme",
+    "zehn",
+    "Minuten",
+    "später"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I am coming ten minutes later."
+   }
+  },
+  {
+   "id": "appointments-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich möchte den Termin verschieben."
+   ],
+   "meaning": {
+    "en": "I would like to move the appointment."
+   }
+  },
+  {
+   "id": "appointments-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er kommt in zwei Wochen."
+   ],
+   "meaning": {
+    "en": "He is coming in two weeks."
+   }
+  },
+  {
+   "id": "appointments-mixed-6",
+   "type": "write",
+   "answers": [
+    "Vor dem Essen trinke ich Wasser.",
+    "Ich trinke Wasser vor dem Essen.",
+    "Ich trinke vor dem Essen Wasser."
+   ],
+   "meaning": {
+    "en": "Before the meal I drink water."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, ich hätte gern einen Termin.",
+   "meaning": {
+    "en": "Good day, I would like an appointment."
+   }
+  },
+  {
+   "de": "Geht es am Montag um neun Uhr?",
+   "meaning": {
+    "en": "Is Monday at nine o'clock all right?"
+   }
+  }
+ ]
+}

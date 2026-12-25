@@ -1,0 +1,695 @@
+{
+ "id": "food",
+ "level": "A1.1",
+ "de": "Essen und Trinken",
+ "title": {
+  "en": "Food and drink"
+ },
+ "summary": {
+  "en": "Say what you eat and drink, what you like and what you would like."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Food"
+   },
+   "lines": [
+    {
+     "de": "das Brot, das Brötchen",
+     "meaning": {
+      "en": "the bread, the bread roll"
+     }
+    },
+    {
+     "de": "der Käse, die Wurst",
+     "meaning": {
+      "en": "the cheese, the sausage"
+     }
+    },
+    {
+     "de": "das Fleisch, der Fisch",
+     "meaning": {
+      "en": "the meat, the fish"
+     }
+    },
+    {
+     "de": "das Ei, die Butter",
+     "meaning": {
+      "en": "the egg, the butter"
+     }
+    },
+    {
+     "de": "der Reis, die Kartoffel",
+     "meaning": {
+      "en": "the rice, the potato"
+     }
+    },
+    {
+     "de": "das Gemüse, das Obst",
+     "meaning": {
+      "en": "the vegetables, the fruit"
+     }
+    },
+    {
+     "de": "die Tomate, der Salat",
+     "meaning": {
+      "en": "the tomato, the salad"
+     }
+    },
+    {
+     "de": "der Kuchen, das Eis",
+     "meaning": {
+      "en": "the cake, the ice cream"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Drinks"
+   },
+   "lines": [
+    {
+     "de": "der Kaffee, der Tee",
+     "meaning": {
+      "en": "the coffee, the tea"
+     }
+    },
+    {
+     "de": "das Wasser, der Saft",
+     "meaning": {
+      "en": "the water, the juice"
+     }
+    },
+    {
+     "de": "die Milch, das Bier",
+     "meaning": {
+      "en": "the milk, the beer"
+     }
+    },
+    {
+     "de": "der Wein, die Cola",
+     "meaning": {
+      "en": "the wine, the cola"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Meals"
+   },
+   "lines": [
+    {
+     "de": "das Frühstück",
+     "meaning": {
+      "en": "breakfast"
+     }
+    },
+    {
+     "de": "das Mittagessen",
+     "meaning": {
+      "en": "lunch"
+     }
+    },
+    {
+     "de": "das Abendessen",
+     "meaning": {
+      "en": "dinner"
+     }
+    },
+    {
+     "de": "Zum Frühstück esse ich Brot.",
+     "meaning": {
+      "en": "For breakfast I eat bread."
+     }
+    },
+    {
+     "de": "Ich habe Hunger.",
+     "meaning": {
+      "en": "I am hungry."
+     }
+    },
+    {
+     "de": "Ich habe Durst.",
+     "meaning": {
+      "en": "I am thirsty."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>essen</de> and <de>mögen</de>"
+   },
+   "text": {
+    "en": "<de>mögen</de> means that you like something. <de>essen</de> changes its e."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "essen",
+     "mögen",
+     "möchten"
+    ],
+    "rows": [
+     [
+      "ich",
+      "esse",
+      "mag",
+      "möchte"
+     ],
+     [
+      "du",
+      "isst",
+      "magst",
+      "möchtest"
+     ],
+     [
+      "er, sie, es",
+      "isst",
+      "mag",
+      "möchte"
+     ],
+     [
+      "wir, sie, Sie",
+      "essen",
+      "mögen",
+      "möchten"
+     ],
+     [
+      "ihr",
+      "esst",
+      "mögt",
+      "möchtet"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "<de>mag</de>, <de>möchte</de>, <de>gern</de>"
+   },
+   "text": {
+    "en": "<de>ich mag</de> is what you like in general. <de>ich möchte</de> is what you would like now. With a verb use <de>gern</de>."
+   },
+   "lines": [
+    {
+     "de": "Ich mag Fisch.",
+     "meaning": {
+      "en": "I like fish."
+     }
+    },
+    {
+     "de": "Ich mag keinen Käse.",
+     "meaning": {
+      "en": "I do not like cheese."
+     }
+    },
+    {
+     "de": "Ich möchte einen Kaffee.",
+     "meaning": {
+      "en": "I would like a coffee."
+     }
+    },
+    {
+     "de": "Ich esse gern Kuchen.",
+     "meaning": {
+      "en": "I like eating cake."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich mag einen Kaffee, bitte.",
+     "right": "Ich möchte einen Kaffee, bitte.",
+     "why": {
+      "en": "To order, use <de>möchte</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Two words in one"
+   },
+   "text": {
+    "en": "German joins nouns. The last part decides the article."
+   },
+   "lines": [
+    {
+     "de": "die Tomate + der Salat = der Tomatensalat",
+     "meaning": {
+      "en": "the tomato salad"
+     }
+    },
+    {
+     "de": "der Käse + das Brot = das Käsebrot",
+     "meaning": {
+      "en": "the cheese sandwich"
+     }
+    },
+    {
+     "de": "der Apfel + der Saft = der Apfelsaft",
+     "meaning": {
+      "en": "the apple juice"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "food-match-1",
+   "de": "das Brot",
+   "meaning": {
+    "en": "the bread"
+   }
+  },
+  {
+   "id": "food-match-2",
+   "de": "der Käse",
+   "meaning": {
+    "en": "the cheese"
+   }
+  },
+  {
+   "id": "food-match-3",
+   "de": "das Fleisch",
+   "meaning": {
+    "en": "the meat"
+   }
+  },
+  {
+   "id": "food-match-4",
+   "de": "das Ei",
+   "meaning": {
+    "en": "the egg"
+   }
+  },
+  {
+   "id": "food-match-5",
+   "de": "die Kartoffel",
+   "meaning": {
+    "en": "the potato"
+   }
+  },
+  {
+   "id": "food-match-6",
+   "de": "das Gemüse",
+   "meaning": {
+    "en": "the vegetables"
+   }
+  },
+  {
+   "id": "food-match-7",
+   "de": "das Obst",
+   "meaning": {
+    "en": "the fruit"
+   }
+  },
+  {
+   "id": "food-match-8",
+   "de": "der Kuchen",
+   "meaning": {
+    "en": "the cake"
+   }
+  },
+  {
+   "id": "food-match-9",
+   "de": "der Saft",
+   "meaning": {
+    "en": "the juice"
+   }
+  },
+  {
+   "id": "food-match-10",
+   "de": "die Milch",
+   "meaning": {
+    "en": "the milk"
+   }
+  },
+  {
+   "id": "food-match-11",
+   "de": "das Frühstück",
+   "meaning": {
+    "en": "the breakfast"
+   }
+  },
+  {
+   "id": "food-match-12",
+   "de": "der Hunger",
+   "meaning": {
+    "en": "the hunger"
+   }
+  },
+  {
+   "id": "food-match-13",
+   "de": "trinken",
+   "meaning": {
+    "en": "to drink"
+   }
+  },
+  {
+   "id": "food-match-14",
+   "de": "essen",
+   "meaning": {
+    "en": "to eat"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "food-fill-1",
+   "type": "fill",
+   "cue": "mögen",
+   "text": "Ich … Fisch.",
+   "answers": [
+    "mag"
+   ],
+   "meaning": {
+    "en": "I like fish."
+   },
+   "why": {
+    "en": "With <de>ich</de> there is no ending."
+   }
+  },
+  {
+   "id": "food-fill-2",
+   "type": "fill",
+   "cue": "essen",
+   "text": "Er … gern Fleisch.",
+   "answers": [
+    "isst"
+   ],
+   "meaning": {
+    "en": "He likes eating meat."
+   },
+   "why": {
+    "en": "With <de>er</de> the e becomes i."
+   }
+  },
+  {
+   "id": "food-fill-3",
+   "type": "fill",
+   "text": "Ich … einen Tee, bitte.",
+   "answers": [
+    "möchte"
+   ],
+   "meaning": {
+    "en": "I would like a tea, please."
+   }
+  },
+  {
+   "id": "food-fill-4",
+   "type": "fill",
+   "text": "Ich möchte … Kaffee.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "I would like a coffee."
+   },
+   "why": {
+    "en": "<de>der Kaffee</de> is the object."
+   }
+  },
+  {
+   "id": "food-fill-5",
+   "type": "fill",
+   "cue": "mögen",
+   "text": "… du Käse?",
+   "answers": [
+    "Magst"
+   ],
+   "meaning": {
+    "en": "Do you like cheese?"
+   }
+  },
+  {
+   "id": "food-fill-6",
+   "type": "fill",
+   "text": "Zum … esse ich ein Brötchen.",
+   "answers": [
+    "Frühstück"
+   ],
+   "meaning": {
+    "en": "For breakfast I eat a bread roll."
+   }
+  },
+  {
+   "id": "food-fill-7",
+   "type": "fill",
+   "text": "Ich habe ….",
+   "answers": [
+    "Hunger"
+   ],
+   "meaning": {
+    "en": "I am hungry."
+   }
+  },
+  {
+   "id": "food-fill-8",
+   "type": "fill",
+   "text": "… Apfelsaft",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "the apple juice"
+   },
+   "why": {
+    "en": "The last part is <de>der Saft</de>."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "food-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "möchte",
+    "einen",
+    "Kaffee,",
+    "bitte"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like a coffee, please."
+   }
+  },
+  {
+   "id": "food-build-2",
+   "type": "build",
+   "tiles": [
+    "was",
+    "isst",
+    "du",
+    "zum Frühstück"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What do you eat for breakfast?"
+   }
+  },
+  {
+   "id": "food-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "mag",
+    "keinen",
+    "Fisch"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not like fish."
+   }
+  },
+  {
+   "id": "food-build-4",
+   "type": "build",
+   "tiles": [
+    "trinken",
+    "Sie",
+    "gern",
+    "Tee"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you like drinking tea? (polite)"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "food-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich habe Durst."
+   ],
+   "meaning": {
+    "en": "I am thirsty."
+   }
+  },
+  {
+   "id": "food-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich möchte ein Wasser, bitte."
+   ],
+   "meaning": {
+    "en": "I would like a water, please."
+   }
+  },
+  {
+   "id": "food-hear-3",
+   "type": "hear",
+   "answers": [
+    "Er isst gern Kuchen."
+   ],
+   "meaning": {
+    "en": "He likes eating cake."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "food-write-1",
+   "type": "write",
+   "answers": [
+    "Ich mag Käse."
+   ],
+   "meaning": {
+    "en": "I like cheese."
+   }
+  },
+  {
+   "id": "food-write-2",
+   "type": "write",
+   "answers": [
+    "Ich möchte einen Tee.",
+    "Ich möchte einen Tee, bitte."
+   ],
+   "meaning": {
+    "en": "I would like a tea."
+   }
+  },
+  {
+   "id": "food-write-3",
+   "type": "write",
+   "answers": [
+    "Ich trinke gern Kaffee."
+   ],
+   "meaning": {
+    "en": "I like drinking coffee."
+   }
+  },
+  {
+   "id": "food-write-4",
+   "type": "write",
+   "answers": [
+    "Ich habe Hunger."
+   ],
+   "meaning": {
+    "en": "I am hungry."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "food-mixed-1",
+   "type": "fill",
+   "text": "Wir … zwei Bier, bitte.",
+   "answers": [
+    "möchten"
+   ],
+   "meaning": {
+    "en": "We would like two beers, please."
+   }
+  },
+  {
+   "id": "food-mixed-2",
+   "type": "fill",
+   "cue": "essen",
+   "text": "Du … nie Fleisch.",
+   "answers": [
+    "isst"
+   ],
+   "meaning": {
+    "en": "You never eat meat."
+   },
+   "why": {
+    "en": "With <de>du</de> the e becomes i."
+   }
+  },
+  {
+   "id": "food-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "esse",
+    "gern",
+    "Obst",
+    "und",
+    "Gemüse"
+   ],
+   "end": ".",
+   "also": [
+    "Ich esse gern Gemüse und Obst."
+   ],
+   "meaning": {
+    "en": "I like eating fruit and vegetables."
+   }
+  },
+  {
+   "id": "food-mixed-4",
+   "type": "write",
+   "answers": [
+    "Magst du Fisch?"
+   ],
+   "meaning": {
+    "en": "Do you like fish? (to a friend)"
+   }
+  },
+  {
+   "id": "food-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich mag kein Bier."
+   ],
+   "meaning": {
+    "en": "I do not like beer."
+   }
+  },
+  {
+   "id": "food-mixed-6",
+   "type": "write",
+   "answers": [
+    "Zum Frühstück trinke ich Milch.",
+    "Ich trinke zum Frühstück Milch.",
+    "Ich trinke Milch zum Frühstück."
+   ],
+   "meaning": {
+    "en": "For breakfast I drink milk."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+   "meaning": {
+    "en": "I would like a coffee and a piece of cake, please."
+   }
+  },
+  {
+   "de": "Ich mag Fisch, aber ich mag kein Fleisch.",
+   "meaning": {
+    "en": "I like fish, but I do not like meat."
+   }
+  }
+ ]
+}

@@ -1,0 +1,619 @@
+{
+ "id": "family",
+ "level": "A1.1",
+ "de": "Meine Familie",
+ "title": {
+  "en": "My family"
+ },
+ "summary": {
+  "en": "Name the people in your family and say who belongs to whom."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The family"
+   },
+   "lines": [
+    {
+     "de": "die Mutter, der Vater",
+     "meaning": {
+      "en": "the mother, the father"
+     }
+    },
+    {
+     "de": "die Eltern",
+     "meaning": {
+      "en": "the parents"
+     }
+    },
+    {
+     "de": "der Sohn, die Tochter",
+     "meaning": {
+      "en": "the son, the daughter"
+     }
+    },
+    {
+     "de": "der Bruder, die Schwester",
+     "meaning": {
+      "en": "the brother, the sister"
+     }
+    },
+    {
+     "de": "die Geschwister",
+     "meaning": {
+      "en": "brothers and sisters"
+     }
+    },
+    {
+     "de": "der Mann, die Frau",
+     "meaning": {
+      "en": "the man or husband, the woman or wife"
+     }
+    },
+    {
+     "de": "die Großmutter, der Großvater",
+     "meaning": {
+      "en": "the grandmother, the grandfather"
+     }
+    },
+    {
+     "de": "die Großeltern",
+     "meaning": {
+      "en": "the grandparents"
+     }
+    },
+    {
+     "de": "der Onkel, die Tante",
+     "meaning": {
+      "en": "the uncle, the aunt"
+     }
+    },
+    {
+     "de": "der Freund, die Freundin",
+     "meaning": {
+      "en": "the friend (man, woman)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>mein</de> and <de>dein</de>"
+   },
+   "text": {
+    "en": "<de>mein</de> (my) and <de>dein</de> (your) get an e before a woman and before more than one person."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "With"
+     },
+     {
+      "en": "My"
+     },
+     {
+      "en": "Your (to a friend)"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "a man or a child"
+      },
+      "mein Bruder",
+      "dein Bruder"
+     ],
+     [
+      {
+       "en": "a woman"
+      },
+      "meine Schwester",
+      "deine Schwester"
+     ],
+     [
+      {
+       "en": "more than one"
+      },
+      "meine Eltern",
+      "deine Eltern"
+     ],
+     [
+      {
+       "en": "polite"
+      },
+      "Ihr Bruder",
+      "Ihre Schwester"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "mein Mutter",
+     "right": "meine Mutter",
+     "why": {
+      "en": "Before a woman <de>mein</de> gets an e."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Annas Bruder"
+   },
+   "text": {
+    "en": "To say whose, put an s on the name. There is no apostrophe."
+   },
+   "lines": [
+    {
+     "de": "Das ist Annas Bruder.",
+     "meaning": {
+      "en": "That is Anna's brother."
+     }
+    },
+    {
+     "de": "Toms Mutter ist Ärztin.",
+     "meaning": {
+      "en": "Tom's mother is a doctor."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Talking about the family"
+   },
+   "lines": [
+    {
+     "de": "Hast du Geschwister?",
+     "meaning": {
+      "en": "Do you have brothers or sisters? (to a friend)"
+     }
+    },
+    {
+     "de": "Ja, einen Bruder und eine Schwester.",
+     "meaning": {
+      "en": "Yes, a brother and a sister."
+     }
+    },
+    {
+     "de": "Das ist meine Tochter.",
+     "meaning": {
+      "en": "This is my daughter."
+     }
+    },
+    {
+     "de": "Sie ist fünf Jahre alt.",
+     "meaning": {
+      "en": "She is five years old."
+     }
+    },
+    {
+     "de": "Wie heißt dein Sohn?",
+     "meaning": {
+      "en": "What is your son's name? (to a friend)"
+     }
+    },
+    {
+     "de": "Wer sind die Leute auf dem Foto?",
+     "meaning": {
+      "en": "Who are the people in the photo?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "family-match-1",
+   "de": "die Mutter",
+   "meaning": {
+    "en": "the mother"
+   }
+  },
+  {
+   "id": "family-match-2",
+   "de": "der Bruder",
+   "meaning": {
+    "en": "the brother"
+   }
+  },
+  {
+   "id": "family-match-3",
+   "de": "die Schwester",
+   "meaning": {
+    "en": "the sister"
+   }
+  },
+  {
+   "id": "family-match-4",
+   "de": "die Tochter",
+   "meaning": {
+    "en": "the daughter"
+   }
+  },
+  {
+   "id": "family-match-5",
+   "de": "der Sohn",
+   "meaning": {
+    "en": "the son"
+   }
+  },
+  {
+   "id": "family-match-6",
+   "de": "die Eltern",
+   "meaning": {
+    "en": "the parents"
+   }
+  },
+  {
+   "id": "family-match-7",
+   "de": "die Geschwister",
+   "meaning": {
+    "en": "the brothers and sisters"
+   }
+  },
+  {
+   "id": "family-match-8",
+   "de": "die Großmutter",
+   "meaning": {
+    "en": "the grandmother"
+   }
+  },
+  {
+   "id": "family-match-9",
+   "de": "der Großvater",
+   "meaning": {
+    "en": "the grandfather"
+   }
+  },
+  {
+   "id": "family-match-10",
+   "de": "die Tante",
+   "meaning": {
+    "en": "the aunt"
+   }
+  },
+  {
+   "id": "family-match-11",
+   "de": "der Freund",
+   "meaning": {
+    "en": "the friend (man)"
+   }
+  },
+  {
+   "id": "family-match-12",
+   "de": "die Leute",
+   "meaning": {
+    "en": "the people"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "family-fill-1",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Das ist … Schwester.",
+   "answers": [
+    "meine"
+   ],
+   "meaning": {
+    "en": "This is my sister."
+   },
+   "why": {
+    "en": "Before a woman <de>mein</de> gets an e."
+   }
+  },
+  {
+   "id": "family-fill-2",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Das ist … Vater.",
+   "answers": [
+    "mein"
+   ],
+   "meaning": {
+    "en": "This is my father."
+   },
+   "why": {
+    "en": "Before a man there is no ending."
+   }
+  },
+  {
+   "id": "family-fill-3",
+   "type": "fill",
+   "cue": "dein",
+   "text": "Wie heißt … Tochter?",
+   "answers": [
+    "deine"
+   ],
+   "meaning": {
+    "en": "What is your daughter's name?"
+   },
+   "why": {
+    "en": "Before a woman <de>dein</de> gets an e."
+   }
+  },
+  {
+   "id": "family-fill-4",
+   "type": "fill",
+   "cue": "mein",
+   "text": "… Eltern wohnen in Köln.",
+   "answers": [
+    "Meine"
+   ],
+   "meaning": {
+    "en": "My parents live in Cologne."
+   },
+   "why": {
+    "en": "More than one person: with an e."
+   }
+  },
+  {
+   "id": "family-fill-5",
+   "type": "fill",
+   "cue": "Anna",
+   "text": "Das ist … Bruder.",
+   "answers": [
+    "Annas"
+   ],
+   "meaning": {
+    "en": "That is Anna's brother."
+   },
+   "why": {
+    "en": "One letter, no apostrophe."
+   }
+  },
+  {
+   "id": "family-fill-6",
+   "type": "fill",
+   "text": "Hast du …?",
+   "answers": [
+    "Geschwister"
+   ],
+   "meaning": {
+    "en": "Do you have brothers or sisters?"
+   }
+  },
+  {
+   "id": "family-fill-7",
+   "type": "fill",
+   "cue": "dein",
+   "text": "Wie alt ist … Sohn?",
+   "answers": [
+    "dein"
+   ],
+   "meaning": {
+    "en": "How old is your son?"
+   },
+   "why": {
+    "en": "Before a man or a boy there is no ending."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "family-build-1",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "meine",
+    "Mutter"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "This is my mother."
+   }
+  },
+  {
+   "id": "family-build-2",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "heißt",
+    "dein",
+    "Bruder"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is your brother's name?"
+   }
+  },
+  {
+   "id": "family-build-3",
+   "type": "build",
+   "tiles": [
+    "meine",
+    "Eltern",
+    "leben",
+    "in",
+    "Spanien"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My parents live in Spain."
+   }
+  },
+  {
+   "id": "family-build-4",
+   "type": "build",
+   "tiles": [
+    "Toms",
+    "Schwester",
+    "ist",
+    "Lehrerin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Tom's sister is a teacher."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "family-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das ist mein Bruder."
+   ],
+   "meaning": {
+    "en": "This is my brother."
+   }
+  },
+  {
+   "id": "family-hear-2",
+   "type": "hear",
+   "answers": [
+    "Hast du Geschwister?"
+   ],
+   "meaning": {
+    "en": "Do you have brothers or sisters?"
+   }
+  },
+  {
+   "id": "family-hear-3",
+   "type": "hear",
+   "answers": [
+    "Meine Tochter ist fünf Jahre alt."
+   ],
+   "meaning": {
+    "en": "My daughter is five years old."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "family-write-1",
+   "type": "write",
+   "answers": [
+    "Das ist mein Sohn."
+   ],
+   "meaning": {
+    "en": "This is my son."
+   }
+  },
+  {
+   "id": "family-write-2",
+   "type": "write",
+   "answers": [
+    "Meine Mutter ist Ärztin."
+   ],
+   "meaning": {
+    "en": "My mother is a doctor."
+   }
+  },
+  {
+   "id": "family-write-3",
+   "type": "write",
+   "answers": [
+    "Wie heißt deine Schwester?"
+   ],
+   "meaning": {
+    "en": "What is your sister's name? (to a friend)"
+   }
+  },
+  {
+   "id": "family-write-4",
+   "type": "write",
+   "answers": [
+    "Meine Eltern wohnen in Köln.",
+    "Meine Eltern leben in Köln."
+   ],
+   "meaning": {
+    "en": "My parents live in Cologne."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "family-mixed-1",
+   "type": "fill",
+   "cue": "Tom",
+   "text": "Das ist … Tante.",
+   "answers": [
+    "Toms"
+   ],
+   "meaning": {
+    "en": "That is Tom's aunt."
+   },
+   "why": {
+    "en": "One letter, no apostrophe."
+   }
+  },
+  {
+   "id": "family-mixed-2",
+   "type": "fill",
+   "cue": "mein",
+   "text": "… Großmutter heißt Maria.",
+   "answers": [
+    "Meine"
+   ],
+   "meaning": {
+    "en": "My grandmother's name is Maria."
+   },
+   "why": {
+    "en": "Before a woman <de>mein</de> gets an e."
+   }
+  },
+  {
+   "id": "family-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "alt",
+    "ist",
+    "deine",
+    "Tochter"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How old is your daughter?"
+   }
+  },
+  {
+   "id": "family-mixed-4",
+   "type": "write",
+   "answers": [
+    "Das ist Annas Bruder."
+   ],
+   "meaning": {
+    "en": "That is Anna's brother."
+   }
+  },
+  {
+   "id": "family-mixed-5",
+   "type": "write",
+   "answers": [
+    "Hast du Geschwister?"
+   ],
+   "meaning": {
+    "en": "Do you have brothers or sisters? (to a friend)"
+   }
+  },
+  {
+   "id": "family-mixed-6",
+   "type": "write",
+   "answers": [
+    "Mein Vater arbeitet in Berlin."
+   ],
+   "meaning": {
+    "en": "My father works in Berlin."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Das ist meine Familie.",
+   "meaning": {
+    "en": "This is my family."
+   }
+  },
+  {
+   "de": "Mein Bruder heißt Tom und wohnt in Köln.",
+   "meaning": {
+    "en": "My brother is called Tom and lives in Cologne."
+   }
+  }
+ ]
+}

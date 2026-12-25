@@ -1,0 +1,609 @@
+{
+ "id": "letters",
+ "level": "A1.2",
+ "de": "E-Mails und Briefe",
+ "title": {
+  "en": "E-mails, letters and media"
+ },
+ "summary": {
+  "en": "Begin and end a message the right way, to friends and to offices."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Beginning and ending"
+   },
+   "text": {
+    "en": "After the greeting comes a comma, and the next line starts with a small letter."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Part"
+     },
+     {
+      "en": "To a friend"
+     },
+     {
+      "en": "To an office"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "Beginning, woman"
+      },
+      "Liebe Anna,",
+      "Sehr geehrte Frau Klein,"
+     ],
+     [
+      {
+       "en": "Beginning, man"
+      },
+      "Lieber Tom,",
+      "Sehr geehrter Herr Klein,"
+     ],
+     [
+      {
+       "en": "No name"
+      },
+      "Hallo,",
+      "Sehr geehrte Damen und Herren,"
+     ],
+     [
+      {
+       "en": "Ending"
+      },
+      "Viele Grüße, Liebe Grüße",
+      "Mit freundlichen Grüßen"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Sehr geehrte Herr Klein,",
+     "right": "Sehr geehrter Herr Klein,",
+     "why": {
+      "en": "A man: <de>geehrter</de>, like <de>Lieber</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sentences for the start"
+   },
+   "lines": [
+    {
+     "de": "Wie geht es dir?",
+     "meaning": {
+      "en": "How are you? (to a friend)"
+     }
+    },
+    {
+     "de": "Danke für deine E-Mail.",
+     "meaning": {
+      "en": "Thank you for your e-mail. (to a friend)"
+     }
+    },
+    {
+     "de": "Vielen Dank für Ihren Brief.",
+     "meaning": {
+      "en": "Thank you very much for your letter. (polite)"
+     }
+    },
+    {
+     "de": "Ich habe eine Frage.",
+     "meaning": {
+      "en": "I have a question."
+     }
+    },
+    {
+     "de": "Ich schreibe Ihnen, denn ich brauche Informationen.",
+     "meaning": {
+      "en": "I am writing to you because I need information."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sentences for the end"
+   },
+   "lines": [
+    {
+     "de": "Schreib mir bald!",
+     "meaning": {
+      "en": "Write to me soon!"
+     }
+    },
+    {
+     "de": "Ich freue mich auf deine Antwort.",
+     "meaning": {
+      "en": "I am looking forward to your answer."
+     }
+    },
+    {
+     "de": "Bitte antworten Sie mir.",
+     "meaning": {
+      "en": "Please answer me. (polite)"
+     }
+    },
+    {
+     "de": "Bitte schicken Sie mir einen Prospekt.",
+     "meaning": {
+      "en": "Please send me a brochure. (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "A whole message"
+   },
+   "lines": [
+    {
+     "de": "Lieber Tom, ich kann am Samstag leider nicht kommen.",
+     "meaning": {
+      "en": "Dear Tom, unfortunately I cannot come on Saturday."
+     }
+    },
+    {
+     "de": "Ich muss arbeiten. Hast du am Sonntag Zeit?",
+     "meaning": {
+      "en": "I have to work. Do you have time on Sunday?"
+     }
+    },
+    {
+     "de": "Viele Grüße, Anna",
+     "meaning": {
+      "en": "Best wishes, Anna"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Media"
+   },
+   "lines": [
+    {
+     "de": "die Zeitung, die Nachricht",
+     "meaning": {
+      "en": "the newspaper, the message or news"
+     }
+    },
+    {
+     "de": "die Webseite, das Passwort",
+     "meaning": {
+      "en": "the website, the password"
+     }
+    },
+    {
+     "de": "die Sendung",
+     "meaning": {
+      "en": "the programme (radio, television)"
+     }
+    },
+    {
+     "de": "eine Nachricht bekommen",
+     "meaning": {
+      "en": "to receive a message"
+     }
+    },
+    {
+     "de": "eine E-Mail löschen",
+     "meaning": {
+      "en": "to delete an e-mail"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "letters-match-1",
+   "de": "Liebe Anna,",
+   "meaning": {
+    "en": "Dear Anna,"
+   }
+  },
+  {
+   "id": "letters-match-2",
+   "de": "Viele Grüße",
+   "meaning": {
+    "en": "Best wishes"
+   }
+  },
+  {
+   "id": "letters-match-3",
+   "de": "Mit freundlichen Grüßen",
+   "meaning": {
+    "en": "Yours sincerely"
+   }
+  },
+  {
+   "id": "letters-match-4",
+   "de": "die Damen und Herren",
+   "meaning": {
+    "en": "the ladies and gentlemen"
+   }
+  },
+  {
+   "id": "letters-match-5",
+   "de": "die Information",
+   "meaning": {
+    "en": "the information"
+   }
+  },
+  {
+   "id": "letters-match-6",
+   "de": "antworten",
+   "meaning": {
+    "en": "to answer"
+   }
+  },
+  {
+   "id": "letters-match-7",
+   "de": "sich freuen",
+   "meaning": {
+    "en": "to be glad"
+   }
+  },
+  {
+   "id": "letters-match-8",
+   "de": "die Zeitung",
+   "meaning": {
+    "en": "the newspaper"
+   }
+  },
+  {
+   "id": "letters-match-9",
+   "de": "die Nachricht",
+   "meaning": {
+    "en": "the message"
+   }
+  },
+  {
+   "id": "letters-match-10",
+   "de": "das Passwort",
+   "meaning": {
+    "en": "the password"
+   }
+  },
+  {
+   "id": "letters-match-11",
+   "de": "löschen",
+   "meaning": {
+    "en": "to delete"
+   }
+  },
+  {
+   "id": "letters-match-12",
+   "de": "die Webseite",
+   "meaning": {
+    "en": "the website"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "letters-fill-1",
+   "type": "fill",
+   "text": "… Maria,",
+   "answers": [
+    "Liebe"
+   ],
+   "meaning": {
+    "en": "Dear Maria,"
+   },
+   "why": {
+    "en": "To a woman you know."
+   }
+  },
+  {
+   "id": "letters-fill-2",
+   "type": "fill",
+   "text": "… Tom,",
+   "answers": [
+    "Lieber"
+   ],
+   "meaning": {
+    "en": "Dear Tom,"
+   },
+   "why": {
+    "en": "To a man you know."
+   }
+  },
+  {
+   "id": "letters-fill-3",
+   "type": "fill",
+   "text": "Sehr … Damen und Herren,",
+   "answers": [
+    "geehrte"
+   ],
+   "meaning": {
+    "en": "Dear Sir or Madam,"
+   }
+  },
+  {
+   "id": "letters-fill-4",
+   "type": "fill",
+   "text": "Mit freundlichen …",
+   "answers": [
+    "Grüßen"
+   ],
+   "meaning": {
+    "en": "Yours sincerely"
+   }
+  },
+  {
+   "id": "letters-fill-5",
+   "type": "fill",
+   "text": "Danke … deine E-Mail.",
+   "answers": [
+    "für"
+   ],
+   "meaning": {
+    "en": "Thank you for your e-mail."
+   }
+  },
+  {
+   "id": "letters-fill-6",
+   "type": "fill",
+   "text": "Ich habe eine ….",
+   "answers": [
+    "Frage"
+   ],
+   "meaning": {
+    "en": "I have a question."
+   }
+  },
+  {
+   "id": "letters-fill-7",
+   "type": "fill",
+   "text": "Bitte antworten Sie ….",
+   "answers": [
+    "mir"
+   ],
+   "meaning": {
+    "en": "Please answer me."
+   },
+   "why": {
+    "en": "<de>antworten</de> needs the dative."
+   }
+  },
+  {
+   "id": "letters-fill-8",
+   "type": "fill",
+   "text": "Sehr … Herr Klein,",
+   "answers": [
+    "geehrter"
+   ],
+   "meaning": {
+    "en": "Dear Mr Klein,"
+   },
+   "why": {
+    "en": "To a man, politely."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "letters-build-1",
+   "type": "build",
+   "tiles": [
+    "vielen",
+    "Dank",
+    "für",
+    "Ihren",
+    "Brief"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Thank you very much for your letter."
+   }
+  },
+  {
+   "id": "letters-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "kann",
+    "am Samstag",
+    "leider",
+    "nicht",
+    "kommen"
+   ],
+   "end": ".",
+   "also": [
+    "Leider kann ich am Samstag nicht kommen.",
+    "Am Samstag kann ich leider nicht kommen."
+   ],
+   "meaning": {
+    "en": "Unfortunately I cannot come on Saturday."
+   }
+  },
+  {
+   "id": "letters-build-3",
+   "type": "build",
+   "tiles": [
+    "bitte",
+    "schicken",
+    "Sie",
+    "mir",
+    "einen",
+    "Prospekt"
+   ],
+   "end": ".",
+   "also": [
+    "Schicken Sie mir bitte einen Prospekt."
+   ],
+   "meaning": {
+    "en": "Please send me a brochure."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "letters-hear-1",
+   "type": "hear",
+   "answers": [
+    "Vielen Dank für deine E-Mail."
+   ],
+   "meaning": {
+    "en": "Thank you very much for your e-mail."
+   }
+  },
+  {
+   "id": "letters-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich habe eine Frage."
+   ],
+   "meaning": {
+    "en": "I have a question."
+   }
+  },
+  {
+   "id": "letters-hear-3",
+   "type": "hear",
+   "answers": [
+    "Schreib mir bald!"
+   ],
+   "meaning": {
+    "en": "Write to me soon!"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "letters-write-1",
+   "type": "write",
+   "answers": [
+    "Sehr geehrte Damen und Herren,"
+   ],
+   "meaning": {
+    "en": "Dear Sir or Madam,"
+   }
+  },
+  {
+   "id": "letters-write-2",
+   "type": "write",
+   "answers": [
+    "Mit freundlichen Grüßen"
+   ],
+   "meaning": {
+    "en": "Yours sincerely"
+   }
+  },
+  {
+   "id": "letters-write-3",
+   "type": "write",
+   "answers": [
+    "Danke für deine E-Mail.",
+    "Vielen Dank für deine E-Mail."
+   ],
+   "meaning": {
+    "en": "Thank you for your e-mail. (to a friend)"
+   }
+  },
+  {
+   "id": "letters-write-4",
+   "type": "write",
+   "answers": [
+    "Ich brauche Informationen."
+   ],
+   "meaning": {
+    "en": "I need information."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "letters-mixed-1",
+   "type": "fill",
+   "text": "Sehr … Frau Klein,",
+   "answers": [
+    "geehrte"
+   ],
+   "meaning": {
+    "en": "Dear Ms Klein,"
+   },
+   "why": {
+    "en": "To a woman, politely."
+   }
+  },
+  {
+   "id": "letters-mixed-2",
+   "type": "fill",
+   "text": "Viele …, Anna",
+   "answers": [
+    "Grüße"
+   ],
+   "meaning": {
+    "en": "Best wishes, Anna"
+   }
+  },
+  {
+   "id": "letters-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "freue",
+    "mich",
+    "auf",
+    "deine",
+    "Antwort"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I am looking forward to your answer."
+   }
+  },
+  {
+   "id": "letters-mixed-4",
+   "type": "write",
+   "answers": [
+    "Lieber Tom, wie geht es dir?"
+   ],
+   "meaning": {
+    "en": "Dear Tom, how are you?"
+   }
+  },
+  {
+   "id": "letters-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich habe deine Nachricht bekommen."
+   ],
+   "meaning": {
+    "en": "I got your message. (to a friend)"
+   }
+  },
+  {
+   "id": "letters-mixed-6",
+   "type": "write",
+   "answers": [
+    "Hast du am Sonntag Zeit?"
+   ],
+   "meaning": {
+    "en": "Do you have time on Sunday? (to a friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Vielen Dank für Ihre E-Mail. Ich habe eine Frage.",
+   "meaning": {
+    "en": "Thank you very much for your e-mail. I have a question."
+   }
+  },
+  {
+   "de": "Ich freue mich auf deine Antwort.",
+   "meaning": {
+    "en": "I am looking forward to your answer."
+   }
+  }
+ ]
+}

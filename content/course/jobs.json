@@ -1,0 +1,632 @@
+{
+ "id": "jobs",
+ "level": "A1.1",
+ "de": "Arbeit und Familienstand",
+ "title": {
+  "en": "Jobs and family status"
+ },
+ "summary": {
+  "en": "Say what you do, where you work, and whether you are married."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "What do you do?"
+   },
+   "text": {
+    "en": "In German a job stands without \"a\": <de>Ich bin Lehrer.</de>"
+   },
+   "lines": [
+    {
+     "de": "Was machen Sie beruflich?",
+     "meaning": {
+      "en": "What do you do for a living? (polite)"
+     }
+    },
+    {
+     "de": "Was bist du von Beruf?",
+     "meaning": {
+      "en": "What is your job? (to a friend)"
+     }
+    },
+    {
+     "de": "Ich bin Lehrer.",
+     "meaning": {
+      "en": "I am a teacher."
+     }
+    },
+    {
+     "de": "Ich arbeite als Koch.",
+     "meaning": {
+      "en": "I work as a cook."
+     }
+    },
+    {
+     "de": "Ich arbeite bei Siemens.",
+     "meaning": {
+      "en": "I work at Siemens."
+     }
+    },
+    {
+     "de": "Ich suche Arbeit.",
+     "meaning": {
+      "en": "I am looking for work."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich bin ein Lehrer.",
+     "right": "Ich bin Lehrer.",
+     "why": {
+      "en": "No article with a job."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Men and women"
+   },
+   "text": {
+    "en": "For a woman most jobs get <de>in</de> at the end. Sometimes a vowel changes too."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Man"
+     },
+     {
+      "en": "Woman"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "der Lehrer",
+      "die Lehrerin",
+      {
+       "en": "teacher"
+      }
+     ],
+     [
+      "der Verkäufer",
+      "die Verkäuferin",
+      {
+       "en": "shop assistant"
+      }
+     ],
+     [
+      "der Student",
+      "die Studentin",
+      {
+       "en": "student"
+      }
+     ],
+     [
+      "der Koch",
+      "die Köchin",
+      {
+       "en": "cook"
+      }
+     ],
+     [
+      "der Arzt",
+      "die Ärztin",
+      {
+       "en": "doctor"
+      }
+     ],
+     [
+      "der Krankenpfleger",
+      "die Krankenschwester",
+      {
+       "en": "nurse"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "<de>als, bei, in</de>"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "For"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "als",
+      {
+       "en": "the job"
+      },
+      "als Ärztin"
+     ],
+     [
+      "bei",
+      {
+       "en": "the company"
+      },
+      "bei Siemens"
+     ],
+     [
+      "in",
+      {
+       "en": "the city or the place"
+      },
+      "in München"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Family status"
+   },
+   "lines": [
+    {
+     "de": "Ich bin verheiratet.",
+     "meaning": {
+      "en": "I am married."
+     }
+    },
+    {
+     "de": "Ich bin ledig.",
+     "meaning": {
+      "en": "I am single."
+     }
+    },
+    {
+     "de": "Ich bin geschieden.",
+     "meaning": {
+      "en": "I am divorced."
+     }
+    },
+    {
+     "de": "Er ist nicht verheiratet.",
+     "meaning": {
+      "en": "He is not married."
+     }
+    },
+    {
+     "de": "Haben Sie Kinder?",
+     "meaning": {
+      "en": "Do you have children? (polite)"
+     }
+    },
+    {
+     "de": "Ich habe zwei Kinder.",
+     "meaning": {
+      "en": "I have two children."
+     }
+    },
+    {
+     "de": "Ich habe keine Kinder.",
+     "meaning": {
+      "en": "I have no children."
+     }
+    },
+    {
+     "de": "Ich lebe allein.",
+     "meaning": {
+      "en": "I live alone."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "jobs-match-1",
+   "de": "der Lehrer",
+   "meaning": {
+    "en": "the teacher (man)"
+   }
+  },
+  {
+   "id": "jobs-match-2",
+   "de": "die Lehrerin",
+   "meaning": {
+    "en": "the teacher (woman)"
+   }
+  },
+  {
+   "id": "jobs-match-3",
+   "de": "der Arzt",
+   "meaning": {
+    "en": "the doctor (man)"
+   }
+  },
+  {
+   "id": "jobs-match-4",
+   "de": "der Verkäufer",
+   "meaning": {
+    "en": "the shop assistant (man)"
+   }
+  },
+  {
+   "id": "jobs-match-5",
+   "de": "die Köchin",
+   "meaning": {
+    "en": "the cook (woman)"
+   }
+  },
+  {
+   "id": "jobs-match-6",
+   "de": "der Beruf",
+   "meaning": {
+    "en": "the job, the profession"
+   }
+  },
+  {
+   "id": "jobs-match-7",
+   "de": "verheiratet",
+   "meaning": {
+    "en": "married"
+   }
+  },
+  {
+   "id": "jobs-match-8",
+   "de": "ledig",
+   "meaning": {
+    "en": "single"
+   }
+  },
+  {
+   "id": "jobs-match-9",
+   "de": "geschieden",
+   "meaning": {
+    "en": "divorced"
+   }
+  },
+  {
+   "id": "jobs-match-10",
+   "de": "allein",
+   "meaning": {
+    "en": "alone"
+   }
+  },
+  {
+   "id": "jobs-match-11",
+   "de": "das Kind",
+   "meaning": {
+    "en": "the child"
+   }
+  },
+  {
+   "id": "jobs-match-12",
+   "de": "suchen",
+   "meaning": {
+    "en": "to look for"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "jobs-fill-1",
+   "type": "fill",
+   "text": "Ich arbeite … Koch.",
+   "answers": [
+    "als"
+   ],
+   "meaning": {
+    "en": "I work as a cook."
+   },
+   "why": {
+    "en": "The word before a job."
+   }
+  },
+  {
+   "id": "jobs-fill-2",
+   "type": "fill",
+   "text": "Sie arbeitet … Siemens.",
+   "answers": [
+    "bei"
+   ],
+   "meaning": {
+    "en": "She works at Siemens."
+   },
+   "why": {
+    "en": "The word before a company."
+   }
+  },
+  {
+   "id": "jobs-fill-3",
+   "type": "fill",
+   "cue": "Lehrer",
+   "text": "Anna ist ….",
+   "answers": [
+    "Lehrerin"
+   ],
+   "meaning": {
+    "en": "Anna is a teacher."
+   },
+   "why": {
+    "en": "Anna is a woman, so the job gets an ending."
+   }
+  },
+  {
+   "id": "jobs-fill-4",
+   "type": "fill",
+   "text": "Was sind Sie von …?",
+   "answers": [
+    "Beruf"
+   ],
+   "meaning": {
+    "en": "What is your job?"
+   }
+  },
+  {
+   "id": "jobs-fill-5",
+   "type": "fill",
+   "text": "Er ist nicht ….",
+   "answers": [
+    "verheiratet"
+   ],
+   "meaning": {
+    "en": "He is not married."
+   }
+  },
+  {
+   "id": "jobs-fill-6",
+   "type": "fill",
+   "cue": "Kind",
+   "text": "Ich habe zwei ….",
+   "answers": [
+    "Kinder"
+   ],
+   "meaning": {
+    "en": "I have two children."
+   },
+   "why": {
+    "en": "More than one child."
+   }
+  },
+  {
+   "id": "jobs-fill-7",
+   "type": "fill",
+   "cue": "Arzt",
+   "text": "Maria ist ….",
+   "answers": [
+    "Ärztin"
+   ],
+   "meaning": {
+    "en": "Maria is a doctor."
+   },
+   "why": {
+    "en": "A woman: the ending, and the A gets dots."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "jobs-build-1",
+   "type": "build",
+   "tiles": [
+    "was",
+    "machen",
+    "Sie",
+    "beruflich"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What do you do for a living?"
+   }
+  },
+  {
+   "id": "jobs-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "arbeite",
+    "als",
+    "Verkäufer",
+    "in",
+    "München"
+   ],
+   "end": ".",
+   "also": [
+    "Ich arbeite in München als Verkäufer."
+   ],
+   "meaning": {
+    "en": "I work as a shop assistant in Munich."
+   }
+  },
+  {
+   "id": "jobs-build-3",
+   "type": "build",
+   "tiles": [
+    "haben",
+    "Sie",
+    "Kinder"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have children?"
+   }
+  },
+  {
+   "id": "jobs-build-4",
+   "type": "build",
+   "tiles": [
+    "Tom",
+    "ist",
+    "nicht",
+    "verheiratet"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Tom is not married."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "jobs-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich bin Lehrer."
+   ],
+   "meaning": {
+    "en": "I am a teacher."
+   }
+  },
+  {
+   "id": "jobs-hear-2",
+   "type": "hear",
+   "answers": [
+    "Haben Sie Kinder?"
+   ],
+   "meaning": {
+    "en": "Do you have children?"
+   }
+  },
+  {
+   "id": "jobs-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich suche Arbeit."
+   ],
+   "meaning": {
+    "en": "I am looking for work."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "jobs-write-1",
+   "type": "write",
+   "answers": [
+    "Ich bin verheiratet."
+   ],
+   "meaning": {
+    "en": "I am married."
+   }
+  },
+  {
+   "id": "jobs-write-2",
+   "type": "write",
+   "answers": [
+    "Ich arbeite als Verkäuferin."
+   ],
+   "meaning": {
+    "en": "I work as a shop assistant. (a woman)"
+   }
+  },
+  {
+   "id": "jobs-write-3",
+   "type": "write",
+   "answers": [
+    "Ich habe keine Kinder."
+   ],
+   "meaning": {
+    "en": "I have no children."
+   }
+  },
+  {
+   "id": "jobs-write-4",
+   "type": "write",
+   "answers": [
+    "Was bist du von Beruf?",
+    "Was machst du beruflich?"
+   ],
+   "meaning": {
+    "en": "What is your job? (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "jobs-mixed-1",
+   "type": "fill",
+   "text": "Er arbeitet … München.",
+   "answers": [
+    "in"
+   ],
+   "meaning": {
+    "en": "He works in Munich."
+   }
+  },
+  {
+   "id": "jobs-mixed-2",
+   "type": "fill",
+   "text": "Was … Sie beruflich?",
+   "answers": [
+    "machen"
+   ],
+   "meaning": {
+    "en": "What do you do for a living?"
+   }
+  },
+  {
+   "id": "jobs-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "arbeite",
+    "bei",
+    "Siemens"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I work at Siemens."
+   }
+  },
+  {
+   "id": "jobs-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich habe zwei Kinder."
+   ],
+   "meaning": {
+    "en": "I have two children."
+   }
+  },
+  {
+   "id": "jobs-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er ist Arzt."
+   ],
+   "meaning": {
+    "en": "He is a doctor."
+   }
+  },
+  {
+   "id": "jobs-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich lebe allein.",
+    "Ich wohne allein."
+   ],
+   "meaning": {
+    "en": "I live alone."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich bin Koch und arbeite in München.",
+   "meaning": {
+    "en": "I am a cook and work in Munich."
+   }
+  },
+  {
+   "de": "Ich bin verheiratet und habe zwei Kinder.",
+   "meaning": {
+    "en": "I am married and have two children."
+   }
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "id": "compare",
+ "level": "A1.2",
+ "de": "Größer, besser, am besten",
+ "title": {
+  "en": "Comparing"
+ },
+ "summary": {
+  "en": "Bigger, better, the best: compare people, things and prices."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The rule"
+   },
+   "text": {
+    "en": "Add <de>er</de> to compare two. For the most put <de>am</de> in front and <de>sten</de> at the end."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "More"
+     },
+     {
+      "en": "Most"
+     }
+    ],
+    "rows": [
+     [
+      "klein",
+      "kleiner",
+      "am kleinsten"
+     ],
+     [
+      "schön",
+      "schöner",
+      "am schönsten"
+     ],
+     [
+      "billig",
+      "billiger",
+      "am billigsten"
+     ],
+     [
+      {
+       "en": "<de>schnell</de> (fast)"
+      },
+      "schneller",
+      "am schnellsten"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "With dots"
+   },
+   "text": {
+    "en": "Many short words with a, o or u get dots."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "More"
+     },
+     {
+      "en": "Most"
+     }
+    ],
+    "rows": [
+     [
+      "alt",
+      "älter",
+      "am ältesten"
+     ],
+     [
+      "groß",
+      "größer",
+      "am größten"
+     ],
+     [
+      "jung",
+      "jünger",
+      "am jüngsten"
+     ],
+     [
+      "lang",
+      "länger",
+      "am längsten"
+     ],
+     [
+      "warm",
+      "wärmer",
+      "am wärmsten"
+     ],
+     [
+      "teuer",
+      "teurer",
+      "am teuersten"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Learn these three by heart"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "More"
+     },
+     {
+      "en": "Most"
+     }
+    ],
+    "rows": [
+     [
+      "gut",
+      "besser",
+      "am besten"
+     ],
+     [
+      "viel",
+      "mehr",
+      "am meisten"
+     ],
+     [
+      "gern",
+      "lieber",
+      "am liebsten"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "<de>als</de> and <de>so … wie</de>"
+   },
+   "text": {
+    "en": "Different: <de>als</de>. The same: <de>so … wie</de>."
+   },
+   "lines": [
+    {
+     "de": "Berlin ist größer als Köln.",
+     "meaning": {
+      "en": "Berlin is bigger than Cologne."
+     }
+    },
+    {
+     "de": "Tom ist so alt wie Anna.",
+     "meaning": {
+      "en": "Tom is as old as Anna."
+     }
+    },
+    {
+     "de": "Der Rock ist nicht so teuer wie das Kleid.",
+     "meaning": {
+      "en": "The skirt is not as expensive as the dress."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Berlin ist größer wie Köln.",
+     "right": "Berlin ist größer als Köln.",
+     "why": {
+      "en": "Different things: <de>als</de>."
+     }
+    },
+    {
+     "wrong": "Er ist mehr alt.",
+     "right": "Er ist älter.",
+     "why": {
+      "en": "There is no word for \"more\" here, only <de>er</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What do you like better?"
+   },
+   "lines": [
+    {
+     "de": "Ich trinke lieber Tee als Kaffee.",
+     "meaning": {
+      "en": "I prefer tea to coffee."
+     }
+    },
+    {
+     "de": "Am liebsten trinke ich Wasser.",
+     "meaning": {
+      "en": "What I like drinking most is water."
+     }
+    },
+    {
+     "de": "Was gefällt dir besser?",
+     "meaning": {
+      "en": "What do you like better?"
+     }
+    },
+    {
+     "de": "Die blaue Hose gefällt mir am besten.",
+     "meaning": {
+      "en": "I like the blue trousers best."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "compare-match-1",
+   "de": "größer",
+   "meaning": {
+    "en": "bigger"
+   }
+  },
+  {
+   "id": "compare-match-2",
+   "de": "kleiner",
+   "meaning": {
+    "en": "smaller"
+   }
+  },
+  {
+   "id": "compare-match-3",
+   "de": "älter",
+   "meaning": {
+    "en": "older"
+   }
+  },
+  {
+   "id": "compare-match-4",
+   "de": "jünger",
+   "meaning": {
+    "en": "younger"
+   }
+  },
+  {
+   "id": "compare-match-5",
+   "de": "besser",
+   "meaning": {
+    "en": "better"
+   }
+  },
+  {
+   "id": "compare-match-6",
+   "de": "mehr",
+   "meaning": {
+    "en": "more"
+   }
+  },
+  {
+   "id": "compare-match-7",
+   "de": "lieber",
+   "meaning": {
+    "en": "rather, preferably"
+   }
+  },
+  {
+   "id": "compare-match-8",
+   "de": "am besten",
+   "meaning": {
+    "en": "the best"
+   }
+  },
+  {
+   "id": "compare-match-9",
+   "de": "am liebsten",
+   "meaning": {
+    "en": "most of all"
+   }
+  },
+  {
+   "id": "compare-match-10",
+   "de": "schnell",
+   "meaning": {
+    "en": "fast"
+   }
+  },
+  {
+   "id": "compare-match-11",
+   "de": "länger",
+   "meaning": {
+    "en": "longer"
+   }
+  },
+  {
+   "id": "compare-match-12",
+   "de": "billiger",
+   "meaning": {
+    "en": "cheaper"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "compare-fill-1",
+   "type": "fill",
+   "cue": "groß",
+   "text": "Berlin ist … als Köln.",
+   "answers": [
+    "größer"
+   ],
+   "meaning": {
+    "en": "Berlin is bigger than Cologne."
+   },
+   "why": {
+    "en": "Add <de>er</de>, with dots."
+   }
+  },
+  {
+   "id": "compare-fill-2",
+   "type": "fill",
+   "cue": "alt",
+   "text": "Mein Bruder ist … als ich.",
+   "answers": [
+    "älter"
+   ],
+   "meaning": {
+    "en": "My brother is older than I am."
+   },
+   "why": {
+    "en": "Add <de>er</de>, with dots."
+   }
+  },
+  {
+   "id": "compare-fill-3",
+   "type": "fill",
+   "text": "Der Zug ist schneller … der Bus.",
+   "answers": [
+    "als"
+   ],
+   "meaning": {
+    "en": "The train is faster than the bus."
+   },
+   "why": {
+    "en": "Different things."
+   }
+  },
+  {
+   "id": "compare-fill-4",
+   "type": "fill",
+   "text": "Tom ist so alt … Anna.",
+   "answers": [
+    "wie"
+   ],
+   "meaning": {
+    "en": "Tom is as old as Anna."
+   },
+   "why": {
+    "en": "The same."
+   }
+  },
+  {
+   "id": "compare-fill-5",
+   "type": "fill",
+   "cue": "gut",
+   "text": "Tee schmeckt mir … als Kaffee.",
+   "answers": [
+    "besser"
+   ],
+   "meaning": {
+    "en": "I like tea better than coffee."
+   },
+   "why": {
+    "en": "An irregular one."
+   }
+  },
+  {
+   "id": "compare-fill-6",
+   "type": "fill",
+   "cue": "gern",
+   "text": "Ich trinke … Tee.",
+   "answers": [
+    "lieber"
+   ],
+   "meaning": {
+    "en": "I prefer tea."
+   },
+   "why": {
+    "en": "An irregular one."
+   }
+  },
+  {
+   "id": "compare-fill-7",
+   "type": "fill",
+   "cue": "billig",
+   "text": "Diese Tasche ist am ….",
+   "answers": [
+    "billigsten"
+   ],
+   "meaning": {
+    "en": "This bag is the cheapest."
+   },
+   "why": {
+    "en": "Ends in <de>sten</de>."
+   }
+  },
+  {
+   "id": "compare-fill-8",
+   "type": "fill",
+   "cue": "viel",
+   "text": "Er arbeitet … als ich.",
+   "answers": [
+    "mehr"
+   ],
+   "meaning": {
+    "en": "He works more than I do."
+   },
+   "why": {
+    "en": "An irregular one."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "compare-build-1",
+   "type": "build",
+   "tiles": [
+    "meine",
+    "Schwester",
+    "ist",
+    "jünger",
+    "als",
+    "ich"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My sister is younger than I am."
+   }
+  },
+  {
+   "id": "compare-build-2",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Kleid",
+    "ist",
+    "so",
+    "teuer",
+    "wie",
+    "die",
+    "Hose"
+   ],
+   "end": ".",
+   "also": [
+    "Die Hose ist so teuer wie das Kleid."
+   ],
+   "meaning": {
+    "en": "The dress is as expensive as the trousers."
+   }
+  },
+  {
+   "id": "compare-build-3",
+   "type": "build",
+   "tiles": [
+    "was",
+    "gefällt",
+    "dir",
+    "besser"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What do you like better?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "compare-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich trinke lieber Kaffee."
+   ],
+   "meaning": {
+    "en": "I prefer coffee."
+   }
+  },
+  {
+   "id": "compare-hear-2",
+   "type": "hear",
+   "answers": [
+    "Diese Wohnung ist kleiner."
+   ],
+   "meaning": {
+    "en": "This flat is smaller."
+   }
+  },
+  {
+   "id": "compare-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das gefällt mir am besten."
+   ],
+   "meaning": {
+    "en": "I like that best."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "compare-write-1",
+   "type": "write",
+   "answers": [
+    "Der Bus ist billiger als der Zug."
+   ],
+   "meaning": {
+    "en": "The bus is cheaper than the train."
+   }
+  },
+  {
+   "id": "compare-write-2",
+   "type": "write",
+   "answers": [
+    "Ich bin älter als mein Bruder."
+   ],
+   "meaning": {
+    "en": "I am older than my brother."
+   }
+  },
+  {
+   "id": "compare-write-3",
+   "type": "write",
+   "answers": [
+    "Ich trinke lieber Tee."
+   ],
+   "meaning": {
+    "en": "I prefer to drink tea."
+   }
+  },
+  {
+   "id": "compare-write-4",
+   "type": "write",
+   "answers": [
+    "Anna ist so groß wie Tom.",
+    "Anna ist genauso groß wie Tom."
+   ],
+   "meaning": {
+    "en": "Anna is as tall as Tom."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "compare-mixed-1",
+   "type": "fill",
+   "cue": "warm",
+   "text": "Der Sommer ist … als der Winter.",
+   "answers": [
+    "wärmer"
+   ],
+   "meaning": {
+    "en": "Summer is warmer than winter."
+   },
+   "why": {
+    "en": "Add <de>er</de>, with dots."
+   }
+  },
+  {
+   "id": "compare-mixed-2",
+   "type": "fill",
+   "cue": "gern",
+   "text": "Am … esse ich Fisch.",
+   "answers": [
+    "liebsten"
+   ],
+   "meaning": {
+    "en": "What I like eating most is fish."
+   },
+   "why": {
+    "en": "An irregular one."
+   }
+  },
+  {
+   "id": "compare-mixed-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Auto",
+    "ist",
+    "schneller",
+    "als",
+    "das",
+    "Fahrrad"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The car is faster than the bicycle."
+   }
+  },
+  {
+   "id": "compare-mixed-4",
+   "type": "write",
+   "answers": [
+    "Köln ist kleiner als Berlin."
+   ],
+   "meaning": {
+    "en": "Cologne is smaller than Berlin."
+   }
+  },
+  {
+   "id": "compare-mixed-5",
+   "type": "write",
+   "answers": [
+    "Dieses Hotel ist besser."
+   ],
+   "meaning": {
+    "en": "This hotel is better."
+   }
+  },
+  {
+   "id": "compare-mixed-6",
+   "type": "write",
+   "answers": [
+    "Meine Mutter ist jünger als mein Vater."
+   ],
+   "meaning": {
+    "en": "My mother is younger than my father."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich finde die blaue Jacke schöner als die rote.",
+   "meaning": {
+    "en": "I find the blue jacket nicer than the red one."
+   }
+  },
+  {
+   "de": "Am liebsten trinke ich Kaffee.",
+   "meaning": {
+    "en": "What I like drinking most is coffee."
+   }
+  }
+ ]
+}

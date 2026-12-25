@@ -1,0 +1,641 @@
+{
+ "id": "dative-verbs",
+ "level": "A1.2",
+ "de": "Das gefällt mir",
+ "title": {
+  "en": "The dative: me, you, him"
+ },
+ "summary": {
+  "en": "With some verbs a person stands in the dative: <de>helfen</de>, <de>danken</de>, <de>gefallen</de>, <de>gehören</de>."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The words"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     {
+      "en": "Dative"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "ich",
+      "mir",
+      {
+       "en": "me, to me"
+      }
+     ],
+     [
+      "du",
+      "dir",
+      {
+       "en": "you"
+      }
+     ],
+     [
+      "er, es",
+      "ihm",
+      {
+       "en": "him, it"
+      }
+     ],
+     [
+      "sie",
+      "ihr",
+      {
+       "en": "her"
+      }
+     ],
+     [
+      "wir",
+      "uns",
+      {
+       "en": "us"
+      }
+     ],
+     [
+      "ihr",
+      "euch",
+      {
+       "en": "you (friends)"
+      }
+     ],
+     [
+      "sie",
+      "ihnen",
+      {
+       "en": "them"
+      }
+     ],
+     [
+      "Sie",
+      "Ihnen",
+      {
+       "en": "you (polite)"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Verbs that need it"
+   },
+   "text": {
+    "en": "In English these look different. In German the person is always in the dative."
+   },
+   "lines": [
+    {
+     "de": "helfen: Kannst du mir helfen?",
+     "meaning": {
+      "en": "to help: Can you help me?"
+     }
+    },
+    {
+     "de": "danken: Ich danke Ihnen.",
+     "meaning": {
+      "en": "to thank: I thank you. (polite)"
+     }
+    },
+    {
+     "de": "gefallen: Die Stadt gefällt mir.",
+     "meaning": {
+      "en": "to please: I like the town."
+     }
+    },
+    {
+     "de": "gehören: Das Buch gehört ihm.",
+     "meaning": {
+      "en": "to belong: The book belongs to him."
+     }
+    },
+    {
+     "de": "schmecken: Der Kuchen schmeckt uns.",
+     "meaning": {
+      "en": "to taste good: We like the cake."
+     }
+    },
+    {
+     "de": "passen: Die Hose passt mir.",
+     "meaning": {
+      "en": "to fit: The trousers fit me."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kannst du mich helfen?",
+     "right": "Kannst du mir helfen?",
+     "why": {
+      "en": "<de>helfen</de> needs <de>mir</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>gefallen</de> and <de>mögen</de>"
+   },
+   "text": {
+    "en": "With <de>gefallen</de> the thing does the pleasing. One thing: <de>gefällt</de>. Several things: <de>gefallen</de>."
+   },
+   "lines": [
+    {
+     "de": "Das Bild gefällt mir.",
+     "meaning": {
+      "en": "I like the picture."
+     }
+    },
+    {
+     "de": "Die Bilder gefallen mir.",
+     "meaning": {
+      "en": "I like the pictures."
+     }
+    },
+    {
+     "de": "Gefällt dir das Hotel?",
+     "meaning": {
+      "en": "Do you like the hotel? (to a friend)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fixed sentences"
+   },
+   "lines": [
+    {
+     "de": "Wie geht es ihm?",
+     "meaning": {
+      "en": "How is he?"
+     }
+    },
+    {
+     "de": "Es geht ihr gut.",
+     "meaning": {
+      "en": "She is well."
+     }
+    },
+    {
+     "de": "Mir ist kalt.",
+     "meaning": {
+      "en": "I am cold."
+     }
+    },
+    {
+     "de": "Das tut mir leid.",
+     "meaning": {
+      "en": "I am sorry about that."
+     }
+    },
+    {
+     "de": "Er hilft den Kindern.",
+     "meaning": {
+      "en": "He helps the children."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "dative-verbs-match-1",
+   "de": "mir",
+   "meaning": {
+    "en": "(to) me"
+   }
+  },
+  {
+   "id": "dative-verbs-match-2",
+   "de": "dir",
+   "meaning": {
+    "en": "(to) you (one friend)"
+   }
+  },
+  {
+   "id": "dative-verbs-match-3",
+   "de": "ihm",
+   "meaning": {
+    "en": "(to) him"
+   }
+  },
+  {
+   "id": "dative-verbs-match-4",
+   "de": "uns",
+   "meaning": {
+    "en": "(to) us"
+   }
+  },
+  {
+   "id": "dative-verbs-match-5",
+   "de": "Ihnen",
+   "meaning": {
+    "en": "(to) you (polite)"
+   }
+  },
+  {
+   "id": "dative-verbs-match-6",
+   "de": "helfen",
+   "meaning": {
+    "en": "to help"
+   }
+  },
+  {
+   "id": "dative-verbs-match-7",
+   "de": "danken",
+   "meaning": {
+    "en": "to thank"
+   }
+  },
+  {
+   "id": "dative-verbs-match-8",
+   "de": "gefallen",
+   "meaning": {
+    "en": "to please"
+   }
+  },
+  {
+   "id": "dative-verbs-match-9",
+   "de": "gehören",
+   "meaning": {
+    "en": "to belong"
+   }
+  },
+  {
+   "id": "dative-verbs-match-10",
+   "de": "schmecken",
+   "meaning": {
+    "en": "to taste good"
+   }
+  },
+  {
+   "id": "dative-verbs-match-11",
+   "de": "passen",
+   "meaning": {
+    "en": "to fit"
+   }
+  },
+  {
+   "id": "dative-verbs-match-12",
+   "de": "kalt",
+   "meaning": {
+    "en": "cold"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "dative-verbs-fill-1",
+   "type": "fill",
+   "text": "Kannst du … helfen?",
+   "answers": [
+    "mir"
+   ],
+   "meaning": {
+    "en": "Can you help me?"
+   },
+   "why": {
+    "en": "<de>ich</de> in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-2",
+   "type": "fill",
+   "text": "Die Stadt gefällt ….",
+   "answers": [
+    "mir"
+   ],
+   "meaning": {
+    "en": "I like the town."
+   },
+   "why": {
+    "en": "<de>ich</de> in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-3",
+   "type": "fill",
+   "text": "Das Buch gehört ….",
+   "answers": [
+    "ihm"
+   ],
+   "meaning": {
+    "en": "The book belongs to him."
+   },
+   "why": {
+    "en": "<de>er</de> in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-4",
+   "type": "fill",
+   "text": "Wie geht es …?",
+   "answers": [
+    "ihr"
+   ],
+   "meaning": {
+    "en": "How is she?"
+   },
+   "why": {
+    "en": "<de>sie</de> for \"she\" in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-5",
+   "type": "fill",
+   "text": "Ich danke ….",
+   "answers": [
+    "Ihnen"
+   ],
+   "meaning": {
+    "en": "I thank you. (polite)"
+   },
+   "why": {
+    "en": "<de>Sie</de> in the dative, with a capital."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-6",
+   "type": "fill",
+   "cue": "gefallen",
+   "text": "Das Bild … mir.",
+   "answers": [
+    "gefällt"
+   ],
+   "meaning": {
+    "en": "I like the picture."
+   },
+   "why": {
+    "en": "One thing. The a gets dots."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-7",
+   "type": "fill",
+   "cue": "gefallen",
+   "text": "Die Bilder … uns.",
+   "answers": [
+    "gefallen"
+   ],
+   "meaning": {
+    "en": "We like the pictures."
+   },
+   "why": {
+    "en": "Several things."
+   }
+  },
+  {
+   "id": "dative-verbs-fill-8",
+   "type": "fill",
+   "cue": "gehören",
+   "text": "… das Handy dir?",
+   "answers": [
+    "Gehört"
+   ],
+   "meaning": {
+    "en": "Does the mobile phone belong to you?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "dative-verbs-build-1",
+   "type": "build",
+   "tiles": [
+    "kannst",
+    "du",
+    "mir",
+    "bitte",
+    "helfen"
+   ],
+   "end": "?",
+   "also": [
+    "Kannst du mir helfen, bitte?"
+   ],
+   "meaning": {
+    "en": "Can you help me, please?"
+   }
+  },
+  {
+   "id": "dative-verbs-build-2",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Essen",
+    "schmeckt",
+    "uns",
+    "sehr",
+    "gut"
+   ],
+   "end": ".",
+   "also": [
+    "Uns schmeckt das Essen sehr gut."
+   ],
+   "meaning": {
+    "en": "We like the food very much."
+   }
+  },
+  {
+   "id": "dative-verbs-build-3",
+   "type": "build",
+   "tiles": [
+    "gefällt",
+    "dir",
+    "die",
+    "Wohnung"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you like the flat?"
+   }
+  },
+  {
+   "id": "dative-verbs-build-4",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Tasche",
+    "gehört",
+    "meiner",
+    "Mutter"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The bag belongs to my mother."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "dative-verbs-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das gefällt mir."
+   ],
+   "meaning": {
+    "en": "I like that."
+   }
+  },
+  {
+   "id": "dative-verbs-hear-2",
+   "type": "hear",
+   "answers": [
+    "Kann ich Ihnen helfen?"
+   ],
+   "meaning": {
+    "en": "Can I help you? (polite)"
+   }
+  },
+  {
+   "id": "dative-verbs-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wie geht es ihm?"
+   ],
+   "meaning": {
+    "en": "How is he?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "dative-verbs-write-1",
+   "type": "write",
+   "answers": [
+    "Kannst du mir helfen?"
+   ],
+   "meaning": {
+    "en": "Can you help me? (to a friend)"
+   }
+  },
+  {
+   "id": "dative-verbs-write-2",
+   "type": "write",
+   "answers": [
+    "Das Handy gehört mir."
+   ],
+   "meaning": {
+    "en": "The mobile phone belongs to me."
+   }
+  },
+  {
+   "id": "dative-verbs-write-3",
+   "type": "write",
+   "answers": [
+    "Die Stadt gefällt mir.",
+    "Mir gefällt die Stadt."
+   ],
+   "meaning": {
+    "en": "I like the town. (with <de>gefallen</de>)"
+   }
+  },
+  {
+   "id": "dative-verbs-write-4",
+   "type": "write",
+   "answers": [
+    "Ich danke dir."
+   ],
+   "meaning": {
+    "en": "I thank you. (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "dative-verbs-mixed-1",
+   "type": "fill",
+   "text": "Der Kuchen schmeckt ….",
+   "answers": [
+    "mir"
+   ],
+   "meaning": {
+    "en": "I like the cake."
+   },
+   "why": {
+    "en": "<de>ich</de> in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-mixed-2",
+   "type": "fill",
+   "text": "Wir helfen ….",
+   "answers": [
+    "euch"
+   ],
+   "meaning": {
+    "en": "We are helping you. (two friends)"
+   },
+   "why": {
+    "en": "<de>ihr</de> in the dative."
+   }
+  },
+  {
+   "id": "dative-verbs-mixed-3",
+   "type": "build",
+   "tiles": [
+    "kann",
+    "ich",
+    "Ihnen",
+    "helfen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can I help you? (polite)"
+   }
+  },
+  {
+   "id": "dative-verbs-mixed-4",
+   "type": "write",
+   "answers": [
+    "Das Auto gehört uns."
+   ],
+   "meaning": {
+    "en": "The car belongs to us."
+   }
+  },
+  {
+   "id": "dative-verbs-mixed-5",
+   "type": "write",
+   "answers": [
+    "Es geht ihm gut.",
+    "Ihm geht es gut."
+   ],
+   "meaning": {
+    "en": "He is well."
+   }
+  },
+  {
+   "id": "dative-verbs-mixed-6",
+   "type": "write",
+   "answers": [
+    "Gefällt dir das Bild?"
+   ],
+   "meaning": {
+    "en": "Do you like the picture? (to a friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Können Sie mir bitte helfen?",
+   "meaning": {
+    "en": "Can you help me, please?"
+   }
+  },
+  {
+   "de": "Die Wohnung gefällt mir sehr gut.",
+   "meaning": {
+    "en": "I like the flat very much."
+   }
+  }
+ ]
+}

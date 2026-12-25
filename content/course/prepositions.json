@@ -1,0 +1,673 @@
+{
+ "id": "prepositions",
+ "level": "A1.2",
+ "de": "Aus, bei, mit, nach, seit, von, zu",
+ "title": {
+  "en": "Little words and their case"
+ },
+ "summary": {
+  "en": "Seven words always take the dative, five always take the accusative."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Always dative"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Meaning"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "aus",
+      {
+       "en": "from, out of"
+      },
+      "aus dem Haus"
+     ],
+     [
+      "bei",
+      {
+       "en": "at, near, with"
+      },
+      "bei meiner Mutter"
+     ],
+     [
+      "mit",
+      {
+       "en": "with, by"
+      },
+      "mit dem Auto"
+     ],
+     [
+      "nach",
+      {
+       "en": "after, to"
+      },
+      "nach der Schule"
+     ],
+     [
+      "seit",
+      {
+       "en": "since, for"
+      },
+      "seit einem Jahr"
+     ],
+     [
+      "von",
+      {
+       "en": "from, of"
+      },
+      "von meinem Chef"
+     ],
+     [
+      "zu",
+      {
+       "en": "to"
+      },
+      "zu meiner Schwester"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Always accusative"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Meaning"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "für",
+      {
+       "en": "for"
+      },
+      "für den Chef"
+     ],
+     [
+      "ohne",
+      {
+       "en": "without"
+      },
+      "ohne einen Stift"
+     ],
+     [
+      "durch",
+      {
+       "en": "through"
+      },
+      "durch den Park"
+     ],
+     [
+      "gegen",
+      {
+       "en": "against"
+      },
+      "gegen die Wand"
+     ],
+     [
+      "um",
+      {
+       "en": "around"
+      },
+      "um den Tisch"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Three that join"
+   },
+   "lines": [
+    {
+     "de": "beim Arzt",
+     "meaning": {
+      "en": "at the doctor's (<de>bei dem</de>)"
+     }
+    },
+    {
+     "de": "vom Bahnhof",
+     "meaning": {
+      "en": "from the station (<de>von dem</de>)"
+     }
+    },
+    {
+     "de": "zum Bus, zur Arbeit",
+     "meaning": {
+      "en": "to the bus, to work (<de>zu dem</de>, <de>zu der</de>)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>bei</de>"
+   },
+   "text": {
+    "en": "<de>bei</de> is where you are when you are with a person or work for a company."
+   },
+   "lines": [
+    {
+     "de": "Ich wohne bei meinen Eltern.",
+     "meaning": {
+      "en": "I live with my parents."
+     }
+    },
+    {
+     "de": "Ich bin beim Arzt.",
+     "meaning": {
+      "en": "I am at the doctor's."
+     }
+    },
+    {
+     "de": "Er arbeitet bei der Post.",
+     "meaning": {
+      "en": "He works at the post office."
+     }
+    },
+    {
+     "de": "Potsdam liegt bei Berlin.",
+     "meaning": {
+      "en": "Potsdam is near Berlin."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich gehe bei meiner Schwester.",
+     "right": "Ich gehe zu meiner Schwester.",
+     "why": {
+      "en": "Going there is <de>zu</de>, being there is <de>bei</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "More examples"
+   },
+   "lines": [
+    {
+     "de": "Ich komme gerade von der Arbeit.",
+     "meaning": {
+      "en": "I am just coming from work."
+     }
+    },
+    {
+     "de": "Wir gehen durch den Park.",
+     "meaning": {
+      "en": "We are walking through the park."
+     }
+    },
+    {
+     "de": "Wir sitzen um den Tisch.",
+     "meaning": {
+      "en": "We are sitting around the table."
+     }
+    },
+    {
+     "de": "Seit einer Woche bin ich krank.",
+     "meaning": {
+      "en": "I have been ill for a week."
+     }
+    },
+    {
+     "de": "Das Geschenk ist von meinem Bruder.",
+     "meaning": {
+      "en": "The present is from my brother."
+     }
+    },
+    {
+     "de": "Mit wem gehst du ins Kino?",
+     "meaning": {
+      "en": "Who are you going to the cinema with?"
+     }
+    },
+    {
+     "de": "Für wen ist das?",
+     "meaning": {
+      "en": "Who is that for?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "prepositions-match-1",
+   "de": "aus",
+   "meaning": {
+    "en": "from, out of"
+   }
+  },
+  {
+   "id": "prepositions-match-2",
+   "de": "bei",
+   "meaning": {
+    "en": "at, with (a person)"
+   }
+  },
+  {
+   "id": "prepositions-match-3",
+   "de": "seit",
+   "meaning": {
+    "en": "since"
+   }
+  },
+  {
+   "id": "prepositions-match-4",
+   "de": "von",
+   "meaning": {
+    "en": "from, of"
+   }
+  },
+  {
+   "id": "prepositions-match-5",
+   "de": "durch",
+   "meaning": {
+    "en": "through"
+   }
+  },
+  {
+   "id": "prepositions-match-6",
+   "de": "gegen",
+   "meaning": {
+    "en": "against"
+   }
+  },
+  {
+   "id": "prepositions-match-7",
+   "de": "um",
+   "meaning": {
+    "en": "around"
+   }
+  },
+  {
+   "id": "prepositions-match-8",
+   "de": "der Chef",
+   "meaning": {
+    "en": "the boss (man)"
+   }
+  },
+  {
+   "id": "prepositions-match-9",
+   "de": "das Geschenk",
+   "meaning": {
+    "en": "the present"
+   }
+  },
+  {
+   "id": "prepositions-match-10",
+   "de": "mit wem?",
+   "meaning": {
+    "en": "with whom?"
+   }
+  },
+  {
+   "id": "prepositions-match-11",
+   "de": "für wen?",
+   "meaning": {
+    "en": "for whom?"
+   }
+  },
+  {
+   "id": "prepositions-match-12",
+   "de": "gerade",
+   "meaning": {
+    "en": "just now"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "prepositions-fill-1",
+   "type": "fill",
+   "text": "Ich fahre mit … Auto.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "I go by car."
+   },
+   "why": {
+    "en": "<de>mit</de> and <de>das Auto</de>: the dative."
+   }
+  },
+  {
+   "id": "prepositions-fill-2",
+   "type": "fill",
+   "text": "Ich wohne … meinen Eltern.",
+   "answers": [
+    "bei"
+   ],
+   "meaning": {
+    "en": "I live with my parents."
+   },
+   "why": {
+    "en": "Being there."
+   }
+  },
+  {
+   "id": "prepositions-fill-3",
+   "type": "fill",
+   "text": "Ich gehe … meiner Schwester.",
+   "answers": [
+    "zu"
+   ],
+   "meaning": {
+    "en": "I am going to my sister's."
+   },
+   "why": {
+    "en": "Going there."
+   }
+  },
+  {
+   "id": "prepositions-fill-4",
+   "type": "fill",
+   "text": "Das ist für … Chef.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "That is for the boss."
+   },
+   "why": {
+    "en": "<de>für</de> and <de>der Chef</de>: the accusative."
+   }
+  },
+  {
+   "id": "prepositions-fill-5",
+   "type": "fill",
+   "text": "Ich bin … Arzt.",
+   "answers": [
+    "beim"
+   ],
+   "meaning": {
+    "en": "I am at the doctor's."
+   },
+   "why": {
+    "en": "<de>bei</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "prepositions-fill-6",
+   "type": "fill",
+   "text": "Wir gehen durch … Park.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "We are walking through the park."
+   },
+   "why": {
+    "en": "<de>durch</de> and <de>der Park</de>: the accusative."
+   }
+  },
+  {
+   "id": "prepositions-fill-7",
+   "type": "fill",
+   "text": "Ich komme … der Arbeit.",
+   "answers": [
+    "von"
+   ],
+   "meaning": {
+    "en": "I am coming from work."
+   }
+  },
+  {
+   "id": "prepositions-fill-8",
+   "type": "fill",
+   "cue": "ein",
+   "text": "Seit … Jahr wohne ich hier.",
+   "answers": [
+    "einem"
+   ],
+   "meaning": {
+    "en": "I have lived here for a year."
+   },
+   "why": {
+    "en": "<de>seit</de> and <de>das Jahr</de>: the dative."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "prepositions-build-1",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Geschenk",
+    "ist",
+    "von",
+    "meinem",
+    "Bruder"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The present is from my brother."
+   }
+  },
+  {
+   "id": "prepositions-build-2",
+   "type": "build",
+   "tiles": [
+    "mit",
+    "wem",
+    "gehst",
+    "du",
+    "ins Kino"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Who are you going to the cinema with?"
+   }
+  },
+  {
+   "id": "prepositions-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "gehe",
+    "heute",
+    "zu",
+    "meiner",
+    "Mutter"
+   ],
+   "end": ".",
+   "also": [
+    "Heute gehe ich zu meiner Mutter."
+   ],
+   "meaning": {
+    "en": "Today I am going to my mother's."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "prepositions-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich bin beim Arzt."
+   ],
+   "meaning": {
+    "en": "I am at the doctor's."
+   }
+  },
+  {
+   "id": "prepositions-hear-2",
+   "type": "hear",
+   "answers": [
+    "Für wen ist das Geschenk?"
+   ],
+   "meaning": {
+    "en": "Who is the present for?"
+   }
+  },
+  {
+   "id": "prepositions-hear-3",
+   "type": "hear",
+   "answers": [
+    "Er kommt aus dem Haus."
+   ],
+   "meaning": {
+    "en": "He is coming out of the house."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "prepositions-write-1",
+   "type": "write",
+   "answers": [
+    "Ich wohne bei meinen Eltern.",
+    "Ich lebe bei meinen Eltern."
+   ],
+   "meaning": {
+    "en": "I live with my parents."
+   }
+  },
+  {
+   "id": "prepositions-write-2",
+   "type": "write",
+   "answers": [
+    "Das Geschenk ist für meinen Vater."
+   ],
+   "meaning": {
+    "en": "The present is for my father."
+   }
+  },
+  {
+   "id": "prepositions-write-3",
+   "type": "write",
+   "answers": [
+    "Ich gehe zur Arbeit."
+   ],
+   "meaning": {
+    "en": "I am going to work. (on foot)"
+   }
+  },
+  {
+   "id": "prepositions-write-4",
+   "type": "write",
+   "answers": [
+    "Wir gehen durch den Park."
+   ],
+   "meaning": {
+    "en": "We are walking through the park."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "prepositions-mixed-1",
+   "type": "fill",
+   "text": "Er kommt … Bahnhof.",
+   "answers": [
+    "vom"
+   ],
+   "meaning": {
+    "en": "He is coming from the station."
+   },
+   "why": {
+    "en": "<de>von</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "prepositions-mixed-2",
+   "type": "fill",
+   "cue": "ihr",
+   "text": "Sie geht ohne … Mann.",
+   "answers": [
+    "ihren"
+   ],
+   "meaning": {
+    "en": "She is going without her husband."
+   },
+   "why": {
+    "en": "<de>ohne</de> and <de>der Mann</de>: the accusative."
+   }
+  },
+  {
+   "id": "prepositions-mixed-3",
+   "type": "build",
+   "tiles": [
+    "seit",
+    "einer",
+    "Woche",
+    "ist",
+    "er",
+    "krank"
+   ],
+   "end": ".",
+   "also": [
+    "Er ist seit einer Woche krank."
+   ],
+   "meaning": {
+    "en": "He has been ill for a week."
+   }
+  },
+  {
+   "id": "prepositions-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich bin bei meiner Schwester."
+   ],
+   "meaning": {
+    "en": "I am at my sister's."
+   }
+  },
+  {
+   "id": "prepositions-mixed-5",
+   "type": "write",
+   "answers": [
+    "Für wen ist das?"
+   ],
+   "meaning": {
+    "en": "Who is that for?"
+   }
+  },
+  {
+   "id": "prepositions-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wir sitzen um den Tisch."
+   ],
+   "meaning": {
+    "en": "We are sitting around the table."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich fahre mit dem Bus zur Arbeit.",
+   "meaning": {
+    "en": "I go to work by bus."
+   }
+  },
+  {
+   "de": "Das Geschenk ist für meine Tochter.",
+   "meaning": {
+    "en": "The present is for my daughter."
+   }
+  }
+ ]
+}

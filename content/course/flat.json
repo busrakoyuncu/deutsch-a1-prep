@@ -1,0 +1,663 @@
+{
+ "id": "flat",
+ "level": "A1.2",
+ "de": "Meine Wohnung",
+ "title": {
+  "en": "Flats and renting"
+ },
+ "summary": {
+  "en": "Describe a flat, understand an advert and talk to a landlord."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The rooms"
+   },
+   "lines": [
+    {
+     "de": "das Wohnzimmer",
+     "meaning": {
+      "en": "the living room"
+     }
+    },
+    {
+     "de": "das Schlafzimmer",
+     "meaning": {
+      "en": "the bedroom"
+     }
+    },
+    {
+     "de": "das Kinderzimmer",
+     "meaning": {
+      "en": "the children's room"
+     }
+    },
+    {
+     "de": "das Bad, die Toilette",
+     "meaning": {
+      "en": "the bathroom, the toilet"
+     }
+    },
+    {
+     "de": "der Flur, der Balkon",
+     "meaning": {
+      "en": "the hall, the balcony"
+     }
+    },
+    {
+     "de": "der Keller, der Garten",
+     "meaning": {
+      "en": "the cellar, the garden"
+     }
+    },
+    {
+     "de": "das Fenster, die Treppe",
+     "meaning": {
+      "en": "the window, the stairs"
+     }
+    },
+    {
+     "de": "der Kühlschrank, der Herd",
+     "meaning": {
+      "en": "the fridge, the cooker"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What is it like?"
+   },
+   "lines": [
+    {
+     "de": "hell, dunkel",
+     "meaning": {
+      "en": "bright, dark"
+     }
+    },
+    {
+     "de": "breit, schmal",
+     "meaning": {
+      "en": "wide, narrow"
+     }
+    },
+    {
+     "de": "lang, kurz",
+     "meaning": {
+      "en": "long, short"
+     }
+    },
+    {
+     "de": "hässlich, gemütlich",
+     "meaning": {
+      "en": "ugly, cosy"
+     }
+    },
+    {
+     "de": "Das Wohnzimmer ist hell und groß.",
+     "meaning": {
+      "en": "The living room is bright and big."
+     }
+    },
+    {
+     "de": "Die Wohnung hat drei Zimmer.",
+     "meaning": {
+      "en": "The flat has three rooms."
+     }
+    },
+    {
+     "de": "Sie ist siebzig Quadratmeter groß.",
+     "meaning": {
+      "en": "It is seventy square metres."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Renting"
+   },
+   "lines": [
+    {
+     "de": "die Miete",
+     "meaning": {
+      "en": "the rent"
+     }
+    },
+    {
+     "de": "die Nebenkosten",
+     "meaning": {
+      "en": "the extra costs (water, heating)"
+     }
+    },
+    {
+     "de": "der Vermieter, die Vermieterin",
+     "meaning": {
+      "en": "the landlord, the landlady"
+     }
+    },
+    {
+     "de": "der Nachbar, die Nachbarin",
+     "meaning": {
+      "en": "the neighbour (man, woman)"
+     }
+    },
+    {
+     "de": "mieten",
+     "meaning": {
+      "en": "to rent"
+     }
+    },
+    {
+     "de": "umziehen",
+     "meaning": {
+      "en": "to move house"
+     }
+    },
+    {
+     "de": "Wir ziehen im Mai um.",
+     "meaning": {
+      "en": "We are moving house in May."
+     }
+    },
+    {
+     "de": "Wie hoch ist die Miete?",
+     "meaning": {
+      "en": "How high is the rent?"
+     }
+    },
+    {
+     "de": "Ist die Wohnung noch frei?",
+     "meaning": {
+      "en": "Is the flat still free?"
+     }
+    },
+    {
+     "de": "Wann kann ich die Wohnung sehen?",
+     "meaning": {
+      "en": "When can I see the flat?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Reading an advert"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "In the advert"
+     },
+     {
+      "en": "In full"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "3-Zi.-Whg.",
+      "Drei-Zimmer-Wohnung",
+      {
+       "en": "three-room flat"
+      }
+     ],
+     [
+      "70 m²",
+      "Quadratmeter",
+      {
+       "en": "square metres"
+      }
+     ],
+     [
+      "NK",
+      "Nebenkosten",
+      {
+       "en": "extra costs"
+      }
+     ],
+     [
+      "EG",
+      "Erdgeschoss",
+      {
+       "en": "ground floor"
+      }
+     ],
+     [
+      "2. Stock",
+      "zweiter Stock",
+      {
+       "en": "second floor"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Where do you live?"
+   },
+   "lines": [
+    {
+     "de": "Ich wohne im ersten Stock.",
+     "meaning": {
+      "en": "I live on the first floor."
+     }
+    },
+    {
+     "de": "Die Wohnung liegt im Zentrum.",
+     "meaning": {
+      "en": "The flat is in the centre."
+     }
+    },
+    {
+     "de": "Es gibt einen Balkon, aber keinen Garten.",
+     "meaning": {
+      "en": "There is a balcony, but no garden."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "flat-match-1",
+   "de": "das Wohnzimmer",
+   "meaning": {
+    "en": "the living room"
+   }
+  },
+  {
+   "id": "flat-match-2",
+   "de": "das Schlafzimmer",
+   "meaning": {
+    "en": "the bedroom"
+   }
+  },
+  {
+   "id": "flat-match-3",
+   "de": "das Bad",
+   "meaning": {
+    "en": "the bathroom"
+   }
+  },
+  {
+   "id": "flat-match-4",
+   "de": "der Balkon",
+   "meaning": {
+    "en": "the balcony"
+   }
+  },
+  {
+   "id": "flat-match-5",
+   "de": "der Keller",
+   "meaning": {
+    "en": "the cellar"
+   }
+  },
+  {
+   "id": "flat-match-6",
+   "de": "das Fenster",
+   "meaning": {
+    "en": "the window"
+   }
+  },
+  {
+   "id": "flat-match-7",
+   "de": "der Kühlschrank",
+   "meaning": {
+    "en": "the fridge"
+   }
+  },
+  {
+   "id": "flat-match-8",
+   "de": "die Miete",
+   "meaning": {
+    "en": "the rent"
+   }
+  },
+  {
+   "id": "flat-match-9",
+   "de": "der Vermieter",
+   "meaning": {
+    "en": "the landlord"
+   }
+  },
+  {
+   "id": "flat-match-10",
+   "de": "der Nachbar",
+   "meaning": {
+    "en": "the neighbour"
+   }
+  },
+  {
+   "id": "flat-match-11",
+   "de": "hell",
+   "meaning": {
+    "en": "bright"
+   }
+  },
+  {
+   "id": "flat-match-12",
+   "de": "dunkel",
+   "meaning": {
+    "en": "dark"
+   }
+  },
+  {
+   "id": "flat-match-13",
+   "de": "kurz",
+   "meaning": {
+    "en": "short"
+   }
+  },
+  {
+   "id": "flat-match-14",
+   "de": "umziehen",
+   "meaning": {
+    "en": "to move house"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "flat-fill-1",
+   "type": "fill",
+   "text": "Die Wohnung hat drei ….",
+   "answers": [
+    "Zimmer"
+   ],
+   "meaning": {
+    "en": "The flat has three rooms."
+   }
+  },
+  {
+   "id": "flat-fill-2",
+   "type": "fill",
+   "text": "Wie hoch ist die …?",
+   "answers": [
+    "Miete"
+   ],
+   "meaning": {
+    "en": "How high is the rent?"
+   }
+  },
+  {
+   "id": "flat-fill-3",
+   "type": "fill",
+   "text": "Ist die Wohnung noch …?",
+   "answers": [
+    "frei"
+   ],
+   "meaning": {
+    "en": "Is the flat still free?"
+   }
+  },
+  {
+   "id": "flat-fill-4",
+   "type": "fill",
+   "text": "Das Bad ist nicht …, es ist dunkel.",
+   "answers": [
+    "hell"
+   ],
+   "meaning": {
+    "en": "The bathroom is not bright, it is dark."
+   }
+  },
+  {
+   "id": "flat-fill-5",
+   "type": "fill",
+   "cue": "umziehen",
+   "text": "Wir ziehen im Mai ….",
+   "answers": [
+    "um"
+   ],
+   "meaning": {
+    "en": "We are moving house in May."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "flat-fill-6",
+   "type": "fill",
+   "text": "Es gibt … Balkon.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "There is a balcony."
+   },
+   "why": {
+    "en": "<de>der Balkon</de> is the object of <de>es gibt</de>."
+   }
+  },
+  {
+   "id": "flat-fill-7",
+   "type": "fill",
+   "text": "Ich wohne im ersten ….",
+   "answers": [
+    "Stock"
+   ],
+   "meaning": {
+    "en": "I live on the first floor."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "flat-build-1",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Wohnung",
+    "hat",
+    "einen",
+    "Balkon"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The flat has a balcony."
+   }
+  },
+  {
+   "id": "flat-build-2",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "kann",
+    "ich",
+    "die",
+    "Wohnung",
+    "sehen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When can I see the flat?"
+   }
+  },
+  {
+   "id": "flat-build-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Wohnzimmer",
+    "ist",
+    "groß",
+    "und",
+    "hell"
+   ],
+   "end": ".",
+   "also": [
+    "Das Wohnzimmer ist hell und groß."
+   ],
+   "meaning": {
+    "en": "The living room is big and bright."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "flat-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ist die Wohnung noch frei?"
+   ],
+   "meaning": {
+    "en": "Is the flat still free?"
+   }
+  },
+  {
+   "id": "flat-hear-2",
+   "type": "hear",
+   "answers": [
+    "Die Miete ist zu hoch."
+   ],
+   "meaning": {
+    "en": "The rent is too high."
+   }
+  },
+  {
+   "id": "flat-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das Schlafzimmer ist sehr klein."
+   ],
+   "meaning": {
+    "en": "The bedroom is very small."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "flat-write-1",
+   "type": "write",
+   "answers": [
+    "Die Wohnung hat zwei Zimmer."
+   ],
+   "meaning": {
+    "en": "The flat has two rooms."
+   }
+  },
+  {
+   "id": "flat-write-2",
+   "type": "write",
+   "answers": [
+    "Wie hoch ist die Miete?"
+   ],
+   "meaning": {
+    "en": "How high is the rent?"
+   }
+  },
+  {
+   "id": "flat-write-3",
+   "type": "write",
+   "answers": [
+    "Das Bad ist dunkel."
+   ],
+   "meaning": {
+    "en": "The bathroom is dark."
+   }
+  },
+  {
+   "id": "flat-write-4",
+   "type": "write",
+   "answers": [
+    "Wir haben einen Garten."
+   ],
+   "meaning": {
+    "en": "We have a garden."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "flat-mixed-1",
+   "type": "fill",
+   "text": "Der … ist in der Küche.",
+   "answers": [
+    "Kühlschrank"
+   ],
+   "meaning": {
+    "en": "The fridge is in the kitchen."
+   }
+  },
+  {
+   "id": "flat-mixed-2",
+   "type": "fill",
+   "text": "Mein … ist sehr nett.",
+   "answers": [
+    "Nachbar"
+   ],
+   "meaning": {
+    "en": "My neighbour is very nice. (a man)"
+   }
+  },
+  {
+   "id": "flat-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "ziehen",
+    "im",
+    "Sommer",
+    "um"
+   ],
+   "end": ".",
+   "also": [
+    "Im Sommer ziehen wir um."
+   ],
+   "meaning": {
+    "en": "We are moving house in the summer."
+   }
+  },
+  {
+   "id": "flat-mixed-4",
+   "type": "write",
+   "answers": [
+    "Die Wohnung ist hell."
+   ],
+   "meaning": {
+    "en": "The flat is bright."
+   }
+  },
+  {
+   "id": "flat-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ist das Zimmer noch frei?"
+   ],
+   "meaning": {
+    "en": "Is the room still free?"
+   }
+  },
+  {
+   "id": "flat-mixed-6",
+   "type": "write",
+   "answers": [
+    "Die Wohnung hat keinen Keller.",
+    "Es gibt keinen Keller."
+   ],
+   "meaning": {
+    "en": "The flat has no cellar."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, ist die Wohnung noch frei?",
+   "meaning": {
+    "en": "Good day, is the flat still free?"
+   }
+  },
+  {
+   "de": "Wie hoch ist die Miete?",
+   "meaning": {
+    "en": "How high is the rent?"
+   }
+  }
+ ]
+}

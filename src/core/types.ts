@@ -32,7 +32,13 @@ export interface CivicsAttempt extends Answered {
   examPart: 'lid';
 }
 
-export type StoredAttempt = Attempt | CivicsAttempt;
+/** One answer in the A1 topics. They have their own count and change neither the exam nor the civics test. */
+export interface CourseAttempt extends Answered {
+  track: 'course';
+  examPart: 'course';
+}
+
+export type StoredAttempt = Attempt | CivicsAttempt | CourseAttempt;
 
 /** 1 = did not know, 2 = almost, 3 = knew it */
 export type VocabRating = 1 | 2 | 3;

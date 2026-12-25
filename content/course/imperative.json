@@ -1,0 +1,672 @@
+{
+ "id": "imperative",
+ "level": "A1.2",
+ "de": "Mach das bitte!",
+ "title": {
+  "en": "Telling someone to do something"
+ },
+ "summary": {
+  "en": "Requests, advice and instructions to one friend, to several friends and politely."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Three forms"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "To whom"
+     },
+     {
+      "en": "How"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "polite"
+      },
+      {
+       "en": "verb and <de>Sie</de>"
+      },
+      "Kommen Sie!"
+     ],
+     [
+      {
+       "en": "one friend"
+      },
+      {
+       "en": "the <de>du</de> form without <de>st</de>"
+      },
+      "Komm!"
+     ],
+     [
+      {
+       "en": "two or more friends"
+      },
+      {
+       "en": "the <de>ihr</de> form without <de>ihr</de>"
+      },
+      "Kommt!"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "One friend"
+   },
+   "text": {
+    "en": "Take the <de>du</de> form and drop <de>du</de> and <de>st</de>. A changed vowel stays, but dots go away."
+   },
+   "lines": [
+    {
+     "de": "du machst – Mach die Tür zu!",
+     "meaning": {
+      "en": "you do – Close the door!"
+     }
+    },
+    {
+     "de": "du nimmst – Nimm eine Tablette!",
+     "meaning": {
+      "en": "you take – Take a tablet!"
+     }
+    },
+    {
+     "de": "du liest – Lies den Text!",
+     "meaning": {
+      "en": "you read – Read the text!"
+     }
+    },
+    {
+     "de": "du fährst – Fahr langsam!",
+     "meaning": {
+      "en": "you drive – Drive slowly!"
+     }
+    },
+    {
+     "de": "du wartest – Warte bitte!",
+     "meaning": {
+      "en": "you wait – Please wait!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Special ones"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Verb"
+     },
+     "du",
+     "ihr",
+     "Sie"
+    ],
+    "rows": [
+     [
+      "sein",
+      "sei",
+      "seid",
+      "seien Sie"
+     ],
+     [
+      "haben",
+      "hab",
+      "habt",
+      "haben Sie"
+     ],
+     [
+      "essen",
+      "iss",
+      "esst",
+      "essen Sie"
+     ],
+     [
+      "geben",
+      "gib",
+      "gebt",
+      "geben Sie"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Make it friendly"
+   },
+   "text": {
+    "en": "<de>bitte</de>, <de>doch</de> and <de>mal</de> make it softer."
+   },
+   "lines": [
+    {
+     "de": "Komm doch mal!",
+     "meaning": {
+      "en": "Do come here!"
+     }
+    },
+    {
+     "de": "Hilf mir bitte!",
+     "meaning": {
+      "en": "Please help me!"
+     }
+    },
+    {
+     "de": "Sei bitte leise!",
+     "meaning": {
+      "en": "Please be quiet!"
+     }
+    },
+    {
+     "de": "Ruf mich bitte an!",
+     "meaning": {
+      "en": "Please phone me!"
+     }
+    },
+    {
+     "de": "Kommt bitte pünktlich!",
+     "meaning": {
+      "en": "Please come on time! (to friends)"
+     }
+    },
+    {
+     "de": "Warten Sie bitte einen Moment.",
+     "meaning": {
+      "en": "Please wait a moment. (polite)"
+     }
+    },
+    {
+     "de": "Räumt bitte euer Zimmer auf!",
+     "meaning": {
+      "en": "Please tidy your room! (to children)"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Du komm bitte!",
+     "right": "Komm bitte!",
+     "why": {
+      "en": "To a friend there is no <de>du</de>."
+     }
+    },
+    {
+     "wrong": "Kommen bitte!",
+     "right": "Kommen Sie bitte!",
+     "why": {
+      "en": "The polite form always has <de>Sie</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Good advice"
+   },
+   "lines": [
+    {
+     "de": "Trink viel Wasser!",
+     "meaning": {
+      "en": "Drink a lot of water!"
+     }
+    },
+    {
+     "de": "Mach eine Pause!",
+     "meaning": {
+      "en": "Take a break!"
+     }
+    },
+    {
+     "de": "Geh früh ins Bett!",
+     "meaning": {
+      "en": "Go to bed early!"
+     }
+    },
+    {
+     "de": "Gehen Sie zum Arzt!",
+     "meaning": {
+      "en": "Go to the doctor! (polite)"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "imperative-match-1",
+   "de": "Komm!",
+   "meaning": {
+    "en": "Come! (one friend)"
+   }
+  },
+  {
+   "id": "imperative-match-2",
+   "de": "Kommt!",
+   "meaning": {
+    "en": "Come! (two friends)"
+   }
+  },
+  {
+   "id": "imperative-match-3",
+   "de": "Kommen Sie!",
+   "meaning": {
+    "en": "Come! (polite)"
+   }
+  },
+  {
+   "id": "imperative-match-4",
+   "de": "Warte!",
+   "meaning": {
+    "en": "Wait!"
+   }
+  },
+  {
+   "id": "imperative-match-5",
+   "de": "Hilf mir!",
+   "meaning": {
+    "en": "Help me!"
+   }
+  },
+  {
+   "id": "imperative-match-6",
+   "de": "Sei leise!",
+   "meaning": {
+    "en": "Be quiet!"
+   }
+  },
+  {
+   "id": "imperative-match-7",
+   "de": "Nimm!",
+   "meaning": {
+    "en": "Take!"
+   }
+  },
+  {
+   "id": "imperative-match-8",
+   "de": "Iss!",
+   "meaning": {
+    "en": "Eat!"
+   }
+  },
+  {
+   "id": "imperative-match-9",
+   "de": "warten",
+   "meaning": {
+    "en": "to wait"
+   }
+  },
+  {
+   "id": "imperative-match-10",
+   "de": "geben",
+   "meaning": {
+    "en": "to give"
+   }
+  },
+  {
+   "id": "imperative-match-11",
+   "de": "zumachen",
+   "meaning": {
+    "en": "to close"
+   }
+  },
+  {
+   "id": "imperative-match-12",
+   "de": "die Pause",
+   "meaning": {
+    "en": "the break"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "imperative-fill-1",
+   "type": "fill",
+   "cue": "kommen",
+   "text": "… bitte!",
+   "answers": [
+    "Komm"
+   ],
+   "meaning": {
+    "en": "Please come! (one friend)"
+   },
+   "why": {
+    "en": "The <de>du</de> form without <de>st</de>."
+   }
+  },
+  {
+   "id": "imperative-fill-2",
+   "type": "fill",
+   "cue": "kommen",
+   "text": "… bitte!",
+   "answers": [
+    "Kommt"
+   ],
+   "meaning": {
+    "en": "Please come! (two friends)"
+   },
+   "why": {
+    "en": "The <de>ihr</de> form."
+   }
+  },
+  {
+   "id": "imperative-fill-3",
+   "type": "fill",
+   "cue": "gehen",
+   "text": "… Sie zum Arzt!",
+   "answers": [
+    "Gehen"
+   ],
+   "meaning": {
+    "en": "Go to the doctor! (polite)"
+   },
+   "why": {
+    "en": "The basic form and <de>Sie</de>."
+   }
+  },
+  {
+   "id": "imperative-fill-4",
+   "type": "fill",
+   "cue": "nehmen",
+   "text": "… eine Tablette!",
+   "answers": [
+    "Nimm"
+   ],
+   "meaning": {
+    "en": "Take a tablet! (one friend)"
+   },
+   "why": {
+    "en": "The <de>du</de> form without <de>st</de>: it has i and mm."
+   }
+  },
+  {
+   "id": "imperative-fill-5",
+   "type": "fill",
+   "cue": "lesen",
+   "text": "… den Text!",
+   "answers": [
+    "Lies"
+   ],
+   "meaning": {
+    "en": "Read the text! (one friend)"
+   },
+   "why": {
+    "en": "The <de>du</de> form without t: it has ie."
+   }
+  },
+  {
+   "id": "imperative-fill-6",
+   "type": "fill",
+   "cue": "sein",
+   "text": "… bitte leise!",
+   "answers": [
+    "Sei"
+   ],
+   "meaning": {
+    "en": "Please be quiet! (one friend)"
+   },
+   "why": {
+    "en": "<de>sein</de> has its own form."
+   }
+  },
+  {
+   "id": "imperative-fill-7",
+   "type": "fill",
+   "cue": "anrufen",
+   "text": "Ruf mich bitte …!",
+   "answers": [
+    "an"
+   ],
+   "meaning": {
+    "en": "Please phone me!"
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "imperative-fill-8",
+   "type": "fill",
+   "cue": "warten",
+   "text": "… Sie bitte!",
+   "answers": [
+    "Warten"
+   ],
+   "meaning": {
+    "en": "Please wait! (polite)"
+   },
+   "why": {
+    "en": "The basic form and <de>Sie</de>."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "imperative-build-1",
+   "type": "build",
+   "tiles": [
+    "Mach",
+    "bitte",
+    "die",
+    "Tür",
+    "zu"
+   ],
+   "end": "!",
+   "also": [
+    "Mach die Tür bitte zu!"
+   ],
+   "meaning": {
+    "en": "Please close the door! (one friend)"
+   }
+  },
+  {
+   "id": "imperative-build-2",
+   "type": "build",
+   "tiles": [
+    "Trinken",
+    "Sie",
+    "viel",
+    "Wasser"
+   ],
+   "end": "!",
+   "meaning": {
+    "en": "Drink a lot of water! (polite)"
+   }
+  },
+  {
+   "id": "imperative-build-3",
+   "type": "build",
+   "tiles": [
+    "Ruf",
+    "mich",
+    "bitte",
+    "morgen",
+    "an"
+   ],
+   "end": "!",
+   "also": [
+    "Ruf mich morgen bitte an!"
+   ],
+   "meaning": {
+    "en": "Please phone me tomorrow!"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "imperative-hear-1",
+   "type": "hear",
+   "answers": [
+    "Warten Sie bitte einen Moment."
+   ],
+   "meaning": {
+    "en": "Please wait a moment."
+   }
+  },
+  {
+   "id": "imperative-hear-2",
+   "type": "hear",
+   "answers": [
+    "Mach eine Pause!"
+   ],
+   "meaning": {
+    "en": "Take a break!"
+   }
+  },
+  {
+   "id": "imperative-hear-3",
+   "type": "hear",
+   "answers": [
+    "Seid bitte pünktlich!"
+   ],
+   "meaning": {
+    "en": "Please be on time!"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "imperative-write-1",
+   "type": "write",
+   "answers": [
+    "Komm bitte!",
+    "Bitte komm!"
+   ],
+   "meaning": {
+    "en": "Please come! (one friend)"
+   }
+  },
+  {
+   "id": "imperative-write-2",
+   "type": "write",
+   "answers": [
+    "Gehen Sie bitte zum Arzt!",
+    "Gehen Sie zum Arzt, bitte!",
+    "Bitte gehen Sie zum Arzt!"
+   ],
+   "meaning": {
+    "en": "Please go to the doctor! (polite)"
+   }
+  },
+  {
+   "id": "imperative-write-3",
+   "type": "write",
+   "answers": [
+    "Hilf mir bitte!",
+    "Bitte hilf mir!"
+   ],
+   "meaning": {
+    "en": "Please help me! (one friend)"
+   }
+  },
+  {
+   "id": "imperative-write-4",
+   "type": "write",
+   "answers": [
+    "Trink viel Wasser!"
+   ],
+   "meaning": {
+    "en": "Drink a lot of water! (one friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "imperative-mixed-1",
+   "type": "fill",
+   "cue": "essen",
+   "text": "… bitte!",
+   "answers": [
+    "Esst"
+   ],
+   "meaning": {
+    "en": "Please eat! (two friends)"
+   },
+   "why": {
+    "en": "The <de>ihr</de> form."
+   }
+  },
+  {
+   "id": "imperative-mixed-2",
+   "type": "fill",
+   "cue": "geben",
+   "text": "… Sie mir bitte das Formular!",
+   "answers": [
+    "Geben"
+   ],
+   "meaning": {
+    "en": "Please give me the form! (polite)"
+   }
+  },
+  {
+   "id": "imperative-mixed-3",
+   "type": "build",
+   "tiles": [
+    "Räum",
+    "bitte",
+    "dein",
+    "Zimmer",
+    "auf"
+   ],
+   "end": "!",
+   "also": [
+    "Räum dein Zimmer bitte auf!"
+   ],
+   "meaning": {
+    "en": "Please tidy your room! (one child)"
+   }
+  },
+  {
+   "id": "imperative-mixed-4",
+   "type": "write",
+   "answers": [
+    "Warten Sie bitte!",
+    "Bitte warten Sie!"
+   ],
+   "meaning": {
+    "en": "Please wait! (polite)"
+   }
+  },
+  {
+   "id": "imperative-mixed-5",
+   "type": "write",
+   "answers": [
+    "Mach eine Pause!"
+   ],
+   "meaning": {
+    "en": "Take a break! (one friend)"
+   }
+  },
+  {
+   "id": "imperative-mixed-6",
+   "type": "write",
+   "answers": [
+    "Sei bitte leise!",
+    "Bitte sei leise!",
+    "Sei leise, bitte!"
+   ],
+   "meaning": {
+    "en": "Please be quiet! (one friend)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Warten Sie bitte einen Moment.",
+   "meaning": {
+    "en": "Please wait a moment."
+   }
+  },
+  {
+   "de": "Mach doch mal eine Pause!",
+   "meaning": {
+    "en": "Do take a break!"
+   }
+  }
+ ]
+}

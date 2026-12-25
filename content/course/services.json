@@ -1,0 +1,637 @@
+{
+ "id": "services",
+ "level": "A1.2",
+ "de": "Post, Bank und Amt",
+ "title": {
+  "en": "Post office, bank and public offices"
+ },
+ "summary": {
+  "en": "What you need in an office, at the bank and when something is lost."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "At the post office"
+   },
+   "lines": [
+    {
+     "de": "das Paket, der Brief",
+     "meaning": {
+      "en": "the parcel, the letter"
+     }
+    },
+    {
+     "de": "die Postkarte, die Briefmarke",
+     "meaning": {
+      "en": "the postcard, the stamp"
+     }
+    },
+    {
+     "de": "der Absender, der Empfänger",
+     "meaning": {
+      "en": "the sender, the person who gets it"
+     }
+    },
+    {
+     "de": "Ich möchte ein Paket abholen.",
+     "meaning": {
+      "en": "I would like to pick up a parcel."
+     }
+    },
+    {
+     "de": "Ich möchte einen Brief schicken.",
+     "meaning": {
+      "en": "I would like to send a letter."
+     }
+    },
+    {
+     "de": "Was kostet ein Brief ins Ausland?",
+     "meaning": {
+      "en": "How much is a letter abroad?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "At the bank"
+   },
+   "lines": [
+    {
+     "de": "das Konto, das Geld",
+     "meaning": {
+      "en": "the account, the money"
+     }
+    },
+    {
+     "de": "die Karte, der Geldautomat",
+     "meaning": {
+      "en": "the card, the cash machine"
+     }
+    },
+    {
+     "de": "Ich möchte ein Konto eröffnen.",
+     "meaning": {
+      "en": "I would like to open an account."
+     }
+    },
+    {
+     "de": "Ich möchte Geld überweisen.",
+     "meaning": {
+      "en": "I would like to transfer money."
+     }
+    },
+    {
+     "de": "Kann ich bar bezahlen?",
+     "meaning": {
+      "en": "Can I pay in cash?"
+     }
+    },
+    {
+     "de": "Kann ich mit Karte bezahlen?",
+     "meaning": {
+      "en": "Can I pay by card?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "At the office"
+   },
+   "text": {
+    "en": "In Germany you register your address: <de>sich anmelden</de>."
+   },
+   "lines": [
+    {
+     "de": "das Amt, die Anmeldung",
+     "meaning": {
+      "en": "the public office, the registration"
+     }
+    },
+    {
+     "de": "der Pass, der Ausweis",
+     "meaning": {
+      "en": "the passport, the identity card"
+     }
+    },
+    {
+     "de": "das Formular ausfüllen",
+     "meaning": {
+      "en": "to fill in the form"
+     }
+    },
+    {
+     "de": "unterschreiben",
+     "meaning": {
+      "en": "to sign"
+     }
+    },
+    {
+     "de": "Unterschreiben Sie bitte hier.",
+     "meaning": {
+      "en": "Please sign here. (polite)"
+     }
+    },
+    {
+     "de": "Ziehen Sie bitte eine Nummer.",
+     "meaning": {
+      "en": "Please take a number. (polite)"
+     }
+    },
+    {
+     "de": "Welche Papiere brauche ich?",
+     "meaning": {
+      "en": "Which papers do I need?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Words on forms"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "On the form"
+     },
+     {
+      "en": "Meaning"
+     }
+    ],
+    "rows": [
+     [
+      "Familienname",
+      {
+       "en": "last name"
+      }
+     ],
+     [
+      "Vorname",
+      {
+       "en": "first name"
+      }
+     ],
+     [
+      "Geburtsdatum",
+      {
+       "en": "date of birth"
+      }
+     ],
+     [
+      "Geburtsort",
+      {
+       "en": "place of birth"
+      }
+     ],
+     [
+      "Staatsangehörigkeit",
+      {
+       "en": "nationality"
+      }
+     ],
+     [
+      "Familienstand",
+      {
+       "en": "married, single, divorced"
+      }
+     ],
+     [
+      "Unterschrift",
+      {
+       "en": "signature"
+      }
+     ],
+     [
+      "PLZ, Wohnort",
+      {
+       "en": "postcode, town"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "At the police"
+   },
+   "lines": [
+    {
+     "de": "Ich habe meinen Pass verloren.",
+     "meaning": {
+      "en": "I have lost my passport."
+     }
+    },
+    {
+     "de": "Mein Fahrrad ist weg.",
+     "meaning": {
+      "en": "My bicycle is gone."
+     }
+    },
+    {
+     "de": "Jemand hat mein Handy gestohlen.",
+     "meaning": {
+      "en": "Someone has stolen my mobile phone."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "services-match-1",
+   "de": "das Paket",
+   "meaning": {
+    "en": "the parcel"
+   }
+  },
+  {
+   "id": "services-match-2",
+   "de": "der Absender",
+   "meaning": {
+    "en": "the sender"
+   }
+  },
+  {
+   "id": "services-match-3",
+   "de": "das Ausland",
+   "meaning": {
+    "en": "the foreign countries"
+   }
+  },
+  {
+   "id": "services-match-4",
+   "de": "schicken",
+   "meaning": {
+    "en": "to send"
+   }
+  },
+  {
+   "id": "services-match-5",
+   "de": "abholen",
+   "meaning": {
+    "en": "to pick up"
+   }
+  },
+  {
+   "id": "services-match-6",
+   "de": "das Konto",
+   "meaning": {
+    "en": "the account"
+   }
+  },
+  {
+   "id": "services-match-7",
+   "de": "das Geld",
+   "meaning": {
+    "en": "the money"
+   }
+  },
+  {
+   "id": "services-match-8",
+   "de": "bar",
+   "meaning": {
+    "en": "in cash"
+   }
+  },
+  {
+   "id": "services-match-9",
+   "de": "das Amt",
+   "meaning": {
+    "en": "the public office"
+   }
+  },
+  {
+   "id": "services-match-10",
+   "de": "der Pass",
+   "meaning": {
+    "en": "the passport"
+   }
+  },
+  {
+   "id": "services-match-11",
+   "de": "ausfüllen",
+   "meaning": {
+    "en": "to fill in"
+   }
+  },
+  {
+   "id": "services-match-12",
+   "de": "unterschreiben",
+   "meaning": {
+    "en": "to sign"
+   }
+  },
+  {
+   "id": "services-match-13",
+   "de": "der Vorname",
+   "meaning": {
+    "en": "the first name"
+   }
+  },
+  {
+   "id": "services-match-14",
+   "de": "die Unterschrift",
+   "meaning": {
+    "en": "the signature"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "services-fill-1",
+   "type": "fill",
+   "text": "Ich möchte ein Paket ….",
+   "answers": [
+    "abholen"
+   ],
+   "meaning": {
+    "en": "I would like to pick up a parcel."
+   }
+  },
+  {
+   "id": "services-fill-2",
+   "type": "fill",
+   "text": "Kann ich … Karte bezahlen?",
+   "answers": [
+    "mit"
+   ],
+   "meaning": {
+    "en": "Can I pay by card?"
+   }
+  },
+  {
+   "id": "services-fill-3",
+   "type": "fill",
+   "text": "Kann ich … bezahlen?",
+   "answers": [
+    "bar"
+   ],
+   "meaning": {
+    "en": "Can I pay in cash?"
+   }
+  },
+  {
+   "id": "services-fill-4",
+   "type": "fill",
+   "cue": "ausfüllen",
+   "text": "Bitte füllen Sie das Formular ….",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "Please fill in the form."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "services-fill-5",
+   "type": "fill",
+   "cue": "unterschreiben",
+   "text": "… Sie bitte hier.",
+   "answers": [
+    "Unterschreiben"
+   ],
+   "meaning": {
+    "en": "Please sign here."
+   },
+   "why": {
+    "en": "This verb does not split."
+   }
+  },
+  {
+   "id": "services-fill-6",
+   "type": "fill",
+   "text": "Ich möchte ein … eröffnen.",
+   "answers": [
+    "Konto"
+   ],
+   "meaning": {
+    "en": "I would like to open an account."
+   }
+  },
+  {
+   "id": "services-fill-7",
+   "type": "fill",
+   "cue": "verlieren",
+   "text": "Ich habe meinen Pass ….",
+   "answers": [
+    "verloren"
+   ],
+   "meaning": {
+    "en": "I have lost my passport."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "services-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "möchte",
+    "einen",
+    "Brief",
+    "schicken"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like to send a letter."
+   }
+  },
+  {
+   "id": "services-build-2",
+   "type": "build",
+   "tiles": [
+    "welche",
+    "Papiere",
+    "brauche",
+    "ich"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Which papers do I need?"
+   }
+  },
+  {
+   "id": "services-build-3",
+   "type": "build",
+   "tiles": [
+    "Füllen",
+    "Sie",
+    "bitte",
+    "dieses",
+    "Formular",
+    "aus"
+   ],
+   "end": ".",
+   "also": [
+    "Füllen Sie dieses Formular bitte aus."
+   ],
+   "meaning": {
+    "en": "Please fill in this form."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "services-hear-1",
+   "type": "hear",
+   "answers": [
+    "Unterschreiben Sie bitte hier."
+   ],
+   "meaning": {
+    "en": "Please sign here."
+   }
+  },
+  {
+   "id": "services-hear-2",
+   "type": "hear",
+   "answers": [
+    "Kann ich mit Karte bezahlen?"
+   ],
+   "meaning": {
+    "en": "Can I pay by card?"
+   }
+  },
+  {
+   "id": "services-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wie ist Ihr Familienname?"
+   ],
+   "meaning": {
+    "en": "What is your last name?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "services-write-1",
+   "type": "write",
+   "answers": [
+    "Ich möchte ein Paket schicken."
+   ],
+   "meaning": {
+    "en": "I would like to send a parcel."
+   }
+  },
+  {
+   "id": "services-write-2",
+   "type": "write",
+   "answers": [
+    "Ich brauche einen Pass."
+   ],
+   "meaning": {
+    "en": "I need a passport."
+   }
+  },
+  {
+   "id": "services-write-3",
+   "type": "write",
+   "answers": [
+    "Kann ich bar bezahlen?",
+    "Kann ich bar zahlen?"
+   ],
+   "meaning": {
+    "en": "Can I pay in cash?"
+   }
+  },
+  {
+   "id": "services-write-4",
+   "type": "write",
+   "answers": [
+    "Ich möchte ein Konto eröffnen."
+   ],
+   "meaning": {
+    "en": "I would like to open an account."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "services-mixed-1",
+   "type": "fill",
+   "text": "Was kostet ein Brief ins …?",
+   "answers": [
+    "Ausland"
+   ],
+   "meaning": {
+    "en": "How much is a letter abroad?"
+   }
+  },
+  {
+   "id": "services-mixed-2",
+   "type": "fill",
+   "text": "Mein Fahrrad ist ….",
+   "answers": [
+    "weg"
+   ],
+   "meaning": {
+    "en": "My bicycle is gone."
+   }
+  },
+  {
+   "id": "services-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "muss",
+    "das",
+    "Formular",
+    "ausfüllen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I have to fill in the form."
+   }
+  },
+  {
+   "id": "services-mixed-4",
+   "type": "write",
+   "answers": [
+    "Mein Vorname ist Anna."
+   ],
+   "meaning": {
+    "en": "My first name is Anna."
+   }
+  },
+  {
+   "id": "services-mixed-5",
+   "type": "write",
+   "answers": [
+    "Wo ist der Geldautomat?"
+   ],
+   "meaning": {
+    "en": "Where is the cash machine?"
+   }
+  },
+  {
+   "id": "services-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich habe meine Karte verloren."
+   ],
+   "meaning": {
+    "en": "I have lost my card."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, ich möchte ein Paket abholen.",
+   "meaning": {
+    "en": "Good day, I would like to pick up a parcel."
+   }
+  },
+  {
+   "de": "Welche Papiere brauche ich?",
+   "meaning": {
+    "en": "Which papers do I need?"
+   }
+  }
+ ]
+}

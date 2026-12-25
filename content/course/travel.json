@@ -1,0 +1,672 @@
+{
+ "id": "travel",
+ "level": "A1.1",
+ "de": "Unterwegs",
+ "title": {
+  "en": "On the way: trains, buses, travel"
+ },
+ "summary": {
+  "en": "Take the train and learn the verbs that split in two."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "How do you get there?"
+   },
+   "text": {
+    "en": "<de>mit</de> (by) changes the article: <de>der</de> and <de>das</de> become <de>dem</de>, <de>die</de> becomes <de>der</de>."
+   },
+   "lines": [
+    {
+     "de": "mit dem Bus",
+     "meaning": {
+      "en": "by bus"
+     }
+    },
+    {
+     "de": "mit dem Zug",
+     "meaning": {
+      "en": "by train"
+     }
+    },
+    {
+     "de": "mit dem Auto",
+     "meaning": {
+      "en": "by car"
+     }
+    },
+    {
+     "de": "mit dem Fahrrad",
+     "meaning": {
+      "en": "by bicycle"
+     }
+    },
+    {
+     "de": "mit der U-Bahn",
+     "meaning": {
+      "en": "by underground"
+     }
+    },
+    {
+     "de": "mit dem Flugzeug",
+     "meaning": {
+      "en": "by plane"
+     }
+    },
+    {
+     "de": "zu Fuß",
+     "meaning": {
+      "en": "on foot"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Verbs that split"
+   },
+   "text": {
+    "en": "Many verbs have a small first part. In a sentence that part goes to the very end: <de>ankommen</de> becomes <de>ich komme … an</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Verb"
+     },
+     {
+      "en": "Meaning"
+     },
+     {
+      "en": "Sentence"
+     }
+    ],
+    "rows": [
+     [
+      "ankommen",
+      {
+       "en": "to arrive"
+      },
+      "Ich komme um acht an."
+     ],
+     [
+      "abfahren",
+      {
+       "en": "to leave"
+      },
+      "Der Zug fährt jetzt ab."
+     ],
+     [
+      "einsteigen",
+      {
+       "en": "to get on"
+      },
+      "Wir steigen hier ein."
+     ],
+     [
+      "aussteigen",
+      {
+       "en": "to get off"
+      },
+      "Sie steigt in Köln aus."
+     ],
+     [
+      "umsteigen",
+      {
+       "en": "to change"
+      },
+      "Sie steigen in Bonn um."
+     ],
+     [
+      "anrufen",
+      {
+       "en": "to phone"
+      },
+      "Ich rufe dich an."
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Ich ankomme um acht.",
+     "right": "Ich komme um acht an.",
+     "why": {
+      "en": "The first part goes to the end."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "After <de>können</de> they stay together"
+   },
+   "lines": [
+    {
+     "de": "Wo kann ich umsteigen?",
+     "meaning": {
+      "en": "Where can I change?"
+     }
+    },
+    {
+     "de": "Kannst du mich anrufen?",
+     "meaning": {
+      "en": "Can you phone me?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "At the station"
+   },
+   "lines": [
+    {
+     "de": "der Bahnhof",
+     "meaning": {
+      "en": "the station"
+     }
+    },
+    {
+     "de": "das Gleis",
+     "meaning": {
+      "en": "the platform"
+     }
+    },
+    {
+     "de": "die Haltestelle",
+     "meaning": {
+      "en": "the bus or tram stop"
+     }
+    },
+    {
+     "de": "der Flughafen",
+     "meaning": {
+      "en": "the airport"
+     }
+    },
+    {
+     "de": "die Fahrkarte",
+     "meaning": {
+      "en": "the ticket"
+     }
+    },
+    {
+     "de": "das Gepäck",
+     "meaning": {
+      "en": "the luggage"
+     }
+    },
+    {
+     "de": "Einmal nach Köln, bitte.",
+     "meaning": {
+      "en": "One ticket to Cologne, please."
+     }
+    },
+    {
+     "de": "Einfach oder hin und zurück?",
+     "meaning": {
+      "en": "One way or return?"
+     }
+    },
+    {
+     "de": "Der Zug hat Verspätung.",
+     "meaning": {
+      "en": "The train is late."
+     }
+    },
+    {
+     "de": "Von welchem Gleis fährt der Zug?",
+     "meaning": {
+      "en": "From which platform does the train leave?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>nach</de>: to a city or a country"
+   },
+   "lines": [
+    {
+     "de": "Ich fahre nach Berlin.",
+     "meaning": {
+      "en": "I am going to Berlin."
+     }
+    },
+    {
+     "de": "Wir fliegen nach Spanien.",
+     "meaning": {
+      "en": "We are flying to Spain."
+     }
+    },
+    {
+     "de": "Wann fährt der Zug ab?",
+     "meaning": {
+      "en": "When does the train leave?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "travel-match-1",
+   "de": "der Zug",
+   "meaning": {
+    "en": "the train"
+   }
+  },
+  {
+   "id": "travel-match-2",
+   "de": "das Flugzeug",
+   "meaning": {
+    "en": "the plane"
+   }
+  },
+  {
+   "id": "travel-match-3",
+   "de": "der Bahnhof",
+   "meaning": {
+    "en": "the station"
+   }
+  },
+  {
+   "id": "travel-match-4",
+   "de": "das Gleis",
+   "meaning": {
+    "en": "the platform"
+   }
+  },
+  {
+   "id": "travel-match-5",
+   "de": "die Haltestelle",
+   "meaning": {
+    "en": "the stop (bus, tram)"
+   }
+  },
+  {
+   "id": "travel-match-6",
+   "de": "die Fahrkarte",
+   "meaning": {
+    "en": "the ticket"
+   }
+  },
+  {
+   "id": "travel-match-7",
+   "de": "das Gepäck",
+   "meaning": {
+    "en": "the luggage"
+   }
+  },
+  {
+   "id": "travel-match-8",
+   "de": "die Verspätung",
+   "meaning": {
+    "en": "the delay"
+   }
+  },
+  {
+   "id": "travel-match-9",
+   "de": "ankommen",
+   "meaning": {
+    "en": "to arrive"
+   }
+  },
+  {
+   "id": "travel-match-10",
+   "de": "einsteigen",
+   "meaning": {
+    "en": "to get on"
+   }
+  },
+  {
+   "id": "travel-match-11",
+   "de": "umsteigen",
+   "meaning": {
+    "en": "to change (trains)"
+   }
+  },
+  {
+   "id": "travel-match-12",
+   "de": "anrufen",
+   "meaning": {
+    "en": "to phone"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "travel-fill-1",
+   "type": "fill",
+   "cue": "ankommen",
+   "text": "Der Zug kommt um neun Uhr ….",
+   "answers": [
+    "an"
+   ],
+   "meaning": {
+    "en": "The train arrives at nine."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "travel-fill-2",
+   "type": "fill",
+   "cue": "umsteigen",
+   "text": "Wo steigen wir …?",
+   "answers": [
+    "um"
+   ],
+   "meaning": {
+    "en": "Where do we change?"
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "travel-fill-3",
+   "type": "fill",
+   "text": "Ich fahre … Berlin.",
+   "answers": [
+    "nach"
+   ],
+   "meaning": {
+    "en": "I am going to Berlin."
+   },
+   "why": {
+    "en": "\"To\" before a city."
+   }
+  },
+  {
+   "id": "travel-fill-4",
+   "type": "fill",
+   "text": "Wir fahren mit … Bus.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "We are going by bus."
+   },
+   "why": {
+    "en": "After <de>mit</de>, <de>der</de> changes."
+   }
+  },
+  {
+   "id": "travel-fill-5",
+   "type": "fill",
+   "text": "Sie fährt mit … U-Bahn.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "She goes by underground."
+   },
+   "why": {
+    "en": "After <de>mit</de>, <de>die</de> changes."
+   }
+  },
+  {
+   "id": "travel-fill-6",
+   "type": "fill",
+   "cue": "abfahren",
+   "text": "Wann … der Zug ab?",
+   "answers": [
+    "fährt"
+   ],
+   "meaning": {
+    "en": "When does the train leave?"
+   },
+   "why": {
+    "en": "The a gets dots."
+   }
+  },
+  {
+   "id": "travel-fill-7",
+   "type": "fill",
+   "text": "Ich gehe zu ….",
+   "answers": [
+    "Fuß"
+   ],
+   "meaning": {
+    "en": "I am going on foot."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "travel-build-1",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Zug",
+    "kommt",
+    "um",
+    "acht",
+    "Uhr",
+    "an"
+   ],
+   "end": ".",
+   "also": [
+    "Um acht Uhr kommt der Zug an."
+   ],
+   "meaning": {
+    "en": "The train arrives at eight o'clock."
+   }
+  },
+  {
+   "id": "travel-build-2",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "fährt",
+    "der",
+    "Bus",
+    "ab"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When does the bus leave?"
+   }
+  },
+  {
+   "id": "travel-build-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "steigen",
+    "in",
+    "Köln",
+    "um"
+   ],
+   "end": ".",
+   "also": [
+    "In Köln steigen wir um."
+   ],
+   "meaning": {
+    "en": "We change in Cologne."
+   }
+  },
+  {
+   "id": "travel-build-4",
+   "type": "build",
+   "tiles": [
+    "kannst",
+    "du",
+    "mich",
+    "anrufen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you phone me?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "travel-hear-1",
+   "type": "hear",
+   "answers": [
+    "Der Zug hat Verspätung."
+   ],
+   "meaning": {
+    "en": "The train is late."
+   }
+  },
+  {
+   "id": "travel-hear-2",
+   "type": "hear",
+   "answers": [
+    "Einmal nach Berlin, bitte."
+   ],
+   "meaning": {
+    "en": "One ticket to Berlin, please."
+   }
+  },
+  {
+   "id": "travel-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wo steigen wir aus?"
+   ],
+   "meaning": {
+    "en": "Where do we get off?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "travel-write-1",
+   "type": "write",
+   "answers": [
+    "Ich fahre mit dem Zug."
+   ],
+   "meaning": {
+    "en": "I am going by train."
+   }
+  },
+  {
+   "id": "travel-write-2",
+   "type": "write",
+   "answers": [
+    "Wann kommt der Zug an?"
+   ],
+   "meaning": {
+    "en": "When does the train arrive?"
+   }
+  },
+  {
+   "id": "travel-write-3",
+   "type": "write",
+   "answers": [
+    "Wir fahren nach Köln."
+   ],
+   "meaning": {
+    "en": "We are going to Cologne. (by car or train)"
+   }
+  },
+  {
+   "id": "travel-write-4",
+   "type": "write",
+   "answers": [
+    "Ich steige hier aus.",
+    "Hier steige ich aus."
+   ],
+   "meaning": {
+    "en": "I am getting off here."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "travel-mixed-1",
+   "type": "fill",
+   "cue": "anrufen",
+   "text": "Ich rufe dich morgen ….",
+   "answers": [
+    "an"
+   ],
+   "meaning": {
+    "en": "I will phone you tomorrow."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  },
+  {
+   "id": "travel-mixed-2",
+   "type": "fill",
+   "text": "Er fährt mit … Auto.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "He goes by car."
+   },
+   "why": {
+    "en": "After <de>mit</de>, <de>das</de> changes."
+   }
+  },
+  {
+   "id": "travel-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wo",
+    "kann",
+    "ich",
+    "umsteigen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where can I change?"
+   }
+  },
+  {
+   "id": "travel-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wir fliegen nach Italien."
+   ],
+   "meaning": {
+    "en": "We are flying to Italy."
+   }
+  },
+  {
+   "id": "travel-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich fahre mit dem Fahrrad.",
+    "Ich fahre Fahrrad."
+   ],
+   "meaning": {
+    "en": "I go by bicycle."
+   }
+  },
+  {
+   "id": "travel-mixed-6",
+   "type": "write",
+   "answers": [
+    "Der Bus fährt um zehn Uhr ab.",
+    "Der Bus fährt um zehn ab.",
+    "Um zehn Uhr fährt der Bus ab."
+   ],
+   "meaning": {
+    "en": "The bus leaves at ten o'clock."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Einmal nach Berlin, hin und zurück, bitte.",
+   "meaning": {
+    "en": "A return ticket to Berlin, please."
+   }
+  },
+  {
+   "de": "Wann fährt der Zug nach Köln ab?",
+   "meaning": {
+    "en": "When does the train to Cologne leave?"
+   }
+  }
+ ]
+}

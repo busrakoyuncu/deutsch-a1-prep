@@ -1,0 +1,661 @@
+{
+ "id": "hotel",
+ "level": "A1.2",
+ "de": "Im Hotel und Probleme",
+ "title": {
+  "en": "Hotels, problems and complaints"
+ },
+ "summary": {
+  "en": "Book a room, say what is wrong and ask for something better."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Booking"
+   },
+   "lines": [
+    {
+     "de": "Haben Sie ein Zimmer frei?",
+     "meaning": {
+      "en": "Do you have a room free? (polite)"
+     }
+    },
+    {
+     "de": "Ich möchte ein Zimmer reservieren.",
+     "meaning": {
+      "en": "I would like to book a room."
+     }
+    },
+    {
+     "de": "ein Einzelzimmer, ein Doppelzimmer",
+     "meaning": {
+      "en": "a single room, a double room"
+     }
+    },
+    {
+     "de": "mit Dusche, mit Frühstück",
+     "meaning": {
+      "en": "with a shower, with breakfast"
+     }
+    },
+    {
+     "de": "für zwei Nächte",
+     "meaning": {
+      "en": "for two nights"
+     }
+    },
+    {
+     "de": "vom dritten bis zum fünften Mai",
+     "meaning": {
+      "en": "from the third to the fifth of May"
+     }
+    },
+    {
+     "de": "Was kostet das Zimmer pro Nacht?",
+     "meaning": {
+      "en": "How much is the room per night?"
+     }
+    },
+    {
+     "de": "Hier ist Ihr Schlüssel.",
+     "meaning": {
+      "en": "Here is your key. (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "On a trip"
+   },
+   "lines": [
+    {
+     "de": "der Koffer, das Gepäck",
+     "meaning": {
+      "en": "the suitcase, the luggage"
+     }
+    },
+    {
+     "de": "die Jugendherberge",
+     "meaning": {
+      "en": "the youth hostel"
+     }
+    },
+    {
+     "de": "die Ferien, der Urlaub",
+     "meaning": {
+      "en": "the school holidays, the holiday from work"
+     }
+    },
+    {
+     "de": "der Ausflug, die Sehenswürdigkeit",
+     "meaning": {
+      "en": "the day trip, the sight"
+     }
+    },
+    {
+     "de": "das Reisebüro, der Prospekt",
+     "meaning": {
+      "en": "the travel agency, the brochure"
+     }
+    },
+    {
+     "de": "Können Sie mir ein Restaurant empfehlen?",
+     "meaning": {
+      "en": "Can you recommend a restaurant to me?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Something is wrong"
+   },
+   "text": {
+    "en": "First say it politely, then say what you would like."
+   },
+   "lines": [
+    {
+     "de": "Entschuldigung, es gibt ein Problem.",
+     "meaning": {
+      "en": "Excuse me, there is a problem."
+     }
+    },
+    {
+     "de": "Die Dusche funktioniert nicht.",
+     "meaning": {
+      "en": "The shower does not work."
+     }
+    },
+    {
+     "de": "Das Zimmer ist nicht sauber.",
+     "meaning": {
+      "en": "The room is not clean."
+     }
+    },
+    {
+     "de": "Es ist zu laut.",
+     "meaning": {
+      "en": "It is too noisy."
+     }
+    },
+    {
+     "de": "Es gibt kein warmes Wasser.",
+     "meaning": {
+      "en": "There is no hot water."
+     }
+    },
+    {
+     "de": "Die Suppe ist kalt.",
+     "meaning": {
+      "en": "The soup is cold."
+     }
+    },
+    {
+     "de": "Die Rechnung stimmt nicht.",
+     "meaning": {
+      "en": "The bill is not right."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What you want"
+   },
+   "lines": [
+    {
+     "de": "Ich möchte ein anderes Zimmer.",
+     "meaning": {
+      "en": "I would like another room."
+     }
+    },
+    {
+     "de": "Könnten Sie das bitte reparieren?",
+     "meaning": {
+      "en": "Could you please repair that?"
+     }
+    },
+    {
+     "de": "Ich möchte mein Geld zurück.",
+     "meaning": {
+      "en": "I would like my money back."
+     }
+    },
+    {
+     "de": "Das ist nicht so schlimm.",
+     "meaning": {
+      "en": "It is not so bad."
+     }
+    },
+    {
+     "de": "Wir kümmern uns darum.",
+     "meaning": {
+      "en": "We will take care of it."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>nichts, etwas, alles</de>"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Word"
+     },
+     {
+      "en": "Meaning"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "alles",
+      {
+       "en": "everything"
+      },
+      "Alles ist in Ordnung."
+     ],
+     [
+      "etwas",
+      {
+       "en": "something"
+      },
+      "Ich möchte etwas trinken."
+     ],
+     [
+      "nichts",
+      {
+       "en": "nothing"
+      },
+      "Ich habe nichts gehört."
+     ],
+     [
+      "niemand",
+      {
+       "en": "nobody"
+      },
+      "Niemand ist hier."
+     ],
+     [
+      "jemand",
+      {
+       "en": "someone"
+      },
+      "Ist da jemand?"
+     ]
+    ]
+   }
+  }
+ ],
+ "match": [
+  {
+   "id": "hotel-match-1",
+   "de": "das Einzelzimmer",
+   "meaning": {
+    "en": "the single room"
+   }
+  },
+  {
+   "id": "hotel-match-2",
+   "de": "das Doppelzimmer",
+   "meaning": {
+    "en": "the double room"
+   }
+  },
+  {
+   "id": "hotel-match-3",
+   "de": "die Dusche",
+   "meaning": {
+    "en": "the shower"
+   }
+  },
+  {
+   "id": "hotel-match-4",
+   "de": "der Koffer",
+   "meaning": {
+    "en": "the suitcase"
+   }
+  },
+  {
+   "id": "hotel-match-5",
+   "de": "der Ausflug",
+   "meaning": {
+    "en": "the day trip"
+   }
+  },
+  {
+   "id": "hotel-match-6",
+   "de": "die Ferien",
+   "meaning": {
+    "en": "the school holidays"
+   }
+  },
+  {
+   "id": "hotel-match-7",
+   "de": "reservieren",
+   "meaning": {
+    "en": "to book"
+   }
+  },
+  {
+   "id": "hotel-match-8",
+   "de": "empfehlen",
+   "meaning": {
+    "en": "to recommend"
+   }
+  },
+  {
+   "id": "hotel-match-9",
+   "de": "nichts",
+   "meaning": {
+    "en": "nothing"
+   }
+  },
+  {
+   "id": "hotel-match-10",
+   "de": "jemand",
+   "meaning": {
+    "en": "someone"
+   }
+  },
+  {
+   "id": "hotel-match-11",
+   "de": "niemand",
+   "meaning": {
+    "en": "nobody"
+   }
+  },
+  {
+   "id": "hotel-match-12",
+   "de": "zurück",
+   "meaning": {
+    "en": "back"
+   }
+  },
+  {
+   "id": "hotel-match-13",
+   "de": "schlimm",
+   "meaning": {
+    "en": "bad"
+   }
+  },
+  {
+   "id": "hotel-match-14",
+   "de": "die Nacht",
+   "meaning": {
+    "en": "the night"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "hotel-fill-1",
+   "type": "fill",
+   "text": "Haben Sie ein Zimmer …?",
+   "answers": [
+    "frei"
+   ],
+   "meaning": {
+    "en": "Do you have a room free?"
+   }
+  },
+  {
+   "id": "hotel-fill-2",
+   "type": "fill",
+   "text": "Ich möchte ein Zimmer ….",
+   "answers": [
+    "reservieren"
+   ],
+   "meaning": {
+    "en": "I would like to book a room."
+   }
+  },
+  {
+   "id": "hotel-fill-3",
+   "type": "fill",
+   "cue": "Nacht",
+   "text": "Ein Zimmer für zwei …, bitte.",
+   "answers": [
+    "Nächte"
+   ],
+   "meaning": {
+    "en": "A room for two nights, please."
+   },
+   "why": {
+    "en": "The plural: e at the end and dots."
+   }
+  },
+  {
+   "id": "hotel-fill-4",
+   "type": "fill",
+   "cue": "funktionieren",
+   "text": "Die Dusche … nicht.",
+   "answers": [
+    "funktioniert"
+   ],
+   "meaning": {
+    "en": "The shower does not work."
+   }
+  },
+  {
+   "id": "hotel-fill-5",
+   "type": "fill",
+   "text": "Ich möchte mein Geld ….",
+   "answers": [
+    "zurück"
+   ],
+   "meaning": {
+    "en": "I would like my money back."
+   }
+  },
+  {
+   "id": "hotel-fill-6",
+   "type": "fill",
+   "text": "Ich habe … gehört.",
+   "answers": [
+    "nichts"
+   ],
+   "meaning": {
+    "en": "I heard nothing."
+   }
+  },
+  {
+   "id": "hotel-fill-7",
+   "type": "fill",
+   "text": "Die Rechnung … nicht.",
+   "answers": [
+    "stimmt"
+   ],
+   "meaning": {
+    "en": "The bill is not right."
+   }
+  },
+  {
+   "id": "hotel-fill-8",
+   "type": "fill",
+   "text": "Was kostet das Zimmer … Nacht?",
+   "answers": [
+    "pro"
+   ],
+   "meaning": {
+    "en": "How much is the room per night?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "hotel-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "möchte",
+    "ein",
+    "Zimmer",
+    "mit",
+    "Dusche"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I would like a room with a shower."
+   }
+  },
+  {
+   "id": "hotel-build-2",
+   "type": "build",
+   "tiles": [
+    "können",
+    "Sie",
+    "mir",
+    "ein",
+    "Restaurant",
+    "empfehlen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you recommend a restaurant to me?"
+   }
+  },
+  {
+   "id": "hotel-build-3",
+   "type": "build",
+   "tiles": [
+    "Entschuldigung,",
+    "es",
+    "gibt",
+    "ein",
+    "Problem"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "Excuse me, there is a problem."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "hotel-hear-1",
+   "type": "hear",
+   "answers": [
+    "Haben Sie ein Zimmer frei?"
+   ],
+   "meaning": {
+    "en": "Do you have a room free?"
+   }
+  },
+  {
+   "id": "hotel-hear-2",
+   "type": "hear",
+   "answers": [
+    "Das Zimmer ist zu laut."
+   ],
+   "meaning": {
+    "en": "The room is too noisy."
+   }
+  },
+  {
+   "id": "hotel-hear-3",
+   "type": "hear",
+   "answers": [
+    "Hier ist Ihr Schlüssel."
+   ],
+   "meaning": {
+    "en": "Here is your key."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "hotel-write-1",
+   "type": "write",
+   "answers": [
+    "Ich möchte ein Doppelzimmer reservieren."
+   ],
+   "meaning": {
+    "en": "I would like to book a double room."
+   }
+  },
+  {
+   "id": "hotel-write-2",
+   "type": "write",
+   "answers": [
+    "Was kostet das Zimmer pro Nacht?",
+    "Wie viel kostet das Zimmer pro Nacht?"
+   ],
+   "meaning": {
+    "en": "How much is the room per night?"
+   }
+  },
+  {
+   "id": "hotel-write-3",
+   "type": "write",
+   "answers": [
+    "Die Heizung funktioniert nicht.",
+    "Die Heizung geht nicht."
+   ],
+   "meaning": {
+    "en": "The heating does not work."
+   }
+  },
+  {
+   "id": "hotel-write-4",
+   "type": "write",
+   "answers": [
+    "Das Zimmer ist nicht sauber."
+   ],
+   "meaning": {
+    "en": "The room is not clean."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "hotel-mixed-1",
+   "type": "fill",
+   "text": "Ich möchte … trinken.",
+   "answers": [
+    "etwas"
+   ],
+   "meaning": {
+    "en": "I would like to drink something."
+   }
+  },
+  {
+   "id": "hotel-mixed-2",
+   "type": "fill",
+   "text": "Vom ersten bis … vierten Mai.",
+   "answers": [
+    "zum"
+   ],
+   "meaning": {
+    "en": "From the first to the fourth of May."
+   },
+   "why": {
+    "en": "<de>zu</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "hotel-mixed-3",
+   "type": "build",
+   "tiles": [
+    "könnten",
+    "Sie",
+    "das",
+    "bitte",
+    "reparieren"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Could you please repair that?"
+   }
+  },
+  {
+   "id": "hotel-mixed-4",
+   "type": "write",
+   "answers": [
+    "Die Suppe ist kalt."
+   ],
+   "meaning": {
+    "en": "The soup is cold."
+   }
+  },
+  {
+   "id": "hotel-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich möchte ein anderes Zimmer."
+   ],
+   "meaning": {
+    "en": "I would like another room."
+   }
+  },
+  {
+   "id": "hotel-mixed-6",
+   "type": "write",
+   "answers": [
+    "Es gibt ein Problem."
+   ],
+   "meaning": {
+    "en": "There is a problem."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, haben Sie ein Zimmer für zwei Nächte frei?",
+   "meaning": {
+    "en": "Good day, do you have a room for two nights?"
+   }
+  },
+  {
+   "de": "Entschuldigung, die Dusche funktioniert nicht.",
+   "meaning": {
+    "en": "Excuse me, the shower does not work."
+   }
+  }
+ ]
+}

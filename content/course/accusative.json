@@ -1,0 +1,599 @@
+{
+ "id": "accusative",
+ "level": "A1.1",
+ "de": "Ich habe einen Computer",
+ "title": {
+  "en": "What you have, need and look for"
+ },
+ "summary": {
+  "en": "After verbs like <de>haben</de>, <de>brauchen</de> and <de>suchen</de> the <de>der</de> words change. All others stay the same."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Who does it, what is it about?"
+   },
+   "text": {
+    "en": "In <de>Ich brauche den Schlüssel</de> the person who needs something is <de>ich</de>. The thing that is needed is the object, and it stands in the accusative. Only <de>der</de> words show it: <de>der</de> becomes <de>den</de>, <de>ein</de> becomes <de>einen</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Noun"
+     },
+     {
+      "en": "The"
+     },
+     {
+      "en": "A"
+     },
+     {
+      "en": "Not a"
+     }
+    ],
+    "rows": [
+     [
+      "der Stift",
+      "den Stift",
+      "einen Stift",
+      "keinen Stift"
+     ],
+     [
+      "die Tasche",
+      "die Tasche",
+      "eine Tasche",
+      "keine Tasche"
+     ],
+     [
+      "das Handy",
+      "das Handy",
+      "ein Handy",
+      "kein Handy"
+     ],
+     [
+      "die Bücher",
+      "die Bücher",
+      "Bücher",
+      "keine Bücher"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Verbs that take an object"
+   },
+   "lines": [
+    {
+     "de": "Ich habe einen Computer.",
+     "meaning": {
+      "en": "I have a computer."
+     }
+    },
+    {
+     "de": "Ich brauche einen Drucker.",
+     "meaning": {
+      "en": "I need a printer."
+     }
+    },
+    {
+     "de": "Ich suche den Kalender.",
+     "meaning": {
+      "en": "I am looking for the calendar."
+     }
+    },
+    {
+     "de": "Ich kaufe eine Lampe.",
+     "meaning": {
+      "en": "I am buying a lamp."
+     }
+    },
+    {
+     "de": "Hast du ein Handy?",
+     "meaning": {
+      "en": "Do you have a mobile phone?"
+     }
+    },
+    {
+     "de": "Ich habe keinen Stift.",
+     "meaning": {
+      "en": "I have no pen."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Not after <de>sein</de>"
+   },
+   "text": {
+    "en": "After <de>sein</de> nothing changes, because it is the same thing twice."
+   },
+   "mistakes": [
+    {
+     "wrong": "Das ist einen Stift.",
+     "right": "Das ist ein Stift.",
+     "why": {
+      "en": "After <de>sein</de> there is no object."
+     }
+    },
+    {
+     "wrong": "Ich habe ein Bruder.",
+     "right": "Ich habe einen Bruder.",
+     "why": {
+      "en": "<de>der Bruder</de> is the object of <de>haben</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In the office"
+   },
+   "lines": [
+    {
+     "de": "der Computer, der Drucker",
+     "meaning": {
+      "en": "the computer, the printer"
+     }
+    },
+    {
+     "de": "der Kalender, der Termin",
+     "meaning": {
+      "en": "the calendar, the appointment"
+     }
+    },
+    {
+     "de": "die Rechnung, die E-Mail",
+     "meaning": {
+      "en": "the bill, the e-mail"
+     }
+    },
+    {
+     "de": "das Formular, das Papier",
+     "meaning": {
+      "en": "the form, the paper"
+     }
+    },
+    {
+     "de": "der Brief, die Briefmarke",
+     "meaning": {
+      "en": "the letter, the stamp"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>mein</de> and <de>dein</de> do the same"
+   },
+   "lines": [
+    {
+     "de": "Ich suche meinen Schlüssel.",
+     "meaning": {
+      "en": "I am looking for my key."
+     }
+    },
+    {
+     "de": "Hast du deine Brille?",
+     "meaning": {
+      "en": "Do you have your glasses?"
+     }
+    },
+    {
+     "de": "Wo ist mein Stift?",
+     "meaning": {
+      "en": "Where is my pen?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "accusative-match-1",
+   "de": "der Drucker",
+   "meaning": {
+    "en": "the printer"
+   }
+  },
+  {
+   "id": "accusative-match-2",
+   "de": "der Kalender",
+   "meaning": {
+    "en": "the calendar"
+   }
+  },
+  {
+   "id": "accusative-match-3",
+   "de": "der Termin",
+   "meaning": {
+    "en": "the appointment"
+   }
+  },
+  {
+   "id": "accusative-match-4",
+   "de": "die Rechnung",
+   "meaning": {
+    "en": "the bill"
+   }
+  },
+  {
+   "id": "accusative-match-5",
+   "de": "das Formular",
+   "meaning": {
+    "en": "the form"
+   }
+  },
+  {
+   "id": "accusative-match-6",
+   "de": "der Brief",
+   "meaning": {
+    "en": "the letter"
+   }
+  },
+  {
+   "id": "accusative-match-7",
+   "de": "die Briefmarke",
+   "meaning": {
+    "en": "the stamp"
+   }
+  },
+  {
+   "id": "accusative-match-8",
+   "de": "brauchen",
+   "meaning": {
+    "en": "to need"
+   }
+  },
+  {
+   "id": "accusative-match-9",
+   "de": "kaufen",
+   "meaning": {
+    "en": "to buy"
+   }
+  },
+  {
+   "id": "accusative-match-10",
+   "de": "suchen",
+   "meaning": {
+    "en": "to look for"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "accusative-fill-1",
+   "type": "fill",
+   "text": "Ich habe … Computer.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "I have a computer."
+   },
+   "why": {
+    "en": "<de>der Computer</de> is the object."
+   }
+  },
+  {
+   "id": "accusative-fill-2",
+   "type": "fill",
+   "text": "Ich brauche … Briefmarke.",
+   "answers": [
+    "eine"
+   ],
+   "meaning": {
+    "en": "I need a stamp."
+   },
+   "why": {
+    "en": "<de>die Briefmarke</de>: nothing special happens."
+   }
+  },
+  {
+   "id": "accusative-fill-3",
+   "type": "fill",
+   "text": "Ich suche … Schlüssel.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "I am looking for the key."
+   },
+   "why": {
+    "en": "<de>der Schlüssel</de> is the object."
+   }
+  },
+  {
+   "id": "accusative-fill-4",
+   "type": "fill",
+   "text": "Hast du … Handy?",
+   "answers": [
+    "ein"
+   ],
+   "meaning": {
+    "en": "Do you have a mobile phone?"
+   },
+   "why": {
+    "en": "<de>das Handy</de>: nothing special happens."
+   }
+  },
+  {
+   "id": "accusative-fill-5",
+   "type": "fill",
+   "text": "Ich habe … Stift.",
+   "answers": [
+    "keinen"
+   ],
+   "meaning": {
+    "en": "I have no pen."
+   },
+   "why": {
+    "en": "<de>der Stift</de> is the object, and you say \"no\"."
+   }
+  },
+  {
+   "id": "accusative-fill-6",
+   "type": "fill",
+   "text": "Das ist … Drucker.",
+   "answers": [
+    "ein"
+   ],
+   "meaning": {
+    "en": "That is a printer."
+   },
+   "why": {
+    "en": "After <de>sein</de> there is no object."
+   }
+  },
+  {
+   "id": "accusative-fill-7",
+   "type": "fill",
+   "cue": "mein",
+   "text": "Ich suche … Kalender.",
+   "answers": [
+    "meinen"
+   ],
+   "meaning": {
+    "en": "I am looking for my calendar."
+   },
+   "why": {
+    "en": "<de>der Kalender</de> is the object."
+   }
+  },
+  {
+   "id": "accusative-fill-8",
+   "type": "fill",
+   "text": "Wir kaufen … Bett.",
+   "answers": [
+    "das"
+   ],
+   "meaning": {
+    "en": "We are buying the bed."
+   },
+   "why": {
+    "en": "<de>das</de> never changes here."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "accusative-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "brauche",
+    "einen",
+    "Termin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I need an appointment."
+   }
+  },
+  {
+   "id": "accusative-build-2",
+   "type": "build",
+   "tiles": [
+    "hast",
+    "du",
+    "einen",
+    "Stift"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have a pen?"
+   }
+  },
+  {
+   "id": "accusative-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "keine",
+    "Zeit"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I have no time."
+   }
+  },
+  {
+   "id": "accusative-build-4",
+   "type": "build",
+   "tiles": [
+    "er",
+    "sucht",
+    "den",
+    "Schlüssel"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He is looking for the key."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "accusative-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich brauche einen Drucker."
+   ],
+   "meaning": {
+    "en": "I need a printer."
+   }
+  },
+  {
+   "id": "accusative-hear-2",
+   "type": "hear",
+   "answers": [
+    "Hast du einen Bruder?"
+   ],
+   "meaning": {
+    "en": "Do you have a brother?"
+   }
+  },
+  {
+   "id": "accusative-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich suche meine Brille."
+   ],
+   "meaning": {
+    "en": "I am looking for my glasses."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "accusative-write-1",
+   "type": "write",
+   "answers": [
+    "Ich habe einen Computer."
+   ],
+   "meaning": {
+    "en": "I have a computer."
+   }
+  },
+  {
+   "id": "accusative-write-2",
+   "type": "write",
+   "answers": [
+    "Ich brauche eine Lampe."
+   ],
+   "meaning": {
+    "en": "I need a lamp."
+   }
+  },
+  {
+   "id": "accusative-write-3",
+   "type": "write",
+   "answers": [
+    "Ich suche den Stift."
+   ],
+   "meaning": {
+    "en": "I am looking for the pen."
+   }
+  },
+  {
+   "id": "accusative-write-4",
+   "type": "write",
+   "answers": [
+    "Haben Sie einen Termin?"
+   ],
+   "meaning": {
+    "en": "Do you have an appointment? (polite)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "accusative-mixed-1",
+   "type": "fill",
+   "text": "Ich habe … Bruder und eine Schwester.",
+   "answers": [
+    "einen"
+   ],
+   "meaning": {
+    "en": "I have a brother and a sister."
+   },
+   "why": {
+    "en": "<de>der Bruder</de> is the object."
+   }
+  },
+  {
+   "id": "accusative-mixed-2",
+   "type": "fill",
+   "text": "Sie kauft … Tisch.",
+   "answers": [
+    "den"
+   ],
+   "meaning": {
+    "en": "She is buying the table."
+   },
+   "why": {
+    "en": "<de>der Tisch</de> is the object."
+   }
+  },
+  {
+   "id": "accusative-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "keinen",
+    "Kalender"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I do not have a calendar."
+   }
+  },
+  {
+   "id": "accusative-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich brauche das Formular."
+   ],
+   "meaning": {
+    "en": "I need the form."
+   }
+  },
+  {
+   "id": "accusative-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich habe keinen Termin."
+   ],
+   "meaning": {
+    "en": "I do not have an appointment."
+   }
+  },
+  {
+   "id": "accusative-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich suche meinen Schlüssel."
+   ],
+   "meaning": {
+    "en": "I am looking for my key."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich brauche einen Stift.",
+   "meaning": {
+    "en": "I need a pen."
+   }
+  },
+  {
+   "de": "Ich suche meinen Schlüssel.",
+   "meaning": {
+    "en": "I am looking for my key."
+   }
+  }
+ ]
+}

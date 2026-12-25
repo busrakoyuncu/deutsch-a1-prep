@@ -1,12 +1,10 @@
-import { MicrophoneIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react';
-import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
+import { SpeakerHighIcon } from '@phosphor-icons/react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { recordingOf } from '@/content/audio';
 import type { Speaking } from '@/content/schema';
 import { checkTurn, partnerLines, replyFor, SPEAK_MAX, SPEAK_POINTS, speakLevels, turnsOf, type PartnerLine, type SpeakFeedback, type SpeakFinding } from '@/core/speaking';
-import { settingsStore, updateSettings } from '@/db/local';
 import { useLanguage } from '@/i18n';
-import { useDictation } from '@/providers/dictation';
 import { useVoice, type Voice } from '@/providers/voice';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
@@ -19,6 +17,7 @@ import { useKeys } from '@/ui/useKeys';
 import { speakingDraft, type SpeakingDraft, type SpeakingTurn } from './drafts';
 import { Frame, useExam } from './Frame';
 import { LevelRow } from './LevelRow';
+import { SayBox } from './SayBox';
 import type { TrainerProps } from './types';
 
 /** The card as it lies on the table in the exam: a theme and a word, or a picture. What it means stands below, because this is practice. */
@@ -125,75 +124,6 @@ function Notes({ feedback }: { feedback: SpeakFeedback }) {
   );
 }
 
-/** Where a turn is said: a microphone that writes what it hears into a text field, and the field to type in or to correct. */
-function SayBox({ label, value, onChange, onHeard, onSubmit }: {
-  label: string;
-  value: string;
-  onChange: (text: string, spoken: boolean) => void;
-  /** Runs at the first sound of the voice, before any word is known. */
-  onHeard: () => void;
-  onSubmit: () => void;
-}) {
-  const { t } = useTranslation();
-  const id = useId();
-  const { micUsed } = settingsStore.use();
-  const { supported, listening, problem, start, stop } = useDictation((text) => onChange(text, true), onHeard);
-
-  const toggle = () => {
-    if (!supported) return;
-    if (listening) return stop();
-    if (!micUsed) updateSettings({ micUsed: true });
-    start(value);
-  };
-  useKeys({ m: toggle });
-
-  const keyDown = (event: KeyboardEvent<HTMLTextAreaElement>) => {
-    if (event.key !== 'Enter' || event.nativeEvent.isComposing) return;
-    event.preventDefault();
-    if (!event.repeat) onSubmit();
-  };
-
-  return (
-    <div className="mt-6">
-      <label htmlFor={id} className="font-semibold">{label}</label>
-      <div className="mt-2 flex items-start gap-3">
-        {supported && (
-          <button
-            type="button"
-            onClick={toggle}
-            aria-pressed={listening}
-            aria-label={t(listening ? 'speaking.micStop' : 'speaking.mic')}
-            title={t(listening ? 'speaking.micStop' : 'speaking.mic')}
-            className={`inline-flex size-14 shrink-0 items-center justify-center rounded-full press ${listening ? 'bg-hue text-on-hue' : 'bg-ink text-paper hover:bg-ink-hover'}`}
-          >
-            {listening ? <StopIcon size={22} weight="fill" aria-hidden /> : <MicrophoneIcon size={24} weight="fill" aria-hidden />}
-          </button>
-        )}
-        <textarea
-          id={id}
-          lang="de"
-          rows={2}
-          value={value}
-          onChange={(event) => {
-            // Typing takes over: what the microphone hears from now on would overwrite it.
-            if (listening) stop();
-            onChange(event.target.value, false);
-          }}
-          onKeyDown={keyDown}
-          autoCorrect="off"
-          spellCheck={false}
-          className="field block min-h-14 min-w-0 flex-1 resize-none text-lg leading-snug"
-        />
-      </div>
-      <p aria-live="polite" className="mt-2 text-sm text-muted">
-        {listening ? t('speaking.listening') : problem ? t(`speaking.problem.${problem}`) : t(supported ? 'speaking.hint' : 'speaking.noMic')}
-      </p>
-      {/* Said before the microphone is used for the first time, and kept in the settings. */}
-      {supported && !micUsed && <p className="mt-1 text-sm text-muted">{t('speaking.notice')}</p>}
-    </div>
-  );
-}
-
 /**
  * Speaking parts 2 and 3: a small conversation of two turns about one card.
  * You say something about your card and your partner answers. Then your partner says something and you answer.
@@ -278,6 +208,7 @@ export function SpeakingTrainer({ exercise, draft, onDraft, onResult, next }: Tr
         <h2>{t(`speaking.task.${turns[at]}`)}</h2>
         {at === 0 && <div className="mt-4"><ExamCard exercise={exercise} bare={exam} /></div>}
         <SayBox
+          className="mt-6"
           label={t(`speaking.label.${turns[at]}`)}
           value={turn.text}
           onChange={(text, spoken) => save({ ...state, turns: withTurn({ text, spoken: turn.spoken || spoken, ms: started() }) })}

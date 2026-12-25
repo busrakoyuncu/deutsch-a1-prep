@@ -1,0 +1,691 @@
+{
+ "id": "past-more",
+ "level": "A1.2",
+ "de": "Ich habe es vergessen",
+ "title": {
+  "en": "More about the past"
+ },
+ "summary": {
+  "en": "Verbs that make the past form without <de>ge</de>."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "No <de>ge</de> after <de>be-, ver-, er-, ent-, ge-</de>"
+   },
+   "text": {
+    "en": "These first parts never split from the verb. The past form has no extra <de>ge</de>."
+   },
+   "lines": [
+    {
+     "de": "besuchen – besucht",
+     "meaning": {
+      "en": "to visit – visited"
+     }
+    },
+    {
+     "de": "bezahlen – bezahlt",
+     "meaning": {
+      "en": "to pay – paid"
+     }
+    },
+    {
+     "de": "bekommen – bekommen",
+     "meaning": {
+      "en": "to get – got"
+     }
+    },
+    {
+     "de": "beginnen – begonnen",
+     "meaning": {
+      "en": "to begin – begun"
+     }
+    },
+    {
+     "de": "verstehen – verstanden",
+     "meaning": {
+      "en": "to understand – understood"
+     }
+    },
+    {
+     "de": "vergessen – vergessen",
+     "meaning": {
+      "en": "to forget – forgotten"
+     }
+    },
+    {
+     "de": "verlieren – verloren",
+     "meaning": {
+      "en": "to lose – lost"
+     }
+    },
+    {
+     "de": "verkaufen – verkauft",
+     "meaning": {
+      "en": "to sell – sold"
+     }
+    },
+    {
+     "de": "erzählen – erzählt",
+     "meaning": {
+      "en": "to tell – told"
+     }
+    },
+    {
+     "de": "gefallen – gefallen",
+     "meaning": {
+      "en": "to please – pleased"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich habe meine Tante gebesucht.",
+     "right": "Ich habe meine Tante besucht.",
+     "why": {
+      "en": "After <de>be</de> there is no <de>ge</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "No <de>ge</de> with <de>-ieren</de>"
+   },
+   "text": {
+    "en": "They always end in <de>iert</de>."
+   },
+   "lines": [
+    {
+     "de": "telefonieren – telefoniert",
+     "meaning": {
+      "en": "to phone – phoned"
+     }
+    },
+    {
+     "de": "studieren – studiert",
+     "meaning": {
+      "en": "to study – studied"
+     }
+    },
+    {
+     "de": "reparieren – repariert",
+     "meaning": {
+      "en": "to repair – repaired"
+     }
+    },
+    {
+     "de": "passieren – passiert",
+     "meaning": {
+      "en": "to happen – happened"
+     }
+    },
+    {
+     "de": "gratulieren – gratuliert",
+     "meaning": {
+      "en": "to congratulate – congratulated"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "All patterns at a glance"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Kind"
+     },
+     {
+      "en": "Verb"
+     },
+     {
+      "en": "Past form"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "regular"
+      },
+      "machen",
+      "gemacht"
+     ],
+     [
+      {
+       "en": "irregular"
+      },
+      "lesen",
+      "gelesen"
+     ],
+     [
+      {
+       "en": "splits"
+      },
+      "einkaufen",
+      "eingekauft"
+     ],
+     [
+      {
+       "en": "<de>be-, ver-, er-</de>"
+      },
+      "besuchen",
+      "besucht"
+     ],
+     [
+      {
+       "en": "<de>-ieren</de>"
+      },
+      "telefonieren",
+      "telefoniert"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Two more useful irregular ones"
+   },
+   "lines": [
+    {
+     "de": "bringen – gebracht",
+     "meaning": {
+      "en": "to bring – brought"
+     }
+    },
+    {
+     "de": "denken – gedacht",
+     "meaning": {
+      "en": "to think – thought"
+     }
+    },
+    {
+     "de": "finden – gefunden",
+     "meaning": {
+      "en": "to find – found"
+     }
+    },
+    {
+     "de": "nehmen – genommen",
+     "meaning": {
+      "en": "to take – taken"
+     }
+    },
+    {
+     "de": "geben – gegeben",
+     "meaning": {
+      "en": "to give – given"
+     }
+    },
+    {
+     "de": "helfen – geholfen",
+     "meaning": {
+      "en": "to help – helped"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In sentences"
+   },
+   "lines": [
+    {
+     "de": "Was ist passiert?",
+     "meaning": {
+      "en": "What has happened?"
+     }
+    },
+    {
+     "de": "Ich habe meinen Schlüssel verloren.",
+     "meaning": {
+      "en": "I have lost my key."
+     }
+    },
+    {
+     "de": "Ich habe den Termin vergessen.",
+     "meaning": {
+      "en": "I forgot the appointment."
+     }
+    },
+    {
+     "de": "Hat dir der Film gefallen?",
+     "meaning": {
+      "en": "Did you like the film?"
+     }
+    },
+    {
+     "de": "Ich habe das nicht verstanden.",
+     "meaning": {
+      "en": "I did not understand that."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "past-more-match-1",
+   "de": "vergessen",
+   "meaning": {
+    "en": "to forget"
+   }
+  },
+  {
+   "id": "past-more-match-2",
+   "de": "verlieren",
+   "meaning": {
+    "en": "to lose"
+   }
+  },
+  {
+   "id": "past-more-match-3",
+   "de": "bezahlen",
+   "meaning": {
+    "en": "to pay"
+   }
+  },
+  {
+   "id": "past-more-match-4",
+   "de": "bekommen",
+   "meaning": {
+    "en": "to get, to receive"
+   }
+  },
+  {
+   "id": "past-more-match-5",
+   "de": "verkaufen",
+   "meaning": {
+    "en": "to sell"
+   }
+  },
+  {
+   "id": "past-more-match-6",
+   "de": "erzählen",
+   "meaning": {
+    "en": "to tell"
+   }
+  },
+  {
+   "id": "past-more-match-7",
+   "de": "telefonieren",
+   "meaning": {
+    "en": "to phone"
+   }
+  },
+  {
+   "id": "past-more-match-8",
+   "de": "passieren",
+   "meaning": {
+    "en": "to happen"
+   }
+  },
+  {
+   "id": "past-more-match-9",
+   "de": "bringen",
+   "meaning": {
+    "en": "to bring"
+   }
+  },
+  {
+   "id": "past-more-match-10",
+   "de": "denken",
+   "meaning": {
+    "en": "to think"
+   }
+  },
+  {
+   "id": "past-more-match-11",
+   "de": "gefunden",
+   "meaning": {
+    "en": "found"
+   }
+  },
+  {
+   "id": "past-more-match-12",
+   "de": "genommen",
+   "meaning": {
+    "en": "taken"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "past-more-fill-1",
+   "type": "fill",
+   "cue": "besuchen",
+   "text": "Ich habe meine Tante ….",
+   "answers": [
+    "besucht"
+   ],
+   "meaning": {
+    "en": "I visited my aunt."
+   },
+   "why": {
+    "en": "No <de>ge</de> after <de>be</de>."
+   }
+  },
+  {
+   "id": "past-more-fill-2",
+   "type": "fill",
+   "cue": "vergessen",
+   "text": "Ich habe den Termin ….",
+   "answers": [
+    "vergessen"
+   ],
+   "meaning": {
+    "en": "I forgot the appointment."
+   },
+   "why": {
+    "en": "No <de>ge</de> after <de>ver</de>."
+   }
+  },
+  {
+   "id": "past-more-fill-3",
+   "type": "fill",
+   "cue": "verlieren",
+   "text": "Ich habe meinen Schlüssel ….",
+   "answers": [
+    "verloren"
+   ],
+   "meaning": {
+    "en": "I have lost my key."
+   },
+   "why": {
+    "en": "No <de>ge</de> after <de>ver</de>, and it is irregular."
+   }
+  },
+  {
+   "id": "past-more-fill-4",
+   "type": "fill",
+   "cue": "passieren",
+   "text": "Was ist …?",
+   "answers": [
+    "passiert"
+   ],
+   "meaning": {
+    "en": "What has happened?"
+   },
+   "why": {
+    "en": "Verbs with <de>ieren</de> have no <de>ge</de>."
+   }
+  },
+  {
+   "id": "past-more-fill-5",
+   "type": "fill",
+   "cue": "telefonieren",
+   "text": "Er hat mit Anna ….",
+   "answers": [
+    "telefoniert"
+   ],
+   "meaning": {
+    "en": "He spoke to Anna on the phone."
+   },
+   "why": {
+    "en": "Verbs with <de>ieren</de> have no <de>ge</de>."
+   }
+  },
+  {
+   "id": "past-more-fill-6",
+   "type": "fill",
+   "cue": "verstehen",
+   "text": "Ich habe das nicht ….",
+   "answers": [
+    "verstanden"
+   ],
+   "meaning": {
+    "en": "I did not understand that."
+   },
+   "why": {
+    "en": "No <de>ge</de> after <de>ver</de>, and it is irregular."
+   }
+  },
+  {
+   "id": "past-more-fill-7",
+   "type": "fill",
+   "cue": "bezahlen",
+   "text": "Hast du die Rechnung …?",
+   "answers": [
+    "bezahlt"
+   ],
+   "meaning": {
+    "en": "Did you pay the bill?"
+   },
+   "why": {
+    "en": "No <de>ge</de> after <de>be</de>."
+   }
+  },
+  {
+   "id": "past-more-fill-8",
+   "type": "fill",
+   "cue": "finden",
+   "text": "Hast du deine Brille …?",
+   "answers": [
+    "gefunden"
+   ],
+   "meaning": {
+    "en": "Have you found your glasses?"
+   },
+   "why": {
+    "en": "The i becomes u."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "past-more-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "eine",
+    "E-Mail",
+    "bekommen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I got an e-mail."
+   }
+  },
+  {
+   "id": "past-more-build-2",
+   "type": "build",
+   "tiles": [
+    "hat",
+    "dir",
+    "der",
+    "Film",
+    "gefallen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Did you like the film?"
+   }
+  },
+  {
+   "id": "past-more-build-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "haben",
+    "unser",
+    "Auto",
+    "verkauft"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We have sold our car."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "past-more-hear-1",
+   "type": "hear",
+   "answers": [
+    "Was ist passiert?"
+   ],
+   "meaning": {
+    "en": "What has happened?"
+   }
+  },
+  {
+   "id": "past-more-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich habe es vergessen."
+   ],
+   "meaning": {
+    "en": "I forgot it."
+   }
+  },
+  {
+   "id": "past-more-hear-3",
+   "type": "hear",
+   "answers": [
+    "Er hat mir geholfen."
+   ],
+   "meaning": {
+    "en": "He helped me."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "past-more-write-1",
+   "type": "write",
+   "answers": [
+    "Ich habe meine Brille verloren."
+   ],
+   "meaning": {
+    "en": "I have lost my glasses."
+   }
+  },
+  {
+   "id": "past-more-write-2",
+   "type": "write",
+   "answers": [
+    "Wir haben unsere Eltern besucht."
+   ],
+   "meaning": {
+    "en": "We visited our parents."
+   }
+  },
+  {
+   "id": "past-more-write-3",
+   "type": "write",
+   "answers": [
+    "Ich habe das nicht verstanden."
+   ],
+   "meaning": {
+    "en": "I did not understand that."
+   }
+  },
+  {
+   "id": "past-more-write-4",
+   "type": "write",
+   "answers": [
+    "Er hat die Rechnung bezahlt."
+   ],
+   "meaning": {
+    "en": "He paid the bill."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "past-more-mixed-1",
+   "type": "fill",
+   "cue": "studieren",
+   "text": "Sie hat in Berlin ….",
+   "answers": [
+    "studiert"
+   ],
+   "meaning": {
+    "en": "She studied in Berlin."
+   },
+   "why": {
+    "en": "Verbs with <de>ieren</de> have no <de>ge</de>."
+   }
+  },
+  {
+   "id": "past-more-mixed-2",
+   "type": "fill",
+   "cue": "bringen",
+   "text": "Er hat Blumen ….",
+   "answers": [
+    "gebracht"
+   ],
+   "meaning": {
+    "en": "He brought flowers."
+   },
+   "why": {
+    "en": "The i becomes a, and ng goes."
+   }
+  },
+  {
+   "id": "past-more-mixed-3",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Kurs",
+    "hat",
+    "um",
+    "neun",
+    "begonnen"
+   ],
+   "end": ".",
+   "also": [
+    "Um neun hat der Kurs begonnen."
+   ],
+   "meaning": {
+    "en": "The course began at nine."
+   }
+  },
+  {
+   "id": "past-more-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich habe den Termin vergessen."
+   ],
+   "meaning": {
+    "en": "I forgot the appointment."
+   }
+  },
+  {
+   "id": "past-more-mixed-5",
+   "type": "write",
+   "answers": [
+    "Was hast du bekommen?"
+   ],
+   "meaning": {
+    "en": "What did you get? (to a friend)"
+   }
+  },
+  {
+   "id": "past-more-mixed-6",
+   "type": "write",
+   "answers": [
+    "Er hat das Auto repariert."
+   ],
+   "meaning": {
+    "en": "He repaired the car."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich habe leider den Termin vergessen.",
+   "meaning": {
+    "en": "Unfortunately I forgot the appointment."
+   }
+  },
+  {
+   "de": "Gestern habe ich meine Großmutter besucht.",
+   "meaning": {
+    "en": "Yesterday I visited my grandmother."
+   }
+  }
+ ]
+}

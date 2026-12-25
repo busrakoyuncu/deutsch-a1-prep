@@ -1,0 +1,607 @@
+{
+ "id": "past-sein",
+ "level": "A1.1",
+ "de": "Wo warst du?",
+ "title": {
+  "en": "Where you went and how it was"
+ },
+ "summary": {
+  "en": "Verbs of going somewhere use <de>sein</de> in the past. And \"was\" and \"had\" have short forms."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Going somewhere: <de>sein</de>"
+   },
+   "text": {
+    "en": "When you move from one place to another, the past is made with <de>sein</de> and not with <de>haben</de>."
+   },
+   "lines": [
+    {
+     "de": "gehen – ich bin gegangen",
+     "meaning": {
+      "en": "to go – I went"
+     }
+    },
+    {
+     "de": "fahren – ich bin gefahren",
+     "meaning": {
+      "en": "to go by car or train – I went"
+     }
+    },
+    {
+     "de": "fliegen – ich bin geflogen",
+     "meaning": {
+      "en": "to fly – I flew"
+     }
+    },
+    {
+     "de": "kommen – ich bin gekommen",
+     "meaning": {
+      "en": "to come – I came"
+     }
+    },
+    {
+     "de": "reisen – ich bin gereist",
+     "meaning": {
+      "en": "to travel – I travelled"
+     }
+    },
+    {
+     "de": "ankommen – ich bin angekommen",
+     "meaning": {
+      "en": "to arrive – I arrived"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Three more with <de>sein</de>"
+   },
+   "lines": [
+    {
+     "de": "aufstehen – ich bin aufgestanden",
+     "meaning": {
+      "en": "to get up – I got up"
+     }
+    },
+    {
+     "de": "bleiben – ich bin geblieben",
+     "meaning": {
+      "en": "to stay – I stayed"
+     }
+    },
+    {
+     "de": "wandern – ich bin gewandert",
+     "meaning": {
+      "en": "to hike – I hiked"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich habe nach Berlin gefahren.",
+     "right": "Ich bin nach Berlin gefahren.",
+     "why": {
+      "en": "Going somewhere: <de>sein</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>war</de> and <de>hatte</de>"
+   },
+   "text": {
+    "en": "For <de>sein</de> and <de>haben</de> themselves Germans use these short forms."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "sein",
+     "haben"
+    ],
+    "rows": [
+     [
+      "ich",
+      "war",
+      "hatte"
+     ],
+     [
+      "du",
+      "warst",
+      "hattest"
+     ],
+     [
+      "er, sie, es",
+      "war",
+      "hatte"
+     ],
+     [
+      "wir, sie, Sie",
+      "waren",
+      "hatten"
+     ],
+     [
+      "ihr",
+      "wart",
+      "hattet"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Holiday talk"
+   },
+   "lines": [
+    {
+     "de": "Wo warst du im Urlaub?",
+     "meaning": {
+      "en": "Where were you on holiday?"
+     }
+    },
+    {
+     "de": "Ich war in Italien.",
+     "meaning": {
+      "en": "I was in Italy."
+     }
+    },
+    {
+     "de": "Wir hatten viel Spaß.",
+     "meaning": {
+      "en": "We had a lot of fun."
+     }
+    },
+    {
+     "de": "Wir hatten Glück.",
+     "meaning": {
+      "en": "We were lucky."
+     }
+    },
+    {
+     "de": "Das Hotel war gut.",
+     "meaning": {
+      "en": "The hotel was good."
+     }
+    },
+    {
+     "de": "Wir sind ans Meer gefahren.",
+     "meaning": {
+      "en": "We went to the sea."
+     }
+    },
+    {
+     "de": "Wir sind zwei Wochen geblieben.",
+     "meaning": {
+      "en": "We stayed for two weeks."
+     }
+    },
+    {
+     "de": "Wie war die Reise?",
+     "meaning": {
+      "en": "How was the trip?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "past-sein-match-1",
+   "de": "gegangen",
+   "meaning": {
+    "en": "gone (on foot)"
+   }
+  },
+  {
+   "id": "past-sein-match-2",
+   "de": "gefahren",
+   "meaning": {
+    "en": "gone (by car or train)"
+   }
+  },
+  {
+   "id": "past-sein-match-3",
+   "de": "geflogen",
+   "meaning": {
+    "en": "flown"
+   }
+  },
+  {
+   "id": "past-sein-match-4",
+   "de": "gekommen",
+   "meaning": {
+    "en": "come"
+   }
+  },
+  {
+   "id": "past-sein-match-5",
+   "de": "geblieben",
+   "meaning": {
+    "en": "stayed"
+   }
+  },
+  {
+   "id": "past-sein-match-6",
+   "de": "aufgestanden",
+   "meaning": {
+    "en": "got up"
+   }
+  },
+  {
+   "id": "past-sein-match-7",
+   "de": "die Reise",
+   "meaning": {
+    "en": "the trip"
+   }
+  },
+  {
+   "id": "past-sein-match-8",
+   "de": "das Meer",
+   "meaning": {
+    "en": "the sea"
+   }
+  },
+  {
+   "id": "past-sein-match-9",
+   "de": "der Spaß",
+   "meaning": {
+    "en": "the fun"
+   }
+  },
+  {
+   "id": "past-sein-match-10",
+   "de": "die Woche",
+   "meaning": {
+    "en": "the week"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "past-sein-fill-1",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Ich … nach Berlin gefahren.",
+   "answers": [
+    "bin"
+   ],
+   "meaning": {
+    "en": "I went to Berlin."
+   },
+   "why": {
+    "en": "Going somewhere: not <de>haben</de>."
+   }
+  },
+  {
+   "id": "past-sein-fill-2",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Wir … nach Spanien geflogen.",
+   "answers": [
+    "sind"
+   ],
+   "meaning": {
+    "en": "We flew to Spain."
+   },
+   "why": {
+    "en": "Going somewhere: not <de>haben</de>."
+   }
+  },
+  {
+   "id": "past-sein-fill-3",
+   "type": "fill",
+   "cue": "gehen",
+   "text": "Er ist nach Hause ….",
+   "answers": [
+    "gegangen"
+   ],
+   "meaning": {
+    "en": "He went home."
+   }
+  },
+  {
+   "id": "past-sein-fill-4",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Wo … du gestern?",
+   "answers": [
+    "warst"
+   ],
+   "meaning": {
+    "en": "Where were you yesterday?"
+   },
+   "why": {
+    "en": "The short past form."
+   }
+  },
+  {
+   "id": "past-sein-fill-5",
+   "type": "fill",
+   "cue": "haben",
+   "text": "Ich … keine Zeit.",
+   "answers": [
+    "hatte"
+   ],
+   "meaning": {
+    "en": "I had no time."
+   },
+   "why": {
+    "en": "The short past form."
+   }
+  },
+  {
+   "id": "past-sein-fill-6",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Das Hotel … schön.",
+   "answers": [
+    "war"
+   ],
+   "meaning": {
+    "en": "The hotel was beautiful."
+   },
+   "why": {
+    "en": "The short past form."
+   }
+  },
+  {
+   "id": "past-sein-fill-7",
+   "type": "fill",
+   "text": "Sie … ein Buch gelesen.",
+   "answers": [
+    "hat"
+   ],
+   "meaning": {
+    "en": "She read a book."
+   },
+   "why": {
+    "en": "Reading is not going somewhere."
+   }
+  },
+  {
+   "id": "past-sein-fill-8",
+   "type": "fill",
+   "cue": "aufstehen",
+   "text": "Ich bin um sechs Uhr ….",
+   "answers": [
+    "aufgestanden"
+   ],
+   "meaning": {
+    "en": "I got up at six o'clock."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "past-sein-build-1",
+   "type": "build",
+   "tiles": [
+    "wo",
+    "warst",
+    "du",
+    "im Urlaub"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where were you on holiday?"
+   }
+  },
+  {
+   "id": "past-sein-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "bin",
+    "gestern",
+    "nach",
+    "Köln",
+    "gefahren"
+   ],
+   "end": ".",
+   "also": [
+    "Gestern bin ich nach Köln gefahren."
+   ],
+   "meaning": {
+    "en": "I went to Cologne yesterday."
+   }
+  },
+  {
+   "id": "past-sein-build-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "hatten",
+    "viel",
+    "Spaß"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We had a lot of fun."
+   }
+  },
+  {
+   "id": "past-sein-build-4",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "bist",
+    "du",
+    "angekommen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When did you arrive?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "past-sein-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wir waren am Meer."
+   ],
+   "meaning": {
+    "en": "We were at the sea."
+   }
+  },
+  {
+   "id": "past-sein-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich bin nach Hause gegangen."
+   ],
+   "meaning": {
+    "en": "I went home."
+   }
+  },
+  {
+   "id": "past-sein-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wie war die Reise?"
+   ],
+   "meaning": {
+    "en": "How was the trip?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "past-sein-write-1",
+   "type": "write",
+   "answers": [
+    "Ich war in Italien."
+   ],
+   "meaning": {
+    "en": "I was in Italy."
+   }
+  },
+  {
+   "id": "past-sein-write-2",
+   "type": "write",
+   "answers": [
+    "Wir sind nach Berlin gefahren."
+   ],
+   "meaning": {
+    "en": "We went to Berlin. (by train)"
+   }
+  },
+  {
+   "id": "past-sein-write-3",
+   "type": "write",
+   "answers": [
+    "Ich hatte keine Zeit."
+   ],
+   "meaning": {
+    "en": "I had no time."
+   }
+  },
+  {
+   "id": "past-sein-write-4",
+   "type": "write",
+   "answers": [
+    "Wo warst du gestern?"
+   ],
+   "meaning": {
+    "en": "Where were you yesterday? (to a friend)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "past-sein-mixed-1",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Sie … nach Hause gekommen.",
+   "answers": [
+    "ist"
+   ],
+   "meaning": {
+    "en": "She came home."
+   },
+   "why": {
+    "en": "Going somewhere: not <de>haben</de>."
+   }
+  },
+  {
+   "id": "past-sein-mixed-2",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Wir … im Kino.",
+   "answers": [
+    "waren"
+   ],
+   "meaning": {
+    "en": "We were at the cinema."
+   },
+   "why": {
+    "en": "The short past form."
+   }
+  },
+  {
+   "id": "past-sein-mixed-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "sind",
+    "zwei",
+    "Wochen",
+    "geblieben"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "We stayed for two weeks."
+   }
+  },
+  {
+   "id": "past-sein-mixed-4",
+   "type": "write",
+   "answers": [
+    "Das Wochenende war schön."
+   ],
+   "meaning": {
+    "en": "The weekend was beautiful."
+   }
+  },
+  {
+   "id": "past-sein-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er ist nach Spanien geflogen."
+   ],
+   "meaning": {
+    "en": "He flew to Spain."
+   }
+  },
+  {
+   "id": "past-sein-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wir hatten Glück."
+   ],
+   "meaning": {
+    "en": "We were lucky."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Im Sommer waren wir in Spanien.",
+   "meaning": {
+    "en": "In the summer we were in Spain."
+   }
+  },
+  {
+   "de": "Ich bin mit dem Zug nach Berlin gefahren.",
+   "meaning": {
+    "en": "I went to Berlin by train."
+   }
+  }
+ ]
+}

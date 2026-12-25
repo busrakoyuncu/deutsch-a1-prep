@@ -1,0 +1,636 @@
+{
+ "id": "week",
+ "level": "A1.1",
+ "de": "Hast du Zeit?",
+ "title": {
+  "en": "Days of the week and making a date"
+ },
+ "summary": {
+  "en": "Name the days, suggest something, and say yes or no."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The days"
+   },
+   "text": {
+    "en": "All days are <de>der</de>. Use <de>am</de> for \"on\"."
+   },
+   "lines": [
+    {
+     "de": "Montag, Dienstag, Mittwoch",
+     "meaning": {
+      "en": "Monday, Tuesday, Wednesday"
+     }
+    },
+    {
+     "de": "Donnerstag, Freitag",
+     "meaning": {
+      "en": "Thursday, Friday"
+     }
+    },
+    {
+     "de": "Samstag, Sonntag",
+     "meaning": {
+      "en": "Saturday, Sunday"
+     }
+    },
+    {
+     "de": "am Montag",
+     "meaning": {
+      "en": "on Monday"
+     }
+    },
+    {
+     "de": "am Wochenende",
+     "meaning": {
+      "en": "at the weekend"
+     }
+    },
+    {
+     "de": "heute, morgen",
+     "meaning": {
+      "en": "today, tomorrow"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The parts of the day"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Part"
+     },
+     {
+      "en": "When"
+     }
+    ],
+    "rows": [
+     [
+      "der Morgen",
+      "am Morgen"
+     ],
+     [
+      "der Vormittag",
+      "am Vormittag"
+     ],
+     [
+      "der Mittag",
+      "am Mittag"
+     ],
+     [
+      "der Nachmittag",
+      "am Nachmittag"
+     ],
+     [
+      "der Abend",
+      "am Abend"
+     ],
+     [
+      "die Nacht",
+      "in der Nacht"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "The verb stays number two"
+   },
+   "text": {
+    "en": "You can start with the time. Then the person moves behind the verb."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "1"
+     },
+     {
+      "en": "2"
+     },
+     {
+      "en": "3"
+     },
+     {
+      "en": "The rest"
+     }
+    ],
+    "rows": [
+     [
+      "Ich",
+      "habe",
+      "am Montag",
+      "Zeit."
+     ],
+     [
+      "Am Montag",
+      "habe",
+      "ich",
+      "Zeit."
+     ],
+     [
+      "Heute Abend",
+      "gehe",
+      "ich",
+      "ins Kino."
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Am Montag ich habe Zeit.",
+     "right": "Am Montag habe ich Zeit.",
+     "why": {
+      "en": "The verb must be number two."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Making a date"
+   },
+   "lines": [
+    {
+     "de": "Hast du am Samstag Zeit?",
+     "meaning": {
+      "en": "Do you have time on Saturday?"
+     }
+    },
+    {
+     "de": "Gehen wir ins Kino?",
+     "meaning": {
+      "en": "Shall we go to the cinema?"
+     }
+    },
+    {
+     "de": "Ja, gern!",
+     "meaning": {
+      "en": "Yes, I would love to!"
+     }
+    },
+    {
+     "de": "Gute Idee!",
+     "meaning": {
+      "en": "Good idea!"
+     }
+    },
+    {
+     "de": "Wann treffen wir uns?",
+     "meaning": {
+      "en": "When shall we meet?"
+     }
+    },
+    {
+     "de": "Um acht Uhr am Bahnhof.",
+     "meaning": {
+      "en": "At eight o'clock at the station."
+     }
+    },
+    {
+     "de": "Leider habe ich keine Zeit.",
+     "meaning": {
+      "en": "Unfortunately I have no time."
+     }
+    },
+    {
+     "de": "Vielleicht am Sonntag?",
+     "meaning": {
+      "en": "Maybe on Sunday?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>wissen</de>: to know a fact"
+   },
+   "text": {
+    "en": "<de>wissen</de> is irregular, and <de>ich</de> and <de>er</de> are the same: <de>ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen</de>."
+   },
+   "lines": [
+    {
+     "de": "Ich weiß es nicht.",
+     "meaning": {
+      "en": "I do not know."
+     }
+    },
+    {
+     "de": "Weißt du die Adresse?",
+     "meaning": {
+      "en": "Do you know the address?"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "week-match-1",
+   "de": "der Montag",
+   "meaning": {
+    "en": "Monday"
+   }
+  },
+  {
+   "id": "week-match-2",
+   "de": "der Dienstag",
+   "meaning": {
+    "en": "Tuesday"
+   }
+  },
+  {
+   "id": "week-match-3",
+   "de": "der Mittwoch",
+   "meaning": {
+    "en": "Wednesday"
+   }
+  },
+  {
+   "id": "week-match-4",
+   "de": "der Donnerstag",
+   "meaning": {
+    "en": "Thursday"
+   }
+  },
+  {
+   "id": "week-match-5",
+   "de": "der Freitag",
+   "meaning": {
+    "en": "Friday"
+   }
+  },
+  {
+   "id": "week-match-6",
+   "de": "der Samstag",
+   "meaning": {
+    "en": "Saturday"
+   }
+  },
+  {
+   "id": "week-match-7",
+   "de": "der Sonntag",
+   "meaning": {
+    "en": "Sunday"
+   }
+  },
+  {
+   "id": "week-match-8",
+   "de": "das Wochenende",
+   "meaning": {
+    "en": "the weekend"
+   }
+  },
+  {
+   "id": "week-match-9",
+   "de": "heute",
+   "meaning": {
+    "en": "today"
+   }
+  },
+  {
+   "id": "week-match-10",
+   "de": "der Nachmittag",
+   "meaning": {
+    "en": "the afternoon"
+   }
+  },
+  {
+   "id": "week-match-11",
+   "de": "vielleicht",
+   "meaning": {
+    "en": "maybe"
+   }
+  },
+  {
+   "id": "week-match-12",
+   "de": "wissen",
+   "meaning": {
+    "en": "to know (a fact)"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "week-fill-1",
+   "type": "fill",
+   "text": "… Montag habe ich Zeit.",
+   "answers": [
+    "Am"
+   ],
+   "meaning": {
+    "en": "On Monday I have time."
+   },
+   "why": {
+    "en": "The small word for \"on\" before a day."
+   }
+  },
+  {
+   "id": "week-fill-2",
+   "type": "fill",
+   "cue": "gehen",
+   "text": "Am Samstag … ich ins Kino.",
+   "answers": [
+    "gehe"
+   ],
+   "meaning": {
+    "en": "On Saturday I am going to the cinema."
+   }
+  },
+  {
+   "id": "week-fill-3",
+   "type": "fill",
+   "cue": "wissen",
+   "text": "Ich … es nicht.",
+   "answers": [
+    "weiß"
+   ],
+   "meaning": {
+    "en": "I do not know."
+   },
+   "why": {
+    "en": "<de>wissen</de> is irregular."
+   }
+  },
+  {
+   "id": "week-fill-4",
+   "type": "fill",
+   "text": "… habe ich keine Zeit.",
+   "answers": [
+    "Leider"
+   ],
+   "meaning": {
+    "en": "Unfortunately I have no time."
+   }
+  },
+  {
+   "id": "week-fill-5",
+   "type": "fill",
+   "text": "Hast du am … Zeit?",
+   "answers": [
+    "Wochenende"
+   ],
+   "meaning": {
+    "en": "Do you have time at the weekend?"
+   }
+  },
+  {
+   "id": "week-fill-6",
+   "type": "fill",
+   "text": "Heute … gehe ich ins Kino.",
+   "answers": [
+    "Abend"
+   ],
+   "meaning": {
+    "en": "This evening I am going to the cinema."
+   }
+  },
+  {
+   "id": "week-fill-7",
+   "type": "fill",
+   "text": "In der … schlafe ich.",
+   "answers": [
+    "Nacht"
+   ],
+   "meaning": {
+    "en": "At night I sleep."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "week-build-1",
+   "type": "build",
+   "tiles": [
+    "am Freitag",
+    "habe",
+    "ich",
+    "keine",
+    "Zeit"
+   ],
+   "end": ".",
+   "also": [
+    "Ich habe am Freitag keine Zeit."
+   ],
+   "meaning": {
+    "en": "On Friday I have no time."
+   }
+  },
+  {
+   "id": "week-build-2",
+   "type": "build",
+   "tiles": [
+    "hast",
+    "du",
+    "morgen",
+    "Zeit"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have time tomorrow?"
+   }
+  },
+  {
+   "id": "week-build-3",
+   "type": "build",
+   "tiles": [
+    "wann",
+    "treffen",
+    "wir",
+    "uns"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "When shall we meet?"
+   }
+  },
+  {
+   "id": "week-build-4",
+   "type": "build",
+   "tiles": [
+    "heute",
+    "gehe",
+    "ich",
+    "ins",
+    "Kino"
+   ],
+   "end": ".",
+   "also": [
+    "Ich gehe heute ins Kino."
+   ],
+   "meaning": {
+    "en": "Today I am going to the cinema."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "week-hear-1",
+   "type": "hear",
+   "answers": [
+    "Hast du am Samstag Zeit?"
+   ],
+   "meaning": {
+    "en": "Do you have time on Saturday?"
+   }
+  },
+  {
+   "id": "week-hear-2",
+   "type": "hear",
+   "answers": [
+    "Gehen wir ins Kino?"
+   ],
+   "meaning": {
+    "en": "Shall we go to the cinema?"
+   }
+  },
+  {
+   "id": "week-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich weiß es nicht."
+   ],
+   "meaning": {
+    "en": "I do not know."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "week-write-1",
+   "type": "write",
+   "answers": [
+    "Am Montag habe ich Zeit.",
+    "Ich habe am Montag Zeit."
+   ],
+   "meaning": {
+    "en": "On Monday I have time."
+   }
+  },
+  {
+   "id": "week-write-2",
+   "type": "write",
+   "answers": [
+    "Leider habe ich keine Zeit.",
+    "Ich habe leider keine Zeit."
+   ],
+   "meaning": {
+    "en": "Unfortunately I have no time."
+   }
+  },
+  {
+   "id": "week-write-3",
+   "type": "write",
+   "answers": [
+    "Hast du am Wochenende Zeit?"
+   ],
+   "meaning": {
+    "en": "Do you have time at the weekend? (to a friend)"
+   }
+  },
+  {
+   "id": "week-write-4",
+   "type": "write",
+   "answers": [
+    "Gehen wir ins Kino?"
+   ],
+   "meaning": {
+    "en": "Shall we go to the cinema?"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "week-mixed-1",
+   "type": "fill",
+   "cue": "spielen",
+   "text": "Am Sonntag … wir Fußball.",
+   "answers": [
+    "spielen"
+   ],
+   "meaning": {
+    "en": "On Sunday we play football."
+   }
+  },
+  {
+   "id": "week-mixed-2",
+   "type": "fill",
+   "cue": "wissen",
+   "text": "… du die Adresse?",
+   "answers": [
+    "Weißt"
+   ],
+   "meaning": {
+    "en": "Do you know the address?"
+   }
+  },
+  {
+   "id": "week-mixed-3",
+   "type": "build",
+   "tiles": [
+    "am Abend",
+    "lese",
+    "ich",
+    "gern"
+   ],
+   "end": ".",
+   "also": [
+    "Ich lese am Abend gern.",
+    "Ich lese gern am Abend."
+   ],
+   "meaning": {
+    "en": "In the evening I like reading."
+   }
+  },
+  {
+   "id": "week-mixed-4",
+   "type": "write",
+   "answers": [
+    "Heute habe ich keine Zeit.",
+    "Ich habe heute keine Zeit."
+   ],
+   "meaning": {
+    "en": "Today I have no time."
+   }
+  },
+  {
+   "id": "week-mixed-5",
+   "type": "write",
+   "answers": [
+    "Gute Idee!",
+    "Das ist eine gute Idee!"
+   ],
+   "meaning": {
+    "en": "Good idea!"
+   }
+  },
+  {
+   "id": "week-mixed-6",
+   "type": "write",
+   "answers": [
+    "Am Dienstag arbeite ich.",
+    "Ich arbeite am Dienstag."
+   ],
+   "meaning": {
+    "en": "On Tuesday I work."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Hast du am Samstag Zeit? Gehen wir ins Kino?",
+   "meaning": {
+    "en": "Do you have time on Saturday? Shall we go to the cinema?"
+   }
+  },
+  {
+   "de": "Am Montag habe ich leider keine Zeit.",
+   "meaning": {
+    "en": "Unfortunately I have no time on Monday."
+   }
+  }
+ ]
+}

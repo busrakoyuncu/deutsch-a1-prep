@@ -1,0 +1,622 @@
+{
+ "id": "introducing",
+ "level": "A1.1",
+ "de": "Sich vorstellen",
+ "title": {
+  "en": "Introducing yourself"
+ },
+ "summary": {
+  "en": "Say who you are and where you come from, and ask others the same."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Your name"
+   },
+   "text": {
+    "en": "German has three easy ways to say your name."
+   },
+   "lines": [
+    {
+     "de": "Ich heiße Maria.",
+     "meaning": {
+      "en": "My name is Maria."
+     }
+    },
+    {
+     "de": "Ich bin Maria.",
+     "meaning": {
+      "en": "I am Maria."
+     }
+    },
+    {
+     "de": "Mein Name ist Maria Silva.",
+     "meaning": {
+      "en": "My name is Maria Silva."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Where you come from"
+   },
+   "text": {
+    "en": "Use <de>aus</de> (from) and the country. Most countries have no article. A few have one: <de>aus der Türkei</de>, <de>aus der Schweiz</de>, <de>aus dem Iran</de>, <de>aus den USA</de>."
+   },
+   "lines": [
+    {
+     "de": "Ich komme aus Spanien.",
+     "meaning": {
+      "en": "I come from Spain."
+     }
+    },
+    {
+     "de": "Ich komme aus der Türkei.",
+     "meaning": {
+      "en": "I come from Turkey."
+     }
+    },
+    {
+     "de": "Ich wohne in Berlin.",
+     "meaning": {
+      "en": "I live in Berlin."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The verb changes"
+   },
+   "text": {
+    "en": "The end of the verb shows who does it. For <de>ich</de> it is e, for <de>du</de> it is st, for <de>Sie</de> it is en. <de>sein</de> (to be) has its own forms."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Verb"
+     },
+     "ich",
+     "du",
+     "Sie"
+    ],
+    "rows": [
+     [
+      "kommen",
+      "komme",
+      "kommst",
+      "kommen"
+     ],
+     [
+      "wohnen",
+      "wohne",
+      "wohnst",
+      "wohnen"
+     ],
+     [
+      "heißen",
+      "heiße",
+      "heißt",
+      "heißen"
+     ],
+     [
+      "sein",
+      "bin",
+      "bist",
+      "sind"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Asking"
+   },
+   "lines": [
+    {
+     "de": "Wie heißt du?",
+     "meaning": {
+      "en": "What is your name? (to a friend)"
+     }
+    },
+    {
+     "de": "Wie heißen Sie?",
+     "meaning": {
+      "en": "What is your name? (polite)"
+     }
+    },
+    {
+     "de": "Woher kommst du?",
+     "meaning": {
+      "en": "Where do you come from? (to a friend)"
+     }
+    },
+    {
+     "de": "Woher kommen Sie?",
+     "meaning": {
+      "en": "Where do you come from? (polite)"
+     }
+    },
+    {
+     "de": "Wo wohnst du?",
+     "meaning": {
+      "en": "Where do you live? (to a friend)"
+     }
+    },
+    {
+     "de": "Wer bist du?",
+     "meaning": {
+      "en": "Who are you? (to a friend)"
+     }
+    },
+    {
+     "de": "Und du?",
+     "meaning": {
+      "en": "And you? (to a friend)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Introducing someone else"
+   },
+   "lines": [
+    {
+     "de": "Das ist Tom.",
+     "meaning": {
+      "en": "This is Tom."
+     }
+    },
+    {
+     "de": "Das ist Frau Klein.",
+     "meaning": {
+      "en": "This is Ms Klein."
+     }
+    },
+    {
+     "de": "Das ist Herr Yilmaz.",
+     "meaning": {
+      "en": "This is Mr Yilmaz."
+     }
+    },
+    {
+     "de": "Freut mich!",
+     "meaning": {
+      "en": "Nice to meet you!"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich heiße ist Tom.",
+     "right": "Ich heiße Tom.",
+     "why": {
+      "en": "<de>heiße</de> already means \"am called\"."
+     }
+    },
+    {
+     "wrong": "Ich komme von Spanien.",
+     "right": "Ich komme aus Spanien.",
+     "why": {
+      "en": "For your country it is always <de>aus</de>."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "introducing-match-1",
+   "de": "wer?",
+   "meaning": {
+    "en": "who?"
+   }
+  },
+  {
+   "id": "introducing-match-2",
+   "de": "wie?",
+   "meaning": {
+    "en": "how?"
+   }
+  },
+  {
+   "id": "introducing-match-3",
+   "de": "wo?",
+   "meaning": {
+    "en": "where?"
+   }
+  },
+  {
+   "id": "introducing-match-4",
+   "de": "woher?",
+   "meaning": {
+    "en": "where from?"
+   }
+  },
+  {
+   "id": "introducing-match-5",
+   "de": "heißen",
+   "meaning": {
+    "en": "to be called"
+   }
+  },
+  {
+   "id": "introducing-match-6",
+   "de": "kommen",
+   "meaning": {
+    "en": "to come"
+   }
+  },
+  {
+   "id": "introducing-match-7",
+   "de": "wohnen",
+   "meaning": {
+    "en": "to live (in a place)"
+   }
+  },
+  {
+   "id": "introducing-match-8",
+   "de": "sein",
+   "meaning": {
+    "en": "to be"
+   }
+  },
+  {
+   "id": "introducing-match-9",
+   "de": "der Name",
+   "meaning": {
+    "en": "the name"
+   }
+  },
+  {
+   "id": "introducing-match-10",
+   "de": "Frau",
+   "meaning": {
+    "en": "Ms"
+   }
+  },
+  {
+   "id": "introducing-match-11",
+   "de": "Herr",
+   "meaning": {
+    "en": "Mr"
+   }
+  },
+  {
+   "id": "introducing-match-12",
+   "de": "Freut mich!",
+   "meaning": {
+    "en": "Nice to meet you!"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "introducing-fill-1",
+   "type": "fill",
+   "cue": "heißen",
+   "text": "Ich … Tom.",
+   "answers": [
+    "heiße"
+   ],
+   "meaning": {
+    "en": "My name is Tom."
+   },
+   "why": {
+    "en": "With <de>ich</de> the verb ends in e."
+   }
+  },
+  {
+   "id": "introducing-fill-2",
+   "type": "fill",
+   "cue": "kommen",
+   "text": "Woher … du?",
+   "answers": [
+    "kommst"
+   ],
+   "meaning": {
+    "en": "Where do you come from?"
+   },
+   "why": {
+    "en": "With <de>du</de> the verb ends in st."
+   }
+  },
+  {
+   "id": "introducing-fill-3",
+   "type": "fill",
+   "text": "Ich komme … Spanien.",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "I come from Spain."
+   }
+  },
+  {
+   "id": "introducing-fill-4",
+   "type": "fill",
+   "cue": "heißen",
+   "text": "Wie … Sie?",
+   "answers": [
+    "heißen"
+   ],
+   "meaning": {
+    "en": "What is your name?"
+   },
+   "why": {
+    "en": "With <de>Sie</de> the verb ends in en."
+   }
+  },
+  {
+   "id": "introducing-fill-5",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Ich … Anna.",
+   "answers": [
+    "bin"
+   ],
+   "meaning": {
+    "en": "I am Anna."
+   },
+   "why": {
+    "en": "<de>sein</de> has its own forms: look at the table."
+   }
+  },
+  {
+   "id": "introducing-fill-6",
+   "type": "fill",
+   "cue": "wohnen",
+   "text": "Ich … in Berlin.",
+   "answers": [
+    "wohne"
+   ],
+   "meaning": {
+    "en": "I live in Berlin."
+   },
+   "why": {
+    "en": "With <de>ich</de> the verb ends in e."
+   }
+  },
+  {
+   "id": "introducing-fill-7",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Wer … du?",
+   "answers": [
+    "bist"
+   ],
+   "meaning": {
+    "en": "Who are you?"
+   },
+   "why": {
+    "en": "<de>sein</de> has its own forms: look at the table."
+   }
+  },
+  {
+   "id": "introducing-fill-8",
+   "type": "fill",
+   "text": "… Name ist Tom.",
+   "answers": [
+    "Mein"
+   ],
+   "meaning": {
+    "en": "My name is Tom."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "introducing-build-1",
+   "type": "build",
+   "tiles": [
+    "woher",
+    "kommen",
+    "Sie"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where do you come from? (polite)"
+   }
+  },
+  {
+   "id": "introducing-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "komme",
+    "aus",
+    "der",
+    "Türkei"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I come from Turkey."
+   }
+  },
+  {
+   "id": "introducing-build-3",
+   "type": "build",
+   "tiles": [
+    "wo",
+    "wohnst",
+    "du"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where do you live?"
+   }
+  },
+  {
+   "id": "introducing-build-4",
+   "type": "build",
+   "tiles": [
+    "mein",
+    "Name",
+    "ist",
+    "Anna"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "My name is Anna."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "introducing-hear-1",
+   "type": "hear",
+   "answers": [
+    "Wie heißt du?"
+   ],
+   "meaning": {
+    "en": "What is your name?"
+   }
+  },
+  {
+   "id": "introducing-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich komme aus Spanien."
+   ],
+   "meaning": {
+    "en": "I come from Spain."
+   }
+  },
+  {
+   "id": "introducing-hear-3",
+   "type": "hear",
+   "answers": [
+    "Freut mich!"
+   ],
+   "meaning": {
+    "en": "Nice to meet you!"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "introducing-write-1",
+   "type": "write",
+   "answers": [
+    "Ich komme aus der Türkei.",
+    "Ich bin aus der Türkei."
+   ],
+   "meaning": {
+    "en": "I come from Turkey."
+   }
+  },
+  {
+   "id": "introducing-write-2",
+   "type": "write",
+   "answers": [
+    "Wie heißen Sie?",
+    "Wie ist Ihr Name?"
+   ],
+   "meaning": {
+    "en": "What is your name? (polite)"
+   }
+  },
+  {
+   "id": "introducing-write-3",
+   "type": "write",
+   "answers": [
+    "Wo wohnst du?"
+   ],
+   "meaning": {
+    "en": "Where do you live? (to a friend)"
+   }
+  },
+  {
+   "id": "introducing-write-4",
+   "type": "write",
+   "answers": [
+    "Das ist Frau Klein."
+   ],
+   "meaning": {
+    "en": "This is Ms Klein."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "introducing-mixed-1",
+   "type": "fill",
+   "text": "… kommen Sie?",
+   "answers": [
+    "Woher"
+   ],
+   "meaning": {
+    "en": "Where do you come from?"
+   }
+  },
+  {
+   "id": "introducing-mixed-2",
+   "type": "fill",
+   "cue": "wohnen",
+   "text": "Wo … Sie?",
+   "answers": [
+    "wohnen"
+   ],
+   "meaning": {
+    "en": "Where do you live?"
+   },
+   "why": {
+    "en": "With <de>Sie</de> the verb ends in en."
+   }
+  },
+  {
+   "id": "introducing-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "wohne",
+    "in",
+    "Berlin"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I live in Berlin."
+   }
+  },
+  {
+   "id": "introducing-mixed-4",
+   "type": "write",
+   "answers": [
+    "Woher kommst du?"
+   ],
+   "meaning": {
+    "en": "Where do you come from? (to a friend)"
+   }
+  },
+  {
+   "id": "introducing-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich heiße Maria und wohne in Berlin.",
+    "Ich heiße Maria und ich wohne in Berlin.",
+    "Mein Name ist Maria und ich wohne in Berlin.",
+    "Ich bin Maria und wohne in Berlin.",
+    "Ich bin Maria und ich wohne in Berlin."
+   ],
+   "meaning": {
+    "en": "My name is Maria and I live in Berlin."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich heiße Maria. Ich komme aus Spanien.",
+   "meaning": {
+    "en": "My name is Maria. I come from Spain."
+   }
+  },
+  {
+   "de": "Woher kommen Sie?",
+   "meaning": {
+    "en": "Where do you come from?"
+   }
+  }
+ ]
+}

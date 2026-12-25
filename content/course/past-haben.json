@@ -1,0 +1,671 @@
+{
+ "id": "past-haben",
+ "level": "A1.1",
+ "de": "Was hast du gemacht?",
+ "title": {
+  "en": "Talking about the past"
+ },
+ "summary": {
+  "en": "To talk about yesterday, use <de>haben</de> and a second form of the verb at the end."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The frame"
+   },
+   "text": {
+    "en": "<de>haben</de> is number two, and the past form goes to the end. It means both \"I have worked\" and \"I worked\"."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "1"
+     },
+     {
+      "en": "2"
+     },
+     {
+      "en": "Between"
+     },
+     {
+      "en": "The end"
+     }
+    ],
+    "rows": [
+     [
+      "Ich",
+      "habe",
+      "gestern",
+      "gearbeitet."
+     ],
+     [
+      "Wir",
+      "haben",
+      "Fußball",
+      "gespielt."
+     ],
+     [
+      "Hast",
+      "du",
+      "gut",
+      "geschlafen?"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Regular verbs: ge … t"
+   },
+   "text": {
+    "en": "Take <de>en</de> off, put <de>ge</de> in front and t at the end."
+   },
+   "lines": [
+    {
+     "de": "machen – gemacht",
+     "meaning": {
+      "en": "to do – done"
+     }
+    },
+    {
+     "de": "kaufen – gekauft",
+     "meaning": {
+      "en": "to buy – bought"
+     }
+    },
+    {
+     "de": "lernen – gelernt",
+     "meaning": {
+      "en": "to learn – learned"
+     }
+    },
+    {
+     "de": "arbeiten – gearbeitet",
+     "meaning": {
+      "en": "to work – worked"
+     }
+    },
+    {
+     "de": "kochen – gekocht",
+     "meaning": {
+      "en": "to cook – cooked"
+     }
+    },
+    {
+     "de": "hören – gehört",
+     "meaning": {
+      "en": "to hear – heard"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Irregular verbs: ge … en"
+   },
+   "text": {
+    "en": "The vowel often changes, so learn them by heart."
+   },
+   "lines": [
+    {
+     "de": "lesen – gelesen",
+     "meaning": {
+      "en": "to read – read"
+     }
+    },
+    {
+     "de": "sehen – gesehen",
+     "meaning": {
+      "en": "to see – seen"
+     }
+    },
+    {
+     "de": "essen – gegessen",
+     "meaning": {
+      "en": "to eat – eaten"
+     }
+    },
+    {
+     "de": "trinken – getrunken",
+     "meaning": {
+      "en": "to drink – drunk"
+     }
+    },
+    {
+     "de": "schlafen – geschlafen",
+     "meaning": {
+      "en": "to sleep – slept"
+     }
+    },
+    {
+     "de": "schreiben – geschrieben",
+     "meaning": {
+      "en": "to write – written"
+     }
+    },
+    {
+     "de": "treffen – getroffen",
+     "meaning": {
+      "en": "to meet – met"
+     }
+    },
+    {
+     "de": "sprechen – gesprochen",
+     "meaning": {
+      "en": "to speak – spoken"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Verbs that split"
+   },
+   "text": {
+    "en": "<de>ge</de> stands between the two parts."
+   },
+   "lines": [
+    {
+     "de": "einkaufen – eingekauft",
+     "meaning": {
+      "en": "to go shopping – gone shopping"
+     }
+    },
+    {
+     "de": "aufräumen – aufgeräumt",
+     "meaning": {
+      "en": "to tidy up – tidied up"
+     }
+    },
+    {
+     "de": "fernsehen – ferngesehen",
+     "meaning": {
+      "en": "to watch television – watched television"
+     }
+    },
+    {
+     "de": "anrufen – angerufen",
+     "meaning": {
+      "en": "to phone – phoned"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "When was it?"
+   },
+   "lines": [
+    {
+     "de": "gestern",
+     "meaning": {
+      "en": "yesterday"
+     }
+    },
+    {
+     "de": "gestern Abend",
+     "meaning": {
+      "en": "yesterday evening"
+     }
+    },
+    {
+     "de": "letzte Woche",
+     "meaning": {
+      "en": "last week"
+     }
+    },
+    {
+     "de": "letzten Montag",
+     "meaning": {
+      "en": "last Monday"
+     }
+    },
+    {
+     "de": "letztes Jahr",
+     "meaning": {
+      "en": "last year"
+     }
+    },
+    {
+     "de": "Was hast du gestern gemacht?",
+     "meaning": {
+      "en": "What did you do yesterday?"
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich habe gekauft ein Brot.",
+     "right": "Ich habe ein Brot gekauft.",
+     "why": {
+      "en": "The past form goes to the end."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "past-haben-match-1",
+   "de": "gemacht",
+   "meaning": {
+    "en": "done, made"
+   }
+  },
+  {
+   "id": "past-haben-match-2",
+   "de": "gekauft",
+   "meaning": {
+    "en": "bought"
+   }
+  },
+  {
+   "id": "past-haben-match-3",
+   "de": "gegessen",
+   "meaning": {
+    "en": "eaten"
+   }
+  },
+  {
+   "id": "past-haben-match-4",
+   "de": "getrunken",
+   "meaning": {
+    "en": "drunk"
+   }
+  },
+  {
+   "id": "past-haben-match-5",
+   "de": "gelesen",
+   "meaning": {
+    "en": "read"
+   }
+  },
+  {
+   "id": "past-haben-match-6",
+   "de": "gesehen",
+   "meaning": {
+    "en": "seen"
+   }
+  },
+  {
+   "id": "past-haben-match-7",
+   "de": "geschlafen",
+   "meaning": {
+    "en": "slept"
+   }
+  },
+  {
+   "id": "past-haben-match-8",
+   "de": "geschrieben",
+   "meaning": {
+    "en": "written"
+   }
+  },
+  {
+   "id": "past-haben-match-9",
+   "de": "getroffen",
+   "meaning": {
+    "en": "met"
+   }
+  },
+  {
+   "id": "past-haben-match-10",
+   "de": "gestern",
+   "meaning": {
+    "en": "yesterday"
+   }
+  },
+  {
+   "id": "past-haben-match-11",
+   "de": "letzte Woche",
+   "meaning": {
+    "en": "last week"
+   }
+  },
+  {
+   "id": "past-haben-match-12",
+   "de": "letztes Jahr",
+   "meaning": {
+    "en": "last year"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "past-haben-fill-1",
+   "type": "fill",
+   "cue": "machen",
+   "text": "Was hast du gestern …?",
+   "answers": [
+    "gemacht"
+   ],
+   "meaning": {
+    "en": "What did you do yesterday?"
+   },
+   "why": {
+    "en": "<de>ge</de> in front, t at the end."
+   }
+  },
+  {
+   "id": "past-haben-fill-2",
+   "type": "fill",
+   "cue": "haben",
+   "text": "Ich … viel gearbeitet.",
+   "answers": [
+    "habe"
+   ],
+   "meaning": {
+    "en": "I worked a lot."
+   }
+  },
+  {
+   "id": "past-haben-fill-3",
+   "type": "fill",
+   "cue": "spielen",
+   "text": "Wir haben Fußball ….",
+   "answers": [
+    "gespielt"
+   ],
+   "meaning": {
+    "en": "We played football."
+   },
+   "why": {
+    "en": "<de>ge</de> in front, t at the end."
+   }
+  },
+  {
+   "id": "past-haben-fill-4",
+   "type": "fill",
+   "cue": "sehen",
+   "text": "Er hat einen Film ….",
+   "answers": [
+    "gesehen"
+   ],
+   "meaning": {
+    "en": "He saw a film."
+   },
+   "why": {
+    "en": "<de>ge</de> in front, <de>en</de> at the end."
+   }
+  },
+  {
+   "id": "past-haben-fill-5",
+   "type": "fill",
+   "cue": "schlafen",
+   "text": "Hast du gut …?",
+   "answers": [
+    "geschlafen"
+   ],
+   "meaning": {
+    "en": "Did you sleep well?"
+   },
+   "why": {
+    "en": "<de>ge</de> in front, <de>en</de> at the end."
+   }
+  },
+  {
+   "id": "past-haben-fill-6",
+   "type": "fill",
+   "cue": "essen",
+   "text": "Sie hat eine Suppe ….",
+   "answers": [
+    "gegessen"
+   ],
+   "meaning": {
+    "en": "She ate a soup."
+   },
+   "why": {
+    "en": "An irregular one with an extra g."
+   }
+  },
+  {
+   "id": "past-haben-fill-7",
+   "type": "fill",
+   "cue": "einkaufen",
+   "text": "Ich habe gestern ….",
+   "answers": [
+    "eingekauft"
+   ],
+   "meaning": {
+    "en": "I went shopping yesterday."
+   },
+   "why": {
+    "en": "<de>ge</de> stands between the two parts."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "past-haben-build-1",
+   "type": "build",
+   "tiles": [
+    "was",
+    "hast",
+    "du",
+    "gestern",
+    "gemacht"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What did you do yesterday?"
+   }
+  },
+  {
+   "id": "past-haben-build-2",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "ein",
+    "Buch",
+    "gelesen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I read a book."
+   }
+  },
+  {
+   "id": "past-haben-build-3",
+   "type": "build",
+   "tiles": [
+    "wir",
+    "haben",
+    "gestern",
+    "Freunde",
+    "getroffen"
+   ],
+   "end": ".",
+   "also": [
+    "Gestern haben wir Freunde getroffen."
+   ],
+   "meaning": {
+    "en": "We met friends yesterday."
+   }
+  },
+  {
+   "id": "past-haben-build-4",
+   "type": "build",
+   "tiles": [
+    "er",
+    "hat",
+    "letzte Woche",
+    "nicht",
+    "gearbeitet"
+   ],
+   "end": ".",
+   "also": [
+    "Letzte Woche hat er nicht gearbeitet."
+   ],
+   "meaning": {
+    "en": "He did not work last week."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "past-haben-hear-1",
+   "type": "hear",
+   "answers": [
+    "Hast du gut geschlafen?"
+   ],
+   "meaning": {
+    "en": "Did you sleep well?"
+   }
+  },
+  {
+   "id": "past-haben-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich habe einen Kaffee getrunken."
+   ],
+   "meaning": {
+    "en": "I drank a coffee."
+   }
+  },
+  {
+   "id": "past-haben-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wir haben gestern gekocht."
+   ],
+   "meaning": {
+    "en": "We cooked yesterday."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "past-haben-write-1",
+   "type": "write",
+   "answers": [
+    "Ich habe gestern gearbeitet.",
+    "Gestern habe ich gearbeitet."
+   ],
+   "meaning": {
+    "en": "I worked yesterday."
+   }
+  },
+  {
+   "id": "past-haben-write-2",
+   "type": "write",
+   "answers": [
+    "Ich habe ein Brot gekauft."
+   ],
+   "meaning": {
+    "en": "I bought a loaf of bread."
+   }
+  },
+  {
+   "id": "past-haben-write-3",
+   "type": "write",
+   "answers": [
+    "Hast du den Film gesehen?"
+   ],
+   "meaning": {
+    "en": "Did you see the film? (to a friend)"
+   }
+  },
+  {
+   "id": "past-haben-write-4",
+   "type": "write",
+   "answers": [
+    "Wir haben Musik gehört."
+   ],
+   "meaning": {
+    "en": "We listened to music."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "past-haben-mixed-1",
+   "type": "fill",
+   "cue": "schreiben",
+   "text": "Sie hat eine E-Mail ….",
+   "answers": [
+    "geschrieben"
+   ],
+   "meaning": {
+    "en": "She wrote an e-mail."
+   },
+   "why": {
+    "en": "The ei becomes ie."
+   }
+  },
+  {
+   "id": "past-haben-mixed-2",
+   "type": "fill",
+   "cue": "trinken",
+   "text": "Ich habe gestern Tee ….",
+   "answers": [
+    "getrunken"
+   ],
+   "meaning": {
+    "en": "I drank tea yesterday."
+   },
+   "why": {
+    "en": "The i becomes u."
+   }
+  },
+  {
+   "id": "past-haben-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "die",
+    "Wohnung",
+    "aufgeräumt"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I tidied the flat."
+   }
+  },
+  {
+   "id": "past-haben-mixed-4",
+   "type": "write",
+   "answers": [
+    "Was hast du gestern gemacht?"
+   ],
+   "meaning": {
+    "en": "What did you do yesterday? (to a friend)"
+   }
+  },
+  {
+   "id": "past-haben-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er hat gut geschlafen."
+   ],
+   "meaning": {
+    "en": "He slept well."
+   }
+  },
+  {
+   "id": "past-haben-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich habe viel gelernt."
+   ],
+   "meaning": {
+    "en": "I learned a lot."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Gestern habe ich gearbeitet und eingekauft.",
+   "meaning": {
+    "en": "Yesterday I worked and went shopping."
+   }
+  },
+  {
+   "de": "Was hast du am Wochenende gemacht?",
+   "meaning": {
+    "en": "What did you do at the weekend?"
+   }
+  }
+ ]
+}

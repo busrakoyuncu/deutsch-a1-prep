@@ -1,0 +1,666 @@
+{
+ "id": "clothes",
+ "level": "A1.2",
+ "de": "Kleidung kaufen",
+ "title": {
+  "en": "Buying clothes"
+ },
+ "summary": {
+  "en": "Ask for your size, try things on and decide."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Clothes"
+   },
+   "lines": [
+    {
+     "de": "die Hose, das Hemd",
+     "meaning": {
+      "en": "the trousers, the shirt"
+     }
+    },
+    {
+     "de": "das Kleid, der Rock",
+     "meaning": {
+      "en": "the dress, the skirt"
+     }
+    },
+    {
+     "de": "der Pullover, die Jacke",
+     "meaning": {
+      "en": "the jumper, the jacket"
+     }
+    },
+    {
+     "de": "der Mantel, der Anzug",
+     "meaning": {
+      "en": "the coat, the suit"
+     }
+    },
+    {
+     "de": "die Bluse, das T-Shirt",
+     "meaning": {
+      "en": "the blouse, the T-shirt"
+     }
+    },
+    {
+     "de": "der Schuh, die Schuhe",
+     "meaning": {
+      "en": "the shoe, the shoes"
+     }
+    },
+    {
+     "de": "der Strumpf, die Strümpfe",
+     "meaning": {
+      "en": "the sock, the socks"
+     }
+    },
+    {
+     "de": "der Hut, der Gürtel",
+     "meaning": {
+      "en": "the hat, the belt"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Verbs that split"
+   },
+   "lines": [
+    {
+     "de": "anziehen: Ich ziehe die Jacke an.",
+     "meaning": {
+      "en": "to put on: I am putting on the jacket."
+     }
+    },
+    {
+     "de": "ausziehen: Er zieht die Schuhe aus.",
+     "meaning": {
+      "en": "to take off: He is taking off his shoes."
+     }
+    },
+    {
+     "de": "anprobieren: Kann ich das anprobieren?",
+     "meaning": {
+      "en": "to try on: Can I try that on?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "which? this one"
+   },
+   "text": {
+    "en": "<de>welch</de> and <de>dies</de> get the endings of <de>der, die, das</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Noun"
+     },
+     {
+      "en": "Which?"
+     },
+     {
+      "en": "This"
+     }
+    ],
+    "rows": [
+     [
+      "der Rock",
+      "welcher Rock?",
+      "dieser Rock"
+     ],
+     [
+      "die Hose",
+      "welche Hose?",
+      "diese Hose"
+     ],
+     [
+      "das Hemd",
+      "welches Hemd?",
+      "dieses Hemd"
+     ],
+     [
+      "die Schuhe",
+      "welche Schuhe?",
+      "diese Schuhe"
+     ],
+     [
+      {
+       "en": "object, <de>der</de> word"
+      },
+      "welchen Rock?",
+      "diesen Rock"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Dieser Hose ist schön.",
+     "right": "Diese Hose ist schön.",
+     "why": {
+      "en": "<de>die Hose</de>, so <de>diese</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>der, die, das</de> alone"
+   },
+   "text": {
+    "en": "To point at something, use the article without the noun."
+   },
+   "lines": [
+    {
+     "de": "Welche Jacke nimmst du? – Die da.",
+     "meaning": {
+      "en": "Which jacket are you taking? – That one."
+     }
+    },
+    {
+     "de": "Der Mantel? Den nehme ich.",
+     "meaning": {
+      "en": "The coat? I will take it."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In the shop"
+   },
+   "lines": [
+    {
+     "de": "Kann ich Ihnen helfen?",
+     "meaning": {
+      "en": "Can I help you? (polite)"
+     }
+    },
+    {
+     "de": "Ich suche eine Hose in Größe 40.",
+     "meaning": {
+      "en": "I am looking for trousers in size 40."
+     }
+    },
+    {
+     "de": "Wo ist die Umkleidekabine?",
+     "meaning": {
+      "en": "Where is the changing room?"
+     }
+    },
+    {
+     "de": "Die Jacke passt mir nicht.",
+     "meaning": {
+      "en": "The jacket does not fit me."
+     }
+    },
+    {
+     "de": "Sie ist mir zu groß.",
+     "meaning": {
+      "en": "It is too big for me."
+     }
+    },
+    {
+     "de": "Haben Sie das auch in Blau?",
+     "meaning": {
+      "en": "Do you have that in blue too? (polite)"
+     }
+    },
+    {
+     "de": "Das steht dir gut!",
+     "meaning": {
+      "en": "That suits you!"
+     }
+    },
+    {
+     "de": "Ich nehme sie.",
+     "meaning": {
+      "en": "I will take it."
+     }
+    },
+    {
+     "de": "Wo ist die Kasse?",
+     "meaning": {
+      "en": "Where is the till?"
+     }
+    },
+    {
+     "de": "Ich möchte das umtauschen.",
+     "meaning": {
+      "en": "I would like to exchange this."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "clothes-match-1",
+   "de": "die Hose",
+   "meaning": {
+    "en": "the trousers"
+   }
+  },
+  {
+   "id": "clothes-match-2",
+   "de": "das Hemd",
+   "meaning": {
+    "en": "the shirt"
+   }
+  },
+  {
+   "id": "clothes-match-3",
+   "de": "das Kleid",
+   "meaning": {
+    "en": "the dress"
+   }
+  },
+  {
+   "id": "clothes-match-4",
+   "de": "der Rock",
+   "meaning": {
+    "en": "the skirt"
+   }
+  },
+  {
+   "id": "clothes-match-5",
+   "de": "die Jacke",
+   "meaning": {
+    "en": "the jacket"
+   }
+  },
+  {
+   "id": "clothes-match-6",
+   "de": "der Mantel",
+   "meaning": {
+    "en": "the coat"
+   }
+  },
+  {
+   "id": "clothes-match-7",
+   "de": "der Schuh",
+   "meaning": {
+    "en": "the shoe"
+   }
+  },
+  {
+   "id": "clothes-match-8",
+   "de": "die Größe",
+   "meaning": {
+    "en": "the size"
+   }
+  },
+  {
+   "id": "clothes-match-9",
+   "de": "die Kasse",
+   "meaning": {
+    "en": "the till"
+   }
+  },
+  {
+   "id": "clothes-match-10",
+   "de": "anziehen",
+   "meaning": {
+    "en": "to put on"
+   }
+  },
+  {
+   "id": "clothes-match-11",
+   "de": "ausziehen",
+   "meaning": {
+    "en": "to take off"
+   }
+  },
+  {
+   "id": "clothes-match-12",
+   "de": "anprobieren",
+   "meaning": {
+    "en": "to try on"
+   }
+  },
+  {
+   "id": "clothes-match-13",
+   "de": "umtauschen",
+   "meaning": {
+    "en": "to exchange"
+   }
+  },
+  {
+   "id": "clothes-match-14",
+   "de": "welche?",
+   "meaning": {
+    "en": "which?"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "clothes-fill-1",
+   "type": "fill",
+   "cue": "dies-",
+   "text": "… Hose ist schön.",
+   "answers": [
+    "Diese"
+   ],
+   "meaning": {
+    "en": "These trousers are beautiful."
+   },
+   "why": {
+    "en": "<de>die Hose</de>."
+   }
+  },
+  {
+   "id": "clothes-fill-2",
+   "type": "fill",
+   "cue": "dies-",
+   "text": "… Hemd ist zu teuer.",
+   "answers": [
+    "Dieses"
+   ],
+   "meaning": {
+    "en": "This shirt is too expensive."
+   },
+   "why": {
+    "en": "<de>das Hemd</de>."
+   }
+  },
+  {
+   "id": "clothes-fill-3",
+   "type": "fill",
+   "cue": "welch-",
+   "text": "… Mantel gefällt dir?",
+   "answers": [
+    "Welcher"
+   ],
+   "meaning": {
+    "en": "Which coat do you like?"
+   },
+   "why": {
+    "en": "<de>der Mantel</de>."
+   }
+  },
+  {
+   "id": "clothes-fill-4",
+   "type": "fill",
+   "cue": "dies-",
+   "text": "Ich nehme … Rock.",
+   "answers": [
+    "diesen"
+   ],
+   "meaning": {
+    "en": "I will take this skirt."
+   },
+   "why": {
+    "en": "<de>der Rock</de> is the object."
+   }
+  },
+  {
+   "id": "clothes-fill-5",
+   "type": "fill",
+   "cue": "passen",
+   "text": "Die Jacke … mir nicht.",
+   "answers": [
+    "passt"
+   ],
+   "meaning": {
+    "en": "The jacket does not fit me."
+   }
+  },
+  {
+   "id": "clothes-fill-6",
+   "type": "fill",
+   "text": "Kann ich das …?",
+   "answers": [
+    "anprobieren"
+   ],
+   "meaning": {
+    "en": "Can I try that on?"
+   }
+  },
+  {
+   "id": "clothes-fill-7",
+   "type": "fill",
+   "text": "Ich suche eine Hose in … 40.",
+   "answers": [
+    "Größe"
+   ],
+   "meaning": {
+    "en": "I am looking for trousers in size 40."
+   }
+  },
+  {
+   "id": "clothes-fill-8",
+   "type": "fill",
+   "cue": "ausziehen",
+   "text": "Er zieht die Schuhe ….",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "He is taking off his shoes."
+   },
+   "why": {
+    "en": "The first part of the verb goes to the end."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "clothes-build-1",
+   "type": "build",
+   "tiles": [
+    "kann",
+    "ich",
+    "die",
+    "Hose",
+    "anprobieren"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can I try on the trousers?"
+   }
+  },
+  {
+   "id": "clothes-build-2",
+   "type": "build",
+   "tiles": [
+    "welche",
+    "Jacke",
+    "gefällt",
+    "dir"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Which jacket do you like?"
+   }
+  },
+  {
+   "id": "clothes-build-3",
+   "type": "build",
+   "tiles": [
+    "haben",
+    "Sie",
+    "das",
+    "auch",
+    "in",
+    "Schwarz"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have that in black too?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "clothes-hear-1",
+   "type": "hear",
+   "answers": [
+    "Die Hose ist mir zu groß."
+   ],
+   "meaning": {
+    "en": "The trousers are too big for me."
+   }
+  },
+  {
+   "id": "clothes-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich nehme dieses Kleid."
+   ],
+   "meaning": {
+    "en": "I will take this dress."
+   }
+  },
+  {
+   "id": "clothes-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wo ist die Kasse?"
+   ],
+   "meaning": {
+    "en": "Where is the till?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "clothes-write-1",
+   "type": "write",
+   "answers": [
+    "Diese Jacke ist zu teuer."
+   ],
+   "meaning": {
+    "en": "This jacket is too expensive."
+   }
+  },
+  {
+   "id": "clothes-write-2",
+   "type": "write",
+   "answers": [
+    "Ich suche ein Hemd."
+   ],
+   "meaning": {
+    "en": "I am looking for a shirt."
+   }
+  },
+  {
+   "id": "clothes-write-3",
+   "type": "write",
+   "answers": [
+    "Kann ich das anprobieren?"
+   ],
+   "meaning": {
+    "en": "Can I try that on?"
+   }
+  },
+  {
+   "id": "clothes-write-4",
+   "type": "write",
+   "answers": [
+    "Die Schuhe passen mir.",
+    "Die Schuhe passen mir gut."
+   ],
+   "meaning": {
+    "en": "The shoes fit me."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "clothes-mixed-1",
+   "type": "fill",
+   "cue": "welch-",
+   "text": "… Kleid nimmst du?",
+   "answers": [
+    "Welches"
+   ],
+   "meaning": {
+    "en": "Which dress are you taking?"
+   },
+   "why": {
+    "en": "<de>das Kleid</de>."
+   }
+  },
+  {
+   "id": "clothes-mixed-2",
+   "type": "fill",
+   "cue": "dies-",
+   "text": "… Schuhe sind neu.",
+   "answers": [
+    "Diese"
+   ],
+   "meaning": {
+    "en": "These shoes are new."
+   },
+   "why": {
+    "en": "More than one."
+   }
+  },
+  {
+   "id": "clothes-mixed-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Kleid",
+    "steht",
+    "dir",
+    "sehr",
+    "gut"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The dress suits you very well."
+   }
+  },
+  {
+   "id": "clothes-mixed-4",
+   "type": "write",
+   "answers": [
+    "Dieser Rock ist schön."
+   ],
+   "meaning": {
+    "en": "This skirt is beautiful."
+   }
+  },
+  {
+   "id": "clothes-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich ziehe die Jacke an."
+   ],
+   "meaning": {
+    "en": "I am putting on the jacket."
+   }
+  },
+  {
+   "id": "clothes-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich möchte die Hose umtauschen."
+   ],
+   "meaning": {
+    "en": "I would like to exchange the trousers."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich suche eine Jacke in Größe 38.",
+   "meaning": {
+    "en": "I am looking for a jacket in size 38."
+   }
+  },
+  {
+   "de": "Diese Hose passt mir nicht.",
+   "meaning": {
+    "en": "These trousers do not fit me."
+   }
+  }
+ ]
+}

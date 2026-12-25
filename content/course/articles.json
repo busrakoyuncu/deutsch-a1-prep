@@ -1,0 +1,611 @@
+{
+ "id": "articles",
+ "level": "A1.1",
+ "de": "der, die, das",
+ "title": {
+  "en": "Three words for \"the\""
+ },
+ "summary": {
+  "en": "German has three words for \"the\". Learn every noun together with its article."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Three groups"
+   },
+   "text": {
+    "en": "Every noun is masculine (<de>der</de>), feminine (<de>die</de>) or neuter (<de>das</de>). For people it is mostly logical. For things it is not, so learn the article with the word."
+   },
+   "table": {
+    "head": [
+     "der",
+     "die",
+     "das"
+    ],
+    "rows": [
+     [
+      "der Tisch",
+      "die Lampe",
+      "das Bett"
+     ],
+     [
+      "der Stuhl",
+      "die Uhr",
+      "das Sofa"
+     ],
+     [
+      "der Schrank",
+      "die Tür",
+      "das Regal"
+     ],
+     [
+      "der Teppich",
+      "die Küche",
+      "das Bild"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "What they mean"
+   },
+   "lines": [
+    {
+     "de": "der Tisch, der Stuhl",
+     "meaning": {
+      "en": "the table, the chair"
+     }
+    },
+    {
+     "de": "der Schrank, der Teppich",
+     "meaning": {
+      "en": "the wardrobe, the carpet"
+     }
+    },
+    {
+     "de": "die Lampe, die Uhr",
+     "meaning": {
+      "en": "the lamp, the clock"
+     }
+    },
+    {
+     "de": "die Tür, die Küche",
+     "meaning": {
+      "en": "the door, the kitchen"
+     }
+    },
+    {
+     "de": "das Bett, das Sofa",
+     "meaning": {
+      "en": "the bed, the sofa"
+     }
+    },
+    {
+     "de": "das Regal, das Bild",
+     "meaning": {
+      "en": "the shelf, the picture"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Endings that help"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Ending"
+     },
+     {
+      "en": "Article"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "-ung",
+      "die",
+      "die Wohnung"
+     ],
+     [
+      "-in",
+      "die",
+      "die Lehrerin"
+     ],
+     [
+      "-e",
+      {
+       "en": "mostly <de>die</de>"
+      },
+      "die Lampe"
+     ],
+     [
+      "-chen",
+      "das",
+      "das Mädchen"
+     ],
+     [
+      "-er",
+      {
+       "en": "often <de>der</de>"
+      },
+      "der Computer"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "he, she, it for things"
+   },
+   "text": {
+    "en": "Things are <de>er</de>, <de>sie</de> or <de>es</de> too. <de>der</de> becomes <de>er</de>, <de>die</de> becomes <de>sie</de>, <de>das</de> becomes <de>es</de>."
+   },
+   "lines": [
+    {
+     "de": "Der Tisch ist neu. Er ist schön.",
+     "meaning": {
+      "en": "The table is new. It is beautiful."
+     }
+    },
+    {
+     "de": "Die Lampe ist alt. Sie ist schön.",
+     "meaning": {
+      "en": "The lamp is old. It is beautiful."
+     }
+    },
+    {
+     "de": "Das Bett ist groß. Es ist teuer.",
+     "meaning": {
+      "en": "The bed is big. It is expensive."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Der Tisch ist neu. Es ist schön.",
+     "right": "Der Tisch ist neu. Er ist schön.",
+     "why": {
+      "en": "<de>der Tisch</de>, so <de>er</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Words that describe"
+   },
+   "text": {
+    "en": "After <de>ist</de> they never change."
+   },
+   "lines": [
+    {
+     "de": "groß, klein",
+     "meaning": {
+      "en": "big, small"
+     }
+    },
+    {
+     "de": "neu, alt",
+     "meaning": {
+      "en": "new, old"
+     }
+    },
+    {
+     "de": "teuer, billig",
+     "meaning": {
+      "en": "expensive, cheap"
+     }
+    },
+    {
+     "de": "schön, praktisch",
+     "meaning": {
+      "en": "beautiful, practical"
+     }
+    },
+    {
+     "de": "Das Sofa ist zu teuer.",
+     "meaning": {
+      "en": "The sofa is too expensive."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "articles-match-1",
+   "de": "der Tisch",
+   "meaning": {
+    "en": "the table"
+   }
+  },
+  {
+   "id": "articles-match-2",
+   "de": "der Stuhl",
+   "meaning": {
+    "en": "the chair"
+   }
+  },
+  {
+   "id": "articles-match-3",
+   "de": "der Schrank",
+   "meaning": {
+    "en": "the wardrobe"
+   }
+  },
+  {
+   "id": "articles-match-4",
+   "de": "das Bett",
+   "meaning": {
+    "en": "the bed"
+   }
+  },
+  {
+   "id": "articles-match-5",
+   "de": "das Bild",
+   "meaning": {
+    "en": "the picture"
+   }
+  },
+  {
+   "id": "articles-match-6",
+   "de": "die Lampe",
+   "meaning": {
+    "en": "the lamp"
+   }
+  },
+  {
+   "id": "articles-match-7",
+   "de": "die Uhr",
+   "meaning": {
+    "en": "the clock"
+   }
+  },
+  {
+   "id": "articles-match-8",
+   "de": "die Tür",
+   "meaning": {
+    "en": "the door"
+   }
+  },
+  {
+   "id": "articles-match-9",
+   "de": "groß",
+   "meaning": {
+    "en": "big"
+   }
+  },
+  {
+   "id": "articles-match-10",
+   "de": "klein",
+   "meaning": {
+    "en": "small"
+   }
+  },
+  {
+   "id": "articles-match-11",
+   "de": "teuer",
+   "meaning": {
+    "en": "expensive"
+   }
+  },
+  {
+   "id": "articles-match-12",
+   "de": "billig",
+   "meaning": {
+    "en": "cheap"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "articles-fill-1",
+   "type": "fill",
+   "text": "… Tisch ist neu.",
+   "answers": [
+    "Der"
+   ],
+   "meaning": {
+    "en": "The table is new."
+   },
+   "why": {
+    "en": "<de>Tisch</de> is masculine."
+   }
+  },
+  {
+   "id": "articles-fill-2",
+   "type": "fill",
+   "text": "… Lampe ist schön.",
+   "answers": [
+    "Die"
+   ],
+   "meaning": {
+    "en": "The lamp is beautiful."
+   },
+   "why": {
+    "en": "Most words that end in e have this article."
+   }
+  },
+  {
+   "id": "articles-fill-3",
+   "type": "fill",
+   "text": "… Bett ist groß.",
+   "answers": [
+    "Das"
+   ],
+   "meaning": {
+    "en": "The bed is big."
+   },
+   "why": {
+    "en": "<de>Bett</de> is neuter."
+   }
+  },
+  {
+   "id": "articles-fill-4",
+   "type": "fill",
+   "text": "Der Stuhl ist alt. … ist billig.",
+   "answers": [
+    "Er"
+   ],
+   "meaning": {
+    "en": "The chair is old. It is cheap."
+   },
+   "why": {
+    "en": "<de>der</de> becomes ...?"
+   }
+  },
+  {
+   "id": "articles-fill-5",
+   "type": "fill",
+   "text": "Die Uhr ist neu. … ist teuer.",
+   "answers": [
+    "Sie"
+   ],
+   "meaning": {
+    "en": "The clock is new. It is expensive."
+   },
+   "why": {
+    "en": "<de>die</de> becomes ...?"
+   }
+  },
+  {
+   "id": "articles-fill-6",
+   "type": "fill",
+   "text": "Das Sofa ist … klein.",
+   "answers": [
+    "zu"
+   ],
+   "meaning": {
+    "en": "The sofa is too small."
+   }
+  },
+  {
+   "id": "articles-fill-7",
+   "type": "fill",
+   "text": "… Wohnung ist teuer.",
+   "answers": [
+    "Die"
+   ],
+   "meaning": {
+    "en": "The flat is expensive."
+   },
+   "why": {
+    "en": "Words with <de>ung</de> at the end always have the same article."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "articles-build-1",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Schrank",
+    "ist",
+    "zu",
+    "groß"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The wardrobe is too big."
+   }
+  },
+  {
+   "id": "articles-build-2",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Lampe",
+    "ist",
+    "nicht",
+    "teuer"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The lamp is not expensive."
+   }
+  },
+  {
+   "id": "articles-build-3",
+   "type": "build",
+   "tiles": [
+    "ist",
+    "das",
+    "Bett",
+    "neu"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Is the bed new?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "articles-hear-1",
+   "type": "hear",
+   "answers": [
+    "Der Tisch ist schön."
+   ],
+   "meaning": {
+    "en": "The table is beautiful."
+   }
+  },
+  {
+   "id": "articles-hear-2",
+   "type": "hear",
+   "answers": [
+    "Das Sofa ist zu teuer."
+   ],
+   "meaning": {
+    "en": "The sofa is too expensive."
+   }
+  },
+  {
+   "id": "articles-hear-3",
+   "type": "hear",
+   "answers": [
+    "Die Tür ist alt."
+   ],
+   "meaning": {
+    "en": "The door is old."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "articles-write-1",
+   "type": "write",
+   "answers": [
+    "Der Stuhl ist praktisch."
+   ],
+   "meaning": {
+    "en": "The chair is practical."
+   }
+  },
+  {
+   "id": "articles-write-2",
+   "type": "write",
+   "answers": [
+    "Das Bild ist schön."
+   ],
+   "meaning": {
+    "en": "The picture is beautiful."
+   }
+  },
+  {
+   "id": "articles-write-3",
+   "type": "write",
+   "answers": [
+    "Die Küche ist klein."
+   ],
+   "meaning": {
+    "en": "The kitchen is small."
+   }
+  },
+  {
+   "id": "articles-write-4",
+   "type": "write",
+   "answers": [
+    "Der Tisch ist neu."
+   ],
+   "meaning": {
+    "en": "The table is new."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "articles-mixed-1",
+   "type": "fill",
+   "text": "… Schrank ist alt.",
+   "answers": [
+    "Der"
+   ],
+   "meaning": {
+    "en": "The wardrobe is old."
+   },
+   "why": {
+    "en": "<de>Schrank</de> is masculine."
+   }
+  },
+  {
+   "id": "articles-mixed-2",
+   "type": "fill",
+   "text": "Das Regal ist neu. … ist praktisch.",
+   "answers": [
+    "Es"
+   ],
+   "meaning": {
+    "en": "The shelf is new. It is practical."
+   },
+   "why": {
+    "en": "<de>das</de> becomes ...?"
+   }
+  },
+  {
+   "id": "articles-mixed-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Sofa",
+    "ist",
+    "zu",
+    "teuer"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The sofa is too expensive."
+   }
+  },
+  {
+   "id": "articles-mixed-4",
+   "type": "write",
+   "answers": [
+    "Die Uhr ist teuer."
+   ],
+   "meaning": {
+    "en": "The clock is expensive."
+   }
+  },
+  {
+   "id": "articles-mixed-5",
+   "type": "write",
+   "answers": [
+    "Das Bett ist zu klein."
+   ],
+   "meaning": {
+    "en": "The bed is too small."
+   }
+  },
+  {
+   "id": "articles-mixed-6",
+   "type": "write",
+   "answers": [
+    "Die Lampe ist nicht schön."
+   ],
+   "meaning": {
+    "en": "The lamp is not beautiful."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Der Tisch ist groß, aber er ist teuer.",
+   "meaning": {
+    "en": "The table is big, but it is expensive."
+   }
+  },
+  {
+   "de": "Das Sofa ist schön.",
+   "meaning": {
+    "en": "The sofa is beautiful."
+   }
+  }
+ ]
+}

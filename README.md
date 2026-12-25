@@ -38,6 +38,7 @@ Vite then prints a "Network" address such as `http://192.168.1.23:5174`. Open th
 
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
 - `content/a1/`: exercises as JSON. Every `.json` file in this folder is loaded, so a new file needs no entry anywhere; the file names only sort the content (`listening-h1.json`, `vocab-2.json`, `mock-3.json`). `lexicon.json` is the list of words the check accepts besides the vocabulary cards. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
+- `content/course/`: the A1 topics, one file per topic, in the order of `order.json`. `src/content/course-schema.ts` is their shape, `scripts/check-course.ts` their rules. The most important one: an exercise may only ask for a German word that this topic or one before it has shown, because the readers start from zero. So a new topic, or one that moves, can make the check fail somewhere else.
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
@@ -110,12 +111,16 @@ The built app works without a connection once it has been opened: `npm run build
 
 ## Speaking with the microphone
 
-Speaking parts 2 and 3 (`src/features/trainers/SpeakingTrainer.tsx`) use the browser's own speech recognition (`src/providers/dictation.ts`) to turn the voice into text. The checks in `src/core/speaking.ts` then work on that text, so typing does the same job.
+All three speaking parts use the browser's own speech recognition (`src/providers/dictation.ts`) to turn the voice into text. The checks then work on that text, so typing does the same job: `src/core/speaking.ts` for the cards of parts 2 and 3 (`SpeakingTrainer.tsx`), `checkIntroduction` in `src/core/introduction.ts` for the introduction, which is compared with the learner's own sentences.
 
 - Chrome and Safari have it. In Chrome the sound goes to Google. The app says so before the first use and in the settings, and keeps only the text.
 - A browser asks for the microphone only on `localhost` or over HTTPS. On a phone the app therefore needs HTTPS hosting before the microphone works there.
 - Firefox has no speech recognition. The exercise then asks to say the sentence aloud and type it.
 - The browser tests cannot use a real microphone. `tests/e2e/speaking.spec.ts` puts a small stand-in in its place, so the path from a heard sentence to the points is tested, the recognition itself is not.
+
+## A1 topics
+
+The third tab explains all of A1 from the alphabet on, 26 topics for A1.1 and 26 for A1.2, each with exercises. `src/core/writing.ts` judges what is typed and says where to look; it knows only the accepted answers in the file, so another good sentence has to be added there. Answers are kept like all others (`track: "course"`), so they are in the exported file and go with "Start from zero", but they never change the exam progress. Without a German voice on the device, "Listen and write" shows the sentence until typing starts.
 
 ## Leben in Deutschland
 

@@ -1,0 +1,601 @@
+{
+ "id": "can",
+ "level": "A1.1",
+ "de": "Ich kann das!",
+ "title": {
+  "en": "What you can do"
+ },
+ "summary": {
+  "en": "<de>können</de> means \"can\". It sends the second verb to the end of the sentence."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "<de>können</de>"
+   },
+   "text": {
+    "en": "<de>ich</de> and <de>er</de> have the same form, without an ending."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Person"
+     },
+     "können"
+    ],
+    "rows": [
+     [
+      "ich",
+      "kann"
+     ],
+     [
+      "du",
+      "kannst"
+     ],
+     [
+      "er, sie, es",
+      "kann"
+     ],
+     [
+      "wir, sie, Sie",
+      "können"
+     ],
+     [
+      "ihr",
+      "könnt"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "The frame"
+   },
+   "text": {
+    "en": "The form of <de>können</de> is number two, and the other verb goes to the very end in its basic form. Everything else stands in between."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "1"
+     },
+     {
+      "en": "2"
+     },
+     {
+      "en": "Between"
+     },
+     {
+      "en": "The end"
+     }
+    ],
+    "rows": [
+     [
+      "Ich",
+      "kann",
+      "gut",
+      "schwimmen."
+     ],
+     [
+      "Er",
+      "kann",
+      "nicht gut Deutsch",
+      "sprechen."
+     ],
+     [
+      "Kannst",
+      "du",
+      "Gitarre",
+      "spielen?"
+     ]
+    ]
+   },
+   "mistakes": [
+    {
+     "wrong": "Ich kann schwimmen gut.",
+     "right": "Ich kann gut schwimmen.",
+     "why": {
+      "en": "The second verb goes to the end."
+     }
+    },
+    {
+     "wrong": "Er kannt singen.",
+     "right": "Er kann singen.",
+     "why": {
+      "en": "With <de>er</de> there is no t."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "How well?"
+   },
+   "lines": [
+    {
+     "de": "Du kannst sehr gut singen!",
+     "meaning": {
+      "en": "You can sing very well!"
+     }
+    },
+    {
+     "de": "Ich kann ein bisschen Gitarre spielen.",
+     "meaning": {
+      "en": "I can play the guitar a little."
+     }
+    },
+    {
+     "de": "Ich kann nicht so gut malen.",
+     "meaning": {
+      "en": "I cannot paint so well."
+     }
+    },
+    {
+     "de": "Ich kann gar nicht kochen.",
+     "meaning": {
+      "en": "I cannot cook at all."
+     }
+    },
+    {
+     "de": "Können Sie Ski fahren?",
+     "meaning": {
+      "en": "Can you ski? (polite)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Saying something nice"
+   },
+   "lines": [
+    {
+     "de": "Toll!",
+     "meaning": {
+      "en": "Great!"
+     }
+    },
+    {
+     "de": "Super!",
+     "meaning": {
+      "en": "Super!"
+     }
+    },
+    {
+     "de": "Das machst du sehr gut!",
+     "meaning": {
+      "en": "You do that very well!"
+     }
+    },
+    {
+     "de": "Wie schön!",
+     "meaning": {
+      "en": "How nice!"
+     }
+    },
+    {
+     "de": "Vielen Dank!",
+     "meaning": {
+      "en": "Thank you very much!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Asking politely"
+   },
+   "text": {
+    "en": "<de>Kann ich …?</de> is also the way to ask whether something is all right."
+   },
+   "lines": [
+    {
+     "de": "Kann ich hier rauchen?",
+     "meaning": {
+      "en": "Can I smoke here?"
+     }
+    },
+    {
+     "de": "Nein, das geht leider nicht.",
+     "meaning": {
+      "en": "No, unfortunately that is not possible."
+     }
+    },
+    {
+     "de": "Ja, natürlich.",
+     "meaning": {
+      "en": "Yes, of course."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "can-match-1",
+   "de": "singen",
+   "meaning": {
+    "en": "to sing"
+   }
+  },
+  {
+   "id": "can-match-2",
+   "de": "malen",
+   "meaning": {
+    "en": "to paint"
+   }
+  },
+  {
+   "id": "can-match-3",
+   "de": "rauchen",
+   "meaning": {
+    "en": "to smoke"
+   }
+  },
+  {
+   "id": "can-match-4",
+   "de": "Gitarre spielen",
+   "meaning": {
+    "en": "to play the guitar"
+   }
+  },
+  {
+   "id": "can-match-5",
+   "de": "Ski fahren",
+   "meaning": {
+    "en": "to ski"
+   }
+  },
+  {
+   "id": "can-match-6",
+   "de": "können",
+   "meaning": {
+    "en": "can, to be able to"
+   }
+  },
+  {
+   "id": "can-match-7",
+   "de": "gar nicht",
+   "meaning": {
+    "en": "not at all"
+   }
+  },
+  {
+   "id": "can-match-8",
+   "de": "leider",
+   "meaning": {
+    "en": "unfortunately"
+   }
+  },
+  {
+   "id": "can-match-9",
+   "de": "natürlich",
+   "meaning": {
+    "en": "of course"
+   }
+  },
+  {
+   "id": "can-match-10",
+   "de": "toll",
+   "meaning": {
+    "en": "great"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "can-fill-1",
+   "type": "fill",
+   "cue": "können",
+   "text": "Ich … gut kochen.",
+   "answers": [
+    "kann"
+   ],
+   "meaning": {
+    "en": "I can cook well."
+   },
+   "why": {
+    "en": "With <de>ich</de> there is no ending."
+   }
+  },
+  {
+   "id": "can-fill-2",
+   "type": "fill",
+   "cue": "können",
+   "text": "… du Gitarre spielen?",
+   "answers": [
+    "Kannst"
+   ],
+   "meaning": {
+    "en": "Can you play the guitar?"
+   }
+  },
+  {
+   "id": "can-fill-3",
+   "type": "fill",
+   "cue": "können",
+   "text": "Er … nicht singen.",
+   "answers": [
+    "kann"
+   ],
+   "meaning": {
+    "en": "He cannot sing."
+   },
+   "why": {
+    "en": "With <de>er</de> there is no t."
+   }
+  },
+  {
+   "id": "can-fill-4",
+   "type": "fill",
+   "cue": "können",
+   "text": "Wir … gut Deutsch sprechen.",
+   "answers": [
+    "können"
+   ],
+   "meaning": {
+    "en": "We can speak German well."
+   }
+  },
+  {
+   "id": "can-fill-5",
+   "type": "fill",
+   "text": "Ich kann gut ….",
+   "answers": [
+    "schwimmen"
+   ],
+   "meaning": {
+    "en": "I can swim well."
+   },
+   "why": {
+    "en": "The basic form at the end."
+   }
+  },
+  {
+   "id": "can-fill-6",
+   "type": "fill",
+   "text": "Ich kann … nicht tanzen.",
+   "answers": [
+    "gar"
+   ],
+   "meaning": {
+    "en": "I cannot dance at all."
+   }
+  },
+  {
+   "id": "can-fill-7",
+   "type": "fill",
+   "cue": "können",
+   "text": "… ihr Ski fahren?",
+   "answers": [
+    "Könnt"
+   ],
+   "meaning": {
+    "en": "Can you ski? (two friends)"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "can-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "kann",
+    "nicht",
+    "gut",
+    "singen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I cannot sing well."
+   }
+  },
+  {
+   "id": "can-build-2",
+   "type": "build",
+   "tiles": [
+    "kannst",
+    "du",
+    "Fahrrad",
+    "fahren"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can you ride a bicycle?"
+   }
+  },
+  {
+   "id": "can-build-3",
+   "type": "build",
+   "tiles": [
+    "sie",
+    "kann",
+    "sehr",
+    "gut",
+    "malen"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "She can paint very well."
+   }
+  },
+  {
+   "id": "can-build-4",
+   "type": "build",
+   "tiles": [
+    "kann",
+    "ich",
+    "hier",
+    "rauchen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Can I smoke here?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "can-hear-1",
+   "type": "hear",
+   "answers": [
+    "Kannst du kochen?"
+   ],
+   "meaning": {
+    "en": "Can you cook?"
+   }
+  },
+  {
+   "id": "can-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich kann gut schwimmen."
+   ],
+   "meaning": {
+    "en": "I can swim well."
+   }
+  },
+  {
+   "id": "can-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das geht leider nicht."
+   ],
+   "meaning": {
+    "en": "Unfortunately that is not possible."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "can-write-1",
+   "type": "write",
+   "answers": [
+    "Ich kann Gitarre spielen."
+   ],
+   "meaning": {
+    "en": "I can play the guitar."
+   }
+  },
+  {
+   "id": "can-write-2",
+   "type": "write",
+   "answers": [
+    "Er kann sehr gut kochen."
+   ],
+   "meaning": {
+    "en": "He can cook very well."
+   }
+  },
+  {
+   "id": "can-write-3",
+   "type": "write",
+   "answers": [
+    "Können Sie Deutsch sprechen?",
+    "Können Sie Deutsch?"
+   ],
+   "meaning": {
+    "en": "Can you speak German? (polite)"
+   }
+  },
+  {
+   "id": "can-write-4",
+   "type": "write",
+   "answers": [
+    "Ich kann nicht tanzen."
+   ],
+   "meaning": {
+    "en": "I cannot dance."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "can-mixed-1",
+   "type": "fill",
+   "cue": "können",
+   "text": "Sie … hier rauchen.",
+   "answers": [
+    "können"
+   ],
+   "meaning": {
+    "en": "You can smoke here. (polite)"
+   }
+  },
+  {
+   "id": "can-mixed-2",
+   "type": "fill",
+   "text": "Ich kann ein … malen.",
+   "answers": [
+    "bisschen"
+   ],
+   "meaning": {
+    "en": "I can paint a little."
+   }
+  },
+  {
+   "id": "can-mixed-3",
+   "type": "build",
+   "tiles": [
+    "er",
+    "kann",
+    "leider",
+    "nicht",
+    "kommen"
+   ],
+   "end": ".",
+   "also": [
+    "Leider kann er nicht kommen."
+   ],
+   "meaning": {
+    "en": "Unfortunately he cannot come."
+   }
+  },
+  {
+   "id": "can-mixed-4",
+   "type": "write",
+   "answers": [
+    "Wir können gut singen."
+   ],
+   "meaning": {
+    "en": "We can sing well."
+   }
+  },
+  {
+   "id": "can-mixed-5",
+   "type": "write",
+   "answers": [
+    "Kannst du schwimmen?"
+   ],
+   "meaning": {
+    "en": "Can you swim? (to a friend)"
+   }
+  },
+  {
+   "id": "can-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich kann ein bisschen Deutsch sprechen.",
+    "Ich kann ein bisschen Deutsch."
+   ],
+   "meaning": {
+    "en": "I can speak a little German."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich kann gut schwimmen, aber ich kann nicht tanzen.",
+   "meaning": {
+    "en": "I can swim well, but I cannot dance."
+   }
+  },
+  {
+   "de": "Können Sie Gitarre spielen?",
+   "meaning": {
+    "en": "Can you play the guitar?"
+   }
+  }
+ ]
+}

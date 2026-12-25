@@ -1,0 +1,586 @@
+{
+ "id": "plural",
+ "level": "A1.1",
+ "de": "Ein Tisch, zwei Tische",
+ "title": {
+  "en": "One and more than one"
+ },
+ "summary": {
+  "en": "German has several ways to make a plural. The article is always die."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The article is easy"
+   },
+   "text": {
+    "en": "In the plural <de>der</de>, <de>die</de> and <de>das</de> all become <de>die</de>. The word \"they\" is <de>sie</de>."
+   },
+   "lines": [
+    {
+     "de": "der Tisch – die Tische",
+     "meaning": {
+      "en": "the table – the tables"
+     }
+    },
+    {
+     "de": "die Lampe – die Lampen",
+     "meaning": {
+      "en": "the lamp – the lamps"
+     }
+    },
+    {
+     "de": "das Kind – die Kinder",
+     "meaning": {
+      "en": "the child – the children"
+     }
+    },
+    {
+     "de": "Die Stühle sind neu. Sie sind schön.",
+     "meaning": {
+      "en": "The chairs are new. They are beautiful."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Five patterns"
+   },
+   "text": {
+    "en": "Learn each noun with its plural. Often <de>a</de>, <de>o</de> and <de>u</de> also get dots."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Ending"
+     },
+     {
+      "en": "One"
+     },
+     {
+      "en": "More"
+     }
+    ],
+    "rows": [
+     [
+      "-e",
+      "der Stift",
+      "die Stifte"
+     ],
+     [
+      "-e",
+      "der Stuhl",
+      "die Stühle"
+     ],
+     [
+      "-n, -en",
+      "die Tasche",
+      "die Taschen"
+     ],
+     [
+      "-n, -en",
+      "die Wohnung",
+      "die Wohnungen"
+     ],
+     [
+      "-er",
+      "das Buch",
+      "die Bücher"
+     ],
+     [
+      "-er",
+      "das Bild",
+      "die Bilder"
+     ],
+     [
+      "-s",
+      "das Handy",
+      "die Handys"
+     ],
+     [
+      {
+       "en": "no ending"
+      },
+      "der Computer",
+      "die Computer"
+     ],
+     [
+      {
+       "en": "no ending"
+      },
+      "die Mutter",
+      "die Mütter"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Rules you can trust"
+   },
+   "lines": [
+    {
+     "de": "die Lampe – die Lampen",
+     "meaning": {
+      "en": "nouns with -e at the end: add n"
+     }
+    },
+    {
+     "de": "die Lehrerin – die Lehrerinnen",
+     "meaning": {
+      "en": "nouns with -in: add nen"
+     }
+    },
+    {
+     "de": "das Auto – die Autos",
+     "meaning": {
+      "en": "nouns with a, i, o, u or y at the end: add s"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "How many?"
+   },
+   "lines": [
+    {
+     "de": "Wie viele Kinder haben Sie?",
+     "meaning": {
+      "en": "How many children do you have? (polite)"
+     }
+    },
+    {
+     "de": "Ich habe zwei Brüder.",
+     "meaning": {
+      "en": "I have two brothers."
+     }
+    },
+    {
+     "de": "Hier sind viele Bücher.",
+     "meaning": {
+      "en": "Here are many books."
+     }
+    },
+    {
+     "de": "Das sind meine Schlüssel.",
+     "meaning": {
+      "en": "Those are my keys."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "zwei Kind",
+     "right": "zwei Kinder",
+     "why": {
+      "en": "After a number from two on you need the plural."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "plural-match-1",
+   "de": "die Tische",
+   "meaning": {
+    "en": "the tables"
+   }
+  },
+  {
+   "id": "plural-match-2",
+   "de": "die Stühle",
+   "meaning": {
+    "en": "the chairs"
+   }
+  },
+  {
+   "id": "plural-match-3",
+   "de": "die Bücher",
+   "meaning": {
+    "en": "the books"
+   }
+  },
+  {
+   "id": "plural-match-4",
+   "de": "die Kinder",
+   "meaning": {
+    "en": "the children"
+   }
+  },
+  {
+   "id": "plural-match-5",
+   "de": "die Taschen",
+   "meaning": {
+    "en": "the bags"
+   }
+  },
+  {
+   "id": "plural-match-6",
+   "de": "die Handys",
+   "meaning": {
+    "en": "the mobile phones"
+   }
+  },
+  {
+   "id": "plural-match-7",
+   "de": "die Autos",
+   "meaning": {
+    "en": "the cars"
+   }
+  },
+  {
+   "id": "plural-match-8",
+   "de": "die Bilder",
+   "meaning": {
+    "en": "the pictures"
+   }
+  },
+  {
+   "id": "plural-match-9",
+   "de": "die Brüder",
+   "meaning": {
+    "en": "the brothers"
+   }
+  },
+  {
+   "id": "plural-match-10",
+   "de": "wie viele?",
+   "meaning": {
+    "en": "how many?"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "plural-fill-1",
+   "type": "fill",
+   "cue": "Tisch",
+   "text": "ein Tisch, zwei …",
+   "answers": [
+    "Tische"
+   ],
+   "meaning": {
+    "en": "one table, two tables"
+   },
+   "why": {
+    "en": "This one adds e."
+   }
+  },
+  {
+   "id": "plural-fill-2",
+   "type": "fill",
+   "cue": "Lampe",
+   "text": "eine Lampe, drei …",
+   "answers": [
+    "Lampen"
+   ],
+   "meaning": {
+    "en": "one lamp, three lamps"
+   },
+   "why": {
+    "en": "It ends in e, so add n."
+   }
+  },
+  {
+   "id": "plural-fill-3",
+   "type": "fill",
+   "cue": "Buch",
+   "text": "ein Buch, vier …",
+   "answers": [
+    "Bücher"
+   ],
+   "meaning": {
+    "en": "one book, four books"
+   },
+   "why": {
+    "en": "With <de>er</de> and dots on the u."
+   }
+  },
+  {
+   "id": "plural-fill-4",
+   "type": "fill",
+   "cue": "Handy",
+   "text": "ein Handy, zwei …",
+   "answers": [
+    "Handys"
+   ],
+   "meaning": {
+    "en": "one mobile, two mobiles"
+   },
+   "why": {
+    "en": "It ends in y, so add s."
+   }
+  },
+  {
+   "id": "plural-fill-5",
+   "type": "fill",
+   "cue": "Stuhl",
+   "text": "ein Stuhl, sechs …",
+   "answers": [
+    "Stühle"
+   ],
+   "meaning": {
+    "en": "one chair, six chairs"
+   },
+   "why": {
+    "en": "With e and dots on the u."
+   }
+  },
+  {
+   "id": "plural-fill-6",
+   "type": "fill",
+   "cue": "Wohnung",
+   "text": "eine Wohnung, zwei …",
+   "answers": [
+    "Wohnungen"
+   ],
+   "meaning": {
+    "en": "one flat, two flats"
+   },
+   "why": {
+    "en": "Words with <de>ung</de> add en."
+   }
+  },
+  {
+   "id": "plural-fill-7",
+   "type": "fill",
+   "text": "… Bilder sind schön.",
+   "answers": [
+    "Die"
+   ],
+   "meaning": {
+    "en": "The pictures are beautiful."
+   },
+   "why": {
+    "en": "In the plural there is only one article."
+   }
+  },
+  {
+   "id": "plural-fill-8",
+   "type": "fill",
+   "cue": "sein",
+   "text": "Die Stühle … neu.",
+   "answers": [
+    "sind"
+   ],
+   "meaning": {
+    "en": "The chairs are new."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "plural-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "viele",
+    "Kinder",
+    "haben",
+    "Sie"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How many children do you have? (polite)"
+   }
+  },
+  {
+   "id": "plural-build-2",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Taschen",
+    "sind",
+    "zu",
+    "teuer"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The bags are too expensive."
+   }
+  },
+  {
+   "id": "plural-build-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "zwei",
+    "Brüder"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I have two brothers."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "plural-hear-1",
+   "type": "hear",
+   "answers": [
+    "Die Bücher sind neu."
+   ],
+   "meaning": {
+    "en": "The books are new."
+   }
+  },
+  {
+   "id": "plural-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich habe drei Kinder."
+   ],
+   "meaning": {
+    "en": "I have three children."
+   }
+  },
+  {
+   "id": "plural-hear-3",
+   "type": "hear",
+   "answers": [
+    "Das sind meine Schlüssel."
+   ],
+   "meaning": {
+    "en": "Those are my keys."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "plural-write-1",
+   "type": "write",
+   "answers": [
+    "Ich habe zwei Kinder."
+   ],
+   "meaning": {
+    "en": "I have two children."
+   }
+  },
+  {
+   "id": "plural-write-2",
+   "type": "write",
+   "answers": [
+    "Die Lampen sind schön."
+   ],
+   "meaning": {
+    "en": "The lamps are beautiful."
+   }
+  },
+  {
+   "id": "plural-write-3",
+   "type": "write",
+   "answers": [
+    "Wie viele Bücher hast du?"
+   ],
+   "meaning": {
+    "en": "How many books do you have? (to a friend)"
+   }
+  },
+  {
+   "id": "plural-write-4",
+   "type": "write",
+   "answers": [
+    "Die Stühle sind alt."
+   ],
+   "meaning": {
+    "en": "The chairs are old."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "plural-mixed-1",
+   "type": "fill",
+   "cue": "Auto",
+   "text": "ein Auto, zwei …",
+   "answers": [
+    "Autos"
+   ],
+   "meaning": {
+    "en": "one car, two cars"
+   },
+   "why": {
+    "en": "It ends in o, so add s."
+   }
+  },
+  {
+   "id": "plural-mixed-2",
+   "type": "fill",
+   "cue": "Bild",
+   "text": "ein Bild, fünf …",
+   "answers": [
+    "Bilder"
+   ],
+   "meaning": {
+    "en": "one picture, five pictures"
+   },
+   "why": {
+    "en": "This one adds <de>er</de>."
+   }
+  },
+  {
+   "id": "plural-mixed-3",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Tische",
+    "sind",
+    "aus",
+    "Holz"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The tables are made of wood."
+   }
+  },
+  {
+   "id": "plural-mixed-4",
+   "type": "write",
+   "answers": [
+    "Die Taschen sind schwarz."
+   ],
+   "meaning": {
+    "en": "The bags are black."
+   }
+  },
+  {
+   "id": "plural-mixed-5",
+   "type": "write",
+   "answers": [
+    "Ich habe drei Brüder."
+   ],
+   "meaning": {
+    "en": "I have three brothers."
+   }
+  },
+  {
+   "id": "plural-mixed-6",
+   "type": "write",
+   "answers": [
+    "Was kosten die Handys?",
+    "Wie viel kosten die Handys?"
+   ],
+   "meaning": {
+    "en": "What do the mobile phones cost?"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich habe zwei Kinder.",
+   "meaning": {
+    "en": "I have two children."
+   }
+  },
+  {
+   "de": "Die Bücher sind sehr schön.",
+   "meaning": {
+    "en": "The books are very beautiful."
+   }
+  }
+ ]
+}

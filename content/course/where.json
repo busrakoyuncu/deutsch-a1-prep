@@ -1,0 +1,631 @@
+{
+ "id": "where",
+ "level": "A1.2",
+ "de": "Wo ist das?",
+ "title": {
+  "en": "Where things are"
+ },
+ "summary": {
+  "en": "in, on, under, next to: little words that need the dative when nothing moves."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The dative"
+   },
+   "text": {
+    "en": "Ask <de>Wo?</de> (where?) and the article after these little words changes. This form is called the dative."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "The"
+     },
+     {
+      "en": "In the dative"
+     },
+     {
+      "en": "a"
+     }
+    ],
+    "rows": [
+     [
+      "der Tisch",
+      "auf dem Tisch",
+      "einem Tisch"
+     ],
+     [
+      "das Haus",
+      "vor dem Haus",
+      "einem Haus"
+     ],
+     [
+      "die Bank",
+      "neben der Bank",
+      "einer Bank"
+     ],
+     [
+      "die Häuser",
+      "zwischen den Häusern",
+      "Häusern"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "The nine words"
+   },
+   "lines": [
+    {
+     "de": "in",
+     "meaning": {
+      "en": "in, inside"
+     }
+    },
+    {
+     "de": "an",
+     "meaning": {
+      "en": "at, on (a wall, an edge)"
+     }
+    },
+    {
+     "de": "auf",
+     "meaning": {
+      "en": "on, on top of"
+     }
+    },
+    {
+     "de": "über",
+     "meaning": {
+      "en": "above"
+     }
+    },
+    {
+     "de": "unter",
+     "meaning": {
+      "en": "under"
+     }
+    },
+    {
+     "de": "vor",
+     "meaning": {
+      "en": "in front of"
+     }
+    },
+    {
+     "de": "hinter",
+     "meaning": {
+      "en": "behind"
+     }
+    },
+    {
+     "de": "neben",
+     "meaning": {
+      "en": "next to"
+     }
+    },
+    {
+     "de": "zwischen",
+     "meaning": {
+      "en": "between"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "In sentences"
+   },
+   "lines": [
+    {
+     "de": "Das Auto steht vor dem Haus.",
+     "meaning": {
+      "en": "The car is in front of the house."
+     }
+    },
+    {
+     "de": "Der Park ist hinter der Kirche.",
+     "meaning": {
+      "en": "The park is behind the church."
+     }
+    },
+    {
+     "de": "Die Bank ist neben der Post.",
+     "meaning": {
+      "en": "The bank is next to the post office."
+     }
+    },
+    {
+     "de": "Der Hund ist unter dem Tisch.",
+     "meaning": {
+      "en": "The dog is under the table."
+     }
+    },
+    {
+     "de": "Die Lampe hängt über dem Tisch.",
+     "meaning": {
+      "en": "The lamp hangs above the table."
+     }
+    },
+    {
+     "de": "Das Café ist zwischen der Bank und der Post.",
+     "meaning": {
+      "en": "The café is between the bank and the post office."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Two that join"
+   },
+   "text": {
+    "en": "<de>in dem</de> becomes <de>im</de>, <de>an dem</de> becomes <de>am</de>."
+   },
+   "lines": [
+    {
+     "de": "Ich bin im Büro.",
+     "meaning": {
+      "en": "I am in the office."
+     }
+    },
+    {
+     "de": "Wir sind am Bahnhof.",
+     "meaning": {
+      "en": "We are at the station."
+     }
+    },
+    {
+     "de": "Er ist in der Schule.",
+     "meaning": {
+      "en": "He is at school."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Das Buch ist auf den Tisch.",
+     "right": "Das Buch ist auf dem Tisch.",
+     "why": {
+      "en": "Where is it? The dative: <de>dem</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "More places"
+   },
+   "lines": [
+    {
+     "de": "Die Toilette ist unten.",
+     "meaning": {
+      "en": "The toilet is downstairs."
+     }
+    },
+    {
+     "de": "oben, unten",
+     "meaning": {
+      "en": "up there or upstairs, down there or downstairs"
+     }
+    },
+    {
+     "de": "vorne, hinten",
+     "meaning": {
+      "en": "at the front, at the back"
+     }
+    },
+    {
+     "de": "hier, dort",
+     "meaning": {
+      "en": "here, there"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "where-match-1",
+   "de": "auf",
+   "meaning": {
+    "en": "on"
+   }
+  },
+  {
+   "id": "where-match-2",
+   "de": "unter",
+   "meaning": {
+    "en": "under"
+   }
+  },
+  {
+   "id": "where-match-3",
+   "de": "über",
+   "meaning": {
+    "en": "above"
+   }
+  },
+  {
+   "id": "where-match-4",
+   "de": "vor",
+   "meaning": {
+    "en": "in front of"
+   }
+  },
+  {
+   "id": "where-match-5",
+   "de": "hinter",
+   "meaning": {
+    "en": "behind"
+   }
+  },
+  {
+   "id": "where-match-6",
+   "de": "neben",
+   "meaning": {
+    "en": "next to"
+   }
+  },
+  {
+   "id": "where-match-7",
+   "de": "zwischen",
+   "meaning": {
+    "en": "between"
+   }
+  },
+  {
+   "id": "where-match-8",
+   "de": "oben",
+   "meaning": {
+    "en": "upstairs, at the top"
+   }
+  },
+  {
+   "id": "where-match-9",
+   "de": "unten",
+   "meaning": {
+    "en": "downstairs, at the bottom"
+   }
+  },
+  {
+   "id": "where-match-10",
+   "de": "vorne",
+   "meaning": {
+    "en": "at the front"
+   }
+  },
+  {
+   "id": "where-match-11",
+   "de": "hinten",
+   "meaning": {
+    "en": "at the back"
+   }
+  },
+  {
+   "id": "where-match-12",
+   "de": "dort",
+   "meaning": {
+    "en": "there"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "where-fill-1",
+   "type": "fill",
+   "text": "Das Buch ist auf … Tisch.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "The book is on the table."
+   },
+   "why": {
+    "en": "Where? <de>der Tisch</de> in the dative."
+   }
+  },
+  {
+   "id": "where-fill-2",
+   "type": "fill",
+   "text": "Die Bank ist neben … Post.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "The bank is next to the post office."
+   },
+   "why": {
+    "en": "Where? <de>die Post</de> in the dative."
+   }
+  },
+  {
+   "id": "where-fill-3",
+   "type": "fill",
+   "text": "Das Auto steht vor … Haus.",
+   "answers": [
+    "dem"
+   ],
+   "meaning": {
+    "en": "The car is in front of the house."
+   },
+   "why": {
+    "en": "Where? <de>das Haus</de> in the dative."
+   }
+  },
+  {
+   "id": "where-fill-4",
+   "type": "fill",
+   "text": "Ich bin … Büro.",
+   "answers": [
+    "im"
+   ],
+   "meaning": {
+    "en": "I am in the office."
+   },
+   "why": {
+    "en": "<de>in</de> and <de>dem</de> in one word."
+   }
+  },
+  {
+   "id": "where-fill-5",
+   "type": "fill",
+   "text": "Er ist in … Schule.",
+   "answers": [
+    "der"
+   ],
+   "meaning": {
+    "en": "He is at school."
+   },
+   "why": {
+    "en": "Where? <de>die Schule</de> in the dative."
+   }
+  },
+  {
+   "id": "where-fill-6",
+   "type": "fill",
+   "text": "Der Hund ist … dem Tisch.",
+   "answers": [
+    "unter"
+   ],
+   "meaning": {
+    "en": "The dog is under the table."
+   }
+  },
+  {
+   "id": "where-fill-7",
+   "type": "fill",
+   "text": "Der Park ist … der Kirche.",
+   "answers": [
+    "hinter"
+   ],
+   "meaning": {
+    "en": "The park is behind the church."
+   }
+  },
+  {
+   "id": "where-fill-8",
+   "type": "fill",
+   "text": "Wir sind … Bahnhof.",
+   "answers": [
+    "am"
+   ],
+   "meaning": {
+    "en": "We are at the station."
+   },
+   "why": {
+    "en": "<de>an</de> and <de>dem</de> in one word."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "where-build-1",
+   "type": "build",
+   "tiles": [
+    "das",
+    "Handy",
+    "ist",
+    "unter",
+    "dem",
+    "Bett"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The mobile phone is under the bed."
+   }
+  },
+  {
+   "id": "where-build-2",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Apotheke",
+    "ist",
+    "neben",
+    "der",
+    "Bäckerei"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The pharmacy is next to the bakery."
+   }
+  },
+  {
+   "id": "where-build-3",
+   "type": "build",
+   "tiles": [
+    "wo",
+    "ist",
+    "mein",
+    "Schlüssel"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Where is my key?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "where-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das Auto steht vor dem Haus."
+   ],
+   "meaning": {
+    "en": "The car is in front of the house."
+   }
+  },
+  {
+   "id": "where-hear-2",
+   "type": "hear",
+   "answers": [
+    "Ich bin im Park."
+   ],
+   "meaning": {
+    "en": "I am in the park."
+   }
+  },
+  {
+   "id": "where-hear-3",
+   "type": "hear",
+   "answers": [
+    "Die Toilette ist unten."
+   ],
+   "meaning": {
+    "en": "The toilet is downstairs."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "where-write-1",
+   "type": "write",
+   "answers": [
+    "Das Buch ist auf dem Tisch.",
+    "Das Buch liegt auf dem Tisch."
+   ],
+   "meaning": {
+    "en": "The book is on the table."
+   }
+  },
+  {
+   "id": "where-write-2",
+   "type": "write",
+   "answers": [
+    "Die Bank ist neben der Post."
+   ],
+   "meaning": {
+    "en": "The bank is next to the post office."
+   }
+  },
+  {
+   "id": "where-write-3",
+   "type": "write",
+   "answers": [
+    "Ich bin in der Küche."
+   ],
+   "meaning": {
+    "en": "I am in the kitchen."
+   }
+  },
+  {
+   "id": "where-write-4",
+   "type": "write",
+   "answers": [
+    "Der Bus steht vor der Schule.",
+    "Der Bus ist vor der Schule."
+   ],
+   "meaning": {
+    "en": "The bus is in front of the school."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "where-mixed-1",
+   "type": "fill",
+   "text": "Das Café ist … der Bank und der Post.",
+   "answers": [
+    "zwischen"
+   ],
+   "meaning": {
+    "en": "The café is between the bank and the post office."
+   }
+  },
+  {
+   "id": "where-mixed-2",
+   "type": "fill",
+   "text": "Die Lampe hängt … dem Tisch.",
+   "answers": [
+    "über"
+   ],
+   "meaning": {
+    "en": "The lamp hangs above the table."
+   }
+  },
+  {
+   "id": "where-mixed-3",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Supermarkt",
+    "ist",
+    "hinter",
+    "dem",
+    "Bahnhof"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The supermarket is behind the station."
+   }
+  },
+  {
+   "id": "where-mixed-4",
+   "type": "write",
+   "answers": [
+    "Der Schlüssel ist auf dem Stuhl.",
+    "Der Schlüssel liegt auf dem Stuhl."
+   ],
+   "meaning": {
+    "en": "The key is on the chair."
+   }
+  },
+  {
+   "id": "where-mixed-5",
+   "type": "write",
+   "answers": [
+    "Er ist im Garten."
+   ],
+   "meaning": {
+    "en": "He is in the garden."
+   }
+  },
+  {
+   "id": "where-mixed-6",
+   "type": "write",
+   "answers": [
+    "Die Schule ist neben der Kirche."
+   ],
+   "meaning": {
+    "en": "The school is next to the church."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Die Post ist neben dem Rathaus.",
+   "meaning": {
+    "en": "The post office is next to the town hall."
+   }
+  },
+  {
+   "de": "Mein Handy ist im Auto.",
+   "meaning": {
+    "en": "My mobile phone is in the car."
+   }
+  }
+ ]
+}

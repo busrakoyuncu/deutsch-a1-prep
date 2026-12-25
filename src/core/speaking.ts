@@ -44,7 +44,7 @@ const wordsOf = (text: string): string[] => text.toLowerCase().match(/[\p{L}\d]+
 /** "bitte" and "danke" look like verb forms and are almost never meant as verbs when speaking. */
 const hasVerb = (words: string[]): boolean => words.some((word) => finiteForms.has(word) && word !== 'bitte' && word !== 'danke');
 /** Without umlauts in any spelling, so "Fruhstuck", "Fruehstueck" and "Frühstück" are one word. */
-const plain = (text: string): string => normalizeLoose(text).replace(/([aou])e/g, '$1');
+export const plain = (text: string): string => normalizeLoose(text).replace(/([aou])e/g, '$1');
 
 const subjects = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man']);
 const prepositions = new Set('um seit mit bis von für in aus an auf bei zu nach'.split(' '));

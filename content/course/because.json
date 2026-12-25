@@ -1,0 +1,566 @@
+{
+ "id": "because",
+ "level": "A1.2",
+ "de": "Und, oder, aber, denn",
+ "title": {
+  "en": "Linking sentences and giving reasons"
+ },
+ "summary": {
+  "en": "Four small words join two sentences and change nothing else."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Position zero"
+   },
+   "text": {
+    "en": "<de>und</de> (and), <de>oder</de> (or), <de>aber</de> (but) and <de>denn</de> (because) do not count. After them the sentence starts as usual: person, then verb."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "First sentence"
+     },
+     {
+      "en": "Link"
+     },
+     {
+      "en": "1"
+     },
+     {
+      "en": "2 and the rest"
+     }
+    ],
+    "rows": [
+     [
+      "Ich bleibe zu Hause,",
+      "denn",
+      "ich",
+      "bin krank."
+     ],
+     [
+      "Ich möchte kommen,",
+      "aber",
+      "ich",
+      "habe keine Zeit."
+     ],
+     [
+      "Am Abend lese ich",
+      "oder",
+      "ich",
+      "sehe fern."
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Giving reasons"
+   },
+   "lines": [
+    {
+     "de": "Warum lernst du Deutsch?",
+     "meaning": {
+      "en": "Why are you learning German?"
+     }
+    },
+    {
+     "de": "Ich lerne Deutsch, denn ich wohne in Berlin.",
+     "meaning": {
+      "en": "I am learning German because I live in Berlin."
+     }
+    },
+    {
+     "de": "Ich gehe nicht raus, denn es regnet.",
+     "meaning": {
+      "en": "I am not going out because it is raining."
+     }
+    },
+    {
+     "de": "Er kommt nicht, denn er muss arbeiten.",
+     "meaning": {
+      "en": "He is not coming because he has to work."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ich komme nicht, denn bin ich krank.",
+     "right": "Ich komme nicht, denn ich bin krank.",
+     "why": {
+      "en": "After <de>denn</de> the person comes first."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>denn</de> or <de>dann</de>?"
+   },
+   "text": {
+    "en": "One letter makes the difference: <de>denn</de> gives the reason, <de>dann</de> says what comes next."
+   },
+   "lines": [
+    {
+     "de": "Ich esse, denn ich habe Hunger.",
+     "meaning": {
+      "en": "I am eating because I am hungry."
+     }
+    },
+    {
+     "de": "Ich esse, dann gehe ich ins Bett.",
+     "meaning": {
+      "en": "I am eating, then I am going to bed."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "<de>deshalb</de>: that is why"
+   },
+   "text": {
+    "en": "<de>deshalb</de> does count, so the verb comes right after it."
+   },
+   "lines": [
+    {
+     "de": "Es regnet. Deshalb bleibe ich zu Hause.",
+     "meaning": {
+      "en": "It is raining. That is why I am staying at home."
+     }
+    },
+    {
+     "de": "Ich bin krank. Deshalb komme ich nicht.",
+     "meaning": {
+      "en": "I am ill. That is why I am not coming."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Saying more"
+   },
+   "lines": [
+    {
+     "de": "auch",
+     "meaning": {
+      "en": "also, too"
+     }
+    },
+    {
+     "de": "nur",
+     "meaning": {
+      "en": "only"
+     }
+    },
+    {
+     "de": "zum Beispiel",
+     "meaning": {
+      "en": "for example"
+     }
+    },
+    {
+     "de": "Ich spreche Türkisch und auch Englisch.",
+     "meaning": {
+      "en": "I speak Turkish and also English."
+     }
+    },
+    {
+     "de": "Ich habe nur zehn Minuten Zeit.",
+     "meaning": {
+      "en": "I only have ten minutes."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "because-match-1",
+   "de": "und",
+   "meaning": {
+    "en": "and"
+   }
+  },
+  {
+   "id": "because-match-2",
+   "de": "oder",
+   "meaning": {
+    "en": "or"
+   }
+  },
+  {
+   "id": "because-match-3",
+   "de": "aber",
+   "meaning": {
+    "en": "but"
+   }
+  },
+  {
+   "id": "because-match-4",
+   "de": "denn",
+   "meaning": {
+    "en": "because"
+   }
+  },
+  {
+   "id": "because-match-5",
+   "de": "dann",
+   "meaning": {
+    "en": "then"
+   }
+  },
+  {
+   "id": "because-match-6",
+   "de": "deshalb",
+   "meaning": {
+    "en": "that is why"
+   }
+  },
+  {
+   "id": "because-match-7",
+   "de": "auch",
+   "meaning": {
+    "en": "also"
+   }
+  },
+  {
+   "id": "because-match-8",
+   "de": "nur",
+   "meaning": {
+    "en": "only"
+   }
+  },
+  {
+   "id": "because-match-9",
+   "de": "zum Beispiel",
+   "meaning": {
+    "en": "for example"
+   }
+  },
+  {
+   "id": "because-match-10",
+   "de": "der Grund",
+   "meaning": {
+    "en": "the reason"
+   }
+  },
+  {
+   "id": "because-match-11",
+   "de": "bleiben",
+   "meaning": {
+    "en": "to stay"
+   }
+  },
+  {
+   "id": "because-match-12",
+   "de": "raus",
+   "meaning": {
+    "en": "out"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "because-fill-1",
+   "type": "fill",
+   "text": "Ich komme nicht, … ich bin krank.",
+   "answers": [
+    "denn"
+   ],
+   "meaning": {
+    "en": "I am not coming because I am ill."
+   },
+   "why": {
+    "en": "The reason."
+   }
+  },
+  {
+   "id": "because-fill-2",
+   "type": "fill",
+   "text": "Ich möchte kommen, … ich habe keine Zeit.",
+   "answers": [
+    "aber"
+   ],
+   "meaning": {
+    "en": "I would like to come, but I have no time."
+   }
+  },
+  {
+   "id": "because-fill-3",
+   "type": "fill",
+   "text": "Möchtest du Tee … Kaffee?",
+   "answers": [
+    "oder"
+   ],
+   "meaning": {
+    "en": "Would you like tea or coffee?"
+   }
+  },
+  {
+   "id": "because-fill-4",
+   "type": "fill",
+   "text": "Zuerst esse ich, … gehe ich ins Bett.",
+   "answers": [
+    "dann"
+   ],
+   "meaning": {
+    "en": "First I eat, then I go to bed."
+   },
+   "why": {
+    "en": "What comes next, not the reason."
+   }
+  },
+  {
+   "id": "because-fill-5",
+   "type": "fill",
+   "text": "Es regnet. … bleibe ich zu Hause.",
+   "answers": [
+    "Deshalb"
+   ],
+   "meaning": {
+    "en": "It is raining. That is why I am staying at home."
+   }
+  },
+  {
+   "id": "because-fill-6",
+   "type": "fill",
+   "text": "Ich spreche … Englisch.",
+   "answers": [
+    "auch"
+   ],
+   "meaning": {
+    "en": "I speak English too."
+   }
+  },
+  {
+   "id": "because-fill-7",
+   "type": "fill",
+   "text": "Ich habe … fünf Euro.",
+   "answers": [
+    "nur"
+   ],
+   "meaning": {
+    "en": "I only have five euros."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "because-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "bleibe",
+    "zu Hause,",
+    "denn",
+    "ich",
+    "bin",
+    "krank"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I am staying at home because I am ill."
+   }
+  },
+  {
+   "id": "because-build-2",
+   "type": "build",
+   "tiles": [
+    "er",
+    "möchte",
+    "kommen,",
+    "aber",
+    "er",
+    "muss",
+    "arbeiten"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "He would like to come, but he has to work."
+   }
+  },
+  {
+   "id": "because-build-3",
+   "type": "build",
+   "tiles": [
+    "deshalb",
+    "kann",
+    "ich",
+    "nicht",
+    "kommen"
+   ],
+   "end": ".",
+   "also": [
+    "Ich kann deshalb nicht kommen."
+   ],
+   "meaning": {
+    "en": "That is why I cannot come."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "because-hear-1",
+   "type": "hear",
+   "answers": [
+    "Ich komme nicht, denn ich habe keine Zeit."
+   ],
+   "meaning": {
+    "en": "I am not coming because I have no time."
+   }
+  },
+  {
+   "id": "because-hear-2",
+   "type": "hear",
+   "answers": [
+    "Tee oder Kaffee?"
+   ],
+   "meaning": {
+    "en": "Tea or coffee?"
+   }
+  },
+  {
+   "id": "because-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich habe nur zwei Euro."
+   ],
+   "meaning": {
+    "en": "I only have two euros."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "because-write-1",
+   "type": "write",
+   "answers": [
+    "Ich lerne Deutsch, denn ich wohne in Berlin.",
+    "Ich lerne Deutsch, denn ich lebe in Berlin."
+   ],
+   "meaning": {
+    "en": "I am learning German because I live in Berlin."
+   }
+  },
+  {
+   "id": "because-write-2",
+   "type": "write",
+   "answers": [
+    "Ich bin müde, aber ich muss arbeiten."
+   ],
+   "meaning": {
+    "en": "I am tired, but I have to work."
+   }
+  },
+  {
+   "id": "because-write-3",
+   "type": "write",
+   "answers": [
+    "Möchtest du Wasser oder Saft?",
+    "Möchtest du Wasser oder Saft trinken?"
+   ],
+   "meaning": {
+    "en": "Would you like water or juice? (to a friend)"
+   }
+  },
+  {
+   "id": "because-write-4",
+   "type": "write",
+   "answers": [
+    "Ich spreche auch Spanisch."
+   ],
+   "meaning": {
+    "en": "I speak Spanish too."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "because-mixed-1",
+   "type": "fill",
+   "text": "Er isst, … er hat Hunger.",
+   "answers": [
+    "denn"
+   ],
+   "meaning": {
+    "en": "He is eating because he is hungry."
+   }
+  },
+  {
+   "id": "because-mixed-2",
+   "type": "fill",
+   "cue": "kommen",
+   "text": "Ich bin krank. Deshalb … ich nicht.",
+   "answers": [
+    "komme"
+   ],
+   "meaning": {
+    "en": "I am ill. That is why I am not coming."
+   }
+  },
+  {
+   "id": "because-mixed-3",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "mag",
+    "Tee,",
+    "aber",
+    "ich",
+    "mag",
+    "keinen",
+    "Kaffee"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "I like tea, but I do not like coffee."
+   }
+  },
+  {
+   "id": "because-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich bleibe zu Hause, denn es regnet."
+   ],
+   "meaning": {
+    "en": "I am staying at home because it is raining."
+   }
+  },
+  {
+   "id": "because-mixed-5",
+   "type": "write",
+   "answers": [
+    "Sie kommt nicht, denn sie muss arbeiten."
+   ],
+   "meaning": {
+    "en": "She is not coming because she has to work."
+   }
+  },
+  {
+   "id": "because-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich habe nur eine Schwester."
+   ],
+   "meaning": {
+    "en": "I only have one sister."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Ich kann nicht kommen, denn ich muss arbeiten.",
+   "meaning": {
+    "en": "I cannot come because I have to work."
+   }
+  },
+  {
+   "de": "Ich lerne Deutsch, denn ich lebe in Deutschland.",
+   "meaning": {
+    "en": "I am learning German because I live in Germany."
+   }
+  }
+ ]
+}

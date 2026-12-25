@@ -14,6 +14,7 @@ import { maxPointsOf } from '../src/core/mock';
 import { checkTurn, isReaction, isRequest, questionKind, replyTo, turnsOf } from '../src/core/speaking';
 import { answersChanged, singleChanges, variantOf, variantProblems } from '../src/core/variants';
 import { jobOf, partnerJobs } from './audio-jobs';
+import { checkCourse } from './check-course';
 
 const root = join(import.meta.dirname, '..', 'content');
 const errors: string[] = [];
@@ -418,6 +419,8 @@ if (existsSync(civicsPath)) {
   }
 }
 
+const courseTopics = checkCourse(root, fail);
+
 const counts = new Map<string, number>();
 for (const item of all) counts.set(item.examPart, (counts.get(item.examPart) ?? 0) + 1);
 const shown = only ? errors.filter((e) => own.has(e.slice(0, e.indexOf(': ')))) : errors;
@@ -431,5 +434,6 @@ if (only) {
 }
 if (draft) console.log('Draft: recordings were not checked.');
 console.log(`Content OK: ${all.length} exercises (${[...counts].map(([part, n]) => `${part} ${n}`).join(', ')})`);
+console.log(`A1 topics OK: ${courseTopics} topics`);
 console.log(`Forms OK: ${changing.forms} change when they come back, ${changing.texts} changed texts read`);
 console.log(civics.length > 0 ? `Leben in Deutschland OK: ${civics.length} questions` : 'Leben in Deutschland: no questions in content/lid, so the app shows only the facts about the test');

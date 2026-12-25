@@ -1,0 +1,672 @@
+{
+ "id": "body",
+ "level": "A1.2",
+ "de": "Körper und Gesundheit",
+ "title": {
+  "en": "Body, illness, doctor"
+ },
+ "summary": {
+  "en": "Say where it hurts, understand the doctor and get help in an emergency."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The body"
+   },
+   "lines": [
+    {
+     "de": "der Kopf, der Hals",
+     "meaning": {
+      "en": "the head, the neck or throat"
+     }
+    },
+    {
+     "de": "das Auge, die Augen",
+     "meaning": {
+      "en": "the eye, the eyes"
+     }
+    },
+    {
+     "de": "das Ohr, die Ohren",
+     "meaning": {
+      "en": "the ear, the ears"
+     }
+    },
+    {
+     "de": "die Nase, der Mund",
+     "meaning": {
+      "en": "the nose, the mouth"
+     }
+    },
+    {
+     "de": "der Zahn, die Zähne",
+     "meaning": {
+      "en": "the tooth, the teeth"
+     }
+    },
+    {
+     "de": "der Arm, die Hand",
+     "meaning": {
+      "en": "the arm, the hand"
+     }
+    },
+    {
+     "de": "der Bauch, der Rücken",
+     "meaning": {
+      "en": "the stomach, the back"
+     }
+    },
+    {
+     "de": "das Bein, der Fuß",
+     "meaning": {
+      "en": "the leg, the foot"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Where does it hurt?"
+   },
+   "table": {
+    "head": [
+     {
+      "en": "What"
+     },
+     {
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "One part: <de>tut weh</de>"
+      },
+      "Mein Kopf tut weh."
+     ],
+     [
+      {
+       "en": "More parts: <de>tun weh</de>"
+      },
+      "Meine Augen tun weh."
+     ],
+     [
+      {
+       "en": "With <de>-schmerzen</de>"
+      },
+      "Ich habe Kopfschmerzen."
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "de": "Mir tut der Rücken weh.",
+     "meaning": {
+      "en": "My back hurts."
+     }
+    },
+    {
+     "de": "Ich habe Bauchschmerzen.",
+     "meaning": {
+      "en": "I have a stomach ache."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Meine Füße tut weh.",
+     "right": "Meine Füße tun weh.",
+     "why": {
+      "en": "Two feet: <de>tun</de>."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Being ill"
+   },
+   "lines": [
+    {
+     "de": "Ich bin krank.",
+     "meaning": {
+      "en": "I am ill."
+     }
+    },
+    {
+     "de": "Ich habe Fieber.",
+     "meaning": {
+      "en": "I have a temperature."
+     }
+    },
+    {
+     "de": "Ich habe Husten und Schnupfen.",
+     "meaning": {
+      "en": "I have a cough and a cold."
+     }
+    },
+    {
+     "de": "Ich bin erkältet.",
+     "meaning": {
+      "en": "I have a cold."
+     }
+    },
+    {
+     "de": "Gute Besserung!",
+     "meaning": {
+      "en": "Get well soon!"
+     }
+    },
+    {
+     "de": "Bist du wieder gesund?",
+     "meaning": {
+      "en": "Are you well again?"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "At the doctor's: sollen"
+   },
+   "text": {
+    "en": "<de>sollen</de> passes on what someone else said: \"you are supposed to\". <de>ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen</de>"
+   },
+   "lines": [
+    {
+     "de": "Der Arzt sagt, ich soll viel trinken.",
+     "meaning": {
+      "en": "The doctor says I should drink a lot."
+     }
+    },
+    {
+     "de": "Du sollst im Bett bleiben.",
+     "meaning": {
+      "en": "You should stay in bed."
+     }
+    },
+    {
+     "de": "Nehmen Sie dreimal am Tag eine Tablette.",
+     "meaning": {
+      "en": "Take one tablet three times a day. (polite)"
+     }
+    },
+    {
+     "de": "die Medikamente, das Rezept",
+     "meaning": {
+      "en": "the medicine, the prescription"
+     }
+    },
+    {
+     "de": "die Praxis, die Krankenkasse",
+     "meaning": {
+      "en": "the doctor's practice, the health insurance"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Emergency"
+   },
+   "text": {
+    "en": "In Germany you call 112 for an ambulance and the fire service, and 110 for the police."
+   },
+   "lines": [
+    {
+     "de": "Hilfe!",
+     "meaning": {
+      "en": "Help!"
+     }
+    },
+    {
+     "de": "Rufen Sie einen Krankenwagen!",
+     "meaning": {
+      "en": "Call an ambulance!"
+     }
+    },
+    {
+     "de": "Es gibt einen Unfall.",
+     "meaning": {
+      "en": "There is an accident."
+     }
+    },
+    {
+     "de": "Mein Name ist …, die Adresse ist …",
+     "meaning": {
+      "en": "My name is …, the address is …"
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "body-match-1",
+   "de": "der Kopf",
+   "meaning": {
+    "en": "the head"
+   }
+  },
+  {
+   "id": "body-match-2",
+   "de": "der Hals",
+   "meaning": {
+    "en": "the throat"
+   }
+  },
+  {
+   "id": "body-match-3",
+   "de": "das Auge",
+   "meaning": {
+    "en": "the eye"
+   }
+  },
+  {
+   "id": "body-match-4",
+   "de": "das Ohr",
+   "meaning": {
+    "en": "the ear"
+   }
+  },
+  {
+   "id": "body-match-5",
+   "de": "der Zahn",
+   "meaning": {
+    "en": "the tooth"
+   }
+  },
+  {
+   "id": "body-match-6",
+   "de": "der Bauch",
+   "meaning": {
+    "en": "the stomach"
+   }
+  },
+  {
+   "id": "body-match-7",
+   "de": "der Rücken",
+   "meaning": {
+    "en": "the back"
+   }
+  },
+  {
+   "id": "body-match-8",
+   "de": "das Bein",
+   "meaning": {
+    "en": "the leg"
+   }
+  },
+  {
+   "id": "body-match-9",
+   "de": "krank",
+   "meaning": {
+    "en": "ill"
+   }
+  },
+  {
+   "id": "body-match-10",
+   "de": "gesund",
+   "meaning": {
+    "en": "healthy"
+   }
+  },
+  {
+   "id": "body-match-11",
+   "de": "das Fieber",
+   "meaning": {
+    "en": "the temperature, the fever"
+   }
+  },
+  {
+   "id": "body-match-12",
+   "de": "der Husten",
+   "meaning": {
+    "en": "the cough"
+   }
+  },
+  {
+   "id": "body-match-13",
+   "de": "das Rezept",
+   "meaning": {
+    "en": "the prescription"
+   }
+  },
+  {
+   "id": "body-match-14",
+   "de": "der Krankenwagen",
+   "meaning": {
+    "en": "the ambulance"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "body-fill-1",
+   "type": "fill",
+   "text": "Mein Kopf … weh.",
+   "answers": [
+    "tut"
+   ],
+   "meaning": {
+    "en": "My head hurts."
+   },
+   "why": {
+    "en": "One part of the body."
+   }
+  },
+  {
+   "id": "body-fill-2",
+   "type": "fill",
+   "text": "Meine Augen … weh.",
+   "answers": [
+    "tun"
+   ],
+   "meaning": {
+    "en": "My eyes hurt."
+   },
+   "why": {
+    "en": "Two parts of the body."
+   }
+  },
+  {
+   "id": "body-fill-3",
+   "type": "fill",
+   "text": "Ich habe ….",
+   "answers": [
+    "Kopfschmerzen"
+   ],
+   "meaning": {
+    "en": "I have a headache."
+   },
+   "why": {
+    "en": "Two nouns in one word."
+   }
+  },
+  {
+   "id": "body-fill-4",
+   "type": "fill",
+   "cue": "sollen",
+   "text": "Der Arzt sagt, ich … viel trinken.",
+   "answers": [
+    "soll"
+   ],
+   "meaning": {
+    "en": "The doctor says I should drink a lot."
+   },
+   "why": {
+    "en": "With <de>ich</de> there is no ending."
+   }
+  },
+  {
+   "id": "body-fill-5",
+   "type": "fill",
+   "text": "Gute …!",
+   "answers": [
+    "Besserung"
+   ],
+   "meaning": {
+    "en": "Get well soon!"
+   }
+  },
+  {
+   "id": "body-fill-6",
+   "type": "fill",
+   "cue": "sollen",
+   "text": "Du … im Bett bleiben.",
+   "answers": [
+    "sollst"
+   ],
+   "meaning": {
+    "en": "You should stay in bed."
+   }
+  },
+  {
+   "id": "body-fill-7",
+   "type": "fill",
+   "text": "Ich habe ….",
+   "answers": [
+    "Fieber"
+   ],
+   "meaning": {
+    "en": "I have a temperature."
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "body-build-1",
+   "type": "build",
+   "tiles": [
+    "ich",
+    "habe",
+    "seit",
+    "gestern",
+    "Fieber"
+   ],
+   "end": ".",
+   "also": [
+    "Seit gestern habe ich Fieber."
+   ],
+   "meaning": {
+    "en": "I have had a temperature since yesterday."
+   }
+  },
+  {
+   "id": "body-build-2",
+   "type": "build",
+   "tiles": [
+    "du",
+    "sollst",
+    "viel",
+    "Tee",
+    "trinken"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "You should drink a lot of tea."
+   }
+  },
+  {
+   "id": "body-build-3",
+   "type": "build",
+   "tiles": [
+    "Rufen",
+    "Sie",
+    "einen",
+    "Krankenwagen"
+   ],
+   "end": "!",
+   "meaning": {
+    "en": "Call an ambulance!"
+   }
+  },
+  {
+   "id": "body-build-4",
+   "type": "build",
+   "tiles": [
+    "mir",
+    "tut",
+    "der",
+    "Rücken",
+    "weh"
+   ],
+   "end": ".",
+   "also": [
+    "Der Rücken tut mir weh."
+   ],
+   "meaning": {
+    "en": "My back hurts."
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "body-hear-1",
+   "type": "hear",
+   "answers": [
+    "Mein Bauch tut weh."
+   ],
+   "meaning": {
+    "en": "My stomach hurts."
+   }
+  },
+  {
+   "id": "body-hear-2",
+   "type": "hear",
+   "answers": [
+    "Gute Besserung!"
+   ],
+   "meaning": {
+    "en": "Get well soon!"
+   }
+  },
+  {
+   "id": "body-hear-3",
+   "type": "hear",
+   "answers": [
+    "Ich soll im Bett bleiben."
+   ],
+   "meaning": {
+    "en": "I should stay in bed."
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "body-write-1",
+   "type": "write",
+   "answers": [
+    "Ich bin krank."
+   ],
+   "meaning": {
+    "en": "I am ill."
+   }
+  },
+  {
+   "id": "body-write-2",
+   "type": "write",
+   "answers": [
+    "Mein Rücken tut weh.",
+    "Mir tut der Rücken weh.",
+    "Ich habe Rückenschmerzen."
+   ],
+   "meaning": {
+    "en": "My back hurts."
+   }
+  },
+  {
+   "id": "body-write-3",
+   "type": "write",
+   "answers": [
+    "Ich habe Kopfschmerzen."
+   ],
+   "meaning": {
+    "en": "I have a headache."
+   }
+  },
+  {
+   "id": "body-write-4",
+   "type": "write",
+   "answers": [
+    "Sie hat Fieber."
+   ],
+   "meaning": {
+    "en": "She has a temperature."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "body-mixed-1",
+   "type": "fill",
+   "text": "Meine Füße … weh.",
+   "answers": [
+    "tun"
+   ],
+   "meaning": {
+    "en": "My feet hurt."
+   },
+   "why": {
+    "en": "Two parts of the body."
+   }
+  },
+  {
+   "id": "body-mixed-2",
+   "type": "fill",
+   "cue": "sollen",
+   "text": "Er … Tabletten nehmen.",
+   "answers": [
+    "soll"
+   ],
+   "meaning": {
+    "en": "He should take tablets."
+   },
+   "why": {
+    "en": "With <de>er</de> there is no ending."
+   }
+  },
+  {
+   "id": "body-mixed-3",
+   "type": "build",
+   "tiles": [
+    "haben",
+    "Sie",
+    "heute",
+    "einen",
+    "Termin",
+    "frei"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Do you have an appointment free today?"
+   }
+  },
+  {
+   "id": "body-mixed-4",
+   "type": "write",
+   "answers": [
+    "Ich habe Bauchschmerzen.",
+    "Mein Bauch tut weh.",
+    "Mir tut der Bauch weh."
+   ],
+   "meaning": {
+    "en": "I have a stomach ache."
+   }
+  },
+  {
+   "id": "body-mixed-5",
+   "type": "write",
+   "answers": [
+    "Du sollst viel trinken."
+   ],
+   "meaning": {
+    "en": "You should drink a lot. (to a friend)"
+   }
+  },
+  {
+   "id": "body-mixed-6",
+   "type": "write",
+   "answers": [
+    "Ich habe Husten."
+   ],
+   "meaning": {
+    "en": "I have a cough."
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag, ich habe seit gestern Fieber.",
+   "meaning": {
+    "en": "Good day, I have had a temperature since yesterday."
+   }
+  },
+  {
+   "de": "Mein Hals tut weh.",
+   "meaning": {
+    "en": "My throat hurts."
+   }
+  }
+ ]
+}

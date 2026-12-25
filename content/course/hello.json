@@ -1,0 +1,563 @@
+{
+ "id": "hello",
+ "level": "A1.1",
+ "de": "Hallo und tschüss",
+ "title": {
+  "en": "Hello and goodbye"
+ },
+ "summary": {
+  "en": "The first words in every conversation, for friends and for people you do not know."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Saying hello"
+   },
+   "text": {
+    "en": "What you say depends on the time of day. <de>Hallo</de> is always possible with friends."
+   },
+   "lines": [
+    {
+     "de": "Hallo!",
+     "meaning": {
+      "en": "Hello!"
+     }
+    },
+    {
+     "de": "Guten Morgen!",
+     "meaning": {
+      "en": "Good morning! (until about 10)"
+     }
+    },
+    {
+     "de": "Guten Tag!",
+     "meaning": {
+      "en": "Good day! (all day)"
+     }
+    },
+    {
+     "de": "Guten Abend!",
+     "meaning": {
+      "en": "Good evening! (from about 6)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Saying goodbye"
+   },
+   "lines": [
+    {
+     "de": "Tschüss!",
+     "meaning": {
+      "en": "Bye! (friends, shops, everyone)"
+     }
+    },
+    {
+     "de": "Auf Wiedersehen!",
+     "meaning": {
+      "en": "Goodbye! (polite)"
+     }
+    },
+    {
+     "de": "Bis morgen!",
+     "meaning": {
+      "en": "See you tomorrow!"
+     }
+    },
+    {
+     "de": "Bis bald!",
+     "meaning": {
+      "en": "See you soon!"
+     }
+    },
+    {
+     "de": "Gute Nacht!",
+     "meaning": {
+      "en": "Good night! (before bed)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Please, thank you, sorry"
+   },
+   "text": {
+    "en": "<de>Bitte</de> means both \"please\" and \"you are welcome\"."
+   },
+   "lines": [
+    {
+     "de": "Danke!",
+     "meaning": {
+      "en": "Thank you!"
+     }
+    },
+    {
+     "de": "Vielen Dank!",
+     "meaning": {
+      "en": "Thank you very much!"
+     }
+    },
+    {
+     "de": "Bitte!",
+     "meaning": {
+      "en": "Please! / You are welcome!"
+     }
+    },
+    {
+     "de": "Entschuldigung!",
+     "meaning": {
+      "en": "Excuse me! / Sorry!"
+     }
+    },
+    {
+     "de": "Kein Problem!",
+     "meaning": {
+      "en": "No problem!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Two words for \"you\""
+   },
+   "text": {
+    "en": "Say <de>du</de> to friends, family and children. Say <de>Sie</de> to adults you do not know, at work and in offices. <de>Sie</de> for \"you\" always has a capital."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "Who"
+     },
+     {
+      "en": "You"
+     },
+     {
+      "en": "Question"
+     }
+    ],
+    "rows": [
+     [
+      {
+       "en": "a friend"
+      },
+      "du",
+      "Wie geht es dir?"
+     ],
+     [
+      {
+       "en": "someone you do not know"
+      },
+      "Sie",
+      "Wie geht es Ihnen?"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "How are you?"
+   },
+   "lines": [
+    {
+     "de": "Wie geht es dir?",
+     "meaning": {
+      "en": "How are you? (to a friend)"
+     }
+    },
+    {
+     "de": "Wie geht es Ihnen?",
+     "meaning": {
+      "en": "How are you? (polite)"
+     }
+    },
+    {
+     "de": "Gut, danke. Und dir?",
+     "meaning": {
+      "en": "Fine, thanks. And you? (to a friend)"
+     }
+    },
+    {
+     "de": "Sehr gut, danke. Und Ihnen?",
+     "meaning": {
+      "en": "Very well, thank you. And you? (polite)"
+     }
+    },
+    {
+     "de": "Nicht so gut.",
+     "meaning": {
+      "en": "Not so well."
+     }
+    },
+    {
+     "de": "Es geht.",
+     "meaning": {
+      "en": "So-so."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "hello-match-1",
+   "de": "Guten Morgen!",
+   "meaning": {
+    "en": "Good morning!"
+   }
+  },
+  {
+   "id": "hello-match-2",
+   "de": "Guten Tag!",
+   "meaning": {
+    "en": "Good day!"
+   }
+  },
+  {
+   "id": "hello-match-3",
+   "de": "Guten Abend!",
+   "meaning": {
+    "en": "Good evening!"
+   }
+  },
+  {
+   "id": "hello-match-4",
+   "de": "Gute Nacht!",
+   "meaning": {
+    "en": "Good night!"
+   }
+  },
+  {
+   "id": "hello-match-5",
+   "de": "Tschüss!",
+   "meaning": {
+    "en": "Bye!"
+   }
+  },
+  {
+   "id": "hello-match-6",
+   "de": "Auf Wiedersehen!",
+   "meaning": {
+    "en": "Goodbye! (polite)"
+   }
+  },
+  {
+   "id": "hello-match-7",
+   "de": "Bis morgen!",
+   "meaning": {
+    "en": "See you tomorrow!"
+   }
+  },
+  {
+   "id": "hello-match-8",
+   "de": "Bis bald!",
+   "meaning": {
+    "en": "See you soon!"
+   }
+  },
+  {
+   "id": "hello-match-9",
+   "de": "Danke!",
+   "meaning": {
+    "en": "Thank you!"
+   }
+  },
+  {
+   "id": "hello-match-10",
+   "de": "Entschuldigung!",
+   "meaning": {
+    "en": "Excuse me!"
+   }
+  },
+  {
+   "id": "hello-match-11",
+   "de": "Bitte!",
+   "meaning": {
+    "en": "Please!"
+   }
+  },
+  {
+   "id": "hello-match-12",
+   "de": "Kein Problem!",
+   "meaning": {
+    "en": "No problem!"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "hello-fill-1",
+   "type": "fill",
+   "text": "Guten …!",
+   "answers": [
+    "Morgen"
+   ],
+   "meaning": {
+    "en": "Good morning!"
+   }
+  },
+  {
+   "id": "hello-fill-2",
+   "type": "fill",
+   "text": "Auf …!",
+   "answers": [
+    "Wiedersehen"
+   ],
+   "meaning": {
+    "en": "Goodbye!"
+   }
+  },
+  {
+   "id": "hello-fill-3",
+   "type": "fill",
+   "text": "… Nacht!",
+   "answers": [
+    "Gute"
+   ],
+   "meaning": {
+    "en": "Good night!"
+   },
+   "why": {
+    "en": "With <de>Nacht</de> the word for \"good\" ends in e."
+   }
+  },
+  {
+   "id": "hello-fill-4",
+   "type": "fill",
+   "text": "Wie geht es …?",
+   "answers": [
+    "dir"
+   ],
+   "meaning": {
+    "en": "How are you? (to a friend)"
+   }
+  },
+  {
+   "id": "hello-fill-5",
+   "type": "fill",
+   "text": "Wie geht es …?",
+   "answers": [
+    "Ihnen"
+   ],
+   "meaning": {
+    "en": "How are you? (polite)"
+   },
+   "why": {
+    "en": "The polite word always has a capital."
+   }
+  },
+  {
+   "id": "hello-fill-6",
+   "type": "fill",
+   "text": "Vielen …!",
+   "answers": [
+    "Dank"
+   ],
+   "meaning": {
+    "en": "Thank you very much!"
+   }
+  },
+  {
+   "id": "hello-fill-7",
+   "type": "fill",
+   "text": "Bis …!",
+   "answers": [
+    "bald"
+   ],
+   "meaning": {
+    "en": "See you soon!"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "hello-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "geht",
+    "es",
+    "dir"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How are you? (to a friend)"
+   }
+  },
+  {
+   "id": "hello-build-2",
+   "type": "build",
+   "tiles": [
+    "gut,",
+    "danke.",
+    "Und dir"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "Fine, thanks. And you?"
+   }
+  },
+  {
+   "id": "hello-build-3",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "geht",
+    "es",
+    "Ihnen"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "How are you? (polite)"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "hello-hear-1",
+   "type": "hear",
+   "answers": [
+    "Guten Tag!"
+   ],
+   "meaning": {
+    "en": "Good day!"
+   }
+  },
+  {
+   "id": "hello-hear-2",
+   "type": "hear",
+   "answers": [
+    "Wie geht es Ihnen?"
+   ],
+   "meaning": {
+    "en": "How are you? (polite)"
+   }
+  },
+  {
+   "id": "hello-hear-3",
+   "type": "hear",
+   "answers": [
+    "Bis morgen!"
+   ],
+   "meaning": {
+    "en": "See you tomorrow!"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "hello-write-1",
+   "type": "write",
+   "answers": [
+    "Guten Abend!"
+   ],
+   "meaning": {
+    "en": "Good evening!"
+   }
+  },
+  {
+   "id": "hello-write-2",
+   "type": "write",
+   "answers": [
+    "Wie geht es dir?",
+    "Wie geht's dir?",
+    "Wie geht's?"
+   ],
+   "meaning": {
+    "en": "How are you? (to a friend)"
+   }
+  },
+  {
+   "id": "hello-write-3",
+   "type": "write",
+   "answers": [
+    "Sehr gut, danke."
+   ],
+   "meaning": {
+    "en": "Very well, thank you."
+   }
+  },
+  {
+   "id": "hello-write-4",
+   "type": "write",
+   "answers": [
+    "Auf Wiedersehen!"
+   ],
+   "meaning": {
+    "en": "Goodbye! (polite)"
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "hello-mixed-1",
+   "type": "fill",
+   "text": "Nicht so ….",
+   "answers": [
+    "gut"
+   ],
+   "meaning": {
+    "en": "Not so well."
+   }
+  },
+  {
+   "id": "hello-mixed-2",
+   "type": "fill",
+   "text": "… Problem!",
+   "answers": [
+    "Kein"
+   ],
+   "meaning": {
+    "en": "No problem!"
+   }
+  },
+  {
+   "id": "hello-mixed-3",
+   "type": "write",
+   "answers": [
+    "Vielen Dank!"
+   ],
+   "meaning": {
+    "en": "Thank you very much!"
+   }
+  },
+  {
+   "id": "hello-mixed-4",
+   "type": "write",
+   "answers": [
+    "Tschüss, bis morgen!",
+    "Tschüss! Bis morgen!"
+   ],
+   "meaning": {
+    "en": "Bye, see you tomorrow!"
+   }
+  },
+  {
+   "id": "hello-mixed-5",
+   "type": "write",
+   "answers": [
+    "Gut, danke. Und Ihnen?"
+   ],
+   "meaning": {
+    "en": "Fine, thanks. And you? (polite)"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Guten Tag! Wie geht es Ihnen?",
+   "meaning": {
+    "en": "Good day! How are you?"
+   }
+  },
+  {
+   "de": "Gut, danke. Und dir?",
+   "meaning": {
+    "en": "Fine, thanks. And you?"
+   }
+  }
+ ]
+}

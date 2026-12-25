@@ -1,0 +1,635 @@
+{
+ "id": "things",
+ "level": "A1.1",
+ "de": "Dinge, Farben, Material",
+ "title": {
+  "en": "Things, colours, materials"
+ },
+ "summary": {
+  "en": "Name what you see, say its colour and what it is made of, and ask when you do not know the word."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "a and not a"
+   },
+   "text": {
+    "en": "<de>ein</de> is \"a\", <de>kein</de> is \"not a\" or \"no\". Before a <de>die</de> word both get an e. For more than one thing there is no <de>ein</de>, only <de>keine</de>."
+   },
+   "table": {
+    "head": [
+     {
+      "en": "The"
+     },
+     {
+      "en": "A"
+     },
+     {
+      "en": "Not a"
+     }
+    ],
+    "rows": [
+     [
+      "der Schlüssel",
+      "ein Schlüssel",
+      "kein Schlüssel"
+     ],
+     [
+      "die Tasche",
+      "eine Tasche",
+      "keine Tasche"
+     ],
+     [
+      "das Buch",
+      "ein Buch",
+      "kein Buch"
+     ],
+     [
+      "die Bücher",
+      "Bücher",
+      "keine Bücher"
+     ]
+    ]
+   }
+  },
+  {
+   "title": {
+    "en": "Everyday things"
+   },
+   "lines": [
+    {
+     "de": "der Schlüssel",
+     "meaning": {
+      "en": "the key"
+     }
+    },
+    {
+     "de": "die Tasche",
+     "meaning": {
+      "en": "the bag"
+     }
+    },
+    {
+     "de": "das Buch",
+     "meaning": {
+      "en": "the book"
+     }
+    },
+    {
+     "de": "die Brille",
+     "meaning": {
+      "en": "the glasses (one word in German)"
+     }
+    },
+    {
+     "de": "die Flasche",
+     "meaning": {
+      "en": "the bottle"
+     }
+    },
+    {
+     "de": "das Feuerzeug",
+     "meaning": {
+      "en": "the lighter"
+     }
+    },
+    {
+     "de": "die Kette",
+     "meaning": {
+      "en": "the necklace"
+     }
+    },
+    {
+     "de": "der Stift",
+     "meaning": {
+      "en": "the pen"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Colours"
+   },
+   "lines": [
+    {
+     "de": "rot, blau, gelb, grün",
+     "meaning": {
+      "en": "red, blue, yellow, green"
+     }
+    },
+    {
+     "de": "schwarz, weiß, grau",
+     "meaning": {
+      "en": "black, white, grey"
+     }
+    },
+    {
+     "de": "braun, orange",
+     "meaning": {
+      "en": "brown, orange"
+     }
+    },
+    {
+     "de": "Welche Farbe hat die Tasche?",
+     "meaning": {
+      "en": "What colour is the bag?"
+     }
+    },
+    {
+     "de": "Die Tasche ist blau.",
+     "meaning": {
+      "en": "The bag is blue."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "What is it made of?"
+   },
+   "text": {
+    "en": "<de>aus</de> also says the material. There is no article after it."
+   },
+   "lines": [
+    {
+     "de": "Der Tisch ist aus Holz.",
+     "meaning": {
+      "en": "The table is made of wood."
+     }
+    },
+    {
+     "de": "Die Flasche ist aus Glas.",
+     "meaning": {
+      "en": "The bottle is made of glass."
+     }
+    },
+    {
+     "de": "Das ist aus Plastik.",
+     "meaning": {
+      "en": "That is made of plastic."
+     }
+    },
+    {
+     "de": "Die Kette ist aus Metall.",
+     "meaning": {
+      "en": "The necklace is made of metal."
+     }
+    },
+    {
+     "de": "Das Buch ist aus Papier.",
+     "meaning": {
+      "en": "The book is made of paper."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "When you do not know the word"
+   },
+   "lines": [
+    {
+     "de": "Wie heißt das auf Deutsch?",
+     "meaning": {
+      "en": "What is that called in German?"
+     }
+    },
+    {
+     "de": "Was ist das? – Das ist ein Schlüssel.",
+     "meaning": {
+      "en": "What is that? – That is a key."
+     }
+    },
+    {
+     "de": "Das ist kein Stift.",
+     "meaning": {
+      "en": "That is not a pen."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Das ist nicht ein Stift.",
+     "right": "Das ist kein Stift.",
+     "why": {
+      "en": "\"not a\" is always <de>kein</de>."
+     }
+    }
+   ]
+  }
+ ],
+ "match": [
+  {
+   "id": "things-match-1",
+   "de": "der Schlüssel",
+   "meaning": {
+    "en": "the key"
+   }
+  },
+  {
+   "id": "things-match-2",
+   "de": "die Tasche",
+   "meaning": {
+    "en": "the bag"
+   }
+  },
+  {
+   "id": "things-match-3",
+   "de": "das Buch",
+   "meaning": {
+    "en": "the book"
+   }
+  },
+  {
+   "id": "things-match-4",
+   "de": "die Brille",
+   "meaning": {
+    "en": "the glasses"
+   }
+  },
+  {
+   "id": "things-match-5",
+   "de": "die Flasche",
+   "meaning": {
+    "en": "the bottle"
+   }
+  },
+  {
+   "id": "things-match-6",
+   "de": "der Stift",
+   "meaning": {
+    "en": "the pen"
+   }
+  },
+  {
+   "id": "things-match-7",
+   "de": "rot",
+   "meaning": {
+    "en": "red"
+   }
+  },
+  {
+   "id": "things-match-8",
+   "de": "gelb",
+   "meaning": {
+    "en": "yellow"
+   }
+  },
+  {
+   "id": "things-match-9",
+   "de": "grün",
+   "meaning": {
+    "en": "green"
+   }
+  },
+  {
+   "id": "things-match-10",
+   "de": "schwarz",
+   "meaning": {
+    "en": "black"
+   }
+  },
+  {
+   "id": "things-match-11",
+   "de": "weiß",
+   "meaning": {
+    "en": "white"
+   }
+  },
+  {
+   "id": "things-match-12",
+   "de": "das Holz",
+   "meaning": {
+    "en": "the wood"
+   }
+  },
+  {
+   "id": "things-match-13",
+   "de": "das Glas",
+   "meaning": {
+    "en": "the glass"
+   }
+  },
+  {
+   "id": "things-match-14",
+   "de": "die Farbe",
+   "meaning": {
+    "en": "the colour"
+   }
+  }
+ ],
+ "fill": [
+  {
+   "id": "things-fill-1",
+   "type": "fill",
+   "text": "Das ist … Schlüssel.",
+   "answers": [
+    "ein"
+   ],
+   "meaning": {
+    "en": "That is a key."
+   },
+   "why": {
+    "en": "<de>der Schlüssel</de>: no ending."
+   }
+  },
+  {
+   "id": "things-fill-2",
+   "type": "fill",
+   "text": "Das ist … Tasche.",
+   "answers": [
+    "eine"
+   ],
+   "meaning": {
+    "en": "That is a bag."
+   },
+   "why": {
+    "en": "<de>die Tasche</de>: with an e."
+   }
+  },
+  {
+   "id": "things-fill-3",
+   "type": "fill",
+   "text": "Das ist … Buch.",
+   "answers": [
+    "kein"
+   ],
+   "meaning": {
+    "en": "That is not a book."
+   },
+   "why": {
+    "en": "<de>das Buch</de>: no ending."
+   }
+  },
+  {
+   "id": "things-fill-4",
+   "type": "fill",
+   "text": "Das ist … Brille.",
+   "answers": [
+    "keine"
+   ],
+   "meaning": {
+    "en": "Those are not glasses."
+   },
+   "why": {
+    "en": "<de>die Brille</de>: with an e."
+   }
+  },
+  {
+   "id": "things-fill-5",
+   "type": "fill",
+   "text": "Der Tisch ist … Holz.",
+   "answers": [
+    "aus"
+   ],
+   "meaning": {
+    "en": "The table is made of wood."
+   }
+  },
+  {
+   "id": "things-fill-6",
+   "type": "fill",
+   "cue": "heißen",
+   "text": "Wie … das auf Deutsch?",
+   "answers": [
+    "heißt"
+   ],
+   "meaning": {
+    "en": "What is that called in German?"
+   }
+  },
+  {
+   "id": "things-fill-7",
+   "type": "fill",
+   "text": "Welche … hat die Tasche?",
+   "answers": [
+    "Farbe"
+   ],
+   "meaning": {
+    "en": "What colour is the bag?"
+   }
+  }
+ ],
+ "build": [
+  {
+   "id": "things-build-1",
+   "type": "build",
+   "tiles": [
+    "wie",
+    "heißt",
+    "das",
+    "auf",
+    "Deutsch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What is that called in German?"
+   }
+  },
+  {
+   "id": "things-build-2",
+   "type": "build",
+   "tiles": [
+    "die",
+    "Flasche",
+    "ist",
+    "aus",
+    "Glas"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The bottle is made of glass."
+   }
+  },
+  {
+   "id": "things-build-3",
+   "type": "build",
+   "tiles": [
+    "das",
+    "ist",
+    "kein",
+    "Schlüssel"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "That is not a key."
+   }
+  },
+  {
+   "id": "things-build-4",
+   "type": "build",
+   "tiles": [
+    "welche",
+    "Farbe",
+    "hat",
+    "das",
+    "Buch"
+   ],
+   "end": "?",
+   "meaning": {
+    "en": "What colour is the book?"
+   }
+  }
+ ],
+ "hear": [
+  {
+   "id": "things-hear-1",
+   "type": "hear",
+   "answers": [
+    "Das ist ein Stift."
+   ],
+   "meaning": {
+    "en": "That is a pen."
+   }
+  },
+  {
+   "id": "things-hear-2",
+   "type": "hear",
+   "answers": [
+    "Die Tasche ist schwarz."
+   ],
+   "meaning": {
+    "en": "The bag is black."
+   }
+  },
+  {
+   "id": "things-hear-3",
+   "type": "hear",
+   "answers": [
+    "Wie heißt das auf Deutsch?"
+   ],
+   "meaning": {
+    "en": "What is that called in German?"
+   }
+  }
+ ],
+ "write": [
+  {
+   "id": "things-write-1",
+   "type": "write",
+   "answers": [
+    "Das ist eine Flasche."
+   ],
+   "meaning": {
+    "en": "That is a bottle."
+   }
+  },
+  {
+   "id": "things-write-2",
+   "type": "write",
+   "answers": [
+    "Die Tasche ist rot."
+   ],
+   "meaning": {
+    "en": "The bag is red."
+   }
+  },
+  {
+   "id": "things-write-3",
+   "type": "write",
+   "answers": [
+    "Das ist kein Buch."
+   ],
+   "meaning": {
+    "en": "That is not a book."
+   }
+  },
+  {
+   "id": "things-write-4",
+   "type": "write",
+   "answers": [
+    "Der Stuhl ist aus Holz."
+   ],
+   "meaning": {
+    "en": "The chair is made of wood."
+   }
+  }
+ ],
+ "mixed": [
+  {
+   "id": "things-mixed-1",
+   "type": "fill",
+   "text": "Das ist … Kette.",
+   "answers": [
+    "eine"
+   ],
+   "meaning": {
+    "en": "That is a necklace."
+   },
+   "why": {
+    "en": "<de>die Kette</de>: with an e."
+   }
+  },
+  {
+   "id": "things-mixed-2",
+   "type": "fill",
+   "text": "Die Flasche ist aus ….",
+   "answers": [
+    "Plastik"
+   ],
+   "meaning": {
+    "en": "The bottle is made of plastic."
+   }
+  },
+  {
+   "id": "things-mixed-3",
+   "type": "build",
+   "tiles": [
+    "der",
+    "Stift",
+    "ist",
+    "nicht",
+    "blau"
+   ],
+   "end": ".",
+   "meaning": {
+    "en": "The pen is not blue."
+   }
+  },
+  {
+   "id": "things-mixed-4",
+   "type": "write",
+   "answers": [
+    "Das ist keine Tasche."
+   ],
+   "meaning": {
+    "en": "That is not a bag."
+   }
+  },
+  {
+   "id": "things-mixed-5",
+   "type": "write",
+   "answers": [
+    "Das Buch ist grün."
+   ],
+   "meaning": {
+    "en": "The book is green."
+   }
+  },
+  {
+   "id": "things-mixed-6",
+   "type": "write",
+   "answers": [
+    "Wie heißt das auf Deutsch?"
+   ],
+   "meaning": {
+    "en": "What is that called in German?"
+   }
+  }
+ ],
+ "say": [
+  {
+   "de": "Das ist eine Tasche. Sie ist rot.",
+   "meaning": {
+    "en": "That is a bag. It is red."
+   }
+  },
+  {
+   "de": "Wie heißt das auf Deutsch?",
+   "meaning": {
+    "en": "What is that called in German?"
+   }
+  }
+ ]
+}
