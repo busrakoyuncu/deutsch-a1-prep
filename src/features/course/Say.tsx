@@ -29,12 +29,12 @@ export function Say({ lines }: { lines: CourseTopic['say'] }) {
     <div className="grid gap-4">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p lang="de" className="text-xl leading-snug font-semibold">{line.de}</p>
+          <p lang="de" data-say className="text-xl leading-snug font-semibold">{line.de}</p>
           <p className="text-muted">{pick(line.meaning)}</p>
         </div>
         <Listen text={line.de} />
       </div>
-      <SayBox key={at} label={t('course.youSaid')} value={heard} onChange={(text) => { setHeard(text); setResult(undefined); }} onSubmit={check} rows={1} shortcut={false} />
+      <SayBox key={at} label={t('course.youSaid')} value={heard} onChange={(text) => { setHeard(text); setResult(undefined); }} onSubmit={check} rows={1} shortcut={false} again={result !== undefined} />
       <div aria-live="polite" className="empty:hidden">
         {result === 'right' && <Note tone="right">{t('common.right')}</Note>}
         {result === 'wrong' && <Note tone="wrong">{t('course.heardOther')} <German className="font-semibold">{line.de}</German></Note>}

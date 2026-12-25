@@ -126,6 +126,8 @@ All three speaking parts use the browser's own speech recognition (`src/provider
 
 - Chrome and Safari have it. In Chrome the sound goes to Google. The app says so before the first use and in the settings, and keeps only the text.
 - A browser asks for the microphone only on `localhost` or over HTTPS. On a phone the app therefore needs HTTPS hosting before the microphone works there.
+- A computer listens until it is stopped. Many phones send no text that way, so on a touch screen it hears one sentence at a time and stops by itself. It also gives up when a phone hears a voice and sends nothing, and says so.
+- An iPhone needs Dictation turned on in its settings. Every browser on it uses Apple's recognition.
 - Firefox has no speech recognition. The exercise then asks to say the sentence aloud and type it.
 - The browser tests cannot use a real microphone. `tests/e2e/speaking.spec.ts` puts a small stand-in in its place, so the path from a heard sentence to the points is tested, the recognition itself is not.
 

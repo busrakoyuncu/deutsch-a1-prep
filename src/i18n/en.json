@@ -161,12 +161,14 @@
   "speaking": {
     "task": { "question": "Ask your partner a question with this word.", "request": "Ask your partner for this.", "answer": "Answer the question.", "reaction": "React to the request." },
     "label": { "question": "Your question", "request": "Your request", "answer": "Your answer", "reaction": "Your reaction" },
-    "mic": "Speak", "micStop": "Stop listening", "listening": "Listening. Press the button again when you are done.",
+    "mic": "Speak", "micStop": "Stop listening", "listening": "Listening. Press the button again when you are done.", "listeningOnce": "Listening. Say your sentence now. It stops by itself.",
     "hint": "Say it aloud with the microphone, or type it. You can correct what was heard.", "noMic": "This browser cannot turn speech into text. Say your sentence aloud, then type it.",
     "notice": "Your browser turns your voice into text. Chrome sends the sound to Google for that. The app keeps only the text.",
     "problem": {
       "blocked": "The microphone is not allowed on this page. Allow it in the browser, or type your sentence.",
+      "service": "Speech recognition is turned off on this device. On an iPhone, turn on Dictation in the settings under General, Keyboard. Or type your sentence.",
       "offline": "Your voice could not be turned into text. That needs the internet and a browser such as Chrome or Safari. You can type your sentence instead.",
+      "nothing": "The microphone was on, but the browser sent no text. Try again in Chrome on Android or in Safari on an iPhone, or type your sentence.",
       "silent": "Nothing was heard. Try again, or type your sentence.",
       "failed": "Listening did not work this time. Try again, or type your sentence."
     },

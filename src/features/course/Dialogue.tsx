@@ -44,7 +44,7 @@ function MyTurn({ line, onDone }: { line: Line; onDone: () => void }) {
   return (
     <div className="grid gap-3">
       <p><span className="label block">{t('dialogue.you')}</span><span className="text-lg font-semibold"><Mixed text={pick(line.meaning)} /></span></p>
-      <SayBox label={t('course.youSaid')} value={said} onChange={(text) => { setSaid(text); setWrong(false); }} onSubmit={check} rows={1} shortcut={false} />
+      <SayBox label={t('course.youSaid')} value={said} onChange={(text) => { setSaid(text); setWrong(false); }} onSubmit={check} rows={1} shortcut={false} again={wrong} />
       <div aria-live="polite" className="empty:hidden">
         {wrong && !shown && <Note tone="wrong">{t('dialogue.other')}</Note>}
         {shown && <Note tone="info"><span lang="de" className="text-lg font-semibold"><Words text={line.de} /></span></Note>}

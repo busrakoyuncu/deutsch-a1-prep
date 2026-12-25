@@ -1,5 +1,5 @@
 import { AxeBuilder } from '@axe-core/playwright';
-import { expect, test, type Page } from '@playwright/test';
+import { devices, expect, test, type Browser, type Page } from '@playwright/test';
 import { prepare, withRound } from './helpers';
 
 const title = (page: Page) => page.getByRole('heading', { level: 1 });
@@ -145,7 +145,7 @@ test('the microphone writes what it hears into the field, and says once where th
   await speak.click();
   const stop = page.getByRole('button', { name: 'Stop listening' });
   await expect(stop).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.getByText('Listening. Press the button again when you are done.')).toBeVisible();
+  await expect(page.getByText(/^Listening\./)).toBeVisible();
   // A phone that repeats everything it heard so far does not double the sentence.
   await expect(page.getByLabel('Your question')).toHaveValue('was essen Sie zum Frühstück');
   await stop.click();
@@ -258,4 +258,80 @@ test('the introduction says what to do first, and works without a microphone', a
   await say.getByLabel('Your introduction').fill('Ich heiße Elif.');
   await say.getByRole('button', { name: 'Check' }).click();
   await expect(say.getByText('All your sentences were heard.')).toBeVisible();
+});
+
+/** A phone. `way`: it hears one sentence, sends nothing at all, or sends the text and never says that it is done. */
+const phone = async (browser: Browser, way: 'works' | 'nothing' | 'hangs') => {
+  const context = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block', baseURL: 'http://localhost:4179' });
+  const page = await context.newPage();
+  await page.addInitScript((way) => {
+    const log = { starts: 0, continuous: [] as boolean[] };
+    Object.assign(window, { log });
+    class Recognition {
+      continuous = false;
+      onresult: ((event: unknown) => void) | null = null;
+      onend: (() => void) | null = null;
+      onspeechstart: (() => void) | null = null;
+      onaudiostart: (() => void) | null = null;
+      start() {
+        log.starts++;
+        log.continuous.push(this.continuous);
+        const text = log.starts === 1 ? 'falsch' : (document.querySelector('[data-say]')?.textContent ?? '');
+        setTimeout(() => this.onaudiostart?.(), 10);
+        setTimeout(() => this.onspeechstart?.(), 20);
+        // Phones that are asked to listen without an end hear a voice and send no text.
+        if (way === 'nothing' || this.continuous) return;
+        setTimeout(() => this.onresult?.({ results: [[{ transcript: '' }]] }), 30);
+        setTimeout(() => this.onresult?.({ results: [[{ transcript: text }]] }), 50);
+        if (way === 'works') setTimeout(() => this.onend?.(), 80);
+      }
+      stop() {}
+      abort() {}
+    }
+    for (const name of ['webkitSpeechRecognition', 'SpeechRecognition']) Object.defineProperty(window, name, { value: Recognition, configurable: true });
+  }, way);
+  await page.clock.install();
+  await page.goto('/learn-a1/hello');
+  return { page, context, box: page.getByRole('region', { name: 'Say it aloud' }) };
+};
+
+test('on a phone one sentence is heard at a time, and a second try starts from an empty field', async ({ browser }) => {
+  const { page, context, box } = await phone(browser, 'works');
+  const field = box.getByLabel('What you said');
+  await box.getByRole('button', { name: 'Speak' }).click();
+  await page.clock.runFor(200);
+  await expect(field).toHaveValue('falsch');
+  await expect(box.getByRole('button', { name: 'Speak' })).toBeVisible();
+  await box.getByRole('button', { name: 'Check' }).click();
+  await expect(box.getByText('That sounded different.')).toBeVisible();
+  await box.getByRole('button', { name: 'Speak' }).click();
+  await page.clock.runFor(200);
+  await expect(field).not.toHaveValue(/falsch/);
+  await box.getByRole('button', { name: 'Check' }).click();
+  await expect(box.getByText('Right', { exact: false }).first()).toBeVisible();
+  expect(await page.evaluate(() => (window as unknown as { log: { continuous: boolean[] } }).log.continuous)).toEqual([false, false]);
+  await context.close();
+});
+
+test('a phone that hears a voice and sends no text says so, and the button works again', async ({ browser }) => {
+  const { page, context, box } = await phone(browser, 'nothing');
+  await box.getByRole('button', { name: 'Speak' }).click();
+  await expect(box.getByText('It stops by itself.')).toBeVisible();
+  await page.clock.runFor(11_000);
+  await expect(box.getByText('the browser sent no text')).toBeVisible();
+  // Stopped by hand, it does not hang either.
+  await box.getByRole('button', { name: 'Speak' }).click();
+  await box.getByRole('button', { name: 'Stop listening' }).click();
+  await page.clock.runFor(3_000);
+  await expect(box.getByRole('button', { name: 'Speak' })).toBeVisible();
+  await context.close();
+});
+
+test('a phone that never says it is done stops by itself and keeps the text', async ({ browser }) => {
+  const { page, context, box } = await phone(browser, 'hangs');
+  await box.getByRole('button', { name: 'Speak' }).click();
+  await page.clock.runFor(5_000);
+  await expect(box.getByRole('button', { name: 'Speak' })).toBeVisible();
+  await expect(box.getByLabel('What you said')).toHaveValue('falsch');
+  await context.close();
 });
