@@ -53,7 +53,7 @@ test('practising explains mistakes and remembers them', async ({ page }) => {
   await expect(page.getByRole('heading', { name: emblem.question })).toBeVisible();
 
   // The civics test has nothing to do with the A1 progress.
-  await page.goto('/');
+  await page.goto('/exam');
   await expectRight(page, 0);
 });
 

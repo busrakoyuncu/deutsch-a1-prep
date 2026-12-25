@@ -102,13 +102,13 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
     primary === 'retry' && retry ? <Button look="primary" onClick={retry}>{t('summary.retry')}{arrow}</Button>
     : primary === 'next' && goNext ? <Button look="primary" onClick={goNext}>{nextName}{arrow}</Button>
     : primary === 'again' && again ? <Button look="primary" onClick={() => start(again)}>{t('summary.again')}{arrow}</Button>
-    : <Link to="/" className={buttonClass('primary')}>{t(check ? 'check.toMap' : 'common.overview')}{arrow}</Link>;
+    : <Link to="/exam" className={buttonClass('primary')}>{t(check ? 'check.toMap' : 'common.overview')}{arrow}</Link>;
   const more = (
     <>
       {check && retry && <button type="button" onClick={retry} className="chip">{t('summary.retry')}</button>}
       {primary !== 'again' && again && <button type="button" onClick={() => start(again)} className="chip">{t('summary.again')}</button>}
       {primary === 'again' && goNext && <button type="button" onClick={goNext} className="chip">{nextName}</button>}
-      {primary !== 'overview' && <Link to="/" className="chip">{t('common.overview')}</Link>}
+      {primary !== 'overview' && <Link to="/exam" className="chip">{t('common.overview')}</Link>}
     </>
   );
 

@@ -85,7 +85,7 @@ function Topic({ topic, states: stored }: { topic: CourseTopic; states: Map<stri
   return (
     <div data-hue="topics">
       <Sheet className="pb-24">
-        <BackLink to="/topics">{t('course.title')}</BackLink>
+        <BackLink to="/learn-a1">{t('course.title')}</BackLink>
         <h1 className="mt-6 md:mt-8">
           {pick(topic.title)}
           {complete && <span className="dot-arrive ml-3 inline-flex size-[0.8em] items-center justify-center rounded-full bg-hue align-[-0.06em] text-on-hue"><CheckIcon size="0.5em" weight="bold" aria-hidden /><span className="sr-only">{t('course.complete')}</span></span>}
@@ -105,7 +105,7 @@ function Topic({ topic, states: stored }: { topic: CourseTopic; states: Map<stri
           {lost && <Note tone="error" boxed>{t('common.saveFailed')}</Note>}
           <div aria-live="polite" className="empty:hidden">{complete && <Note tone="right" boxed>{t('course.complete')}</Note>}</div>
           <p className="mt-2 flex flex-wrap items-center gap-3">
-            {next && <Link to={`/topics/${next.id}`} className={`${buttonClass('primary')} h-auto! min-h-12 max-w-full shrink! py-2.5`}>{t('course.next', { topic: pick(next.title) })}<ArrowRightIcon size={18} weight="bold" className="shrink-0" aria-hidden /></Link>}
+            {next && <Link to={`/learn-a1/${next.id}`} className={`${buttonClass('primary')} h-auto! min-h-12 max-w-full shrink! py-2.5`}>{t('course.next', { topic: pick(next.title) })}<ArrowRightIcon size={18} weight="bold" className="shrink-0" aria-hidden /></Link>}
             {isBegun(states) && <button type="button" onClick={again} className="chip">{t('course.practiseAgain')}</button>}
           </p>
         </div>
@@ -119,7 +119,7 @@ export function TopicPage() {
   const attempts = useCourseAttempts();
   const states = useMemo(() => attempts && statesOf(attempts), [attempts]);
   const topic = courseById(id);
-  if (!topic) return <Navigate to="/topics" replace />;
+  if (!topic) return <Navigate to="/learn-a1" replace />;
   if (!states) return null;
   return <Topic key={topic.id} topic={topic} states={states} />;
 }

@@ -18,6 +18,8 @@ test('the app starts without a network and plays the recordings it has kept', as
   page.on('pageerror', (error) => problems.push(error.message));
   page.on('requestfailed', (request) => problems.push(`${request.url()} ${request.failure()?.errorText}`));
   await page.goto('/');
+  await expect(page.getByRole('link', { name: /^Hello and goodbye/ })).toBeVisible();
+  await page.goto('/exam');
   await expect(page.getByRole('link', { name: 'Phone messages' })).toBeVisible();
   expect(problems).toEqual([]);
   // A page that was never opened before is there, too: every page is the same file.

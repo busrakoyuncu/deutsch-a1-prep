@@ -10,7 +10,7 @@ const leave = (page: Page) => page.getByRole('link', { name: 'Leave exercise' })
 const signs = inPart('L3');
 
 test('the first visit shows every part of the exam and where to start', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/exam');
   await expectRight(page, 0);
   await expect(page.getByText('The exam has 60 points, and you pass with 36.')).toBeVisible();
   // Each skill is named in German first, then in English.
@@ -28,7 +28,7 @@ test('the first visit shows every part of the exam and where to start', async ({
 });
 
 test('a part page explains its part and starts it with one click', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/exam');
   await rowOf(page, 'Phone messages').click();
   await expect(page).toHaveURL('/part/H3');
   await expect(title(page)).toHaveText('Phone messages');
@@ -78,7 +78,7 @@ test('every part, topic and rule has study material to read', async ({ page }) =
 });
 
 test('the home page keeps every part name whole and leads to the exam guide', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/exam');
   // No name of a part is broken inside a word, at any width.
   for (const part of ['Announcements', 'Vocabulary']) expect(await brokenWords(rowOf(page, part), part), part).toEqual([]);
   // The title of the dark field is as large as the field allows and never wider.
@@ -90,7 +90,7 @@ test('the home page keeps every part name whole and leads to the exam guide', as
 
 test('on the narrowest phone no row name is broken inside a word', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
-  await page.goto('/');
+  await page.goto('/exam');
   await expect(rowOf(page, 'Everyday conversations')).toContainText('current');
   for (const name of ['Everyday conversations', 'Announcements', 'Phone messages', 'Read emails and notes', 'Choose the right website', 'Read signs', 'Fill in a form', 'Write a short message', 'Introduce yourself', 'Vocabulary', 'Grammar']) {
     expect(await brokenWords(rowOf(page, name), name), name).toEqual([]);
@@ -100,7 +100,7 @@ test('on the narrowest phone no row name is broken inside a word', async ({ page
 test('old addresses lead to the new ones', async ({ page }) => {
   for (const path of ['/welcome', '/practice', '/progress', '/part/nothing']) {
     await page.goto(path);
-    await expect(page).toHaveURL('/');
+    await expect(page).toHaveURL('/exam');
     await expect(page.getByText('answered right')).toBeVisible();
   }
   await page.goto('/practice/S1');
@@ -109,7 +109,7 @@ test('old addresses lead to the new ones', async ({ page }) => {
 });
 
 test('the introduction turns details into sentences and counts them', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/exam');
   await rowOf(page, 'Introduce yourself').click();
   await page.getByLabel('First name').fill('Elif');
   await page.getByLabel('Country, in German').fill('der Türkei');
@@ -326,7 +326,7 @@ test('the tip above a drill is the reason of its own rule', async ({ page }) => 
 
 test('one right answer among more than a thousand exercises still shows on the bar', async ({ page }) => {
   await withAnswers(page, [answered('l3-baeckerei', 'L3')]);
-  await page.goto('/');
+  await page.goto('/exam');
   await expectRight(page, 1);
   const fill = page.getByRole('region', { name: 'Overall progress' }).locator('.bar-fill').first();
   const [share, least] = await fill.evaluate((element) => [Number(getComputedStyle(element).getPropertyValue('--to')), getComputedStyle(element).getPropertyValue('--least')]);
@@ -397,7 +397,7 @@ test('leaving keeps the half-written answer', async ({ page }) => {
 test('an answer is kept when the page is closed while it is being saved', async ({ page }) => {
   const answer = { id: 'late', deviceId: 'd', at: 1, track: 'a1', exerciseId: 'l3-baeckerei', examPart: 'L3', mode: 'practice', points: 1, maxPoints: 1, responses: 'falsch', errorTags: [], durationMs: 1, selfRated: false };
   await prepare(page, { 'a1.unsaved': { attempts: [answer], reviews: [] } });
-  await page.goto('/');
+  await page.goto('/exam');
   await expect(rowOf(page, 'Read signs')).toContainText(`1 right, 0 tried, ${signs.length - 1} open`);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('a1.unsaved')!) as unknown)).toEqual({ attempts: [], reviews: [] });
   await page.reload();
@@ -434,7 +434,7 @@ test('starting from zero asks once, deletes the progress and keeps the settings'
   await page.keyboard.press('2');
   await page.keyboard.press('Enter');
   await expect(page.getByText('Right', { exact: true }).last()).toBeVisible();
-  await page.goto('/');
+  await page.goto('/exam');
   await expectRight(page, 1);
   await expect(page.getByRole('region', { name: 'Where you left off' })).toBeVisible();
 
@@ -520,7 +520,7 @@ for (const state of ['first visit', 'with progress'] as const) for (const scheme
 
 test(`every exercise type is accessible and fits a narrow phone`, async ({ page }) => {
   test.setTimeout(LONG_WALK);
-  await page.goto('/');
+  await page.goto('/exam');
   for (const id of samples) {
     for (const scheme of ['light', 'dark'] as const) {
       await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });

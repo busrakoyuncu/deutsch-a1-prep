@@ -169,7 +169,7 @@ test('practising the mistakes of a level check stays a level check', async ({ pa
 });
 
 test('the level check starts from the home page and covers almost every part', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/exam');
   await page.getByRole('button', { name: 'Start the level check' }).click();
   await expect(page.getByText('Exercise 1 of 16')).toBeAttached();
   const round = await page.evaluate(() => JSON.parse(localStorage.getItem('a1.session')!) as { mode: string; items: string[] });

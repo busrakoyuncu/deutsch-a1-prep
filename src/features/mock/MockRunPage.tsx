@@ -135,7 +135,7 @@ function Running({ mock, run, sections }: Sitting) {
   }, [position]);
 
   // The content changed since this exam was begun.
-  if (step?.exercise && !exercise) return <Navigate to="/" replace />;
+  if (step?.exercise && !exercise) return <Navigate to="/exam" replace />;
 
   const go = (to: number) => changeRun(mock.id, (stored) => (stored.section === run.section ? { position: to } : {}));
   /** A written section ends on the page that hands it in. Speaking ends with its last card. */
@@ -239,7 +239,7 @@ export function MockRunPage() {
   const run = useRun(id);
   const blueprint = useBlueprint();
   const progress = useProgress();
-  if (!mock) return <Navigate to="/" replace />;
+  if (!mock) return <Navigate to="/exam" replace />;
   if (!run) return <Navigate to={`/mock/${mock.id}`} replace />;
   const sitting = { mock, run, sections: sectionsOf(blueprint, mock) };
   if (run.finished) return progress ? <MockResult key={run.id} {...sitting} progress={progress} /> : null;

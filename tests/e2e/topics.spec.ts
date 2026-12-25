@@ -28,7 +28,7 @@ async function solve(box: Locator, items: Item[]) {
 test('a whole topic: every answer is checked, and the title gets its check', async ({ page }) => {
   test.setTimeout(90_000);
   const hello = topic('hello');
-  await page.goto('/topics');
+  await page.goto('/learn-a1');
   await page.getByRole('link', { name: /^Hello and goodbye/ }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Hello and goodbye');
 
@@ -47,18 +47,18 @@ test('a whole topic: every answer is checked, and the title gets its check', asy
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Everything in this topic was right.');
 
   // It is saved, and the list shows it.
-  await page.goto('/topics');
+  await page.goto('/learn-a1');
   await expect(page.getByRole('link', { name: new RegExp(`^Hello and goodbye.*${idsOf(hello).length} right, 0 tried, 0 open`) })).toBeVisible();
   await expect(page.getByText('1 topic complete')).toBeVisible();
   // Practising again opens the exercises, and the check stays.
-  await page.goto('/topics/hello');
+  await page.goto('/learn-a1/hello');
   await page.getByRole('button', { name: 'Practise again' }).click();
   await expect(page.locator('input[data-answer]').first()).toBeVisible();
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Everything in this topic was right.');
 });
 
 test('a wrong answer says where to look, shows the answer on request and stays open until it is right', async ({ page }) => {
-  await page.goto('/topics/introducing');
+  await page.goto('/learn-a1/introducing');
   const box = group(page, 'Write the missing word');
   const field = box.locator('input[data-answer]').first();
   await field.fill('heißt');
@@ -77,7 +77,7 @@ test('a wrong answer says where to look, shows the answer on request and stays o
 });
 
 test('leaving a gap checks it, and a pause does not call a half-written word wrong', async ({ page }) => {
-  await page.goto('/topics/accusative');
+  await page.goto('/learn-a1/accusative');
   const box = group(page, 'Write the missing word');
   const field = box.locator('input[data-answer]').first();
   await field.fill('ein');
@@ -87,8 +87,25 @@ test('leaving a gap checks it, and a pause does not call a half-written word wro
   await expect(box.getByText(/Look at ein\./)).toBeVisible();
 });
 
+test('a small letter at the start of a sentence is fine, and the same wrong word is answered every time', async ({ page }) => {
+  await page.goto('/learn-a1/articles');
+  const box = group(page, 'Write the missing word');
+  const first = box.locator('input[data-answer]').first();
+  for (let time = 0; time < 2; time += 1) {
+    await first.fill('Die');
+    await first.press('Enter');
+    await expect(box.getByText('Look at Die.')).toBeVisible();
+    await first.fill('D');
+    await expect(box.getByText('Look at Die.')).toBeHidden();
+  }
+  const clock = box.locator('input[data-answer]').nth(4);
+  await clock.fill('sie');
+  await clock.press('Enter');
+  await expect(box.getByText('Die Uhr ist neu. Sie ist teuer.')).toBeVisible();
+});
+
 test('a wrong pair and a wrong order can be tried again', async ({ page }) => {
-  await page.goto('/topics/questions');
+  await page.goto('/learn-a1/questions');
   const match = group(page, 'Match the meanings');
   await match.getByRole('button', { name: 'was?', exact: true }).click();
   await match.getByRole('button', { name: 'when?', exact: true }).click();
@@ -105,7 +122,7 @@ test('a wrong pair and a wrong order can be tried again', async ({ page }) => {
 });
 
 test('the extra letters go into the gap and do not count as leaving it', async ({ page }) => {
-  await page.goto('/topics/alphabet');
+  await page.goto('/learn-a1/alphabet');
   const box = group(page, 'Write the missing word');
   const field = box.locator('input[data-answer]').nth(5);
   await field.click();
@@ -116,9 +133,9 @@ test('the extra letters go into the gap and do not count as leaving it', async (
 test('answers given before are there again, and exam progress does not change', async ({ page }) => {
   const letters = idsOf(topic('alphabet'));
   await withCourse(page, letters);
-  await page.goto('/topics');
+  await page.goto('/learn-a1');
   await expect(page.getByRole('region', { name: 'Overall progress' }).getByText(String(letters.length), { exact: true })).toBeVisible();
-  await page.goto('/');
+  await page.goto('/exam');
   await expect(page.getByText(/^0\s*answered right$/)).toBeVisible();
 });
 
@@ -130,7 +147,7 @@ for (let part = 0; part < PARTS; part += 1) {
     page.on('pageerror', (error) => errors.push(error.message));
     await page.setViewportSize({ width: 320, height: 640 });
     for (const id of order.filter((_, i) => i % PARTS === part)) {
-      await page.goto(`/topics/${id}`);
+      await page.goto(`/learn-a1/${id}`);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(topic(id).title.en);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${id} is wider than 320px`).toBeLessThanOrEqual(0);
       const words = await page.locator('main').innerText();
@@ -139,3 +156,21 @@ for (let part = 0; part < PARTS; part += 1) {
     expect(errors).toEqual([]);
   });
 }
+
+test('the app opens on Learn A1, and its name leads back there', async ({ page }) => {
+  await page.goto('/');
+  const tab = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Learn A1' });
+  await expect(page).toHaveURL('/');
+  await expect(tab).toHaveAttribute('aria-current', 'page');
+  for (const path of ['/exam', '/lid', '/part/H1', '/settings']) {
+    await page.goto(path);
+    await expect(tab).not.toHaveAttribute('aria-current');
+    await page.getByRole('banner').getByRole('link', { name: 'Deutsch A1' }).click();
+    await expect(page).toHaveURL('/');
+  }
+  await tab.click();
+  await expect(page).toHaveURL('/learn-a1');
+  await expect(tab).toHaveAttribute('aria-current', 'page');
+  await page.goto('/topics/hello');
+  await expect(page).toHaveURL('/learn-a1/hello');
+});

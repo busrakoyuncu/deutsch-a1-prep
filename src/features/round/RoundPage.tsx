@@ -40,7 +40,7 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
 
   if (index >= total) return <Summary round={round} progress={progress} />;
   // The content changed since this round was started.
-  if (!exercise) return <Navigate to="/" replace />;
+  if (!exercise) return <Navigate to="/exam" replace />;
 
   // The same round may be open in a second tab. Only a tab that shows the round's next exercise moves the round on,
   // so no exercise is counted twice in it or left out. An answer given in the other tab still counts as practice.
@@ -56,7 +56,7 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
   const tip = changed ? t('form.changed') : index > 0 || round.mode === 'check' ? undefined : t(rule ? `rules.${rule}.why` : `tips.${exercise.examPart}`);
 
   return (
-    <RoundFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/" index={index} total={total}>
+    <RoundFrame title={t(`parts.${exercise.examPart}.name`)} hue={hueOf(exercise.examPart)} closeTo="/exam" index={index} total={total}>
       {saveFailed && <div className="px-4 md:px-8 desk:px-12"><div className="mx-auto mt-4 max-w-[42rem]"><Note tone="error" boxed>{t('common.saveFailed')}</Note></div></div>}
       <Tip value={tip}>
         <Trainer
@@ -77,7 +77,7 @@ function Runner({ round, progress }: { round: Round; progress: Progress }) {
 export function RoundPage() {
   const round = roundStore.use();
   const progress = useProgress();
-  if (!round) return <Navigate to="/" replace />;
+  if (!round) return <Navigate to="/exam" replace />;
   if (!progress) return null;
   return <Runner key={round.id} round={round} progress={progress} />;
 }

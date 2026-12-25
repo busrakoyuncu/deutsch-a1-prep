@@ -81,6 +81,6 @@ function Group({ part, group, progress }: { part: Trainer; group: string; progre
 export function GroupPage() {
   const { part, group } = useParams();
   const progress = useProgress();
-  if (!isGroup(part, group)) return <Navigate to={part ? `/part/${part}` : '/'} replace />;
+  if (!isGroup(part, group)) return <Navigate to={part ? `/part/${part}` : '/exam'} replace />;
   return progress ? <Group key={`${part}:${group}`} part={part} group={group!} progress={progress} /> : null;
 }

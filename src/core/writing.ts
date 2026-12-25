@@ -38,14 +38,14 @@ function without(words: string[], taken: string[]): string[] {
   });
 }
 
-function compare(answer: string, typed: string[]): Writing {
+function compare(answer: string, typed: string[], starts: boolean): Writing {
   const wanted = wordsOf(answer);
   const result = (verdict: WritingVerdict, word?: string): Writing => ({ right: verdict === 'right' || verdict === 'capitals' || verdict === 'keyboard', verdict, answer, ...(word !== undefined && { word }) });
 
   if (same(wanted, typed)) return result('right');
   if (same(wanted, typed, written)) {
     // The first word of a sentence has a capital anyway, so there the letter says nothing.
-    const turned = typed.find((word, i) => polite.test(small(word)) && word[0] !== wanted[i]![0] && (i > 0 || wanted.length === 1));
+    const turned = typed.find((word, i) => polite.test(small(word)) && word[0] !== wanted[i]![0] && (i > 0 || !starts));
     if (turned) return result('polite', turned);
     return result(same(wanted, typed, small) ? 'capitals' : 'keyboard');
   }
@@ -65,14 +65,20 @@ function compare(answer: string, typed: string[]): Writing {
 
 const rank: Record<WritingVerdict, number> = { right: 0, capitals: 1, keyboard: 2, polite: 3, umlaut: 4, spelling: 5, order: 6, missing: 7, extra: 7, word: 8, several: 9 };
 
-/** Compares what was typed with every accepted answer and speaks about the closest one. */
-export function checkWriting(answers: string[], text: string): Writing {
+/**
+ * Compares what was typed with every accepted answer and speaks about the closest one.
+ * `starts` says whether the answer begins a sentence. One word in the middle of a sentence does not.
+ */
+export function checkWriting(answers: string[], text: string, starts = true): Writing {
   const typed = wordsOf(text);
-  return answers.map((answer) => compare(answer, typed)).sort((a, b) => rank[a.verdict] - rank[b.verdict])[0]!;
+  return answers.map((answer) => compare(answer, typed, starts)).sort((a, b) => rank[a.verdict] - rank[b.verdict])[0]!;
 }
 
 /** Whether something was typed that can be looked at at all. */
 export const hasWords = (text: string): boolean => wordsOf(text).length > 0;
+
+/** Whether a gap stands at the beginning of a sentence, where every word has a capital. */
+export const gapStarts = (text: string): boolean => /(^|[.!?–]\s*)…/.test(text);
 
 /** The sentence of a gap, with the gap filled. */
 export const filled = (text: string, answer: string): string => text.replace('…', answer);

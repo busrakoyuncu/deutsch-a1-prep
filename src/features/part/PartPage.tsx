@@ -126,7 +126,7 @@ function Part({ part, progress }: { part: ExamPart; progress: Progress }) {
   return (
     <div data-hue={hue}>
       <Sheet className="grid gap-4 pb-24 wide:gap-5">
-        <div><BackLink to="/">{t('common.overview')}</BackLink></div>
+        <div><BackLink to="/exam">{t('common.overview')}</BackLink></div>
         <div className="card card-tint md:p-10">
           <p className="flex items-center gap-2 font-semibold"><Marker hue={hue} /><span lang="de">{t(`parts.${part}.de`)}</span></p>
           <h1 className="mt-3">{name}</h1>
@@ -173,7 +173,7 @@ const isPart = (part: string | undefined): part is ExamPart => (examPartIds as r
 export function PartPage() {
   const { part } = useParams();
   const progress = useProgress();
-  if (!isPart(part)) return <Navigate to="/" replace />;
+  if (!isPart(part)) return <Navigate to="/exam" replace />;
   return progress ? <Part key={part} part={part} progress={progress} /> : null;
 }
 

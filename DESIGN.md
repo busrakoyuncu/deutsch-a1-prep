@@ -166,7 +166,7 @@ Each has a strong tone (bars, marks, the dot before a name) and a soft tint (its
 - **Ochre on yellow** (`schreiben`): Schreiben. The tint is yellow, the strong tone is a dark ochre, so it holds on the tint without an outline.
 - **Green** (`sprechen`): Sprechen.
 - **Orange** (`civics`): the Leben in Deutschland tab, which shows no other skill colour.
-- **Plum** (`topics`): the A1 topics tab, which shows no other skill colour.
+- **Plum** (`topics`): the Learn A1 tab, which shows no other skill colour.
 
 In dark mode the tints become deep tones of the same hue and the strong tones become light.
 
@@ -213,7 +213,7 @@ Two families, both installed from npm (open licence, bundled with the app, no re
 - **Touch targets:** rows 56px, buttons 48px, chips 40px.
 
 ### Header
-The name of the app in the display face, the three tabs as one switch (a grey pill track, the current tab a white pill), and Exam guide and Settings on the right (icon only, with an accessible name, on a phone). On a phone the switch is a second row.
+The name of the app in the display face, which leads to Learn A1, the page the app opens on. Then the three tabs as one switch (a grey pill track, the current tab a white pill), and Exam guide and Settings on the right (icon only, with an accessible name, on a phone). On a phone the switch is a second row.
 
 ### Home, A1 exam
 The four German skill names are the face of this page: large, each in its own colour, each with its parts beside it. Everything else is quieter than they are.
@@ -309,7 +309,7 @@ Study material as a language teacher would put it on the board, one neutral fiel
 - **Common mistakes:** a patch per mistake: the wrong form muted and struck through after a cross, the right one bold after a check, then why in one sentence. Screen readers hear "Not right" and "Right", so nothing depends on the icons.
 German words inside the muted English keep the ink colour, so the eye finds them. Strictly A1, original, never from exam material; `npm run content:check` holds every German line, table cell and right form to the word list and the word-order check.
 
-### A1 topics
+### Learn A1
 The home page has the same left column as the others, and beside it one tinted field for A1.1 and one for A1.2, each a list of rows: English title, German name below, the usual short bar, and the solid check once everything in the topic was right. No topic is locked.
 
 A topic is one page in reading order. First the title, which gets a plum circle with a check once everything was right, and a chip that goes straight to the exercises. Then the explanation as study fields, where every German line has a listen button. Then one tinted field per kind of exercise, each with a label and one sentence that says what to do: match, missing word, word order, listen and write, write in German, mixed. Last a neutral field to say a sentence aloud, which does not count.

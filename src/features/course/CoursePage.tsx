@@ -54,14 +54,14 @@ export function CoursePage() {
                 states={statesIn(current)}
                 hue="topics"
                 action={(
-                  <Link to={`/topics/${current.id}`} className={buttonClass('primary')}>
+                  <Link to={`/learn-a1/${current.id}`} className={buttonClass('primary')}>
                     {t(first ? 'common.start' : 'common.continue')}<ArrowRightIcon size={18} weight="bold" aria-hidden />
                   </Link>
                 )}
               >
                 {before.length > 0 && (
                   <MoreLinks label={t('home.before')}>
-                    {before.map((id) => <Link key={id} to={`/topics/${id}`} className="chip">{pick(courseById(id)!.title)}</Link>)}
+                    {before.map((id) => <Link key={id} to={`/learn-a1/${id}`} className="chip">{pick(courseById(id)!.title)}</Link>)}
                   </MoreLinks>
                 )}
               </ContinueCard>
@@ -84,7 +84,7 @@ export function CoursePage() {
                 <ol className="grid gap-1.5">
                   {course.filter((topic) => topic.level === level).map((topic) => (
                     <li key={topic.id}>
-                      <ProgressRow to={`/topics/${topic.id}`} name={pick(topic.title)} aside={<German>{topic.de}</German>} states={statesIn(topic)} current={topic.id === current?.id} barClass="w-8 min-[22.5rem]:w-12" />
+                      <ProgressRow to={`/learn-a1/${topic.id}`} name={pick(topic.title)} aside={<German>{topic.de}</German>} states={statesIn(topic)} current={topic.id === current?.id} barClass="w-8 min-[22.5rem]:w-12" />
                     </li>
                   ))}
                 </ol>

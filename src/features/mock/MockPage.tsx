@@ -38,7 +38,7 @@ function Hub({ mock, progress }: { mock: MockExam; progress: Progress }) {
 
   return (
     <Sheet className="grid gap-4 pb-24 wide:gap-5">
-      <div><BackLink to="/">{t('common.overview')}</BackLink></div>
+      <div><BackLink to="/exam">{t('common.overview')}</BackLink></div>
       <div className="card md:p-10">
         <h1>{name}</h1>
         <p className="mt-3 text-muted">{t('mock.what', { count: sections.length })}</p>
@@ -109,6 +109,6 @@ export function MockPage() {
   const { id = '' } = useParams();
   const mock = mockById(id);
   const progress = useProgress();
-  if (!mock) return <Navigate to="/" replace />;
+  if (!mock) return <Navigate to="/exam" replace />;
   return progress ? <Hub key={mock.id} mock={mock} progress={progress} /> : null;
 }

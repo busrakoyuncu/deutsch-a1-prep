@@ -38,7 +38,7 @@ Vite then prints a "Network" address such as `http://192.168.1.23:5174`. Open th
 
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
 - `content/a1/`: exercises as JSON. Every `.json` file in this folder is loaded, so a new file needs no entry anywhere; the file names only sort the content (`listening-h1.json`, `vocab-2.json`, `mock-3.json`). `lexicon.json` is the list of words the check accepts besides the vocabulary cards. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
-- `content/course/`: the A1 topics, one file per topic, in the order of `order.json`. `src/content/course-schema.ts` is their shape, `scripts/check-course.ts` their rules. The most important one: an exercise may only ask for a German word that this topic or one before it has shown, because the readers start from zero. So a new topic, or one that moves, can make the check fail somewhere else.
+- `content/course/`: the topics of the Learn A1 tab, one file per topic, in the order of `order.json`. `src/content/course-schema.ts` is their shape, `scripts/check-course.ts` their rules. The most important one: an exercise may only ask for a German word that this topic or one before it has shown, because the readers start from zero. So a new topic, or one that moves, can make the check fail somewhere else.
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
@@ -53,7 +53,7 @@ The code, from the logic up to the screens:
 | `src/providers/` | Things that may come from outside later, such as feedback on a message. |
 | `src/ui/` | Building blocks without knowledge of the exam: bar, row, button, field. |
 | `src/features/` | One folder per screen: `start` (home), `part` (page of one exam part), `round` (a round of exercises and its end), `trainers` (one per kind of exercise), `mock` (the mock exam: its page, its sections, its result), `lid`, `guide`, `settings`. |
-| `src/app/` | Addresses, the frame around the pages, and the page shown when something breaks. |
+| `src/app/` | Addresses, the frame around the pages, and the page shown when something breaks. The app opens on Learn A1 (`/learn-a1`), the exam is at `/exam`. Every page is loaded when it is opened, and the others shortly after the start, so `App.tsx` must not import a page directly. `first-page.ts` says which file belongs to which address, and `scripts/preload-plugin.ts` uses it to fetch the first page together with the app. |
 
 ## Rules the code keeps
 
@@ -118,9 +118,9 @@ All three speaking parts use the browser's own speech recognition (`src/provider
 - Firefox has no speech recognition. The exercise then asks to say the sentence aloud and type it.
 - The browser tests cannot use a real microphone. `tests/e2e/speaking.spec.ts` puts a small stand-in in its place, so the path from a heard sentence to the points is tested, the recognition itself is not.
 
-## A1 topics
+## Learn A1
 
-The third tab explains all of A1 from the alphabet on, 26 topics for A1.1 and 26 for A1.2, each with exercises. `src/core/writing.ts` judges what is typed and says where to look; it knows only the accepted answers in the file, so another good sentence has to be added there. Answers are kept like all others (`track: "course"`), so they are in the exported file and go with "Start from zero", but they never change the exam progress. Without a German voice on the device, "Listen and write" shows the sentence until typing starts.
+The first tab explains all of A1 from the alphabet on, 26 topics for A1.1 and 26 for A1.2, each with exercises. `src/core/writing.ts` judges what is typed and says where to look; it knows only the accepted answers in the file, so another good sentence has to be added there. Answers are kept like all others (`track: "course"`), so they are in the exported file and go with "Start from zero", but they never change the exam progress. Without a German voice on the device, "Listen and write" shows the sentence until typing starts.
 
 ## Leben in Deutschland
 

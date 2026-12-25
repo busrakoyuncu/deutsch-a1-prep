@@ -34,7 +34,7 @@ export function Say({ lines }: { lines: CourseTopic['say'] }) {
         </div>
         <Listen text={line.de} />
       </div>
-      <SayBox key={at} label={t('course.youSaid')} value={heard} onChange={(text) => { setHeard(text); setResult(undefined); }} onSubmit={check} rows={1} />
+      <SayBox key={at} label={t('course.youSaid')} value={heard} onChange={(text) => { setHeard(text); setResult(undefined); }} onSubmit={check} rows={1} shortcut={false} />
       <div aria-live="polite" className="empty:hidden">
         {result === 'right' && <Note tone="right">{t('common.right')}</Note>}
         {result === 'wrong' && <Note tone="wrong">{t('course.heardOther')} <German className="font-semibold">{line.de}</German></Note>}

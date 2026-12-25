@@ -18,12 +18,12 @@ test('damaged values in storage count as not there', async ({ page }) => {
     localStorage.setItem('a1.lid-test', JSON.stringify('a test'));
     localStorage.setItem('a1.lid-timer', JSON.stringify('yes'));
   });
-  for (const path of ['/', '/round', '/part/P1', '/part/L3', '/lid', '/lid/practice', '/lid/test', '/settings']) {
+  for (const path of ['/', '/exam', '/round', '/part/P1', '/part/L3', '/lid', '/lid/practice', '/lid/test', '/settings']) {
     await page.goto(path);
     await expect(title(page), path).toBeVisible();
     await expect(broken(page), path).toHaveCount(0);
   }
-  await page.goto('/');
+  await page.goto('/exam');
   await expectRight(page, 0);
   await expect(page.getByRole('region', { name: 'Start here' })).toBeVisible();
 });
@@ -57,6 +57,8 @@ test('a round that is open in two tabs loses no exercise and counts none twice',
   await page.goto('/round');
   const second = await page.context().newPage();
   await second.goto('/round');
+  // The page of a round is loaded on its own, so the second tab needs a moment until it shows the first exercise.
+  await expect(second.getByRole('button', { name: 'Check' })).toBeVisible();
 
   // The first tab goes two exercises ahead. The second tab still shows the first exercise.
   for (let i = 0; i < 2; i += 1) {
@@ -141,7 +143,7 @@ test('without a database, answers still count and survive a reload', async ({ pa
   await page.keyboard.press('Enter');
   await expect(page.getByText('Everything was right.')).toBeVisible();
   for (const visit of ['first', 'after a reload']) {
-    await page.goto('/');
+    await page.goto('/exam');
     await expect(rowOf(page, 'Read signs'), visit).toContainText(`1 right, 0 tried, ${inPart('L3').length - 1} open`);
     await expectRight(page, 1, visit);
   }
@@ -156,7 +158,7 @@ test('without a database, answers still count and survive a reload', async ({ pa
 
 test('a page that cannot be loaded says so calmly and offers a way on', async ({ page }) => {
   await page.route(/\/assets\/lid-[^/]*\.js$/, (route) => route.abort());
-  await page.goto('/');
+  await page.goto('/exam');
   await page.getByRole('link', { name: 'Leben in Deutschland' }).first().click();
   await expect(page.getByRole('alert')).toContainText('Something went wrong here');
   await expect(page.getByRole('link', { name: 'Overview' })).toBeVisible();

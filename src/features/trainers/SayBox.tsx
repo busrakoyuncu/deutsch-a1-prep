@@ -6,7 +6,7 @@ import { useDictation } from '@/providers/dictation';
 import { useKeys } from '@/ui/useKeys';
 
 /** Where something is said: a microphone that writes what it hears into a text field, and the field to type in or to correct. */
-export function SayBox({ label, value, onChange, onHeard, onSubmit, rows = 2, className = '' }: {
+export function SayBox({ label, value, onChange, onHeard, onSubmit, rows = 2, shortcut = true, className = '' }: {
   label: string;
   value: string;
   onChange: (text: string, spoken: boolean) => void;
@@ -14,6 +14,8 @@ export function SayBox({ label, value, onChange, onHeard, onSubmit, rows = 2, cl
   onHeard?: () => void;
   onSubmit: () => void;
   rows?: number;
+  /** The key M starts and stops the microphone. Off where the page has other fields and buttons. */
+  shortcut?: boolean;
   className?: string;
 }) {
   const { t } = useTranslation();
@@ -27,7 +29,7 @@ export function SayBox({ label, value, onChange, onHeard, onSubmit, rows = 2, cl
     if (!micUsed) updateSettings({ micUsed: true });
     start(value);
   };
-  useKeys({ m: toggle });
+  useKeys(shortcut ? { m: toggle } : {});
 
   const keyDown = (event: KeyboardEvent<HTMLTextAreaElement>) => {
     if (event.key !== 'Enter' || event.nativeEvent.isComposing) return;

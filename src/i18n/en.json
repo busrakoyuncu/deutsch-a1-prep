@@ -1,8 +1,8 @@
 {
   "app": "Deutsch A1",
-  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "topics": "A1 topics", "guide": "Exam guide", "settings": "Settings" },
+  "nav": { "label": "Main", "more": "More", "exam": "A1 exam", "lid": "Leben in Deutschland", "topics": "Learn A1", "guide": "Exam guide", "settings": "Settings" },
   "course": {
-    "title": "A1 topics", "text": "All of A1 from the first letter on. No German needed to begin: every topic explains first, then you practise.",
+    "title": "Learn A1", "text": "All of A1 from the first letter on. No German needed to begin: every topic explains first, then you practise.",
     "done_one": "{{count}} topic complete", "done_other": "{{count}} topics complete", "level": { "one": "the first half", "two": "the second half" },
     "toPractice": "Go to the exercises", "match": "Match the meanings", "matchTask": "Tap a German word, then what it means in English.",
     "fill": "Write the missing word", "fillTask": "The English line says what the sentence means. A word in a grey pill is the basic form: change it so that it fits.",

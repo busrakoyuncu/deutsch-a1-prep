@@ -9,7 +9,7 @@ const exercises = readdirSync('content/a1')
 /** The practice exercises of one exam part. The tests count with the content, so a new exercise breaks none of them. */
 export const inPart = (part: string) => exercises.filter((item) => item.examPart === part && item.pool !== 'mock');
 
-export const pages = ['/', '/part/H1', '/part/L3', '/part/S1', '/part/S2', '/part/P1', '/part/P2', '/part/P3', '/part/vocab', '/part/vocab/person', '/part/grammar', '/part/grammar/numbers', '/mock/mock-1', '/lid', '/topics', '/topics/hello', '/topics/things', '/topics/rules', '/guide', '/settings', '/nowhere'];
+export const pages = ['/', '/exam', '/part/H1', '/part/L3', '/part/S1', '/part/S2', '/part/P1', '/part/P2', '/part/P3', '/part/vocab', '/part/vocab/person', '/part/grammar', '/part/grammar/numbers', '/mock/mock-1', '/lid', '/learn-a1', '/learn-a1/hello', '/learn-a1/things', '/learn-a1/rules', '/guide', '/settings', '/nowhere'];
 
 /** One exercise of every type. */
 export const samples = ['form-fitness', 'msg-geburtstag', 'l1-mail-umzug', 'l2-fahrrad', 'l3-baeckerei', 'h1-geburtstag', 'h1-kino', 'h2-flughafen', 'h3-sofa', 'order-freizeit-schach', 'choice-v2-freizeit', 'v-wohnung', 'p2-fruehstueck', 'p3-stift'];

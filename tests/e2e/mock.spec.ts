@@ -20,7 +20,7 @@ const run = (more: Record<string, unknown> = {}) => ({ id: 'run', mock: 'mock-1'
 test('a mock exam is sat section by section, to a score out of 60', async ({ page }) => {
   test.slow();
   await withoutMicrophone(page);
-  await page.goto('/');
+  await page.goto('/exam');
   await page.getByRole('link', { name: 'Mock exam 1' }).click();
   await expect(title(page)).toHaveText('Mock exam 1');
   const sections = page.getByRole('listitem').filter({ hasText: /points, (\d+ minutes|no clock)/ });
@@ -124,7 +124,7 @@ test('a mock exam is sat section by section, to a score out of 60', async ({ pag
   await expect(page.getByRole('region', { name: 'Your results' })).toContainText(/of 60 points/);
   await expect(page.getByRole('link', { name: 'See the result' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Sit it again' })).toBeVisible();
-  await page.goto('/');
+  await page.goto('/exam');
   await expect(page.getByRole('link', { name: /Mock exam 1/ })).toContainText(/of 60 points/);
   // An exam is not practice: no part counts as practised because of it.
   await expect(page.getByText(/^0\s*answered right$/)).toBeVisible();
@@ -156,7 +156,7 @@ test('inside a section the way back keeps every answer, and leaving keeps the pl
   await expect(page).toHaveURL(/\/mock\/mock-1$/);
   await expect(page.getByRole('link', { name: 'Continue the exam' })).toBeVisible();
   // The home page offers the open exam next to the other open rounds.
-  await page.goto('/');
+  await page.goto('/exam');
   await expect(page.getByRole('link', { name: /Mock exam 1/ }).last()).toContainText('begun');
   await page.getByRole('link', { name: 'Mock exam 1', exact: true }).first().click();
   await page.getByRole('link', { name: 'Continue the exam' }).click();
@@ -197,7 +197,7 @@ test('a recording plays as often as in the exam, also after coming back to it', 
 
 test('an exam that is not there leads home, and one that was not begun leads to its page', async ({ page }) => {
   await page.goto('/mock/nothing');
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/exam$/);
   await page.goto('/mock/mock-2/run');
   await expect(page).toHaveURL(/\/mock\/mock-2$/);
   await expect(page.getByRole('button', { name: 'Start the exam' })).toBeVisible();

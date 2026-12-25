@@ -56,8 +56,8 @@ export function MockResult({ mock, run, sections, progress }: { mock: MockExam; 
       result={<p>{t(result.passed ? 'mock.passed' : 'mock.notYet', { pass: blueprint.pass })} {t('mock.selfRated')}</p>}
       main={practise && weakest
         ? <Button look="primary" onClick={practise}>{t('mock.practise')}{arrow}</Button>
-        : <Link to="/" className={buttonClass('primary')}>{t('common.overview')}{arrow}</Link>}
-      more={practise && <Link to="/" className="chip">{t('common.overview')}</Link>}
+        : <Link to="/exam" className={buttonClass('primary')}>{t('common.overview')}{arrow}</Link>}
+      more={practise && <Link to="/exam" className="chip">{t('common.overview')}</Link>}
       below={(
         <>
           <Card label={t('mock.bySkill')}>

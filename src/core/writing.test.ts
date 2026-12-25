@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkBuild, checkWriting, filled, hasWords, lineOf } from './writing';
+import { checkBuild, checkWriting, filled, gapStarts, hasWords, lineOf } from './writing';
 
 const verdict = (answers: string[], typed: string) => checkWriting(answers, typed).verdict;
 
@@ -19,7 +19,8 @@ describe('a typed answer', () => {
   it('does not take "sie" for "Sie", except at the start of a sentence', () => {
     expect(checkWriting(['Wie heißen Sie?'], 'Wie heißen sie?')).toMatchObject({ right: false, verdict: 'polite' });
     expect(checkWriting(['Sie wohnt hier.'], 'sie wohnt hier')).toMatchObject({ right: true });
-    expect(checkWriting(['Ihnen'], 'ihnen')).toMatchObject({ right: false });
+    expect(checkWriting(['Ihnen'], 'ihnen', false)).toMatchObject({ right: false });
+    expect(checkWriting(['Sie'], 'sie', true)).toMatchObject({ right: true, verdict: 'capitals' });
   });
   it('says where to look when it is not right', () => {
     expect(verdict(['schön'], 'schon')).toBe('umlaut');
@@ -33,6 +34,10 @@ describe('a typed answer', () => {
   it('does not accept another ending', () => {
     expect(checkWriting(['einen'], 'eine').right).toBe(false);
     expect(checkWriting(['ein'], 'eine').right).toBe(false);
+  });
+  it('knows whether a gap begins a sentence', () => {
+    expect(['… wohnt hier.', 'Die Uhr ist neu. … ist teuer.', 'Kommst du nicht? – …!'].map(gapStarts)).toEqual([true, true, true]);
+    expect(['Ich danke ….', 'Wo wohnen …?'].map(gapStarts)).toEqual([false, false]);
   });
   it('needs a word before it is looked at', () => {
     expect(hasWords(' . ')).toBe(false);

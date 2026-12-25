@@ -17,7 +17,7 @@ export function GuidePage() {
   usePageTitle(t('guide.title'));
   return (
     <Sheet className="grid gap-4 pb-24 wide:gap-5">
-      <div><BackLink to="/">{t('common.overview')}</BackLink></div>
+      <div><BackLink to="/exam">{t('common.overview')}</BackLink></div>
       <div className="inverse rounded-card p-6 md:p-10">
         <p lang="de" className="label">{blueprint.name}</p>
         <h1 className="mt-2">{t('guide.title')}</h1>

@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type FocusEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { FillItem, HearItem, WriteItem } from '@/content/course-schema';
-import { checkWriting, filled, hasWords, type Writing } from '@/core/writing';
+import { checkWriting, filled, gapStarts, hasWords, type Writing } from '@/core/writing';
 import { useLanguage } from '@/i18n';
 import { useCanSpeak } from '@/providers/speech';
 import { Button } from '@/ui/Button';
@@ -38,7 +38,7 @@ export function Typed({ item, solvedAtFirst, onAnswer }: { item: FillItem | Hear
   const judge = (text: string, { onlyRight = false, moveOn = false } = {}) => {
     clearTimeout(timer.current);
     if (solved || !hasWords(text) || judged.current === text) return;
-    const result = checkWriting(item.answers, text);
+    const result = checkWriting(item.answers, text, item.type !== 'fill' || gapStarts(item.text));
     if (!result.right && onlyRight) return;
     judged.current = text;
     onAnswer(item.id, result.right, text);
@@ -52,7 +52,11 @@ export function Typed({ item, solvedAtFirst, onAnswer }: { item: FillItem | Hear
   const change = (text: string) => {
     setValue(text);
     setShown(false);
-    if (judged.current !== text) setWrong(undefined);
+    if (judged.current !== text) {
+      setWrong(undefined);
+      // The same wrong word typed once more is a new answer.
+      judged.current = '';
+    }
     clearTimeout(timer.current);
     timer.current = setTimeout(() => judge(text, { onlyRight: true, moveOn: true }), PAUSE);
   };

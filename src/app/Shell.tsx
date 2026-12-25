@@ -1,5 +1,5 @@
 import { BookOpenIcon, GearIcon } from '@phosphor-icons/react';
-import { useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, NavLink, Outlet, useLocation } from 'react-router';
 import { Sheet } from '@/ui/Page';
@@ -19,18 +19,20 @@ export function Shell() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+  // The app opens on Learn A1, so that tab is the current one at the bare address too.
+  const inLearn = pathname === '/' || pathname === '/learn-a1' ? 'page' : pathname.startsWith('/learn-a1/') ? 'true' : undefined;
   // The pages of the parts belong to the exam tab.
-  const inExam = pathname === '/' ? 'page' : pathname.startsWith('/part/') ? 'true' : undefined;
+  const inExam = pathname === '/exam' ? 'page' : pathname.startsWith('/part/') ? 'true' : undefined;
 
   return (
     <>
       <header className="pt-[env(safe-area-inset-top)]">
         <Sheet width="home" className="flex flex-wrap items-center gap-x-6 gap-y-2 py-3 md:py-5">
-          <p lang="de" className="font-display text-[1.375rem] leading-none font-bold tracking-[-0.04em]">{t('app')}</p>
+          <Link to="/" lang="de" className="inline-flex min-h-11 items-center font-display text-[1.375rem] leading-none font-bold tracking-[-0.04em] text-ink no-underline">{t('app')}</Link>
           <nav aria-label={t('nav.label')} className="order-last flex w-full rounded-full bg-surface p-1 md:order-none md:w-auto">
-            <Link to="/" aria-current={inExam} className={`${tabLook} whitespace-nowrap`}>{t('nav.exam')}</Link>
+            <Link to="/learn-a1" aria-current={inLearn} className={`${tabLook} whitespace-nowrap`}>{t('nav.topics')}</Link>
+            <Link to="/exam" aria-current={inExam} className={`${tabLook} whitespace-nowrap`}>{t('nav.exam')}</Link>
             <NavLink to="/lid" lang="de" className={tabLook}>{t('nav.lid')}</NavLink>
-            <NavLink to="/topics" className={`${tabLook} whitespace-nowrap`}>{t('nav.topics')}</NavLink>
           </nav>
           <nav aria-label={t('nav.more')} className="-mr-2 ml-auto flex md:mr-0 md:gap-1">
             {extras.map(({ to, name, Icon }) => (
@@ -40,7 +42,8 @@ export function Shell() {
         </Sheet>
       </header>
       <main className="pt-2 md:pt-4">
-        <Outlet />
+        {/* The header stays while a page is on its way. */}
+        <Suspense fallback={null}><Outlet /></Suspense>
       </main>
     </>
   );
