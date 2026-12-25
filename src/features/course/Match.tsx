@@ -7,6 +7,7 @@ import { useLanguage } from '@/i18n';
 import { de, German, Mixed } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
 import { Note } from '@/ui/Note';
+import { Words } from '@/ui/Words';
 import type { Answered } from './types';
 
 const tile = 'option flex min-h-12 w-full items-center text-left leading-snug';
@@ -60,7 +61,7 @@ export function Match({ pairs, solvedAtFirst, seed, onAnswer }: { pairs: CourseP
             return (
               <li key={id} className="flex min-h-12 items-center gap-3 rounded-row bg-inset py-0.5 pr-1 pl-4">
                 <CheckIcon size={16} weight="bold" className="shrink-0 text-good" aria-label={t('common.right')} />
-                <span className="grid min-w-0 flex-1 grid-cols-2 items-center gap-3 py-2 leading-snug"><German className="font-semibold">{pair.de}</German><span className="text-muted">{pick(pair.meaning)}</span></span>
+                <span className="grid min-w-0 flex-1 grid-cols-2 items-center gap-3 py-2 leading-snug"><German className="font-semibold"><Words text={pair.de} /></German><span className="text-muted">{pick(pair.meaning)}</span></span>
                 <Listen text={pair.de} />
               </li>
             );

@@ -1,9 +1,11 @@
 import { ArrowDownIcon, ArrowRightIcon, CheckIcon } from '@phosphor-icons/react';
-import { useMemo, useState, type ReactNode } from 'react';
+import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, Navigate, useParams } from 'react-router';
 import { course, courseById } from '@/content/course';
+import { practiseIn } from '@/content/course-more';
 import { countedIn, type CourseItem, type CourseTopic } from '@/content/course-schema';
+import { dialogueOf } from '@/content/dialogues';
 import { isBegun, isComplete, statesFor, statesOf, withResults, type Answer, type ExerciseState } from '@/core/states';
 import { recordCourse, useCourseAttempts } from '@/db/progress';
 import { Study } from '@/features/part/Study';
@@ -11,34 +13,17 @@ import { useLanguage } from '@/i18n';
 import { Bar, useCountText } from '@/ui/Bar';
 import { buttonClass } from '@/ui/Button';
 import { Card } from '@/ui/Card';
-import { ExtraKeys } from '@/ui/ExtraKeys';
 import { German, Mixed } from '@/ui/German';
 import { Note } from '@/ui/Note';
 import { BackLink, Sheet, usePageTitle } from '@/ui/Page';
 import { Build } from './Build';
+import { Dialogue } from './Dialogue';
+import { Group, inSets } from './exercises';
 import { Match } from './Match';
 import { Say } from './Say';
 import { Typed } from './Typed';
 import type { Answered } from './types';
-
-/** So many pairs lie on the table at once. More would be a search and not an exercise. */
-const PAIRS = 6;
-const inSets = <T,>(items: T[]): T[][] => {
-  const sets = Math.ceil(items.length / PAIRS);
-  const size = Math.ceil(items.length / sets);
-  return Array.from({ length: sets }, (_, i) => items.slice(i * size, (i + 1) * size));
-};
-
-/** One kind of exercise as a field: what to do, the German letters where something is typed, and the exercises. */
-function Group({ label, task, keys = false, children }: { label: string; task: string; keys?: boolean; children: ReactNode }) {
-  return (
-    <Card label={label} hue="topics" tint>
-      <p className="text-aside">{task}</p>
-      {keys && <div data-keys className="sticky top-2 z-10 mt-3 w-fit rounded-2xl bg-raised p-1"><ExtraKeys /></div>}
-      <div className="mt-4 grid grid-cols-1 gap-1.5">{children}</div>
-    </Card>
-  );
-}
+import { WithWords } from './WordCard';
 
 function Practice({ topic, solved, seed, onAnswer }: { topic: CourseTopic; solved: ReadonlySet<string>; seed: string; onAnswer: Answered }) {
   const { t } = useTranslation();
@@ -82,9 +67,15 @@ function Topic({ topic, states: stored }: { topic: CourseTopic; states: Map<stri
     document.getElementById('practice')?.scrollIntoView();
   };
 
+  const dialogue = dialogueOf(topic.id);
+  const placeName = (place: string) => {
+    const [part, group] = place.split('/');
+    return t((group ? (part === 'vocab' ? `topics.${group}` : `rules.${group}.name`) : `parts.${part}.name`) as 'topics.person');
+  };
+
   return (
     <div data-hue="topics">
-      <Sheet className="pb-24">
+      <Sheet className="pb-28">
         <BackLink to="/learn-a1">{t('course.title')}</BackLink>
         <h1 className="mt-6 md:mt-8">
           {pick(topic.title)}
@@ -95,15 +86,20 @@ function Topic({ topic, states: stored }: { topic: CourseTopic; states: Map<stri
         {isBegun(states) && !complete && <div className="mt-5"><Bar states={states} label={text(states)} className="h-2" /></div>}
         {/* The page is long, and whoever comes back has read the explanation. */}
         <p className="mt-5"><a href="#practice" className="chip">{t('course.toPractice')}<ArrowDownIcon size={16} weight="bold" aria-hidden /></a></p>
+        <p className="mt-4 text-aside text-muted">{t('words.hint')}</p>
         <div className="mt-8 grid grid-cols-1 gap-4">
           <Study sheet={{ sections: topic.sections }} listen />
           <div id="practice" tabIndex={-1} key={run.number} className="grid scroll-mt-4 grid-cols-1 gap-4"><Practice topic={topic} solved={run.solved} seed={`${topic.id}${run.number}`} onAnswer={answer} /></div>
+          {dialogue && <Card label={t('dialogue.title')}><Dialogue dialogue={dialogue} /></Card>}
           <Card label={t('course.say')}>
             <p className="mb-4 text-aside text-muted">{t('course.sayTask')}</p>
             <Say lines={topic.say} />
           </Card>
           {lost && <Note tone="error" boxed>{t('common.saveFailed')}</Note>}
           <div aria-live="polite" className="empty:hidden">{complete && <Note tone="right" boxed>{t('course.complete')}</Note>}</div>
+          <Card label={t('course.inExam')}>
+            <p className="flex flex-wrap gap-2">{practiseIn(topic.id).map((place) => <Link key={place} to={`/part/${place}`} className="chip"><span><Mixed text={placeName(place)} /></span></Link>)}</p>
+          </Card>
           <p className="mt-2 flex flex-wrap items-center gap-3">
             {next && <Link to={`/learn-a1/${next.id}`} className={`${buttonClass('primary')} h-auto! min-h-12 max-w-full shrink! py-2.5`}>{t('course.next', { topic: pick(next.title) })}<ArrowRightIcon size={18} weight="bold" className="shrink-0" aria-hidden /></Link>}
             {isBegun(states) && <button type="button" onClick={again} className="chip">{t('course.practiseAgain')}</button>}
@@ -121,5 +117,5 @@ export function TopicPage() {
   const topic = courseById(id);
   if (!topic) return <Navigate to="/learn-a1" replace />;
   if (!states) return null;
-  return <Topic key={topic.id} topic={topic} states={states} />;
+  return <WithWords><Topic key={topic.id} topic={topic} states={states} /></WithWords>;
 }

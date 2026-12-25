@@ -15,6 +15,7 @@ import { Mixed } from '@/ui/German';
 import { hueOf } from '@/ui/hue';
 import { Marker } from '@/ui/Marker';
 import { BackLink, Sheet, usePageTitle } from '@/ui/Page';
+import { Explained } from './Explained';
 import { markGerman, Study } from './Study';
 
 type Trainer = 'vocab' | 'grammar';
@@ -72,6 +73,7 @@ function Group({ part, group, progress }: { part: Trainer; group: string; progre
             </>
           )}
         </div>
+        <Explained places={[`${part}/${group}`]} />
         <Study sheet={sheet} />
       </Sheet>
     </div>

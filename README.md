@@ -39,6 +39,10 @@ Vite then prints a "Network" address such as `http://192.168.1.23:5174`. Open th
 - `DESIGN.md`: the design contract (colours, type, fields, the bars that show progress, every screen). The interface follows it.
 - `content/a1/`: exercises as JSON. Every `.json` file in this folder is loaded, so a new file needs no entry anywhere; the file names only sort the content (`listening-h1.json`, `vocab-2.json`, `mock-3.json`). `lexicon.json` is the list of words the check accepts besides the vocabulary cards. `content/mocks.json`: which exercises make up each mock exam. `content/exams/`: format and scoring of telc and Goethe. `content/notes.json`: the short notes on every part page. `content/study/`: the study material of every part (`parts.json`), vocabulary topic (`vocab.json`) and grammar rule (`grammar.json`).
 - `content/course/`: the topics of the Learn A1 tab, one file per topic, in the order of `order.json`. `src/content/course-schema.ts` is their shape, `scripts/check-course.ts` their rules. The most important one: an exercise may only ask for a German word that this topic or one before it has shown, because the readers start from zero. So a new topic, or one that moves, can make the check fail somewhere else.
+- `content/course-more/`: what goes with the topics.
+  - `dialogues.json`: one short conversation per topic. It may bring up to three new words, because every line stands there with its meaning.
+  - `words.json`: the word list behind "tap a word", the search and "My words", each word with the forms the texts use. A new word in a topic or a conversation needs its entry here, and the check names the ones that are missing. Saved words are kept by their dictionary form, so changing one takes it out of the learner's list.
+  - `exam.json`: which part, rule or word topic of the exam each topic belongs to. Both directions of the links come from it.
 - `src/content/schema.ts`: the rules every exercise must follow. `npm run content:check` applies them and also checks answers, word order and vocabulary level.
 - `content/civics/answers.json`: answers, topics and explanations for "Leben in Deutschland". The questions are separate, see below.
 - `src/i18n/`: interface texts. A new language needs one JSON file and an entry in `index.ts`, plus its translations in the content files.
@@ -109,6 +113,13 @@ The built app works without a connection once it has been opened: `npm run build
 - `tests/e2e/offline.spec.ts` builds the app, keeps the recordings, cuts the connection and plays one. All other browser tests run without the service worker.
 - The app icons in `public/` are drawn from `public/icon.svg`: `npx tsx scripts/make-icons.ts`.
 
+## Putting it online
+
+`vercel.json` has everything Vercel needs: the build command, `dist` as the folder, every address of the app leading to `index.html`, long caching for `/assets/`, and a few security headers. No environment variables are needed.
+
+- Import the GitHub repository instead of uploading a build from your own computer. The repository does not have `content/lid/`, so the official questions stay out, and the third tab shows only the facts about the test.
+- Progress belongs to one address in one browser. To take it along, use "Save progress as a file" in the settings of the old address and open the file at the new one.
+
 ## Speaking with the microphone
 
 All three speaking parts use the browser's own speech recognition (`src/providers/dictation.ts`) to turn the voice into text. The checks then work on that text, so typing does the same job: `src/core/speaking.ts` for the cards of parts 2 and 3 (`SpeakingTrainer.tsx`), `checkIntroduction` in `src/core/introduction.ts` for the introduction, which is compared with the learner's own sentences.
@@ -121,6 +132,12 @@ All three speaking parts use the browser's own speech recognition (`src/provider
 ## Learn A1
 
 The first tab explains all of A1 from the alphabet on, 26 topics for A1.1 and 26 for A1.2, each with exercises. `src/core/writing.ts` judges what is typed and says where to look; it knows only the accepted answers in the file, so another good sentence has to be added there. Answers are kept like all others (`track: "course"`), so they are in the exported file and go with "Start from zero", but they never change the exam progress. Without a German voice on the device, "Listen and write" shows the sentence until typing starts.
+
+Beside the topics there are:
+- **Mixed review** (`src/core/review.ts`): exercises that were answered before, the ones whose last answer was wrong first, then those not seen for the longest time, with the topics taking turns. Nothing is ever due. Its answers are kept, and a topic never loses its check.
+- **My words**: kept in the browser as `a1.words`, part of the progress file and of "Start from zero". Practising them is not noted.
+- **Search** (`src/core/dictionary.ts`): topics and words, German with or without its dots, and English.
+- **A short conversation** on every topic page: to hear, and to take one of the two parts. It does not count.
 
 ## Leben in Deutschland
 

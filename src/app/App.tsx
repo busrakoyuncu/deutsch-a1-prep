@@ -65,6 +65,8 @@ const LidPractice = page('lid', (module) => module.LidPractice);
 const LidTest = page('lid', (module) => module.LidTest);
 const CoursePage = page('course', (module) => module.CoursePage);
 const TopicPage = page('course', (module) => module.TopicPage);
+const ReviewPage = page('course', (module) => module.ReviewPage);
+const WordsPage = page('course', (module) => module.WordsPage);
 
 /** How long after the start the other pages are fetched, in milliseconds, so that the next click does not wait. */
 const FETCH_REST = 2500;
@@ -113,6 +115,8 @@ export function App() {
               <Route path="/exam" element={<StartPage />} />
               <Route path="/lid" element={<LidPage />} />
               <Route path="/learn-a1" element={<CoursePage />} />
+              <Route path="/learn-a1/review" element={<ReviewPage />} />
+              <Route path="/learn-a1/words" element={<WordsPage />} />
               <Route path="/learn-a1/:topic" element={<TopicPage />} />
               {/* The address of Learn A1 in earlier versions. */}
               <Route path="/topics/:topic?" element={<OldTopic />} />

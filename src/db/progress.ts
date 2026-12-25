@@ -3,10 +3,10 @@ import { useMemo } from 'react';
 import { z } from 'zod';
 import type { ExamPart, Exercise } from '@/content/schema';
 import type { Attempt, CivicsAttempt, CourseAttempt, Mode, Review, VocabRating } from '@/core/types';
-import { joined, readAll, toBackup, type Backup } from './backup';
+import { joined, mergeBackup, readAll, toBackup, wordsIn, type Backup } from './backup';
 import { db, type AppDatabase } from './db';
 import { newId } from './id';
-import { createStore, deviceId, forgetProgress } from './local';
+import { createStore, deviceId, forgetProgress, wordsStore } from './local';
 import { attempt, review, validOnly, type Entries } from './records';
 
 export interface Result {
@@ -98,7 +98,16 @@ function useEntries(): Entries | undefined {
  */
 export async function backupOf(): Promise<{ backup: Backup; complete: boolean }> {
   const kept = await stored();
-  return { backup: toBackup(everything(kept, unsaved.get())), complete: kept.readable };
+  return { backup: toBackup(everything(kept, unsaved.get()), wordsStore.get()), complete: kept.readable };
+}
+
+/** Takes in a progress file. Nothing on this device is changed or removed. Returns how many answers and words are new. */
+export async function takeIn(json: string): Promise<number> {
+  const count = await mergeBackup(db, json);
+  const own = wordsStore.get();
+  const words = [...new Set(wordsIn(json))].filter((word) => !own.includes(word));
+  if (words.length > 0) wordsStore.update((all) => [...all, ...words.filter((word) => !all.includes(word))]);
+  return count + words.length;
 }
 
 /**

@@ -110,6 +110,9 @@ const settings: z.ZodType<Settings> = z.object({
 export const settingsStore = createStore<Settings>('a1.settings', { provider: 'telc', introduction: emptyIntroduction, micUsed: false }, settings);
 export const updateSettings = (change: Partial<Settings>) => settingsStore.update((settings) => ({ ...settings, ...change }));
 
+/** The words the learner has saved, each by its dictionary form: "der Tisch", "gehen". They belong to the progress. */
+export const wordsStore = createStore<string[]>('a1.words', [], z.array(z.string()));
+
 const deviceStore = createStore<string>('a1.device', '', z.string());
 export function deviceId(): string {
   if (!deviceStore.get()) deviceStore.set(newId());

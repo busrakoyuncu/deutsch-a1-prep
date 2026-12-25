@@ -26,8 +26,24 @@
       "word": "Not right yet. Look at {{word}}.",
       "several": "Not right yet. Try again, or look at the answer."
     },
+    "more": "More to practise", "inExam": "Use it in the A1 exam",
     "complete": "Everything in this topic was right.", "practiseAgain": "Practise again", "next": "Next: {{topic}}"
   },
+  "review": {
+    "title": "Mixed review", "what": "Exercises you had before, the wrong ones first", "text": "A mix from the topics you have practised. What was wrong last time comes first. A topic keeps its check, whatever happens here.",
+    "task": "Sentences from different topics.", "done": "Everything was right.", "again": "Another round", "from": "Read the explanations again",
+    "empty": "Nothing to repeat yet. As soon as you have answered something in a topic, it comes back here."
+  },
+  "words": {
+    "title": "My words", "what": "The words you have saved", "text": "Look at them, listen, and practise them below. Nothing here counts.", "empty": "No words yet. In any topic, tap a German word to see what it means, then save it with the bookmark.",
+    "hint": "Tap a German word in an example to see what it means.", "list": "Saved words", "writeTask": "Write the German word and press Enter.", "plural": "plural",
+    "card": "Meaning of the word", "close": "Close", "save": "Save {{word}}", "saveIt": "Save this word", "saved": "Saved"
+  },
+  "dialogue": {
+    "title": "A short conversation", "play": "Listen to all of it", "stop": "Stop", "first": "Take the first part", "second": "Take the second part", "you": "You say:",
+    "other": "That was different. Try again, or look at the answer.", "goOn": "Go on", "done": "That was the whole conversation.", "swap": "Now the other part", "all": "Show all lines"
+  },
+  "search": { "label": "Search", "example": "A word, a topic or a rule", "topics": "Topics", "words": "Words", "nothing": "Nothing found. Try another word, in German or in English." },
   "common": {
     "check": "Check", "next": "Next", "finish": "Finish", "back": "Back", "close": "Leave exercise", "listen": "Listen", "continue": "Continue", "start": "Start", "range": "{{low}} to {{high}}",
     "minutes": "about {{count}} min", "points": "{{points}} points", "pointsOf": "{{points}} of {{max}} points", "right": "Right", "wrong": "Not right", "partly": "{{points}} of {{max}} right",
@@ -106,6 +122,7 @@
     "trainers": "Trainers", "trainersText": "No exam points of their own. They carry writing and speaking."
   },
   "partPage": {
+    "explained": "Explained in Learn A1",
     "start": "Start a round", "continue": "Continue the round", "round_one": "{{count}} exercise, about {{minutes}} min", "round_other": "{{count}} exercises, about {{minutes}} min", "words": "{{count}} words, about {{minutes}} min",
     "weight": "{{points}} of the {{total}} exam points.", "noWeight": "No exam points of its own.", "notes": "Notes",
     "all": { "S1": "All forms", "S2": "All messages" }, "topics": "By topic", "rules": "By rule", "last": "last time {{points}} of {{max}}", "begun": "not finished yet",
@@ -229,7 +246,7 @@
     "finishTitle": "Finish the test?", "allAnswered": "You have answered every question.", "stillOpen_one": "One question is still open. It counts as wrong, so a guess never hurts.", "stillOpen_other": "These questions are still open. They count as wrong, so a guess never hurts.", "manyOpen": "{{count}} questions are still open. They count as wrong, so a guess never hurts.", "firstOpen": "Go on at question {{number}}", "showResult": "Show my result",
     "verdict": { "citizenship": "In the real test this is a pass, and it is enough for citizenship, too.", "passed": "In the real test this is a pass. For citizenship you need 17.", "notYet": "You pass with 15 right answers. For citizenship you need 17." },
     "short": { "citizenship": "passed, enough for citizenship", "passed": "passed", "notYet": "not passed yet" },
-    "missing": "The official questions are not part of this copy of the app. The README explains how to add them.",
+    "missing": "The official questions are not in this app. You can find all of them on the official page of the BAMF.",
     "source": "Questions: BAMF catalogue of 7 May 2025. The answers were checked against the BAMF online test centre. Translations and explanations are our own. In the test only the German text counts.",
     "facts": "The real test", "factsText": "{{general}} questions about Germany and {{state}} about your state, 4 answers each, {{minutes}} minutes, 25 euros.", "link": "Official page of the BAMF"
   },
@@ -257,7 +274,7 @@
     "move": "Move progress between devices", "moveText": "Your progress is stored only in this browser. Save it as a file here and open the file on your other device. Both are combined and nothing gets lost.",
     "export": "Save progress as a file", "import": "Open a progress file", "imported_one": "{{count}} new entry added.", "imported_other": "{{count}} new entries added.", "importedNone": "Everything in this file was already here.", "importFailed": "This file could not be read. Choose a file that was saved by this app.", "importNotKept": "The file is fine, but this browser could not store what is in it. Private windows often block storage.", "exportFailed": "Your progress could not be read in this browser, so no file was made.", "exportPartial": "The database of this browser could not be read. The file holds the answers that were kept outside it.",
     "zero": "Start from zero",
-    "zeroText": "This deletes everything you have answered on this device, in the A1 exam and in the civics test, and every round and exam you have begun. Your settings stay.",
+    "zeroText": "This deletes everything you have answered on this device, in Learn A1, the A1 exam and the civics test, your saved words, and every round and exam you have begun. Your settings stay.",
     "zeroStart": "Delete my progress", "zeroAsk": "Delete all your answers on this device? Nothing brings them back, except a progress file you saved before.",
     "zeroYes": "Yes, delete them", "zeroNo": "Keep them",
     "zeroDone": "Done. This device starts from zero.", "zeroFailed": "This browser could not delete your progress. Nothing was changed.",
@@ -268,7 +285,7 @@
     "offlineText": "Once the app has been opened here, it also starts without internet. A recording stays on this device after you have heard it once.",
     "offlineKeep": "Keep all recordings", "offlineSize": "About {{size}} MB.", "offlineKeeping": "Fetching the recordings …", "offlineKept": "All recordings are on this device.",
     "offlineCount": "{{kept}} of {{total}} recordings are on this device.", "offlineFailed": "Not all recordings arrived. Check the connection and try again.",
-    "offlineNot": "Not possible at this address. It works in the built app, at an address that starts with https or on localhost."
+    "offlineNot": "Not possible at this address. It works at an address that starts with https."
   },
   "notFound": { "title": "This page does not exist" },
   "error": { "title": "Something went wrong here", "text": "Loading the page again usually helps. Your earlier answers are not touched by this.", "reload": "Load the page again" }

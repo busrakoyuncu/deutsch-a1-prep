@@ -5,7 +5,7 @@ import { attempt, review, type Entries } from './records';
 /** The file is not one of this app's. Any other failure of an import is the browser's: it could not store the entries. */
 export class NotABackup extends Error {}
 
-const backup = z.object({ app: z.literal('german-a1'), version: z.literal(1), attempts: z.array(attempt), reviews: z.array(review) });
+const backup = z.object({ app: z.literal('german-a1'), version: z.literal(1), attempts: z.array(attempt), reviews: z.array(review), words: z.array(z.string()).optional() });
 
 export type Backup = z.infer<typeof backup>;
 
@@ -16,7 +16,7 @@ export async function readAll(db: AppDatabase): Promise<Entries> {
 }
 
 /** The content of the file that moves progress to another device. */
-export const toBackup = ({ attempts, reviews }: Entries): Backup => ({ app: 'german-a1', version: 1, attempts, reviews });
+export const toBackup = ({ attempts, reviews }: Entries, words: string[] = []): Backup => ({ app: 'german-a1', version: 1, attempts, reviews, ...(words.length > 0 && { words }) });
 
 /** Two lists as one, every entry once. */
 export function joined<T extends { id: string }>(stored: T[], noted: T[]): T[] {
@@ -32,6 +32,9 @@ function read(json: string): Backup {
     throw new NotABackup('not a progress file', { cause: error });
   }
 }
+
+/** The saved words in a progress file. A file from an earlier version has none. */
+export const wordsIn = (json: string): string[] => read(json).words ?? [];
 
 /** The entries that are not known yet, each once. A file changed by hand may name one twice. */
 function fresh<T extends { id: string }>(items: T[], known: Set<string>): T[] {

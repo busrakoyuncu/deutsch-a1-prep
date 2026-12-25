@@ -22,6 +22,7 @@ import { hueOf } from '@/ui/hue';
 import { Marker } from '@/ui/Marker';
 import { BackLink, Sheet, usePageTitle } from '@/ui/Page';
 import { ProgressRow } from '@/ui/ProgressRow';
+import { Explained } from './Explained';
 import { groupIds } from './GroupPage';
 import { Notes } from './Notes';
 import { exists, usePartStates } from './parts';
@@ -160,6 +161,7 @@ function Part({ part, progress }: { part: ExamPart; progress: Progress }) {
           </Card>
         )}
 
+        <Explained places={[part]} />
         <Notes part={part} />
         {(part === 'S1' || part === 'S2') && <Singles part={part} progress={progress} />}
         <Study sheet={studyOf(part)} />

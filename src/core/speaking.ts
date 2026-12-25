@@ -1,3 +1,4 @@
+import { numberOf } from './german/numbers';
 import type { QuestionKind, Said, Speaking } from '@/content/schema';
 import { numberWord } from './german/spoken';
 import { editDistance, normalizeLoose } from './german/text';
@@ -45,6 +46,19 @@ const wordsOf = (text: string): string[] => text.toLowerCase().match(/[\p{L}\d]+
 const hasVerb = (words: string[]): boolean => words.some((word) => finiteForms.has(word) && word !== 'bitte' && word !== 'danke');
 /** Without umlauts in any spelling, so "Fruhstuck", "Fruehstueck" and "Frühstück" are one word. */
 export const plain = (text: string): string => normalizeLoose(text).replace(/([aou])e/g, '$1');
+
+/** A speech program writes numbers as digits. The texts spell them, so the digits are spelled too. */
+const spelled = (text: string) => text.replace(/\d+/g, (digits) => (Number(digits) <= 9999 ? ` ${numberWord(Number(digits))} ` : digits));
+
+/**
+ * Whether a sentence was said as it stands there. Capitals, dots and marks do not count, "12" is "zwölf", and digits
+ * said one after the other ("zwei, vier, sieben") are the same as the number a speech program makes of them ("247").
+ */
+export function saidAs(said: string, line: string): boolean {
+  const joined = (text: string) => plain(spelled(text)).replace(/\s/g, '');
+  const digits = (text: string) => text.replace(/[\p{P}\p{S}]/gu, ' ').split(/\s+/).map((word) => numberOf(word) ?? plain(word)).join('');
+  return joined(said) === joined(line) || digits(said) === digits(line);
+}
 
 const subjects = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man']);
 const prepositions = new Set('um seit mit bis von für in aus an auf bei zu nach'.split(' '));
@@ -110,9 +124,7 @@ const isStatement = (text: string): boolean => {
  * and for longer words also with one slip of the tongue or the keyboard.
  */
 export function usesWord(text: string, stems: string[]): boolean {
-  // A speech program writes numbers as digits ("halb 10", "9:30"). The card spells them, so the digits are spelled too.
-  const spelled = text.replace(/\d+/g, (digits) => (Number(digits) <= 9999 ? ` ${numberWord(Number(digits))} ` : digits));
-  const words = plain(spelled).split(' ');
+  const words = plain(spelled(text)).split(' ');
   return stems.map(plain).some((stem) =>
     words.some((word) => word.startsWith(stem) || word.endsWith(stem) || (stem.length >= 5 && (word.includes(stem) || editDistance(word.slice(0, stem.length), stem) <= 1))),
   );

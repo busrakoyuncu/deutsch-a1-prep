@@ -2,10 +2,9 @@ import { DownloadSimpleIcon, TrashIcon, UploadSimpleIcon } from '@phosphor-icons
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { recordingUrls } from '@/content/audio';
-import { mergeBackup, NotABackup } from '@/db/backup';
-import { db } from '@/db/db';
+import { NotABackup } from '@/db/backup';
 import { settingsStore, updateSettings, type Settings } from '@/db/local';
-import { backupOf, eraseProgress } from '@/db/progress';
+import { backupOf, eraseProgress, takeIn } from '@/db/progress';
 import { keepRecordings, keptRecordings, offlineAvailable } from '@/providers/offline';
 import { ShareBar } from '@/ui/Bar';
 import { Button } from '@/ui/Button';
@@ -99,7 +98,7 @@ export function SettingsPage() {
   const save = async () => {
     const { backup, complete } = await backupOf();
     // Nothing could be read and nothing was kept elsewhere: an empty file would look like a backup and be none.
-    if (!complete && backup.attempts.length + backup.reviews.length === 0) return setMessage({ tone: 'error', text: t('settings.exportFailed') });
+    if (!complete && backup.attempts.length + backup.reviews.length + (backup.words?.length ?? 0) === 0) return setMessage({ tone: 'error', text: t('settings.exportFailed') });
     const url = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: 'application/json' }));
     const link = Object.assign(document.createElement('a'), { href: url, download: 'german-a1-progress.json' });
     link.click();
@@ -108,7 +107,7 @@ export function SettingsPage() {
   };
   const open = async (chosen: File) => {
     try {
-      const count = await mergeBackup(db, await chosen.text());
+      const count = await takeIn(await chosen.text());
       setMessage({ tone: 'right', text: count === 0 ? t('settings.importedNone') : t('settings.imported', { count }) });
     } catch (error) {
       // Either the file is not one of ours, or it is and the browser could not store what is in it.

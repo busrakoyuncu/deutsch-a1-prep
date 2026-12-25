@@ -3,6 +3,9 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { countedIn, courseLevels, courseTopic, type CourseItem, type CourseTopic } from '../src/content/course-schema';
+import { dialogue as dialogueShape, examLinks, word as wordShape } from '../src/content/course-more';
+import { drillRules, examPart, topics as wordTopics } from '../src/content/schema';
+import { dictionaryOf, labelOf, lookUp, piecesOf } from '../src/core/dictionary';
 import { numberOf } from '../src/core/german/numbers';
 import { checkWordOrder, splitClauses } from '../src/core/german/word-order';
 import { checkBuild, checkWriting, filled, lineOf } from '../src/core/writing';
@@ -35,6 +38,31 @@ export function checkCourse(root: string, fail: (id: string, message: string) =>
   if (topics.map(({ level }) => courseLevels.indexOf(level)).some((level, i, all) => i > 0 && level < all[i - 1]!)) fail('course/order.json', 'has an A1.1 topic after an A1.2 topic');
   const ids = topics.flatMap(countedIn);
   for (const id of ids.filter((one, i) => ids.indexOf(one) !== i)) fail(id, 'is there twice');
+
+  const more = (file: string): unknown => JSON.parse(readFileSync(join(root, 'course-more', file), 'utf8'));
+  const dialogues = z.record(z.string(), dialogueShape).parse(more('dialogues.json'));
+  const words = z.array(wordShape).parse(more('words.json'));
+  const dictionary = dictionaryOf(words);
+  const labels = words.map(labelOf);
+  for (const label of labels.filter((one, i) => labels.indexOf(one) !== i)) fail('course-more/words.json', `"${label}" is there twice`);
+  for (const { de, meaning } of words) if (meaning.en.split('<de>').length !== meaning.en.split('</de>').length || /[äöüßÄÖÜ]/.test(meaning.en.replace(/<de>.*?<\/de>/gs, ''))) fail('course-more/words.json', `the meaning of "${de}" has German without <de>`);
+  /** Every word of a text can be tapped, so every word needs its meaning. Letters, endings and names have none. */
+  const canBeTapped = (where: string, text: string) => {
+    for (const piece of piecesOf(text)) {
+      if (!piece.word || piece.text.length < 2 || names.has(piece.text.toLowerCase()) || names.has(piece.text.toLowerCase().replace(/s$/, '')) || /^(ei|ie|eu|äu|sch|ch|st|sp|en|ung|chen)$/.test(piece.text)) continue;
+      if (lookUp(dictionary, piece.text, piece.starts).length === 0) fail(where, `"${piece.text}" is not in course-more/words.json`);
+    }
+  };
+
+  const links = examLinks.parse(more('exam.json'));
+  if (links.map(({ topic }) => topic).join() !== order.join()) fail('course-more/exam.json', 'does not name every topic in the order of order.json');
+  const places = new Set<string>([...examPart.options, ...drillRules.map((rule) => `grammar/${rule}`), ...wordTopics.map((topic) => `vocab/${topic}`)]);
+  for (const { topic, title, practise } of links) {
+    if (title.en !== topics.find(({ id: one }) => one === topic)?.title.en) fail('course-more/exam.json', `the title of "${topic}" is not the one of the topic`);
+    for (const place of practise) if (!places.has(place)) fail('course-more/exam.json', `"${topic}" leads to "${place}", which does not exist`);
+  }
+  // A mistake in the exam should always find its explanation.
+  for (const place of places) if (place.includes('/') && !links.some(({ practise }) => practise.includes(place))) fail('course-more/exam.json', `no topic leads to "${place}"`);
 
   /** Every word that was shown with its meaning so far, in this topic or in one before it. */
   const shown = new Set<string>();
@@ -91,6 +119,22 @@ export function checkCourse(root: string, fail: (id: string, message: string) =>
       for (const line of lines) if (/\s[.,!?]|\s\s/.test(line)) fail(item.id, `odd spaces in "${line}"`);
     }
     for (const line of topic.say) texts.push(line.meaning.en);
+
+    // A conversation may bring a few new words, because every line stands there with its meaning.
+    const talk = dialogues[topic.id];
+    if (!talk) fail(at, 'has no conversation');
+    for (const line of talk?.lines ?? []) {
+      texts.push(line.meaning.en);
+      for (const clause of splitClauses(line.de)) if (checkWordOrder(clause).status === 'error') fail(at, `word-order check rejects "${clause}" in the conversation`);
+    }
+    const unknown = new Set((talk?.lines ?? []).flatMap(({ de }) => wordsOf(de)).filter((word) => word.length > 1 && !shown.has(word.toLowerCase()) && !names.has(word.toLowerCase().replace(/s$/, '')) && numberOf(word) === undefined && !stems.has(stem(word))).map((word) => word.toLowerCase()));
+    if (unknown.size > 3) fail(at, `the conversation has too many new words: ${[...unknown].join(', ')}`);
+
+    const german = [
+      ...topic.sections.flatMap(({ lines = [], mistakes = [], table }) => [...lines.map(({ de }) => de), ...mistakes.map(({ right }) => right), ...(table ? [...table.head, ...table.rows.flat()].filter((cell) => typeof cell === 'string') : [])]),
+      ...topic.match.map(({ de }) => de), ...items.map((item) => lineOfItem(item)), ...(talk?.lines ?? []).map(({ de }) => de),
+    ];
+    german.forEach((text) => canBeTapped(at, text));
 
     // The same question twice in one topic can be answered from memory.
     const asked = [...topic.write, ...topic.mixed].map((item) => `${item.type} ${lineOfItem(item)}`);

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { CourseTopic } from '@/content/course-schema';
-import { plain } from '@/core/speaking';
+import { saidAs } from '@/core/speaking';
 import { hasWords } from '@/core/writing';
 import { SayBox } from '@/features/trainers/SayBox';
 import { useLanguage } from '@/i18n';
@@ -19,7 +19,7 @@ export function Say({ lines }: { lines: CourseTopic['say'] }) {
   const [result, setResult] = useState<'right' | 'wrong'>();
   const line = lines[at]!;
   // Only the words count here. A microphone knows no umlauts that sound alike and no capitals.
-  const check = () => hasWords(heard) && setResult(plain(heard) === plain(line.de) ? 'right' : 'wrong');
+  const check = () => hasWords(heard) && setResult(saidAs(heard, line.de) ? 'right' : 'wrong');
   const next = () => {
     setAt((at + 1) % lines.length);
     setHeard('');

@@ -1,0 +1,2256 @@
+{
+  "alphabet": {
+    "place": {
+      "en": "Two people read a word together"
+    },
+    "lines": [
+      {
+        "de": "Das ist ein A.",
+        "meaning": {
+          "en": "That is an A."
+        }
+      },
+      {
+        "de": "Und das?",
+        "meaning": {
+          "en": "And that?"
+        }
+      },
+      {
+        "de": "Das ist ein Ä: A mit zwei Punkten.",
+        "meaning": {
+          "en": "That is an <de>Ä</de>: A with two dots."
+        }
+      },
+      {
+        "de": "Ist das ein S?",
+        "meaning": {
+          "en": "Is that an S?"
+        }
+      },
+      {
+        "de": "Nein, das ist ein ß.",
+        "meaning": {
+          "en": "No, that is an <de>ß</de>."
+        }
+      },
+      {
+        "de": "Ja, das ist ein ß!",
+        "meaning": {
+          "en": "Yes, that is an <de>ß</de>!"
+        }
+      }
+    ]
+  },
+  "hello": {
+    "place": {
+      "en": "You meet someone you know in the street"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag! Wie geht es Ihnen?",
+        "meaning": {
+          "en": "Good day! How are you?"
+        }
+      },
+      {
+        "de": "Danke, gut. Und Ihnen?",
+        "meaning": {
+          "en": "Fine, thank you. And you?"
+        }
+      },
+      {
+        "de": "Sehr gut, danke.",
+        "meaning": {
+          "en": "Very well, thank you."
+        }
+      },
+      {
+        "de": "Auf Wiedersehen!",
+        "meaning": {
+          "en": "Goodbye!"
+        }
+      },
+      {
+        "de": "Auf Wiedersehen, bis morgen!",
+        "meaning": {
+          "en": "Goodbye, see you tomorrow!"
+        }
+      }
+    ]
+  },
+  "numbers": {
+    "place": {
+      "en": "You give someone your number"
+    },
+    "lines": [
+      {
+        "de": "Wie ist deine Nummer?",
+        "meaning": {
+          "en": "What is your number?"
+        }
+      },
+      {
+        "de": "Meine Nummer ist zwei, vier, sieben, null.",
+        "meaning": {
+          "en": "My number is two, four, seven, zero."
+        }
+      },
+      {
+        "de": "Zwei, vier, sieben, neun?",
+        "meaning": {
+          "en": "Two, four, seven, nine?"
+        }
+      },
+      {
+        "de": "Nein, nicht neun: null!",
+        "meaning": {
+          "en": "No, not nine: zero!"
+        }
+      },
+      {
+        "de": "Danke!",
+        "meaning": {
+          "en": "Thank you!"
+        }
+      },
+      {
+        "de": "Bitte!",
+        "meaning": {
+          "en": "You are welcome!"
+        }
+      }
+    ]
+  },
+  "introducing": {
+    "place": {
+      "en": "The first day in a German course"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag! Wie heißen Sie?",
+        "meaning": {
+          "en": "Good day! What is your name?"
+        }
+      },
+      {
+        "de": "Ich heiße Maria Silva. Und Sie?",
+        "meaning": {
+          "en": "My name is Maria Silva. And you?"
+        }
+      },
+      {
+        "de": "Mein Name ist Klein. Woher kommen Sie?",
+        "meaning": {
+          "en": "My name is Klein. Where are you from?"
+        }
+      },
+      {
+        "de": "Ich komme aus Spanien.",
+        "meaning": {
+          "en": "I come from Spain."
+        }
+      },
+      {
+        "de": "Und wo wohnen Sie?",
+        "meaning": {
+          "en": "And where do you live?"
+        }
+      },
+      {
+        "de": "Ich wohne in Berlin.",
+        "meaning": {
+          "en": "I live in Berlin."
+        }
+      },
+      {
+        "de": "Freut mich, Frau Silva!",
+        "meaning": {
+          "en": "Nice to meet you, Ms Silva!"
+        }
+      }
+    ]
+  },
+  "persons": {
+    "place": {
+      "en": "Two people talk about their friends"
+    },
+    "lines": [
+      {
+        "de": "Wo wohnt Anna?",
+        "meaning": {
+          "en": "Where does Anna live?"
+        }
+      },
+      {
+        "de": "Sie wohnt in Köln.",
+        "meaning": {
+          "en": "She lives in Cologne."
+        }
+      },
+      {
+        "de": "Und Tom und Maria?",
+        "meaning": {
+          "en": "And Tom and Maria?"
+        }
+      },
+      {
+        "de": "Sie leben in Berlin.",
+        "meaning": {
+          "en": "They live in Berlin."
+        }
+      },
+      {
+        "de": "Lernt ihr Deutsch?",
+        "meaning": {
+          "en": "Are you learning German?"
+        }
+      },
+      {
+        "de": "Ja, wir lernen Deutsch.",
+        "meaning": {
+          "en": "Yes, we are learning German."
+        }
+      }
+    ]
+  },
+  "questions": {
+    "place": {
+      "en": "Someone asks about you"
+    },
+    "lines": [
+      {
+        "de": "Kommst du aus Deutschland?",
+        "meaning": {
+          "en": "Do you come from Germany?"
+        }
+      },
+      {
+        "de": "Nein, ich komme aus Spanien.",
+        "meaning": {
+          "en": "No, I come from Spain."
+        }
+      },
+      {
+        "de": "Wie alt bist du?",
+        "meaning": {
+          "en": "How old are you?"
+        }
+      },
+      {
+        "de": "Ich bin dreißig Jahre alt.",
+        "meaning": {
+          "en": "I am thirty years old."
+        }
+      },
+      {
+        "de": "Lernst du nicht Deutsch?",
+        "meaning": {
+          "en": "Are you not learning German?"
+        }
+      },
+      {
+        "de": "Doch, ich lerne Deutsch!",
+        "meaning": {
+          "en": "Yes, I am learning German!"
+        }
+      }
+    ]
+  },
+  "jobs": {
+    "place": {
+      "en": "At a party: work and family"
+    },
+    "lines": [
+      {
+        "de": "Was machen Sie beruflich?",
+        "meaning": {
+          "en": "What do you do for a living?"
+        }
+      },
+      {
+        "de": "Ich bin Köchin. Und Sie?",
+        "meaning": {
+          "en": "I am a cook. And you?"
+        }
+      },
+      {
+        "de": "Ich arbeite als Lehrer.",
+        "meaning": {
+          "en": "I work as a teacher."
+        }
+      },
+      {
+        "de": "Sind Sie verheiratet?",
+        "meaning": {
+          "en": "Are you married?"
+        }
+      },
+      {
+        "de": "Ja. Wir haben zwei Kinder.",
+        "meaning": {
+          "en": "Yes. We have two children."
+        }
+      },
+      {
+        "de": "Ich habe keine Kinder.",
+        "meaning": {
+          "en": "I have no children."
+        }
+      }
+    ]
+  },
+  "languages": {
+    "place": {
+      "en": "You talk about languages"
+    },
+    "lines": [
+      {
+        "de": "Welche Sprachen sprichst du?",
+        "meaning": {
+          "en": "Which languages do you speak?"
+        }
+      },
+      {
+        "de": "Ich spreche Spanisch und Englisch.",
+        "meaning": {
+          "en": "I speak Spanish and English."
+        }
+      },
+      {
+        "de": "Und Deutsch?",
+        "meaning": {
+          "en": "And German?"
+        }
+      },
+      {
+        "de": "Ich spreche ein bisschen Deutsch.",
+        "meaning": {
+          "en": "I speak a little German."
+        }
+      },
+      {
+        "de": "Meine Muttersprache ist Türkisch.",
+        "meaning": {
+          "en": "My mother tongue is Turkish."
+        }
+      },
+      {
+        "de": "Kommst du aus der Türkei?",
+        "meaning": {
+          "en": "Do you come from Turkey?"
+        }
+      },
+      {
+        "de": "Ja, aus der Türkei.",
+        "meaning": {
+          "en": "Yes, from Turkey."
+        }
+      }
+    ]
+  },
+  "family": {
+    "place": {
+      "en": "You look at a photo together"
+    },
+    "lines": [
+      {
+        "de": "Wer ist das auf dem Foto?",
+        "meaning": {
+          "en": "Who is that in the photo?"
+        }
+      },
+      {
+        "de": "Das ist meine Schwester.",
+        "meaning": {
+          "en": "That is my sister."
+        }
+      },
+      {
+        "de": "Und ist das dein Bruder?",
+        "meaning": {
+          "en": "And is that your brother?"
+        }
+      },
+      {
+        "de": "Nein, das ist mein Mann.",
+        "meaning": {
+          "en": "No, that is my husband."
+        }
+      },
+      {
+        "de": "Hast du Kinder?",
+        "meaning": {
+          "en": "Do you have children?"
+        }
+      },
+      {
+        "de": "Ja, einen Sohn und eine Tochter.",
+        "meaning": {
+          "en": "Yes, a son and a daughter."
+        }
+      }
+    ]
+  },
+  "articles": {
+    "place": {
+      "en": "In a furniture shop"
+    },
+    "lines": [
+      {
+        "de": "Ist der Tisch neu?",
+        "meaning": {
+          "en": "Is the table new?"
+        }
+      },
+      {
+        "de": "Ja, er ist neu.",
+        "meaning": {
+          "en": "Yes, it is new."
+        }
+      },
+      {
+        "de": "Ist die Lampe teuer?",
+        "meaning": {
+          "en": "Is the lamp expensive?"
+        }
+      },
+      {
+        "de": "Nein, sie ist billig.",
+        "meaning": {
+          "en": "No, it is cheap."
+        }
+      },
+      {
+        "de": "Und das Sofa?",
+        "meaning": {
+          "en": "And the sofa?"
+        }
+      },
+      {
+        "de": "Das Sofa ist sehr teuer.",
+        "meaning": {
+          "en": "The sofa is very expensive."
+        }
+      }
+    ]
+  },
+  "prices": {
+    "place": {
+      "en": "You ask for prices"
+    },
+    "lines": [
+      {
+        "de": "Was kostet die Lampe?",
+        "meaning": {
+          "en": "How much is the lamp?"
+        }
+      },
+      {
+        "de": "Sie kostet vierzig Euro.",
+        "meaning": {
+          "en": "It costs forty euros."
+        }
+      },
+      {
+        "de": "Und was kosten die Stühle?",
+        "meaning": {
+          "en": "And how much are the chairs?"
+        }
+      },
+      {
+        "de": "Sie sind im Angebot: zwanzig Euro.",
+        "meaning": {
+          "en": "They are on offer: twenty euros."
+        }
+      },
+      {
+        "de": "Das ist nicht viel.",
+        "meaning": {
+          "en": "That is not much."
+        }
+      },
+      {
+        "de": "Ja, das ist ein guter Preis.",
+        "meaning": {
+          "en": "Yes, that is a good price."
+        }
+      }
+    ]
+  },
+  "things": {
+    "place": {
+      "en": "Someone is looking for a bag"
+    },
+    "lines": [
+      {
+        "de": "Ist das deine Tasche?",
+        "meaning": {
+          "en": "Is that your bag?"
+        }
+      },
+      {
+        "de": "Nein, meine Tasche ist blau.",
+        "meaning": {
+          "en": "No, my bag is blue."
+        }
+      },
+      {
+        "de": "Und die Brille?",
+        "meaning": {
+          "en": "And the glasses?"
+        }
+      },
+      {
+        "de": "Ja, das ist meine Brille!",
+        "meaning": {
+          "en": "Yes, those are my glasses!"
+        }
+      },
+      {
+        "de": "Sie ist aus Metall, ja?",
+        "meaning": {
+          "en": "They are made of metal, yes?"
+        }
+      },
+      {
+        "de": "Nein, sie ist aus Plastik.",
+        "meaning": {
+          "en": "No, they are made of plastic."
+        }
+      }
+    ]
+  },
+  "phone": {
+    "place": {
+      "en": "A call at the office"
+    },
+    "lines": [
+      {
+        "de": "Siemens, guten Tag.",
+        "meaning": {
+          "en": "Siemens, good day."
+        }
+      },
+      {
+        "de": "Guten Tag, mein Name ist Yilmaz.",
+        "meaning": {
+          "en": "Good day, my name is Yilmaz."
+        }
+      },
+      {
+        "de": "Wie bitte? Wie schreibt man das?",
+        "meaning": {
+          "en": "Pardon? How do you spell that?"
+        }
+      },
+      {
+        "de": "Ich buchstabiere: Y, I, L, M, A, Z.",
+        "meaning": {
+          "en": "I'll spell it: Y, I, L, M, A, Z."
+        }
+      },
+      {
+        "de": "Danke, einen Moment, bitte.",
+        "meaning": {
+          "en": "Thank you, one moment, please."
+        }
+      },
+      {
+        "de": "Vielen Dank für den Anruf. Auf Wiederhören!",
+        "meaning": {
+          "en": "Thank you for calling. Goodbye!"
+        }
+      },
+      {
+        "de": "Auf Wiederhören!",
+        "meaning": {
+          "en": "Goodbye!"
+        }
+      }
+    ]
+  },
+  "plural": {
+    "place": {
+      "en": "You count things at home"
+    },
+    "lines": [
+      {
+        "de": "Hast du zwei Lampen?",
+        "meaning": {
+          "en": "Do you have two lamps?"
+        }
+      },
+      {
+        "de": "Nein, ich habe vier Lampen.",
+        "meaning": {
+          "en": "No, I have four lamps."
+        }
+      },
+      {
+        "de": "Und wie viele Stühle?",
+        "meaning": {
+          "en": "And how many chairs?"
+        }
+      },
+      {
+        "de": "Sechs Stühle und zwei Tische.",
+        "meaning": {
+          "en": "Six chairs and two tables."
+        }
+      },
+      {
+        "de": "Hast du auch Bilder?",
+        "meaning": {
+          "en": "Do you have pictures too?"
+        }
+      },
+      {
+        "de": "Nein, ich habe keine Bilder.",
+        "meaning": {
+          "en": "No, I have no pictures."
+        }
+      }
+    ]
+  },
+  "accusative": {
+    "place": {
+      "en": "In the office"
+    },
+    "lines": [
+      {
+        "de": "Was suchst du?",
+        "meaning": {
+          "en": "What are you looking for?"
+        }
+      },
+      {
+        "de": "Ich suche einen Stift.",
+        "meaning": {
+          "en": "I am looking for a pen."
+        }
+      },
+      {
+        "de": "Hier ist ein Stift.",
+        "meaning": {
+          "en": "Here is a pen."
+        }
+      },
+      {
+        "de": "Danke! Ich brauche auch eine Briefmarke.",
+        "meaning": {
+          "en": "Thank you! I need a stamp too."
+        }
+      },
+      {
+        "de": "Ich habe keine Briefmarken.",
+        "meaning": {
+          "en": "I have no stamps."
+        }
+      },
+      {
+        "de": "Kein Problem.",
+        "meaning": {
+          "en": "No problem."
+        }
+      }
+    ]
+  },
+  "hobbies": {
+    "place": {
+      "en": "You talk about your free time"
+    },
+    "lines": [
+      {
+        "de": "Was machst du gern?",
+        "meaning": {
+          "en": "What do you like doing?"
+        }
+      },
+      {
+        "de": "Ich lese gern. Und du?",
+        "meaning": {
+          "en": "I like reading. And you?"
+        }
+      },
+      {
+        "de": "Ich spiele oft Fußball.",
+        "meaning": {
+          "en": "I often play football."
+        }
+      },
+      {
+        "de": "Kochst du auch gern?",
+        "meaning": {
+          "en": "Do you like cooking too?"
+        }
+      },
+      {
+        "de": "Nein, ich koche nie.",
+        "meaning": {
+          "en": "No, I never cook."
+        }
+      },
+      {
+        "de": "Ich koche jeden Tag!",
+        "meaning": {
+          "en": "I cook every day!"
+        }
+      }
+    ]
+  },
+  "can": {
+    "place": {
+      "en": "You talk about what you can do"
+    },
+    "lines": [
+      {
+        "de": "Kannst du schwimmen?",
+        "meaning": {
+          "en": "Can you swim?"
+        }
+      },
+      {
+        "de": "Ja, ich kann gut schwimmen.",
+        "meaning": {
+          "en": "Yes, I can swim well."
+        }
+      },
+      {
+        "de": "Toll! Ich kann nicht schwimmen.",
+        "meaning": {
+          "en": "Great! I cannot swim."
+        }
+      },
+      {
+        "de": "Kannst du Gitarre spielen?",
+        "meaning": {
+          "en": "Can you play the guitar?"
+        }
+      },
+      {
+        "de": "Ja, und ich singe auch gern.",
+        "meaning": {
+          "en": "Yes, and I like singing too."
+        }
+      },
+      {
+        "de": "Super!",
+        "meaning": {
+          "en": "Great!"
+        }
+      }
+    ]
+  },
+  "clock": {
+    "place": {
+      "en": "You are waiting for the film"
+    },
+    "lines": [
+      {
+        "de": "Entschuldigung, wie spät ist es?",
+        "meaning": {
+          "en": "Excuse me, what time is it?"
+        }
+      },
+      {
+        "de": "Es ist halb acht.",
+        "meaning": {
+          "en": "It is half past seven."
+        }
+      },
+      {
+        "de": "Wann beginnt der Film?",
+        "meaning": {
+          "en": "When does the film start?"
+        }
+      },
+      {
+        "de": "Um Viertel vor acht.",
+        "meaning": {
+          "en": "At a quarter to eight."
+        }
+      },
+      {
+        "de": "Danke!",
+        "meaning": {
+          "en": "Thank you!"
+        }
+      },
+      {
+        "de": "Bitte!",
+        "meaning": {
+          "en": "You are welcome!"
+        }
+      }
+    ]
+  },
+  "week": {
+    "place": {
+      "en": "You arrange to meet"
+    },
+    "lines": [
+      {
+        "de": "Hast du am Samstag Zeit?",
+        "meaning": {
+          "en": "Do you have time on Saturday?"
+        }
+      },
+      {
+        "de": "Nein, am Samstag arbeite ich leider.",
+        "meaning": {
+          "en": "No, on Saturday I am working, unfortunately."
+        }
+      },
+      {
+        "de": "Und am Sonntag?",
+        "meaning": {
+          "en": "And on Sunday?"
+        }
+      },
+      {
+        "de": "Ja, am Sonntag habe ich Zeit.",
+        "meaning": {
+          "en": "Yes, on Sunday I have time."
+        }
+      },
+      {
+        "de": "Gehen wir ins Kino?",
+        "meaning": {
+          "en": "Shall we go to the cinema?"
+        }
+      },
+      {
+        "de": "Gute Idee! Bis Sonntag!",
+        "meaning": {
+          "en": "Good idea! See you on Sunday!"
+        }
+      }
+    ]
+  },
+  "food": {
+    "place": {
+      "en": "Breakfast at a friend's place"
+    },
+    "lines": [
+      {
+        "de": "Möchtest du Kaffee oder Tee?",
+        "meaning": {
+          "en": "Would you like coffee or tea?"
+        }
+      },
+      {
+        "de": "Ich möchte Tee, bitte.",
+        "meaning": {
+          "en": "I would like tea, please."
+        }
+      },
+      {
+        "de": "Isst du gern Käse?",
+        "meaning": {
+          "en": "Do you like cheese?"
+        }
+      },
+      {
+        "de": "Ja, ich esse gern Käse.",
+        "meaning": {
+          "en": "Yes, I like cheese."
+        }
+      },
+      {
+        "de": "Und Wurst?",
+        "meaning": {
+          "en": "And sausage?"
+        }
+      },
+      {
+        "de": "Nein, ich mag keine Wurst.",
+        "meaning": {
+          "en": "No, I do not like sausage."
+        }
+      }
+    ]
+  },
+  "restaurant": {
+    "place": {
+      "en": "You order and pay"
+    },
+    "lines": [
+      {
+        "de": "Guten Abend! Was möchten Sie?",
+        "meaning": {
+          "en": "Good evening! What would you like?"
+        }
+      },
+      {
+        "de": "Ich hätte gern die Suppe.",
+        "meaning": {
+          "en": "I would like the soup."
+        }
+      },
+      {
+        "de": "Und was möchten Sie trinken?",
+        "meaning": {
+          "en": "And what would you like to drink?"
+        }
+      },
+      {
+        "de": "Ein Wasser, bitte.",
+        "meaning": {
+          "en": "A water, please."
+        }
+      },
+      {
+        "de": "Schmeckt es?",
+        "meaning": {
+          "en": "Does it taste good?"
+        }
+      },
+      {
+        "de": "Ja, sehr lecker! Zahlen, bitte.",
+        "meaning": {
+          "en": "Yes, delicious! The bill, please."
+        }
+      },
+      {
+        "de": "Das macht zwölf Euro.",
+        "meaning": {
+          "en": "That is twelve euros."
+        }
+      }
+    ]
+  },
+  "travel": {
+    "place": {
+      "en": "At the ticket counter"
+    },
+    "lines": [
+      {
+        "de": "Eine Fahrkarte nach Köln, bitte.",
+        "meaning": {
+          "en": "A ticket to Cologne, please."
+        }
+      },
+      {
+        "de": "Einfach oder hin und zurück?",
+        "meaning": {
+          "en": "One way or return?"
+        }
+      },
+      {
+        "de": "Hin und zurück, bitte.",
+        "meaning": {
+          "en": "Return, please."
+        }
+      },
+      {
+        "de": "Das macht fünfzig Euro.",
+        "meaning": {
+          "en": "That is fifty euros."
+        }
+      },
+      {
+        "de": "Von welchem Gleis fährt der Zug ab?",
+        "meaning": {
+          "en": "From which platform does the train leave?"
+        }
+      },
+      {
+        "de": "Von Gleis sieben.",
+        "meaning": {
+          "en": "From platform seven."
+        }
+      }
+    ]
+  },
+  "day": {
+    "place": {
+      "en": "You compare your days"
+    },
+    "lines": [
+      {
+        "de": "Wann stehst du auf?",
+        "meaning": {
+          "en": "When do you get up?"
+        }
+      },
+      {
+        "de": "Ich stehe um sechs Uhr auf.",
+        "meaning": {
+          "en": "I get up at six o'clock."
+        }
+      },
+      {
+        "de": "Das ist früh! Und dann?",
+        "meaning": {
+          "en": "That is early! And then?"
+        }
+      },
+      {
+        "de": "Dann frühstücke ich.",
+        "meaning": {
+          "en": "Then I have breakfast."
+        }
+      },
+      {
+        "de": "Und was machst du am Abend?",
+        "meaning": {
+          "en": "And what do you do in the evening?"
+        }
+      },
+      {
+        "de": "Am Abend sehe ich fern.",
+        "meaning": {
+          "en": "In the evening I watch television."
+        }
+      }
+    ]
+  },
+  "past-haben": {
+    "place": {
+      "en": "Monday morning at work"
+    },
+    "lines": [
+      {
+        "de": "Was hast du am Wochenende gemacht?",
+        "meaning": {
+          "en": "What did you do at the weekend?"
+        }
+      },
+      {
+        "de": "Ich habe Fußball gespielt. Und du?",
+        "meaning": {
+          "en": "I played football. And you?"
+        }
+      },
+      {
+        "de": "Ich habe viel geschlafen.",
+        "meaning": {
+          "en": "I slept a lot."
+        }
+      },
+      {
+        "de": "Hast du auch gekocht?",
+        "meaning": {
+          "en": "Did you cook too?"
+        }
+      },
+      {
+        "de": "Ja, ich habe Fisch gekocht.",
+        "meaning": {
+          "en": "Yes, I cooked fish."
+        }
+      },
+      {
+        "de": "Lecker!",
+        "meaning": {
+          "en": "Delicious!"
+        }
+      }
+    ]
+  },
+  "seasons": {
+    "place": {
+      "en": "You talk about birthdays"
+    },
+    "lines": [
+      {
+        "de": "Wann hast du Geburtstag?",
+        "meaning": {
+          "en": "When is your birthday?"
+        }
+      },
+      {
+        "de": "Im Mai. Und du?",
+        "meaning": {
+          "en": "In May. And you?"
+        }
+      },
+      {
+        "de": "Ich habe im Winter Geburtstag, im Januar.",
+        "meaning": {
+          "en": "My birthday is in winter, in January."
+        }
+      },
+      {
+        "de": "Feierst du gern?",
+        "meaning": {
+          "en": "Do you like celebrating?"
+        }
+      },
+      {
+        "de": "Ja, ich feiere sehr gern!",
+        "meaning": {
+          "en": "Yes, I love celebrating!"
+        }
+      }
+    ]
+  },
+  "past-sein": {
+    "place": {
+      "en": "After a holiday"
+    },
+    "lines": [
+      {
+        "de": "Wo warst du?",
+        "meaning": {
+          "en": "Where were you?"
+        }
+      },
+      {
+        "de": "Ich war in Spanien.",
+        "meaning": {
+          "en": "I was in Spain."
+        }
+      },
+      {
+        "de": "Bist du geflogen?",
+        "meaning": {
+          "en": "Did you fly?"
+        }
+      },
+      {
+        "de": "Nein, ich bin mit dem Zug gefahren.",
+        "meaning": {
+          "en": "No, I went by train."
+        }
+      },
+      {
+        "de": "Wie war es?",
+        "meaning": {
+          "en": "How was it?"
+        }
+      },
+      {
+        "de": "Super! Wir hatten viel Spaß.",
+        "meaning": {
+          "en": "Great! We had a lot of fun."
+        }
+      }
+    ]
+  },
+  "city": {
+    "place": {
+      "en": "Someone is new in town"
+    },
+    "lines": [
+      {
+        "de": "Gibt es hier eine Apotheke?",
+        "meaning": {
+          "en": "Is there a pharmacy here?"
+        }
+      },
+      {
+        "de": "Ja, im Zentrum gibt es eine Apotheke.",
+        "meaning": {
+          "en": "Yes, there is a pharmacy in the centre."
+        }
+      },
+      {
+        "de": "Und ein Schwimmbad?",
+        "meaning": {
+          "en": "And a swimming pool?"
+        }
+      },
+      {
+        "de": "Nein, ein Schwimmbad gibt es nicht.",
+        "meaning": {
+          "en": "No, there is no swimming pool."
+        }
+      },
+      {
+        "de": "Gefällt Ihnen die Stadt?",
+        "meaning": {
+          "en": "Do you like the city?"
+        }
+      },
+      {
+        "de": "Ja, sie ist sehr schön.",
+        "meaning": {
+          "en": "Yes, it is very beautiful."
+        }
+      }
+    ]
+  },
+  "directions": {
+    "place": {
+      "en": "You ask for the way"
+    },
+    "lines": [
+      {
+        "de": "Entschuldigung, wo ist der Bahnhof?",
+        "meaning": {
+          "en": "Excuse me, where is the station?"
+        }
+      },
+      {
+        "de": "Gehen Sie hier geradeaus.",
+        "meaning": {
+          "en": "Go straight on here."
+        }
+      },
+      {
+        "de": "Und dann?",
+        "meaning": {
+          "en": "And then?"
+        }
+      },
+      {
+        "de": "An der Ampel gehen Sie links.",
+        "meaning": {
+          "en": "At the traffic lights you go left."
+        }
+      },
+      {
+        "de": "Ist das weit?",
+        "meaning": {
+          "en": "Is that far?"
+        }
+      },
+      {
+        "de": "Nein, nur fünf Minuten zu Fuß.",
+        "meaning": {
+          "en": "No, only five minutes on foot."
+        }
+      }
+    ]
+  },
+  "where": {
+    "place": {
+      "en": "You are looking for your keys"
+    },
+    "lines": [
+      {
+        "de": "Wo sind meine Schlüssel?",
+        "meaning": {
+          "en": "Where are my keys?"
+        }
+      },
+      {
+        "de": "Sie sind auf dem Tisch.",
+        "meaning": {
+          "en": "They are on the table."
+        }
+      },
+      {
+        "de": "Nein, da sind sie nicht.",
+        "meaning": {
+          "en": "No, they are not there."
+        }
+      },
+      {
+        "de": "Dann sind sie in der Tasche.",
+        "meaning": {
+          "en": "Then they are in the bag."
+        }
+      },
+      {
+        "de": "Und wo ist die Tasche?",
+        "meaning": {
+          "en": "And where is the bag?"
+        }
+      },
+      {
+        "de": "Neben dem Sofa.",
+        "meaning": {
+          "en": "Next to the sofa."
+        }
+      }
+    ]
+  },
+  "dative-verbs": {
+    "place": {
+      "en": "In front of the mirror"
+    },
+    "lines": [
+      {
+        "de": "Gefällt dir die Hose?",
+        "meaning": {
+          "en": "Do you like the trousers?"
+        }
+      },
+      {
+        "de": "Ja, sie gefällt mir gut.",
+        "meaning": {
+          "en": "Yes, I like them."
+        }
+      },
+      {
+        "de": "Aber sie passt mir nicht.",
+        "meaning": {
+          "en": "But they do not fit me."
+        }
+      },
+      {
+        "de": "Gehört sie dir?",
+        "meaning": {
+          "en": "Do they belong to you?"
+        }
+      },
+      {
+        "de": "Nein, sie gehört Anna.",
+        "meaning": {
+          "en": "No, they belong to Anna."
+        }
+      },
+      {
+        "de": "Dann hilft Anna uns!",
+        "meaning": {
+          "en": "Then Anna will help us!"
+        }
+      }
+    ]
+  },
+  "flat": {
+    "place": {
+      "en": "You call about a flat"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag, ist die Wohnung noch frei?",
+        "meaning": {
+          "en": "Good day, is the flat still available?"
+        }
+      },
+      {
+        "de": "Ja, sie ist noch frei.",
+        "meaning": {
+          "en": "Yes, it is still available."
+        }
+      },
+      {
+        "de": "Wie groß ist sie?",
+        "meaning": {
+          "en": "How big is it?"
+        }
+      },
+      {
+        "de": "Sechzig Quadratmeter, zwei Zimmer.",
+        "meaning": {
+          "en": "Sixty square metres, two rooms."
+        }
+      },
+      {
+        "de": "Und wie hoch ist die Miete?",
+        "meaning": {
+          "en": "And how much is the rent?"
+        }
+      },
+      {
+        "de": "Siebenhundert Euro und die Nebenkosten.",
+        "meaning": {
+          "en": "Seven hundred euros plus the extra costs."
+        }
+      }
+    ]
+  },
+  "possessive": {
+    "place": {
+      "en": "Whose things are these?"
+    },
+    "lines": [
+      {
+        "de": "Ist das eure Katze?",
+        "meaning": {
+          "en": "Is that your cat?"
+        }
+      },
+      {
+        "de": "Nein, unsere Katze ist schwarz.",
+        "meaning": {
+          "en": "No, our cat is black."
+        }
+      },
+      {
+        "de": "Und der Hund?",
+        "meaning": {
+          "en": "And the dog?"
+        }
+      },
+      {
+        "de": "Das ist Toms Hund.",
+        "meaning": {
+          "en": "That is Tom's dog."
+        }
+      },
+      {
+        "de": "Sucht er seinen Hund?",
+        "meaning": {
+          "en": "Is he looking for his dog?"
+        }
+      },
+      {
+        "de": "Ja! Ich rufe ihn an.",
+        "meaning": {
+          "en": "Yes! I will call him."
+        }
+      }
+    ]
+  },
+  "put": {
+    "place": {
+      "en": "Moving in"
+    },
+    "lines": [
+      {
+        "de": "Wohin stelle ich den Stuhl?",
+        "meaning": {
+          "en": "Where do I put the chair?"
+        }
+      },
+      {
+        "de": "Neben den Tisch, bitte.",
+        "meaning": {
+          "en": "Next to the table, please."
+        }
+      },
+      {
+        "de": "Und die Lampe?",
+        "meaning": {
+          "en": "And the lamp?"
+        }
+      },
+      {
+        "de": "Die Lampe hängen wir an die Wand.",
+        "meaning": {
+          "en": "We will hang the lamp on the wall."
+        }
+      },
+      {
+        "de": "Wohin kommt der Teppich?",
+        "meaning": {
+          "en": "Where does the carpet go?"
+        }
+      },
+      {
+        "de": "Vor das Sofa.",
+        "meaning": {
+          "en": "In front of the sofa."
+        }
+      }
+    ]
+  },
+  "appointments": {
+    "place": {
+      "en": "You call the hairdresser"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag, ich möchte meinen Termin verschieben.",
+        "meaning": {
+          "en": "Good day, I would like to move my appointment."
+        }
+      },
+      {
+        "de": "Kein Problem. Haben Sie am Freitag Zeit?",
+        "meaning": {
+          "en": "No problem. Do you have time on Friday?"
+        }
+      },
+      {
+        "de": "Nein, am Freitag kann ich leider nicht.",
+        "meaning": {
+          "en": "No, unfortunately I cannot on Friday."
+        }
+      },
+      {
+        "de": "Und am Montag um zehn Uhr?",
+        "meaning": {
+          "en": "And on Monday at ten o'clock?"
+        }
+      },
+      {
+        "de": "Ja, das passt mir gut.",
+        "meaning": {
+          "en": "Yes, that suits me well."
+        }
+      },
+      {
+        "de": "Gut. Dann bis Montag!",
+        "meaning": {
+          "en": "Good. See you on Monday, then!"
+        }
+      }
+    ]
+  },
+  "help": {
+    "place": {
+      "en": "A machine is not working"
+    },
+    "lines": [
+      {
+        "de": "Können Sie mir bitte helfen?",
+        "meaning": {
+          "en": "Can you help me, please?"
+        }
+      },
+      {
+        "de": "Natürlich. Was ist das Problem?",
+        "meaning": {
+          "en": "Of course. What is the problem?"
+        }
+      },
+      {
+        "de": "Der Drucker funktioniert nicht.",
+        "meaning": {
+          "en": "The printer is not working."
+        }
+      },
+      {
+        "de": "Drücken Sie bitte diese Taste.",
+        "meaning": {
+          "en": "Please press this button."
+        }
+      },
+      {
+        "de": "Ah, jetzt funktioniert er! Vielen Dank!",
+        "meaning": {
+          "en": "Ah, now it is working! Thank you very much!"
+        }
+      },
+      {
+        "de": "Kein Problem!",
+        "meaning": {
+          "en": "No problem!"
+        }
+      }
+    ]
+  },
+  "plans": {
+    "place": {
+      "en": "You talk about the future"
+    },
+    "lines": [
+      {
+        "de": "Was willst du nach dem Kurs machen?",
+        "meaning": {
+          "en": "What do you want to do after the course?"
+        }
+      },
+      {
+        "de": "Ich will eine Ausbildung machen.",
+        "meaning": {
+          "en": "I want to do a training course."
+        }
+      },
+      {
+        "de": "Und wo möchtest du wohnen?",
+        "meaning": {
+          "en": "And where would you like to live?"
+        }
+      },
+      {
+        "de": "Ich würde gern in Köln wohnen.",
+        "meaning": {
+          "en": "I would like to live in Cologne."
+        }
+      },
+      {
+        "de": "Und willst du heiraten?",
+        "meaning": {
+          "en": "And do you want to get married?"
+        }
+      },
+      {
+        "de": "Vielleicht später!",
+        "meaning": {
+          "en": "Maybe later!"
+        }
+      }
+    ]
+  },
+  "prepositions": {
+    "place": {
+      "en": "On the way to work"
+    },
+    "lines": [
+      {
+        "de": "Woher kommst du?",
+        "meaning": {
+          "en": "Where are you coming from?"
+        }
+      },
+      {
+        "de": "Ich komme vom Arzt.",
+        "meaning": {
+          "en": "I am coming from the doctor's."
+        }
+      },
+      {
+        "de": "Bist du krank?",
+        "meaning": {
+          "en": "Are you ill?"
+        }
+      },
+      {
+        "de": "Nein. Ich habe ein Rezept für meine Mutter.",
+        "meaning": {
+          "en": "No. I have a prescription for my mother."
+        }
+      },
+      {
+        "de": "Und wohin gehst du jetzt?",
+        "meaning": {
+          "en": "And where are you going now?"
+        }
+      },
+      {
+        "de": "Zur Apotheke.",
+        "meaning": {
+          "en": "To the pharmacy."
+        }
+      }
+    ]
+  },
+  "body": {
+    "place": {
+      "en": "At the doctor's"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag, was fehlt Ihnen?",
+        "meaning": {
+          "en": "Good day, what is the matter?"
+        }
+      },
+      {
+        "de": "Mein Kopf tut weh.",
+        "meaning": {
+          "en": "My head hurts."
+        }
+      },
+      {
+        "de": "Haben Sie auch Fieber?",
+        "meaning": {
+          "en": "Do you have a fever too?"
+        }
+      },
+      {
+        "de": "Ja, und ich habe Husten.",
+        "meaning": {
+          "en": "Yes, and I have a cough."
+        }
+      },
+      {
+        "de": "Nehmen Sie dreimal am Tag eine Tablette.",
+        "meaning": {
+          "en": "Take one tablet three times a day."
+        }
+      },
+      {
+        "de": "Danke, auf Wiedersehen!",
+        "meaning": {
+          "en": "Thank you, goodbye!"
+        }
+      },
+      {
+        "de": "Gute Besserung!",
+        "meaning": {
+          "en": "Get well soon!"
+        }
+      }
+    ]
+  },
+  "imperative": {
+    "place": {
+      "en": "Before you leave the house"
+    },
+    "lines": [
+      {
+        "de": "Komm bitte, der Bus fährt gleich!",
+        "meaning": {
+          "en": "Come on, please, the bus is leaving soon!"
+        }
+      },
+      {
+        "de": "Warte, ich suche meine Tasche.",
+        "meaning": {
+          "en": "Wait, I am looking for my bag."
+        }
+      },
+      {
+        "de": "Mach bitte schnell!",
+        "meaning": {
+          "en": "Please hurry up!"
+        }
+      },
+      {
+        "de": "Ruf doch Tom an. Er hat ein Auto.",
+        "meaning": {
+          "en": "Why don't you call Tom? He has a car."
+        }
+      },
+      {
+        "de": "Gute Idee! Gib mir bitte das Handy.",
+        "meaning": {
+          "en": "Good idea! Give me the phone, please."
+        }
+      },
+      {
+        "de": "Hier, bitte.",
+        "meaning": {
+          "en": "Here you are."
+        }
+      }
+    ]
+  },
+  "household": {
+    "place": {
+      "en": "You share the housework"
+    },
+    "lines": [
+      {
+        "de": "Was müssen wir heute machen?",
+        "meaning": {
+          "en": "What do we have to do today?"
+        }
+      },
+      {
+        "de": "Ich putze das Bad.",
+        "meaning": {
+          "en": "I will clean the bathroom."
+        }
+      },
+      {
+        "de": "Gut, dann spüle ich das Geschirr.",
+        "meaning": {
+          "en": "Good, then I will wash the dishes."
+        }
+      },
+      {
+        "de": "Und der Müll?",
+        "meaning": {
+          "en": "And the rubbish?"
+        }
+      },
+      {
+        "de": "Ich bringe ihn raus.",
+        "meaning": {
+          "en": "I will take it out."
+        }
+      },
+      {
+        "de": "Danke! Dann sind wir bald fertig.",
+        "meaning": {
+          "en": "Thank you! Then we will be finished soon."
+        }
+      }
+    ]
+  },
+  "people": {
+    "place": {
+      "en": "You describe someone"
+    },
+    "lines": [
+      {
+        "de": "Wie sieht deine Chefin aus?",
+        "meaning": {
+          "en": "What does your boss look like?"
+        }
+      },
+      {
+        "de": "Sie ist groß und hat kurze Haare.",
+        "meaning": {
+          "en": "She is tall and has short hair."
+        }
+      },
+      {
+        "de": "Ist sie nett?",
+        "meaning": {
+          "en": "Is she nice?"
+        }
+      },
+      {
+        "de": "Ja, sie ist sehr freundlich.",
+        "meaning": {
+          "en": "Yes, she is very friendly."
+        }
+      },
+      {
+        "de": "Und wie findest du die Arbeit?",
+        "meaning": {
+          "en": "And how do you find the work?"
+        }
+      },
+      {
+        "de": "Die Arbeit ist interessant.",
+        "meaning": {
+          "en": "The work is interesting."
+        }
+      }
+    ]
+  },
+  "past-more": {
+    "place": {
+      "en": "Something is lost"
+    },
+    "lines": [
+      {
+        "de": "Was ist passiert?",
+        "meaning": {
+          "en": "What happened?"
+        }
+      },
+      {
+        "de": "Ich habe meinen Schlüssel verloren.",
+        "meaning": {
+          "en": "I have lost my key."
+        }
+      },
+      {
+        "de": "Hast du ihn im Bus vergessen?",
+        "meaning": {
+          "en": "Did you leave it on the bus?"
+        }
+      },
+      {
+        "de": "Ich weiß es nicht.",
+        "meaning": {
+          "en": "I do not know."
+        }
+      },
+      {
+        "de": "Ich habe einen Schlüssel gefunden!",
+        "meaning": {
+          "en": "I have found a key!"
+        }
+      },
+      {
+        "de": "Ja, das ist er! Danke!",
+        "meaning": {
+          "en": "Yes, that is it! Thank you!"
+        }
+      }
+    ]
+  },
+  "rules": {
+    "place": {
+      "en": "A sign in the street"
+    },
+    "lines": [
+      {
+        "de": "Entschuldigung, hier dürfen Sie nicht parken.",
+        "meaning": {
+          "en": "Excuse me, you may not park here."
+        }
+      },
+      {
+        "de": "Wirklich? Warum nicht?",
+        "meaning": {
+          "en": "Really? Why not?"
+        }
+      },
+      {
+        "de": "Da ist ein Schild: Parken verboten.",
+        "meaning": {
+          "en": "There is a sign: no parking."
+        }
+      },
+      {
+        "de": "Oh, das Schild habe ich nicht gesehen.",
+        "meaning": {
+          "en": "Oh, I did not see the sign."
+        }
+      },
+      {
+        "de": "Wo darf ich parken?",
+        "meaning": {
+          "en": "Where may I park?"
+        }
+      },
+      {
+        "de": "Hinter dem Bahnhof.",
+        "meaning": {
+          "en": "Behind the station."
+        }
+      }
+    ]
+  },
+  "clothes": {
+    "place": {
+      "en": "In a clothes shop"
+    },
+    "lines": [
+      {
+        "de": "Kann ich Ihnen helfen?",
+        "meaning": {
+          "en": "Can I help you?"
+        }
+      },
+      {
+        "de": "Ja, ich suche einen Mantel.",
+        "meaning": {
+          "en": "Yes, I am looking for a coat."
+        }
+      },
+      {
+        "de": "Welche Größe haben Sie?",
+        "meaning": {
+          "en": "What size are you?"
+        }
+      },
+      {
+        "de": "Größe vierzig. Darf ich diesen Mantel anprobieren?",
+        "meaning": {
+          "en": "Size forty. May I try on this coat?"
+        }
+      },
+      {
+        "de": "Natürlich. Die Umkleidekabine ist da hinten.",
+        "meaning": {
+          "en": "Of course. The changing room is back there."
+        }
+      },
+      {
+        "de": "Danke, er passt gut. Ich nehme ihn.",
+        "meaning": {
+          "en": "Thank you, it fits well. I will take it."
+        }
+      }
+    ]
+  },
+  "compare": {
+    "place": {
+      "en": "Bus or train?"
+    },
+    "lines": [
+      {
+        "de": "Fahren wir mit dem Bus oder mit dem Zug?",
+        "meaning": {
+          "en": "Shall we go by bus or by train?"
+        }
+      },
+      {
+        "de": "Der Zug ist schneller.",
+        "meaning": {
+          "en": "The train is faster."
+        }
+      },
+      {
+        "de": "Aber der Bus ist billiger.",
+        "meaning": {
+          "en": "But the bus is cheaper."
+        }
+      },
+      {
+        "de": "Was machst du lieber?",
+        "meaning": {
+          "en": "What would you rather do?"
+        }
+      },
+      {
+        "de": "Ich fahre am liebsten mit dem Zug.",
+        "meaning": {
+          "en": "I like going by train best."
+        }
+      },
+      {
+        "de": "Gut, dann nehmen wir den Zug.",
+        "meaning": {
+          "en": "Good, then we will take the train."
+        }
+      }
+    ]
+  },
+  "weather": {
+    "place": {
+      "en": "You plan a day out"
+    },
+    "lines": [
+      {
+        "de": "Wie ist das Wetter bei euch?",
+        "meaning": {
+          "en": "What is the weather like where you are?"
+        }
+      },
+      {
+        "de": "Es regnet und es ist kalt.",
+        "meaning": {
+          "en": "It is raining and it is cold."
+        }
+      },
+      {
+        "de": "Schade! Hier scheint die Sonne.",
+        "meaning": {
+          "en": "What a pity! Here the sun is shining."
+        }
+      },
+      {
+        "de": "Wie warm ist es?",
+        "meaning": {
+          "en": "How warm is it?"
+        }
+      },
+      {
+        "de": "Zwanzig Grad. Wir gehen an den See.",
+        "meaning": {
+          "en": "Twenty degrees. We are going to the lake."
+        }
+      },
+      {
+        "de": "Viel Spaß!",
+        "meaning": {
+          "en": "Have fun!"
+        }
+      }
+    ]
+  },
+  "because": {
+    "place": {
+      "en": "Someone did not come"
+    },
+    "lines": [
+      {
+        "de": "Warum warst du gestern nicht da?",
+        "meaning": {
+          "en": "Why were you not there yesterday?"
+        }
+      },
+      {
+        "de": "Ich war krank. Deshalb bin ich zu Hause geblieben.",
+        "meaning": {
+          "en": "I was ill. That is why I stayed at home."
+        }
+      },
+      {
+        "de": "Geht es dir jetzt besser?",
+        "meaning": {
+          "en": "Are you feeling better now?"
+        }
+      },
+      {
+        "de": "Ja, aber ich bin noch müde.",
+        "meaning": {
+          "en": "Yes, but I am still tired."
+        }
+      },
+      {
+        "de": "Dann geh früh ins Bett.",
+        "meaning": {
+          "en": "Then go to bed early."
+        }
+      },
+      {
+        "de": "Ja, denn morgen muss ich arbeiten.",
+        "meaning": {
+          "en": "Yes, because tomorrow I have to work."
+        }
+      }
+    ]
+  },
+  "services": {
+    "place": {
+      "en": "At the post office"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag, ich möchte ein Paket schicken.",
+        "meaning": {
+          "en": "Good day, I would like to send a parcel."
+        }
+      },
+      {
+        "de": "Nach Deutschland oder ins Ausland?",
+        "meaning": {
+          "en": "Within Germany or abroad?"
+        }
+      },
+      {
+        "de": "Ins Ausland, nach Spanien.",
+        "meaning": {
+          "en": "Abroad, to Spain."
+        }
+      },
+      {
+        "de": "Bitte füllen Sie das Formular aus.",
+        "meaning": {
+          "en": "Please fill in the form."
+        }
+      },
+      {
+        "de": "Muss ich auch unterschreiben?",
+        "meaning": {
+          "en": "Do I have to sign too?"
+        }
+      },
+      {
+        "de": "Ja, hier unten, bitte.",
+        "meaning": {
+          "en": "Yes, down here, please."
+        }
+      }
+    ]
+  },
+  "learning": {
+    "place": {
+      "en": "You sign up for a course"
+    },
+    "lines": [
+      {
+        "de": "Ich möchte mich für einen Kurs anmelden.",
+        "meaning": {
+          "en": "I would like to sign up for a course."
+        }
+      },
+      {
+        "de": "Gern. Haben Sie schon Deutsch gelernt?",
+        "meaning": {
+          "en": "Certainly. Have you learnt German before?"
+        }
+      },
+      {
+        "de": "Ja, ich habe die Prüfung bestanden.",
+        "meaning": {
+          "en": "Yes, I passed the exam."
+        }
+      },
+      {
+        "de": "Sehr gut! Der Kurs beginnt am Montag.",
+        "meaning": {
+          "en": "Very good! The course starts on Monday."
+        }
+      },
+      {
+        "de": "Gibt es noch einen Platz?",
+        "meaning": {
+          "en": "Is there still a place?"
+        }
+      },
+      {
+        "de": "Ja, zwei Plätze sind noch frei.",
+        "meaning": {
+          "en": "Yes, two places are still free."
+        }
+      }
+    ]
+  },
+  "letters": {
+    "place": {
+      "en": "You help someone with an e-mail"
+    },
+    "lines": [
+      {
+        "de": "Wie beginne ich den Brief?",
+        "meaning": {
+          "en": "How do I begin the letter?"
+        }
+      },
+      {
+        "de": "Schreib: Sehr geehrte Damen und Herren.",
+        "meaning": {
+          "en": "Write: Dear Sir or Madam."
+        }
+      },
+      {
+        "de": "Und was schreibe ich zum Schluss?",
+        "meaning": {
+          "en": "And what do I write at the end?"
+        }
+      },
+      {
+        "de": "Mit freundlichen Grüßen und deinen Namen.",
+        "meaning": {
+          "en": "Kind regards and your name."
+        }
+      },
+      {
+        "de": "Und in einer E-Mail an Anna?",
+        "meaning": {
+          "en": "And in an e-mail to Anna?"
+        }
+      },
+      {
+        "de": "Liebe Anna, und zum Schluss: Viele Grüße!",
+        "meaning": {
+          "en": "Dear Anna, and at the end: Best wishes!"
+        }
+      }
+    ]
+  },
+  "celebrations": {
+    "place": {
+      "en": "You are invited"
+    },
+    "lines": [
+      {
+        "de": "Ich mache am Samstag eine Party.",
+        "meaning": {
+          "en": "I am having a party on Saturday."
+        }
+      },
+      {
+        "de": "Toll! Hast du Geburtstag?",
+        "meaning": {
+          "en": "Great! Is it your birthday?"
+        }
+      },
+      {
+        "de": "Ja! Kannst du kommen?",
+        "meaning": {
+          "en": "Yes! Can you come?"
+        }
+      },
+      {
+        "de": "Gern! Soll ich etwas mitbringen?",
+        "meaning": {
+          "en": "I'd love to! Shall I bring something?"
+        }
+      },
+      {
+        "de": "Ja, einen Kuchen, bitte.",
+        "meaning": {
+          "en": "Yes, a cake, please."
+        }
+      },
+      {
+        "de": "Gut. Und herzlichen Glückwunsch!",
+        "meaning": {
+          "en": "Good. And congratulations!"
+        }
+      }
+    ]
+  },
+  "hotel": {
+    "place": {
+      "en": "At the hotel reception"
+    },
+    "lines": [
+      {
+        "de": "Guten Tag, ich habe ein Zimmer reserviert.",
+        "meaning": {
+          "en": "Good day, I have booked a room."
+        }
+      },
+      {
+        "de": "Wie ist Ihr Name, bitte?",
+        "meaning": {
+          "en": "What is your name, please?"
+        }
+      },
+      {
+        "de": "Silva. Ein Einzelzimmer für zwei Nächte.",
+        "meaning": {
+          "en": "Silva. A single room for two nights."
+        }
+      },
+      {
+        "de": "Ja, Zimmer zwölf im ersten Stock.",
+        "meaning": {
+          "en": "Yes, room twelve on the first floor."
+        }
+      },
+      {
+        "de": "Entschuldigung, die Dusche ist kaputt.",
+        "meaning": {
+          "en": "Excuse me, the shower is broken."
+        }
+      },
+      {
+        "de": "Das tut mir leid. Sie bekommen ein anderes Zimmer.",
+        "meaning": {
+          "en": "I am sorry. You will get another room."
+        }
+      }
+    ]
+  }
+}

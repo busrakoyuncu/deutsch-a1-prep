@@ -318,6 +318,10 @@ A topic is one page in reading order. First the title, which gets a plum circle 
 - **Right:** the row becomes the whole German sentence with a check, its meaning, the rule and a listen button. Other capitals, or ae, oe, ue and ss, count as right with one line that says so.
 - **Extra letters:** ä ö ü ß stay in view at the top of a field while its exercises scroll.
 - **Practise again** opens every exercise once more. The check stays.
+- **A word:** every German word in an example can be tapped. It has no underline, one sentence at the top of the page says so. Its meaning stands in a black floating field at the lower edge, like the bottom bar of an exercise, with a listen button, a bookmark to save it, and a cross. It stays until the next word, the cross, Escape, or another page. The words are no buttons, so that a screen reader reads whole sentences; the search on the home page gives the same words to the keyboard.
+- **Conversation:** lines on inset patches, the second person moved to the right. Whoever takes a part sees only what was said so far, and their own next line in English.
+- **Search:** one field above the two lists. While it holds something, the results stand in the place of the lists.
+- **Review and My words** are two rows in the left column. The review row is there as soon as there is something to repeat. It never says how much, or that anything is due.
 
 ### Notes
 Three to five per part on one neutral field, written like the working notes of a language teacher. Each has its number in a small ink circle, one bold sentence, at most two plain sentences, and where it helps one or two German examples, each on its own inset patch with the English below in muted text. Strictly A1, original, never from exam material.

@@ -5,6 +5,7 @@ import { useLanguage } from '@/i18n';
 import { Card } from '@/ui/Card';
 import { German, Mixed } from '@/ui/German';
 import { Listen } from '@/ui/Listen';
+import { Words } from '@/ui/Words';
 
 /** German words inside a muted English explanation keep the ink colour, so the eye finds them. */
 export const markGerman = '[&_[lang=de]]:font-medium [&_[lang=de]]:text-ink';
@@ -12,7 +13,7 @@ export const markGerman = '[&_[lang=de]]:font-medium [&_[lang=de]]:text-ink';
 /** A table cell: a plain string is German, a translation is English with German words marked in it. */
 function Cell({ cell }: { cell: StudyCell }) {
   const { pick } = useLanguage();
-  return typeof cell === 'string' ? <German>{cell}</German> : <span className={markGerman}><Mixed text={pick(cell)} /></span>;
+  return typeof cell === 'string' ? <German><Words text={cell} /></German> : <span className={markGerman}><Mixed text={pick(cell)} /></span>;
 }
 
 /** Rows of a table as inset patches, like every other list in the app: no lines between cells. */
@@ -63,7 +64,7 @@ function Section({ section, listen }: { section: StudySection; listen: boolean }
             {lines.map((line) => (
               <li key={line.de} className="flex items-center gap-2 rounded-row bg-inset px-4 py-3">
                 <span className="min-w-0 flex-1">
-                  <span lang="de" className="block text-lg leading-[1.4] font-semibold whitespace-pre-line">{line.de}</span>
+                  <span lang="de" className="block text-lg leading-[1.4] font-semibold whitespace-pre-line"><Words text={line.de} /></span>
                   <span className={`block text-sm text-muted ${markGerman}`}><Mixed text={pick(line.meaning)} /></span>
                 </span>
                 {listen && <span className="-my-1 -mr-2 flex"><Listen text={line.de} /></span>}
@@ -82,7 +83,7 @@ function Section({ section, listen }: { section: StudySection; listen: boolean }
                 </p>
                 <p className="mt-1 flex items-baseline gap-2 text-lg leading-[1.4] font-semibold">
                   <CheckIcon size={14} weight="bold" className="shrink-0 translate-y-0.5" aria-hidden />
-                  <span className="whitespace-pre-line"><span className="sr-only">{t('common.right')}: </span><German>{mistake.right}</German></span>
+                  <span className="whitespace-pre-line"><span className="sr-only">{t('common.right')}: </span><German><Words text={mistake.right} /></German></span>
                 </p>
                 <p className={`mt-1 text-sm text-muted ${markGerman}`}><Mixed text={pick(mistake.why)} /></p>
               </li>

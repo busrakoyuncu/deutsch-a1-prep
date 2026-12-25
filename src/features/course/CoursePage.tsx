@@ -1,6 +1,7 @@
-import { ArrowRightIcon, CheckIcon } from '@phosphor-icons/react';
+import { ArrowRightIcon, BookmarkSimpleIcon, CaretRightIcon, CheckIcon, ShuffleIcon } from '@phosphor-icons/react';
+import { useDeferredValue, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { course, courseById } from '@/content/course';
 import { countedIn, courseLevels, type CourseTopic } from '@/content/course-schema';
 import { countStates, isBegun, isComplete, statesFor, statesOf, whereLeftOff, type ExerciseState } from '@/core/states';
@@ -14,9 +15,8 @@ import { German } from '@/ui/German';
 import { Sheet, usePageTitle } from '@/ui/Page';
 import { ProgressRow } from '@/ui/ProgressRow';
 import { useRail } from '@/ui/useRail';
-
-/** Which topic an exercise belongs to. */
-const topicOf = new Map(course.flatMap((topic) => countedIn(topic).map((id) => [id, topic.id] as const)));
+import { topicOf } from './exercises';
+import { Results } from './Search';
 
 export function CoursePage() {
   const { t } = useTranslation();
@@ -24,6 +24,10 @@ export function CoursePage() {
   const attempts = useCourseAttempts();
   const text = useCountText();
   const rail = useRail();
+  const [params, setParams] = useSearchParams();
+  const [query, setQuery] = useState(params.get('q') ?? '');
+  // The field answers every key at once. The results follow a moment later.
+  const searched = useDeferredValue(query.trim());
   usePageTitle(t('course.title'));
   if (!attempts) return null;
 
@@ -76,8 +80,24 @@ export function CoursePage() {
               <p className="mt-auto pt-6 text-aside text-muted">{t('course.text')}</p>
               {done.length > 0 && <p className="mt-3 flex items-center gap-2 text-aside"><CheckIcon size={16} weight="bold" className="text-hue" aria-hidden />{t('course.done', { count: done.length })}</p>}
             </section>
+            <nav aria-label={t('course.more')} className="card grid gap-1.5 wide:col-span-12 two:col-span-1">
+              {[...(attempts.length > 0 ? [{ to: '/learn-a1/review', name: t('review.title'), what: t('review.what'), Icon: ShuffleIcon }] : []), { to: '/learn-a1/words', name: t('words.title'), what: t('words.what'), Icon: BookmarkSimpleIcon }].map(({ to, name, what, Icon }) => (
+                <Link key={to} to={to} className="row no-underline">
+                  <Icon size={22} className="shrink-0" aria-hidden />
+                  <span className="min-w-0 flex-1"><span className="block leading-snug font-semibold">{name}</span><span className="block text-sm text-muted">{what}</span></span>
+                  <CaretRightIcon size={16} weight="bold" className="shrink-0 text-muted" aria-hidden />
+                </Link>
+              ))}
+            </nav>
           </div>
 
+          <div className="grid gap-4 wide:gap-5">
+          <search className="grid gap-1.5">
+            <label htmlFor="search" className="label">{t('search.label')}</label>
+            <input id="search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t('search.example')} autoComplete="off" autoCapitalize="off" spellCheck={false} enterKeyHint="search" className="field w-full text-lg" />
+          </search>
+          {/* The search is noted in the address when a result is opened, so the way back leads to it again. */}
+          {searched ? <div onClickCapture={(event) => (event.target as Element).closest('a') && setParams({ q: searched }, { replace: true })}><Results query={searched} /></div> : (
           <div className="grid gap-4 wide:grid-cols-2 wide:items-start wide:gap-5">
             {courseLevels.map((level) => (
               <Card key={level} label={level} aside={t(`course.level.${level === 'A1.1' ? 'one' : 'two'}`)} hue="topics" tint>
@@ -90,6 +110,8 @@ export function CoursePage() {
                 </ol>
               </Card>
             ))}
+          </div>
+          )}
           </div>
         </div>
       </Sheet>

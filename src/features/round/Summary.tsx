@@ -7,6 +7,7 @@ import type { ExamPart } from '@/content/schema';
 import { isSpeaking } from '@/core/speaking';
 import { isComplete, stateOf, statesFor, statesOf, withoutRound, withResults } from '@/core/states';
 import type { Progress } from '@/db/progress';
+import { Explained } from '@/features/part/Explained';
 import { exerciseIds, partsOf, usePartStates } from '@/features/part/parts';
 import { useLanguage } from '@/i18n';
 import { Bar, Legend, useCountText } from '@/ui/Bar';
@@ -126,6 +127,8 @@ export function Summary({ round, progress }: { round: Round; progress: Progress 
         <>
           {check && <Parts results={round.results} />}
           <Mistakes exercises={mistakes} />
+          {/* A mistake leads to the topic that explains it. */}
+          <Explained places={[...new Set(mistakes.map((item) => ('rule' in item && item.rule ? `grammar/${item.rule}` : item.examPart === 'vocab' ? `vocab/${item.topic}` : item.examPart)))]} />
         </>
       )}
     >
